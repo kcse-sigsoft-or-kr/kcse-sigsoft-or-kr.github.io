@@ -736,3 +736,14 @@ footer a {
   .sponsor-tier--bronze,
   .sponsor-tier--academy { --logo-text-h: 12px; }
 }
+
+.registration-note {
+  margin-bottom: 12px;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.registration-note i {
+  margin-right: 4px;
+  color: #2563eb;
+}
