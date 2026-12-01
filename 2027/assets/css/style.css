@@ -628,11 +628,13 @@ footer a {
 }
 
 /* Text label next to a generic logo (e.g. a university mark for a sub-organization).
-   Hangul glyphs are ~0.85em tall, so this matches the lettering height. */
+   Noto Sans KR Hangul glyphs render ~0.96em tall, so this matches the lettering height.
+   --name-shift moves the label to the logo's lettering midline (fraction of image height). */
 .sponsor-logo-name {
   padding-left: 10px;
   color: #003876;
-  font-size: calc(var(--logo-text-h) / 0.85);
+  font-size: calc(var(--logo-text-h) / 0.96);
+  translate: 0 calc(var(--name-shift, 0) * var(--logo-text-h) / var(--text-ratio, 1));
   font-weight: 700;
   line-height: 1;
   white-space: nowrap;
