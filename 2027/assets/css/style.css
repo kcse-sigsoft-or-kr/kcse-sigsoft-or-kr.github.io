@@ -525,3 +525,175 @@ footer a {
     grid-template-columns: 1fr;
   }
 }
+
+/* Sponsors */
+.sponsors {
+  margin-top: 48px;
+}
+
+.sponsors-heading {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sponsors-eyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: #2563eb;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.sponsors-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #0f172a;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.sponsors-title::before,
+.sponsors-title::after {
+  flex: 1;
+  height: 1px;
+  background: #cbd5e1;
+  content: "";
+}
+
+.sponsors-heading + .sponsor-tier {
+  border-top: none;
+}
+
+.sponsor-tier {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 0;
+  border-top: 1px solid #eef2f6;
+}
+
+.sponsor-tier-label {
+  flex: 0 0 96px;
+  padding: 4px 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  border-radius: 999px;
+}
+
+.sponsor-tier--platinum .sponsor-tier-label { color: #334155; background: linear-gradient(135deg, #f1f5f9, #cbd5e1); }
+.sponsor-tier--gold .sponsor-tier-label { color: #78350f; background: linear-gradient(135deg, #fef3c7, #fbbf24); }
+.sponsor-tier--silver .sponsor-tier-label { color: #374151; background: linear-gradient(135deg, #f9fafb, #d1d5db); }
+.sponsor-tier--bronze .sponsor-tier-label { color: #fff; background: linear-gradient(135deg, #d6a77a, #a16207); }
+.sponsor-tier--academy .sponsor-tier-label { color: #1e3a8a; background: #dbeafe; }
+
+.sponsor-logos {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 24px;
+  list-style: none;
+}
+
+.sponsor-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+}
+
+/* Real logos: size by lettering height, not box size.
+   --text-ratio = lettering height / image height (measured per logo file). */
+.sponsor-logo:not(.sponsor-logo--placeholder) {
+  width: auto;
+  height: auto;
+}
+
+.sponsor-logo img {
+  display: block;
+  width: auto;
+  height: calc(var(--logo-text-h) / var(--text-ratio, 1));
+}
+
+.sponsor-logo a {
+  gap: 10px;
+  text-decoration: none;
+}
+
+/* Text label next to a generic logo (e.g. a university mark for a sub-organization).
+   Hangul glyphs are ~0.85em tall, so this matches the lettering height. */
+.sponsor-logo-name {
+  padding-left: 10px;
+  color: #003876;
+  font-size: calc(var(--logo-text-h) / 0.85);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  border-left: 1px solid #cbd5e1;
+}
+
+.sponsor-tier--platinum { --logo-text-h: 28px; }
+.sponsor-tier--gold { --logo-text-h: 22px; }
+.sponsor-tier--silver { --logo-text-h: 18px; }
+.sponsor-tier--bronze { --logo-text-h: 15px; }
+.sponsor-tier--academy { --logo-text-h: 15px; }
+
+.sponsor-logo a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.sponsor-tier--platinum .sponsor-logo--placeholder { width: 220px; height: 84px; }
+.sponsor-tier--gold .sponsor-logo--placeholder { width: 180px; height: 68px; }
+.sponsor-tier--silver .sponsor-logo--placeholder { width: 150px; height: 56px; }
+.sponsor-tier--bronze .sponsor-logo--placeholder { width: 130px; height: 48px; }
+.sponsor-tier--academy .sponsor-logo--placeholder { width: 130px; height: 48px; }
+
+.sponsor-logo--placeholder {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 6px;
+}
+
+@media (max-width: 680px) {
+  .sponsor-tier {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .sponsor-tier-label {
+    flex: none;
+    align-self: center;
+    padding: 4px 16px;
+  }
+
+  .sponsor-logos {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .sponsor-tier--platinum .sponsor-logo--placeholder { width: 160px; height: 64px; }
+  .sponsor-tier--gold .sponsor-logo--placeholder { width: 140px; height: 54px; }
+  .sponsor-tier--silver .sponsor-logo--placeholder,
+  .sponsor-tier--bronze .sponsor-logo--placeholder,
+  .sponsor-tier--academy .sponsor-logo--placeholder { width: 100px; height: 40px; }
+
+  .sponsor-tier--platinum { --logo-text-h: 22px; }
+  .sponsor-tier--gold { --logo-text-h: 17px; }
+  .sponsor-tier--silver { --logo-text-h: 14px; }
+  .sponsor-tier--bronze,
+  .sponsor-tier--academy { --logo-text-h: 12px; }
+}
