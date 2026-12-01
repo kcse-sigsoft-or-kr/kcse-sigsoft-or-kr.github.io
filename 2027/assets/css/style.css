@@ -667,6 +667,43 @@ footer a {
   border-radius: 6px;
 }
 
+.sponsor-cta {
+  margin-top: 20px;
+  padding: 14px 20px;
+  color: #64748b;
+  font-size: 0.85rem;
+  text-align: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.sponsor-cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 4px 12px;
+  color: #2563eb;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #93c5fd;
+  border-radius: 999px;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.sponsor-cta-button:hover,
+.sponsor-cta-button:focus-visible {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+.sponsor-cta-button i {
+  font-size: 0.8em;
+}
+
 @media (max-width: 680px) {
   .sponsor-tier {
     flex-direction: column;
