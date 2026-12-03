@@ -111,7 +111,7 @@
 
 - <a href="program.md" target="_blank" rel="noopener">KCSE 2026 프로그램 (클릭하세요)</a>
 - [프로그램북](files/KCSE-2026-program_booklet.pdf)
-- [논문모음집](files/KCSE-2026-proceedings.pdf)
+- [논문집 (Proceedings)](../proceedings/2026/)
 - <a href="dorm.md" target="_blank" rel="noopener">기숙사 이용 안내 (클릭하세요)</a>
 
 ## 행사개요
