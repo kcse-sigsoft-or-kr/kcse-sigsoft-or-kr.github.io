@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoFiC: 취약점 탐지부터 PR 생성까지 자동화된 보안 패치 파이프라인 | KCSE 2026</title>
+<meta name="description" content="정적 분석 도구(SAST)는 보안 취약점 탐지에 널리 활용되고 있으나, 탐지 이후의 패치 생성 및 적용 과정은 여전히 개발자의 수작업에 크게 의존하고 있다. 본 연구는 이러한 문제를 해결하기 위해 취약점 탐지부터 패치 생성 및 적용, Pull Request 생성에 이르는 전 과정을 자동화한 End-to-End 보안 패치 파이프라인 AutoFiC을 제안한다. AutoFiC은 XML 기반 구조화 컨텍스트와 Annotation 기반 위치 강조 기법을 결합하여, AST 기반의 복잡한 구문 분석을 직접 활용하지 않고도 취약점의 위치와 유형 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-043.html">
+<meta name="citation_title" content="AutoFiC: 취약점 탐지부터 PR 생성까지 자동화된 보안 패치 파이프라인">
+<meta name="citation_author" content="장인영">
+<meta name="citation_author_institution" content="덕성여대">
+<meta name="citation_author" content="오정민">
+<meta name="citation_author_institution" content="가천대">
+<meta name="citation_author" content="김민채">
+<meta name="citation_author_institution" content="국민대">
+<meta name="citation_author" content="김은솔">
+<meta name="citation_author_institution" content="명지대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="244">
+<meta name="citation_lastpage" content="251">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-043.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-043.html">
+<meta name="citation_abstract" content="정적 분석 도구(SAST)는 보안 취약점 탐지에 널리 활용되고 있으나, 탐지 이후의 패치 생성 및 적용 과정은 여전히 개발자의 수작업에 크게 의존하고 있다. 본 연구는 이러한 문제를 해결하기 위해 취약점 탐지부터 패치 생성 및 적용, Pull Request 생성에 이르는 전 과정을 자동화한 End-to-End 보안 패치 파이프라인 AutoFiC을 제안한다. AutoFiC은 XML 기반 구조화 컨텍스트와 Annotation 기반 위치 강조 기법을 결합하여, AST 기반의 복잡한 구문 분석을 직접 활용하지 않고도 취약점의 위치와 유형 정보를 LLM에 효과적으로 전달한다. 이를 통해 수정 범위를 취약 구간으로 명확히 한정함으로써, 패치 부작용을 최소화하는 경량 자동 패치 구조를 구현하였다. 91개의 실제 GitHub 오픈소스 저장소를 대상으로 한 실험 결과, AutoFiC은 94.5%의 파이프라인 성공률과 90.0%의 취약점 해결률을 기록하였다.">
+<meta name="DC.title" content="AutoFiC: 취약점 탐지부터 PR 생성까지 자동화된 보안 패치 파이프라인">
+<meta name="DC.title.alternative" content="AutoFiC: Automated Security Patch Pipeline from Vulnerability Detection to Pull Request Generation">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 244–251쪽</p>
+<h1>AutoFiC: 취약점 탐지부터 PR 생성까지 자동화된 보안 패치 파이프라인</h1>
+<p class="title-en" lang="en">AutoFiC: Automated Security Patch Pipeline from Vulnerability Detection to Pull Request Generation</p>
+<p class="authors">장인영 <span class="aff">(덕성여대)</span>, 오정민 <span class="aff">(가천대)</span>, 김민채 <span class="aff">(국민대)</span>, 김은솔 <span class="aff">(명지대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-043.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. SW 보안 I, 2026-02-05 오후 1:00-1:50, 111호</dd></div>
+<div><dt>쪽</dt><dd>244–251</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>정적 분석 도구(SAST)는 보안 취약점 탐지에 널리 활용되고 있으나, 탐지 이후의 패치 생성 및 적용 과정은 여전히 개발자의 수작업에 크게 의존하고 있다. 본 연구는 이러한 문제를 해결하기 위해 취약점 탐지부터 패치 생성 및 적용, Pull Request 생성에 이르는 전 과정을 자동화한 End-to-End 보안 패치 파이프라인 AutoFiC을 제안한다. AutoFiC은 XML 기반 구조화 컨텍스트와 Annotation 기반 위치 강조 기법을 결합하여, AST 기반의 복잡한 구문 분석을 직접 활용하지 않고도 취약점의 위치와 유형 정보를 LLM에 효과적으로 전달한다. 이를 통해 수정 범위를 취약 구간으로 명확히 한정함으로써, 패치 부작용을 최소화하는 경량 자동 패치 구조를 구현하였다. 91개의 실제 GitHub 오픈소스 저장소를 대상으로 한 실험 결과, AutoFiC은 94.5%의 파이프라인 성공률과 90.0%의 취약점 해결률을 기록하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-043,
+  title     = {AutoFiC: 취약점 탐지부터 PR 생성까지 자동화된 보안 패치 파이프라인},
+  author    = {장인영 and 오정민 and 김민채 and 김은솔},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {244--251},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-043.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바이트코드 의미 보존을 위한 그래프 생성 기법 | KCSE 2026</title>
+<meta name="description" content="최근 Java 바이트코드 사전학습 모델은 소스코드가 부재한 환경에서도 유효한 분석 수단으로 입증받고 있다. 그러나 기존 연구들은 바이트코드를 단순한 토큰 시퀀스로만 처리하여, 프로그램의 실행 의미를 결정하는 명령어 간의 제어 흐름 및 데이터 의존성을 간과한다는 한계가 있다. 또한 현존하는 그래프 분석 도구들은 대부분 중간 표현(IR)으로의 변환을 거치면서 원형 바이트코드의 고유한 16진수(Hex) 정보를 소실하는 문제가 존재한다. 이에 본 연구는 BCEL과 WALA를 결합하여 바이트코드의 16진수 원형 정보와 의미론적 구조를 동시에">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-022.html">
+<meta name="citation_title" content="바이트코드 의미 보존을 위한 그래프 생성 기법">
+<meta name="citation_author" content="권민하">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="정용빈">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="정승욱">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="정다훈">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="153">
+<meta name="citation_lastpage" content="156">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-022.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-022.html">
+<meta name="citation_abstract" content="최근 Java 바이트코드 사전학습 모델은 소스코드가 부재한 환경에서도 유효한 분석 수단으로 입증받고 있다. 그러나 기존 연구들은 바이트코드를 단순한 토큰 시퀀스로만 처리하여, 프로그램의 실행 의미를 결정하는 명령어 간의 제어 흐름 및 데이터 의존성을 간과한다는 한계가 있다. 또한 현존하는 그래프 분석 도구들은 대부분 중간 표현(IR)으로의 변환을 거치면서 원형 바이트코드의 고유한 16진수(Hex) 정보를 소실하는 문제가 존재한다. 이에 본 연구는 BCEL과 WALA를 결합하여 바이트코드의 16진수 원형 정보와 의미론적 구조를 동시에 보존하는 새로운 그래프 생성 기법을 제안한다.">
+<meta name="DC.title" content="바이트코드 의미 보존을 위한 그래프 생성 기법">
+<meta name="DC.title.alternative" content="Graph Generation Method for Preserving Bytecode Semantics">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 153–156쪽</p>
+<h1>바이트코드 의미 보존을 위한 그래프 생성 기법</h1>
+<p class="title-en" lang="en">Graph Generation Method for Preserving Bytecode Semantics</p>
+<p class="authors">권민하, 정용빈, 정승욱, 정다훈, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-022.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. 프로그램 분석 및 모델링, 2026-02-06 오전 10:15-11:45, 112호</dd></div>
+<div><dt>쪽</dt><dd>153–156</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 Java 바이트코드 사전학습 모델은 소스코드가 부재한 환경에서도 유효한 분석 수단으로 입증받고 있다. 그러나 기존 연구들은 바이트코드를 단순한 토큰 시퀀스로만 처리하여, 프로그램의 실행 의미를 결정하는 명령어 간의 제어 흐름 및 데이터 의존성을 간과한다는 한계가 있다. 또한 현존하는 그래프 분석 도구들은 대부분 중간 표현(IR)으로의 변환을 거치면서 원형 바이트코드의 고유한 16진수(Hex) 정보를 소실하는 문제가 존재한다. 이에 본 연구는 BCEL과 WALA를 결합하여 바이트코드의 16진수 원형 정보와 의미론적 구조를 동시에 보존하는 새로운 그래프 생성 기법을 제안한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-022,
+  title     = {바이트코드 의미 보존을 위한 그래프 생성 기법},
+  author    = {권민하 and 정용빈 and 정승욱 and 정다훈 and 남재창},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {153--156},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-022.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

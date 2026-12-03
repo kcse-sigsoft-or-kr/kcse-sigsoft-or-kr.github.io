@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDGE 컴퓨팅 기기에서의 소형 객체 탐지를 위한 선택적 혼합 정밀도 기반 양자화 모델 성능 개선 연구 | KCSE 2026</title>
+<meta name="description" content="최근 엣지 컴퓨팅 환경에서 드론 등을 활용한 실시간 객체 탐지 수요가 증가함에 따라 제한된 하드웨어 자원에서 추론 속도를 높이기 위한 모델 경량화 기술이 중요해지고 있다. 그중 INT8 양자화(Quantization)는 널리 사용되는 기법이나, 소형 객체 탐지(Small Object Detection, SOD)와 같이 시각적 정보가 희소한 작업에서는 심각한 성능 저하를 유발하는 경향이 있다. 본 연구는 엣지 컴퓨터인 NVIDIA Jetson Orin Nano 에서 YOLOv11n 모델을 이용해 이러한 성능 저하의 원인을 분석하고 효">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-029.html">
+<meta name="citation_title" content="EDGE 컴퓨팅 기기에서의 소형 객체 탐지를 위한 선택적 혼합 정밀도 기반 양자화 모델 성능 개선 연구">
+<meta name="citation_author" content="임다희">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="박지훈">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="175">
+<meta name="citation_lastpage" content="178">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-029.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-029.html">
+<meta name="citation_abstract" content="최근 엣지 컴퓨팅 환경에서 드론 등을 활용한 실시간 객체 탐지 수요가 증가함에 따라 제한된 하드웨어 자원에서 추론 속도를 높이기 위한 모델 경량화 기술이 중요해지고 있다. 그중 INT8 양자화(Quantization)는 널리 사용되는 기법이나, 소형 객체 탐지(Small Object Detection, SOD)와 같이 시각적 정보가 희소한 작업에서는 심각한 성능 저하를 유발하는 경향이 있다. 본 연구는 엣지 컴퓨터인 NVIDIA Jetson Orin Nano 에서 YOLOv11n 모델을 이용해 이러한 성능 저하의 원인을 분석하고 효율적인 해결책을 제안한다. 분석 결과, SOD 데이터셋(UAVDT)은 일반 데이터셋(PASCAL VOC)에 비해 초기 레이어에서 활성값(Activation)의 동적 범위가 넓게 형성되며, 이로 인해 양자화 오차가 증폭되어 탐지 성능이 하락함을 확인하였다. 이를 해결하기 위해 본 논문은 모델 전체를 고정밀도로 연산하는 대신, 양자화 민감도가 높은 초기 특징 추출 구간의 레이어만을 선별하여 FP16 정밀도를 유지하는 선택적 혼합 정밀도(Selective Mixed Precision) 전략을 제안한다. 실험 결과, 제안된 기법은 INT8 기반 엔진 모델 대비 추론 지연시간의 증가는 최소화하면서도 mAP50 성능을 약 2.5%p 향상시켜, 엣지 디바이스 기반 SOD 작업에서 정확도와 효율성의 균형을 효과적으로 달성함을 입증하였다.">
+<meta name="DC.title" content="EDGE 컴퓨팅 기기에서의 소형 객체 탐지를 위한 선택적 혼합 정밀도 기반 양자화 모델 성능 개선 연구">
+<meta name="DC.title.alternative" content="Selective Mixed-Precision Quantization for Improving Small Object Detection on Edge Devices">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 175–178쪽</p>
+<h1>EDGE 컴퓨팅 기기에서의 소형 객체 탐지를 위한 선택적 혼합 정밀도 기반 양자화 모델 성능 개선 연구</h1>
+<p class="title-en" lang="en">Selective Mixed-Precision Quantization for Improving Small Object Detection on Edge Devices</p>
+<p class="authors">임다희, 박지훈 <span class="aff">(충남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-029.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B4. 응용 SW, 2026-02-05 오후 1:00-1:50, 106호</dd></div>
+<div><dt>쪽</dt><dd>175–178</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 엣지 컴퓨팅 환경에서 드론 등을 활용한 실시간 객체 탐지 수요가 증가함에 따라 제한된 하드웨어 자원에서 추론 속도를 높이기 위한 모델 경량화 기술이 중요해지고 있다. 그중 INT8 양자화(Quantization)는 널리 사용되는 기법이나, 소형 객체 탐지(Small Object Detection, SOD)와 같이 시각적 정보가 희소한 작업에서는 심각한 성능 저하를 유발하는 경향이 있다. 본 연구는 엣지 컴퓨터인 NVIDIA Jetson Orin Nano 에서 YOLOv11n 모델을 이용해 이러한 성능 저하의 원인을 분석하고 효율적인 해결책을 제안한다. 분석 결과, SOD 데이터셋(UAVDT)은 일반 데이터셋(PASCAL VOC)에 비해 초기 레이어에서 활성값(Activation)의 동적 범위가 넓게 형성되며, 이로 인해 양자화 오차가 증폭되어 탐지 성능이 하락함을 확인하였다. 이를 해결하기 위해 본 논문은 모델 전체를 고정밀도로 연산하는 대신, 양자화 민감도가 높은 초기 특징 추출 구간의 레이어만을 선별하여 FP16 정밀도를 유지하는 선택적 혼합 정밀도(Selective Mixed Precision) 전략을 제안한다. 실험 결과, 제안된 기법은 INT8 기반 엔진 모델 대비 추론 지연시간의 증가는 최소화하면서도 mAP50 성능을 약 2.5%p 향상시켜, 엣지 디바이스 기반 SOD 작업에서 정확도와 효율성의 균형을 효과적으로 달성함을 입증하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-029,
+  title     = {EDGE 컴퓨팅 기기에서의 소형 객체 탐지를 위한 선택적 혼합 정밀도 기반 양자화 모델 성능 개선 연구},
+  author    = {임다희 and 박지훈},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {175--178},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-029.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

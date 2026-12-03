@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프로젝트 구조 요약을 통한 대규모 언어 모델의 구조적 한계 보완 가능성에 대한 실험적 연구 | KCSE 2026</title>
+<meta name="description" content="대규모 언어 모델(LLM)은 코드 수정 요청에 대해 구조적으로 타당한 변경을 제안하는 데 한계를 보이며, 특히 클래스 간 책임 경계와 변경 전파 범위를 일관되게 유지하지 못하는 문제가 있다. 본 연구는 이러한 한계를 완화하기 위한 중간 표현으로 프로젝트 구조 요약 (Project Structural Summary, PSS)를 제안하고, 프로젝트에 포함된 클래스의 책임 요약과 클래스 간 관계 정보를 중심으로 하되 코드의 상세 구현은 배제하여 구조적 판단에 필요한 최소 정보만을 제공하도록 설계된 PSS가 LLM의 구조적 판단을 보조하는">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-044.html">
+<meta name="citation_title" content="프로젝트 구조 요약을 통한 대규모 언어 모델의 구조적 한계 보완 가능성에 대한 실험적 연구">
+<meta name="citation_author" content="이석인">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="252">
+<meta name="citation_lastpage" content="259">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-044.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-044.html">
+<meta name="citation_abstract" content="대규모 언어 모델(LLM)은 코드 수정 요청에 대해 구조적으로 타당한 변경을 제안하는 데 한계를 보이며, 특히 클래스 간 책임 경계와 변경 전파 범위를 일관되게 유지하지 못하는 문제가 있다. 본 연구는 이러한 한계를 완화하기 위한 중간 표현으로 프로젝트 구조 요약 (Project Structural Summary, PSS)를 제안하고, 프로젝트에 포함된 클래스의 책임 요약과 클래스 간 관계 정보를 중심으로 하되 코드의 상세 구현은 배제하여 구조적 판단에 필요한 최소 정보만을 제공하도록 설계된 PSS가 LLM의 구조적 판단을 보조하는 데 효과적인지를 실험적으로 검증하였다. 이를 위해 동일한 변경 요구에 대해 총 9회의 LLM 응답을 수집하고, 각 응답을 책임 적합성과 구조적 전파 인식 정확도의 두 축에서 분석하였다. 분석 결과, 구조적 전파 인식은 모든 응답에서 성공적으로 수행되었으나 책임 적합성 측면에서는 일부 응답에서 계산 로직을 담당하는 컴포넌트가 외부 상태 관리나 컨텍스트 산출 책임을 포함하는 사례가 관찰되었다. 이는 PSS가 변경 영향 범위 추론에는 효과적이지만 단일 컴포넌트의 책임 경계를 일관되게 유지하기 위해서는 추가적인 제약이나 보완이 필요함을 시사한다. 본 연구는 PSS가 LLM 기반 코드 수정 과정에서 구조적 판단을 보조할 수 있는 가능성을 제시했다는 점에서 의의를 갖으며, 향후 다양한 도메인과 평가 기준 확장을 통해 적용 범위를 검증할 필요가 있다.">
+<meta name="DC.title" content="프로젝트 구조 요약을 통한 대규모 언어 모델의 구조적 한계 보완 가능성에 대한 실험적 연구">
+<meta name="DC.title.alternative" content="An Experimental Study on Mitigating Structural Limitations of Large Language Models Using Prompted Structural Reasoning">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 252–259쪽</p>
+<h1>프로젝트 구조 요약을 통한 대규모 언어 모델의 구조적 한계 보완 가능성에 대한 실험적 연구</h1>
+<p class="title-en" lang="en">An Experimental Study on Mitigating Structural Limitations of Large Language Models Using Prompted Structural Reasoning</p>
+<p class="authors">이석인, 이선아 <span class="aff">(경상국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-044.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. SE를 위한 AI II, 2026-02-05 오후 2:00-3:00, 112호</dd></div>
+<div><dt>쪽</dt><dd>252–259</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>대규모 언어 모델(LLM)은 코드 수정 요청에 대해 구조적으로 타당한 변경을 제안하는 데 한계를 보이며, 특히 클래스 간 책임 경계와 변경 전파 범위를 일관되게 유지하지 못하는 문제가 있다. 본 연구는 이러한 한계를 완화하기 위한 중간 표현으로 프로젝트 구조 요약 (Project Structural Summary, PSS)를 제안하고, 프로젝트에 포함된 클래스의 책임 요약과 클래스 간 관계 정보를 중심으로 하되 코드의 상세 구현은 배제하여 구조적 판단에 필요한 최소 정보만을 제공하도록 설계된 PSS가 LLM의 구조적 판단을 보조하는 데 효과적인지를 실험적으로 검증하였다. 이를 위해 동일한 변경 요구에 대해 총 9회의 LLM 응답을 수집하고, 각 응답을 책임 적합성과 구조적 전파 인식 정확도의 두 축에서 분석하였다. 분석 결과, 구조적 전파 인식은 모든 응답에서 성공적으로 수행되었으나 책임 적합성 측면에서는 일부 응답에서 계산 로직을 담당하는 컴포넌트가 외부 상태 관리나 컨텍스트 산출 책임을 포함하는 사례가 관찰되었다. 이는 PSS가 변경 영향 범위 추론에는 효과적이지만 단일 컴포넌트의 책임 경계를 일관되게 유지하기 위해서는 추가적인 제약이나 보완이 필요함을 시사한다. 본 연구는 PSS가 LLM 기반 코드 수정 과정에서 구조적 판단을 보조할 수 있는 가능성을 제시했다는 점에서 의의를 갖으며, 향후 다양한 도메인과 평가 기준 확장을 통해 적용 범위를 검증할 필요가 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-044,
+  title     = {프로젝트 구조 요약을 통한 대규모 언어 모델의 구조적 한계 보완 가능성에 대한 실험적 연구},
+  author    = {이석인 and 이선아},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {252--259},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-044.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

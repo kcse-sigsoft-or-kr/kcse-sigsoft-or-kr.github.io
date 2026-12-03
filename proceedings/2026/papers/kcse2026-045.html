@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>커버리지 피드백을 활용하는 LLM 기반 단위 테스트 자동 생성 기법 | KCSE 2026</title>
+<meta name="description" content="대규모 언어 모델(Large Language Models; LLMs)은 이해하기 쉬운 단위 테스트를 생성하는 데 있어 가능성을 보여주었으나, 동적 분석이나 실행 피드백을 활용하지 못하기 때문에 높은 테스트 커버리지를 달성하는 데에는 여전히 한계가 있다. 본 연구에서는 테스트 커버리지 증진을 위해 동적 커버리지 피드백을 통합한 새로운 LLM 기반 JavaScript 테스트 생성 기법인 COVERPILOT을 제안한다. 5개의 오픈소스 JavaScript 프로젝트를 대상으로 COVERPILOT을 평가하고, 기존 자동 테스트 생성 도구인 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-045.html">
+<meta name="citation_title" content="커버리지 피드백을 활용하는 LLM 기반 단위 테스트 자동 생성 기법">
+<meta name="citation_author" content="류병우">
+<meta name="citation_author_institution" content="UNIST">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="260">
+<meta name="citation_lastpage" content="264">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-045.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-045.html">
+<meta name="citation_abstract" content="대규모 언어 모델(Large Language Models; LLMs)은 이해하기 쉬운 단위 테스트를 생성하는 데 있어 가능성을 보여주었으나, 동적 분석이나 실행 피드백을 활용하지 못하기 때문에 높은 테스트 커버리지를 달성하는 데에는 여전히 한계가 있다. 본 연구에서는 테스트 커버리지 증진을 위해 동적 커버리지 피드백을 통합한 새로운 LLM 기반 JavaScript 테스트 생성 기법인 COVERPILOT을 제안한다. 5개의 오픈소스 JavaScript 프로젝트를 대상으로 COVERPILOT을 평가하고, 기존 자동 테스트 생성 도구인 Nessie와 선행 LLM 기반 기법인 TESTPILOT과 비교하였다. 실험 결과, COVERPILOT은 문장 커버리지와 분기 커버리지 모두에서 기존 기법을 유의미하게 상회하였으며, 이는 LLM 기반 테스트 생성에 커버리지 피드백을 통합하는 접근법의 효과를 입증한다.">
+<meta name="DC.title" content="커버리지 피드백을 활용하는 LLM 기반 단위 테스트 자동 생성 기법">
+<meta name="DC.title.alternative" content="Enhancing LLM-driven Unit Test Generation with Coverage Feedback">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 260–264쪽</p>
+<h1>커버리지 피드백을 활용하는 LLM 기반 단위 테스트 자동 생성 기법</h1>
+<p class="title-en" lang="en">Enhancing LLM-driven Unit Test Generation with Coverage Feedback</p>
+<p class="authors">류병우 <span class="aff">(UNIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-045.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A4. SE를 위한 AI I, 2026-02-05 오전 10:00-11:30, 106호</dd></div>
+<div><dt>쪽</dt><dd>260–264</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>대규모 언어 모델(Large Language Models; LLMs)은 이해하기 쉬운 단위 테스트를 생성하는 데 있어 가능성을 보여주었으나, 동적 분석이나 실행 피드백을 활용하지 못하기 때문에 높은 테스트 커버리지를 달성하는 데에는 여전히 한계가 있다. 본 연구에서는 테스트 커버리지 증진을 위해 동적 커버리지 피드백을 통합한 새로운 LLM 기반 JavaScript 테스트 생성 기법인 COVERPILOT을 제안한다. 5개의 오픈소스 JavaScript 프로젝트를 대상으로 COVERPILOT을 평가하고, 기존 자동 테스트 생성 도구인 Nessie와 선행 LLM 기반 기법인 TESTPILOT과 비교하였다. 실험 결과, COVERPILOT은 문장 커버리지와 분기 커버리지 모두에서 기존 기법을 유의미하게 상회하였으며, 이는 LLM 기반 테스트 생성에 커버리지 피드백을 통합하는 접근법의 효과를 입증한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-045,
+  title     = {커버리지 피드백을 활용하는 LLM 기반 단위 테스트 자동 생성 기법},
+  author    = {류병우},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {260--264},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-045.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

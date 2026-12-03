@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>질의-응답 프롬프트 기반 실용적인 테스트 오라클 생성 | KCSE 2026</title>
+<meta name="description" content="본 연구는 단위 테스트에서 버그 탐지의 핵심인 테스트 오라클을 대형 언어 모델(LLM)로 자동 생성하는 문제를 다룬다. 기존 기법에도 오라클 생성은 여전히 어렵고, 미세조정 기반 접근은 비용이 크며 MUT 포함 방식은 결함을 의도된 동작으로 오인할 위험이 있다. 이에 스무고개에서 착안한 대화형 추론 방식 ANTLION을 제안하며, 다중 회차 질의-응답으로 필요한 정보만 선택적으로 보강해 간결한 프롬프트를 유지한다. Defects4J에서 ANTLION은 기존 기법 대비 4%~36% 더 많은 버그를 재현했고, 질의 패턴 분석을 통해 L">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-009.html">
+<meta name="citation_title" content="질의-응답 프롬프트 기반 실용적인 테스트 오라클 생성">
+<meta name="citation_author" content="정지나">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="김윤호">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="53">
+<meta name="citation_lastpage" content="62">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-009.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-009.html">
+<meta name="citation_abstract" content="본 연구는 단위 테스트에서 버그 탐지의 핵심인 테스트 오라클을 대형 언어 모델(LLM)로 자동 생성하는 문제를 다룬다. 기존 기법에도 오라클 생성은 여전히 어렵고, 미세조정 기반 접근은 비용이 크며 MUT 포함 방식은 결함을 의도된 동작으로 오인할 위험이 있다. 이에 스무고개에서 착안한 대화형 추론 방식 ANTLION을 제안하며, 다중 회차 질의-응답으로 필요한 정보만 선택적으로 보강해 간결한 프롬프트를 유지한다. Defects4J에서 ANTLION은 기존 기법 대비 4%~36% 더 많은 버그를 재현했고, 질의 패턴 분석을 통해 LLM이 오라클 생성에 요구하는 정보도 확인했다.">
+<meta name="DC.title" content="질의-응답 프롬프트 기반 실용적인 테스트 오라클 생성">
+<meta name="DC.title.alternative" content="ANTLION: Practical Test Oracle Generation via Multi-turn LLM Compact Prompting">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 53–62쪽</p>
+<h1>질의-응답 프롬프트 기반 실용적인 테스트 오라클 생성</h1>
+<p class="title-en" lang="en">ANTLION: Practical Test Oracle Generation via Multi-turn LLM Compact Prompting</p>
+<p class="authors">정지나, 김윤호 <span class="aff">(한양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-009.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. SW 테스팅 II, 2026-02-06 오전 10:15-11:45, 102호</dd></div>
+<div><dt>쪽</dt><dd>53–62</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 단위 테스트에서 버그 탐지의 핵심인 테스트 오라클을 대형 언어 모델(LLM)로 자동 생성하는 문제를 다룬다. 기존 기법에도 오라클 생성은 여전히 어렵고, 미세조정 기반 접근은 비용이 크며 MUT 포함 방식은 결함을 의도된 동작으로 오인할 위험이 있다. 이에 스무고개에서 착안한 대화형 추론 방식 ANTLION을 제안하며, 다중 회차 질의-응답으로 필요한 정보만 선택적으로 보강해 간결한 프롬프트를 유지한다. Defects4J에서 ANTLION은 기존 기법 대비 4%~36% 더 많은 버그를 재현했고, 질의 패턴 분석을 통해 LLM이 오라클 생성에 요구하는 정보도 확인했다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This paper investigates automatic unit-test oracle generation with large language models (LLMs). Oracle generation remains challenging, while fine-tuning is costly and including the method under test (MUT) can misinterpret defects as intended behavior. We propose ANTLION, a “Twenty Questions”-inspired multi-turn dialogue framework that keeps prompts concise by selectively acquiring only necessary information without fine-tuning. On Defects4J, ANTLION reproduces 4%–36% more bugs than prior methods, and our query-pattern analysis reveals what auxiliary information LLMs tend to request.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-009,
+  title     = {질의-응답 프롬프트 기반 실용적인 테스트 오라클 생성},
+  author    = {정지나 and 김윤호},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {53--62},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-009.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

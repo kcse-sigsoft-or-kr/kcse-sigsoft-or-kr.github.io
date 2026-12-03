@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code LLaMA를 활용한 자연어 프롬프트 기반의 소프트웨어 결함 예측 | KCSE 2026</title>
+<meta name="description" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 품질 확보와 유지보수 비용 절감을 위한 핵심 과정이다. 그러나 기존의 수치 기반 머신러닝(ML) 모델은 복잡한 문맥이나 의미적 패턴을 충분히 반영하지 못하며, 새로운 도메인에 대한 일반화 성능 역시 낮은 경향이 있다. 본 연구는 자연어 기반 입력을 활용하여 이러한 한계를 극복하는 새로운 소프트웨어 결함 예측 접근 방식을 제시하는 것을 목표로 한다. 이를 위해 소프트웨어 메트릭 기반의 결함 데이터를 자연어 형식으로 구성해 자연어 명령 이해에 강점을 가진">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-034.html">
+<meta name="citation_title" content="Code LLaMA를 활용한 자연어 프롬프트 기반의 소프트웨어 결함 예측">
+<meta name="citation_author" content="김민재">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="194">
+<meta name="citation_lastpage" content="197">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-034.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-034.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 품질 확보와 유지보수 비용 절감을 위한 핵심 과정이다. 그러나 기존의 수치 기반 머신러닝(ML) 모델은 복잡한 문맥이나 의미적 패턴을 충분히 반영하지 못하며, 새로운 도메인에 대한 일반화 성능 역시 낮은 경향이 있다. 본 연구는 자연어 기반 입력을 활용하여 이러한 한계를 극복하는 새로운 소프트웨어 결함 예측 접근 방식을 제시하는 것을 목표로 한다. 이를 위해 소프트웨어 메트릭 기반의 결함 데이터를 자연어 형식으로 구성해 자연어 명령 이해에 강점을 가진 Code LLaMA를 미세조정하고, 질의 프롬프트로 결함 여부를 예측하였다. 본 연구에서는 이러한 방법을 기반으로 자연어 프롬프트 입력 방식을 결함 예측에 적용하였으며, 실험 결과, 일부 데이터셋에서 성능 향상이 관찰되었고, 데이터셋별로 성능 양상이 달라지는 경향을 보였다. 본 연구는 LLM을 활용한 자연어 기반 예측 접근이 SDP에 효과적으로 적용될 수 있음을 실험적으로 확인하였다는 점에서 의의가 있다.">
+<meta name="DC.title" content="Code LLaMA를 활용한 자연어 프롬프트 기반의 소프트웨어 결함 예측">
+<meta name="DC.title.alternative" content="Software Defect Prediction using Natural Language Prompt using Code LLaMA">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 194–197쪽</p>
+<h1>Code LLaMA를 활용한 자연어 프롬프트 기반의 소프트웨어 결함 예측</h1>
+<p class="title-en" lang="en">Software Defect Prediction using Natural Language Prompt using Code LLaMA</p>
+<p class="authors">김민재, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-034.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. SW 결함 II, 2026-02-05 오후 1:00-1:50, 112호</dd></div>
+<div><dt>쪽</dt><dd>194–197</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(Software Defect Prediction, SDP)은 품질 확보와 유지보수 비용 절감을 위한 핵심 과정이다. 그러나 기존의 수치 기반 머신러닝(ML) 모델은 복잡한 문맥이나 의미적 패턴을 충분히 반영하지 못하며, 새로운 도메인에 대한 일반화 성능 역시 낮은 경향이 있다. 본 연구는 자연어 기반 입력을 활용하여 이러한 한계를 극복하는 새로운 소프트웨어 결함 예측 접근 방식을 제시하는 것을 목표로 한다. 이를 위해 소프트웨어 메트릭 기반의 결함 데이터를 자연어 형식으로 구성해 자연어 명령 이해에 강점을 가진 Code LLaMA를 미세조정하고, 질의 프롬프트로 결함 여부를 예측하였다. 본 연구에서는 이러한 방법을 기반으로 자연어 프롬프트 입력 방식을 결함 예측에 적용하였으며, 실험 결과, 일부 데이터셋에서 성능 향상이 관찰되었고, 데이터셋별로 성능 양상이 달라지는 경향을 보였다. 본 연구는 LLM을 활용한 자연어 기반 예측 접근이 SDP에 효과적으로 적용될 수 있음을 실험적으로 확인하였다는 점에서 의의가 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-034,
+  title     = {Code LLaMA를 활용한 자연어 프롬프트 기반의 소프트웨어 결함 예측},
+  author    = {김민재 and 류덕산},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {194--197},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-034.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

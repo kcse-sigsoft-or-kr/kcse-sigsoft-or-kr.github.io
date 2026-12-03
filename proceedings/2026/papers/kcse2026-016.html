@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>앙상블 머신러닝과 대형 언어 모델의 선택적 통합을 통한 비용 효율적인 Just-In-Time 결함 예측 | KCSE 2026</title>
+<meta name="description" content="Just-In-Time (JIT) 결함 예측은 커밋 시점에 결함 유발 여부를 식별한다. 전통 ML 은 효율적이지만 의미 이해가 부족하고, LLM 은 깊은 추론이 가능하나 비용이 높고 단순 코드에서 환각이 발생한다. 본 연구는 Random Forest, XGBoost, CatBoost 앙상블(95 개 통계 피처)과 Qwen2.5-Coder LLM 을 선택적으로 결합한 하이브리드 프레임워크를 제안한다. ML 앙상블로 1 차 예측 후, 불확실성 높거나 모델 간 의견 불일치 시(27.1%)에만 LLM 을 호출해 커밋 메시지 diff, SH">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-016.html">
+<meta name="citation_title" content="앙상블 머신러닝과 대형 언어 모델의 선택적 통합을 통한 비용 효율적인 Just-In-Time 결함 예측">
+<meta name="citation_author" content="Dimitri Romain Bekale Be Ndong">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="Faisal Mohammad">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="Junaid Khan Kakar">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="120">
+<meta name="citation_lastpage" content="129">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-016.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-016.html">
+<meta name="citation_abstract" content="Just-In-Time (JIT) 결함 예측은 커밋 시점에 결함 유발 여부를 식별한다. 전통 ML 은 효율적이지만 의미 이해가 부족하고, LLM 은 깊은 추론이 가능하나 비용이 높고 단순 코드에서 환각이 발생한다. 본 연구는 Random Forest, XGBoost, CatBoost 앙상블(95 개 통계 피처)과 Qwen2.5-Coder LLM 을 선택적으로 결합한 하이브리드 프레임워크를 제안한다. ML 앙상블로 1 차 예측 후, 불확실성 높거나 모델 간 의견 불일치 시(27.1%)에만 LLM 을 호출해 커밋 메시지 diff, SHAP 설명으로 모호성을 해소한다. 3,738 개 Python 커밋 평가 결과 F1-score 0.81(ML 단독 0.79 대비 향상), 150 개 임계값에서 견고성 확인. LLM 사용 제한으로 계산 비용 72.9% 절감. zero-shot 컨텍스트 증강으로 파인튜닝 없이 구현. ML 이 노이즈를 걸러내고 LLM 이 복잡 엣지 케이스를 실시간으로 해결해 품질과 실용성을 동시에 달성했다.">
+<meta name="DC.title" content="앙상블 머신러닝과 대형 언어 모델의 선택적 통합을 통한 비용 효율적인 Just-In-Time 결함 예측">
+<meta name="DC.title.alternative" content="Selective Integration of Large Language Models with Ensemble Machine Learning for Cost-Efficient Just-In-Time Defect Prediction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 120–129쪽</p>
+<h1>앙상블 머신러닝과 대형 언어 모델의 선택적 통합을 통한 비용 효율적인 Just-In-Time 결함 예측</h1>
+<p class="title-en" lang="en">Selective Integration of Large Language Models with Ensemble Machine Learning for Cost-Efficient Just-In-Time Defect Prediction</p>
+<p class="authors">Dimitri Romain Bekale Be Ndong, 류덕산, Faisal Mohammad, Junaid Khan Kakar <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-016.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. SW 결함 I, 2026-02-05 오전 10:00-11:30, 112호</dd></div>
+<div><dt>쪽</dt><dd>120–129</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>Just-In-Time (JIT) 결함 예측은 커밋 시점에 결함 유발 여부를 식별한다. 전통 ML 은 효율적이지만 의미 이해가 부족하고, LLM 은 깊은 추론이 가능하나 비용이 높고 단순 코드에서 환각이 발생한다. 본 연구는 Random Forest, XGBoost, CatBoost 앙상블(95 개 통계 피처)과 Qwen2.5-Coder LLM 을 선택적으로 결합한 하이브리드 프레임워크를 제안한다. ML 앙상블로 1 차 예측 후, 불확실성 높거나 모델 간 의견 불일치 시(27.1%)에만 LLM 을 호출해 커밋 메시지 diff, SHAP 설명으로 모호성을 해소한다. 3,738 개 Python 커밋 평가 결과 F1-score 0.81(ML 단독 0.79 대비 향상), 150 개 임계값에서 견고성 확인. LLM 사용 제한으로 계산 비용 72.9% 절감. zero-shot 컨텍스트 증강으로 파인튜닝 없이 구현. ML 이 노이즈를 걸러내고 LLM 이 복잡 엣지 케이스를 실시간으로 해결해 품질과 실용성을 동시에 달성했다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Just-In-Time (JIT) software defect prediction aims to identify defect-inducing commits at commit time [1]. Still, it faces a critical trade-off: traditional machine learning (ML) is efficient but lacks semantic understanding. At the same time, Large Language Models (LLMs) offer deep reasoning but are computationally prohibitive and prone to hallucinations on simple code [1]. In this paper, we propose a cost-efficient hybrid framework that selectively integrates an LLM agent with an ML ensemble. Our approach uses a two-stage decision mechanism: first, an ensemble of Random Forest, XGBoost, and CatBoost models predicts defect probability using 95 statistical features; secondly, a hybrid routing layer invokes a code-specialized LLM agent (Qwen2.5-Coder) only for uncertain cases or significant ML models&#x27; disagreement. The LLM performs semantic analysis using the ensemble predictions, commit messages, code diffs, and SHAP-based feature explanations to resolve ambiguity. Evaluated on 3,738 Python commits, the hybrid system achieved an F1-score of 0.81, significantly outperforming the optimized ML baseline (F1: 0.79). Sensitivity analysis confirms robustness across 150 threshold configurations. By restricting LLM analysis to 27.1% of commits, the framework reduces computational costs by 72.9%. Furthermore, our approach utilizes a zero-shot, contextaugmented reasoning strategy that eliminates the need for expensive LLM fine-tuning. These results demonstrate that selective integration is both quality-enhancing and highly practical: the ML layer filters noise while the training-free LLM agent resolves complex edge cases through on-the-fly semantic reasoning.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-016,
+  title     = {앙상블 머신러닝과 대형 언어 모델의 선택적 통합을 통한 비용 효율적인 Just-In-Time 결함 예측},
+  author    = {Dimitri Romain Bekale Be Ndong and 류덕산 and Faisal Mohammad and Junaid Khan Kakar},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {120--129},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-016.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도메인 특화 임베딩 학습을 활용한 한국어 법률 질의응답 RAG 시스템 최적화 연구 | KCSE 2026</title>
+<meta name="description" content="대규모 언어모델을 활용한 법률 질의응답 시스템에서는 검색 증강 생성(Retrieval-Augmented Generation, RAG) 을 통해 법률적 정확성과 신뢰성을 향상시키는 연구가 활발히 진행되고 있다. 그러나 RAG 시스템의 성능은 검색 결과 문서의 품질에 크게 좌우되며, 특히 한국어 법률 도메인에서는 범용적인 검색 모델이 최적의 문서 검색을 충분히 수행하지 못하는 한계가 있다. 본 연구에서는 한국어 법률 RAG 시스템을 최적화하고자 도메인 특화 임베딩 모델을 학습하기 위해 다양한 출처에서의 질의-근거 형태의 데이터를 수집하">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-047.html">
+<meta name="citation_title" content="도메인 특화 임베딩 학습을 활용한 한국어 법률 질의응답 RAG 시스템 최적화 연구">
+<meta name="citation_author" content="배소연">
+<meta name="citation_author_institution" content="딥모달">
+<meta name="citation_author" content="장진우">
+<meta name="citation_author_institution" content="미디어젠">
+<meta name="citation_author" content="이주형">
+<meta name="citation_author_institution" content="미디어젠">
+<meta name="citation_author" content="박진경">
+<meta name="citation_author_institution" content="공정거래위원회">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="273">
+<meta name="citation_lastpage" content="278">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-047.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-047.html">
+<meta name="citation_abstract" content="대규모 언어모델을 활용한 법률 질의응답 시스템에서는 검색 증강 생성(Retrieval-Augmented Generation, RAG) 을 통해 법률적 정확성과 신뢰성을 향상시키는 연구가 활발히 진행되고 있다. 그러나 RAG 시스템의 성능은 검색 결과 문서의 품질에 크게 좌우되며, 특히 한국어 법률 도메인에서는 범용적인 검색 모델이 최적의 문서 검색을 충분히 수행하지 못하는 한계가 있다. 본 연구에서는 한국어 법률 RAG 시스템을 최적화하고자 도메인 특화 임베딩 모델을 학습하기 위해 다양한 출처에서의 질의-근거 형태의 데이터를 수집하여 LLM 기반의 데이터 필터링을 통해 품질을 개선하고, 법령정보센터 API를 활용해 데이터셋을 구축하였다. 실험 결과, 제안하는 모델은 기존 베이스라인 모델 대비 약 5.6% 향상된 검색 성능을 기록하며 한국어 법률 도메인에서의 유의미한 검색 품질 개선 효과를 입증하였다.">
+<meta name="DC.title" content="도메인 특화 임베딩 학습을 활용한 한국어 법률 질의응답 RAG 시스템 최적화 연구">
+<meta name="DC.title.alternative" content="Optimizing Korean Legal RAG Systems via Domain-Specific Embedding Training">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 273–278쪽</p>
+<h1>도메인 특화 임베딩 학습을 활용한 한국어 법률 질의응답 RAG 시스템 최적화 연구</h1>
+<p class="title-en" lang="en">Optimizing Korean Legal RAG Systems via Domain-Specific Embedding Training</p>
+<p class="authors">배소연 <span class="aff">(딥모달)</span>, 장진우, 이주형 <span class="aff">(미디어젠)</span>, 박진경 <span class="aff">(공정거래위원회)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-047.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>B4. 응용 SW, 2026-02-05 오후 1:00-1:50, 106호</dd></div>
+<div><dt>쪽</dt><dd>273–278</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>대규모 언어모델을 활용한 법률 질의응답 시스템에서는 검색 증강 생성(Retrieval-Augmented Generation, RAG) 을 통해 법률적 정확성과 신뢰성을 향상시키는 연구가 활발히 진행되고 있다. 그러나 RAG 시스템의 성능은 검색 결과 문서의 품질에 크게 좌우되며, 특히 한국어 법률 도메인에서는 범용적인 검색 모델이 최적의 문서 검색을 충분히 수행하지 못하는 한계가 있다. 본 연구에서는 한국어 법률 RAG 시스템을 최적화하고자 도메인 특화 임베딩 모델을 학습하기 위해 다양한 출처에서의 질의-근거 형태의 데이터를 수집하여 LLM 기반의 데이터 필터링을 통해 품질을 개선하고, 법령정보센터 API를 활용해 데이터셋을 구축하였다. 실험 결과, 제안하는 모델은 기존 베이스라인 모델 대비 약 5.6% 향상된 검색 성능을 기록하며 한국어 법률 도메인에서의 유의미한 검색 품질 개선 효과를 입증하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-047,
+  title     = {도메인 특화 임베딩 학습을 활용한 한국어 법률 질의응답 RAG 시스템 최적화 연구},
+  author    = {배소연 and 장진우 and 이주형 and 박진경},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {273--278},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-047.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

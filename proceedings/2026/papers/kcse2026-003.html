@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톰슨 샘플링 기반 지향성 협력 퍼저 | KCSE 2026</title>
+<meta name="description" content="기존 지향성 퍼징은 특정 목표 지점 도달이나 취약점 재현에는 효과적이지만, 퍼저마다 사용하는 분석 정보와 탐색 전략이 달라 대상 프로그램과 목표 지점에 따라 성능이 달라지며, 단일 퍼저로는 일관된 탐색 성능을 제공하기 어렵다. 또한 기존 협력 퍼징 기법들은 주로 커버리지 확장에 초점을 두어 목표 지점 기반 탐색에서 효과적인 퍼저 선택과 자원 집중에 한계가 있다. 이를 해결하기 위해 본 논문은 목표 지점 기반 탐색에 특화된 톰슨 샘플링 기반 지향성 협력 퍼저 프레임워크 DCFuzz를 제안한다. 준비 단계에서는 퍼저별 목표 지점 중심 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-003.html">
+<meta name="citation_title" content="톰슨 샘플링 기반 지향성 협력 퍼저">
+<meta name="citation_author" content="모현민">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="김윤호">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="19">
+<meta name="citation_lastpage" content="20">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-003.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-003.html">
+<meta name="citation_abstract" content="기존 지향성 퍼징은 특정 목표 지점 도달이나 취약점 재현에는 효과적이지만, 퍼저마다 사용하는 분석 정보와 탐색 전략이 달라 대상 프로그램과 목표 지점에 따라 성능이 달라지며, 단일 퍼저로는 일관된 탐색 성능을 제공하기 어렵다. 또한 기존 협력 퍼징 기법들은 주로 커버리지 확장에 초점을 두어 목표 지점 기반 탐색에서 효과적인 퍼저 선택과 자원 집중에 한계가 있다. 이를 해결하기 위해 본 논문은 목표 지점 기반 탐색에 특화된 톰슨 샘플링 기반 지향성 협력 퍼저 프레임워크 DCFuzz를 제안한다. 준비 단계에서는 퍼저별 목표 지점 중심 성능을 수집하고, 집중 단계에서는 순위 기반 퍼저 업데이트 결과를 활용하여 톰슨 샘플링을 통해 가장 효과적인 퍼저를 동적으로 선택한다. 총 25개의 실제 취약점 벤치마크 실험에서 DCFuzz는 단일 지향성 퍼저 대비 최초 목표 지점 도달 시간(TTR)과 취약점 재현 시간(TTE)에서 전반적으로 우수한 성능을 보였고, 일부 목표 지점에서는 기존 퍼저가 장시간 도달하지 못한 경우에도 성공적으로 탐색하였다.">
+<meta name="DC.title" content="톰슨 샘플링 기반 지향성 협력 퍼저">
+<meta name="DC.title.alternative" content="Thompson Sampling based Directed Collaborative Fuzzer">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 19–20쪽</p>
+<h1>톰슨 샘플링 기반 지향성 협력 퍼저</h1>
+<p class="title-en" lang="en">Thompson Sampling based Directed Collaborative Fuzzer</p>
+<p class="authors">모현민, 김윤호 <span class="aff">(한양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-003.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 퍼징 및 기호실행, 2026-02-05 오전 10:00-11:30, 111호</dd></div>
+<div><dt>쪽</dt><dd>19–20</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>기존 지향성 퍼징은 특정 목표 지점 도달이나 취약점 재현에는 효과적이지만, 퍼저마다 사용하는 분석 정보와 탐색 전략이 달라 대상 프로그램과 목표 지점에 따라 성능이 달라지며, 단일 퍼저로는 일관된 탐색 성능을 제공하기 어렵다. 또한 기존 협력 퍼징 기법들은 주로 커버리지 확장에 초점을 두어 목표 지점 기반 탐색에서 효과적인 퍼저 선택과 자원 집중에 한계가 있다. 이를 해결하기 위해 본 논문은 목표 지점 기반 탐색에 특화된 톰슨 샘플링 기반 지향성 협력 퍼저 프레임워크 DCFuzz를 제안한다. 준비 단계에서는 퍼저별 목표 지점 중심 성능을 수집하고, 집중 단계에서는 순위 기반 퍼저 업데이트 결과를 활용하여 톰슨 샘플링을 통해 가장 효과적인 퍼저를 동적으로 선택한다. 총 25개의 실제 취약점 벤치마크 실험에서 DCFuzz는 단일 지향성 퍼저 대비 최초 목표 지점 도달 시간(TTR)과 취약점 재현 시간(TTE)에서 전반적으로 우수한 성능을 보였고, 일부 목표 지점에서는 기존 퍼저가 장시간 도달하지 못한 경우에도 성공적으로 탐색하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-003,
+  title     = {톰슨 샘플링 기반 지향성 협력 퍼저},
+  author    = {모현민 and 김윤호},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {19--20},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-003.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

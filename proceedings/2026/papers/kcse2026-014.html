@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KAN-BE: 파라미터 효율적 앙상블을 활용한 소프트웨어 결함 예측 | KCSE 2026</title>
+<meta name="description" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 결함 가능성이 높은 모듈을 사전에 식별하여 소프트웨어 품질을 향상시키고 유지보수 비용을 절감하는 데 중요한 역할을 한다. 최근 소프트웨어 메트릭 간 상호작용 학습을 위한 신경망 기반 모델과 성능 향상을 위한 앙상블 기법이 널리 활용되고 있으나, 기존 앙상블 방식은 높은 파라미터 수와 긴 추론 시간으로 인한 효율성 문제가 있다. 본 연구에서는 SDP에서의 성능과 자원 소모 문제를 개선하기 위해, 복잡한 비선형 관계 학습에 강점을 가진 KAN 모델과 파라">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-014.html">
+<meta name="citation_title" content="KAN-BE: 파라미터 효율적 앙상블을 활용한 소프트웨어 결함 예측">
+<meta name="citation_author" content="최윤서">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="101">
+<meta name="citation_lastpage" content="110">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-014.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-014.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 결함 가능성이 높은 모듈을 사전에 식별하여 소프트웨어 품질을 향상시키고 유지보수 비용을 절감하는 데 중요한 역할을 한다. 최근 소프트웨어 메트릭 간 상호작용 학습을 위한 신경망 기반 모델과 성능 향상을 위한 앙상블 기법이 널리 활용되고 있으나, 기존 앙상블 방식은 높은 파라미터 수와 긴 추론 시간으로 인한 효율성 문제가 있다. 본 연구에서는 SDP에서의 성능과 자원 소모 문제를 개선하기 위해, 복잡한 비선형 관계 학습에 강점을 가진 KAN 모델과 파라미터 사용 효율이 높은 BatchEnsemble 기법을 결합한 KAN-BE 모델을 제안한다. 실험 결과, 제안 기법은 비교 모델 대비 전반적인 지표에서 우수한 성능을 보였으며, 특히 KAN-Deep Ensemble 대비 파라미터 수를 약 78% 절감하고 추론속도를 약 2.2배 단축하여 성능과 효율을 동시에 달성하였다. 또한 앙상블 구조의 불확실성 정보를 기반으로 예측 신뢰도를 분석함으로써, 본 연구는 제한된 소프트웨어 품질 보증 자원을 보다 효과적으로 활용하는 데 기여할 수 있을 것으로 기대된다.">
+<meta name="DC.title" content="KAN-BE: 파라미터 효율적 앙상블을 활용한 소프트웨어 결함 예측">
+<meta name="DC.title.alternative" content="KAN-BE: Software Defect Prediction Using Parameter-Efficient Ensembles">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 101–110쪽</p>
+<h1>KAN-BE: 파라미터 효율적 앙상블을 활용한 소프트웨어 결함 예측</h1>
+<p class="title-en" lang="en">KAN-BE: Software Defect Prediction Using Parameter-Efficient Ensembles</p>
+<p class="authors">최윤서, 류덕산 <span class="aff">(전북대)</span>, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-014.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. SW 결함 I, 2026-02-05 오전 10:00-11:30, 112호</dd></div>
+<div><dt>쪽</dt><dd>101–110</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(Software Defect Prediction, SDP)은 결함 가능성이 높은 모듈을 사전에 식별하여 소프트웨어 품질을 향상시키고 유지보수 비용을 절감하는 데 중요한 역할을 한다. 최근 소프트웨어 메트릭 간 상호작용 학습을 위한 신경망 기반 모델과 성능 향상을 위한 앙상블 기법이 널리 활용되고 있으나, 기존 앙상블 방식은 높은 파라미터 수와 긴 추론 시간으로 인한 효율성 문제가 있다. 본 연구에서는 SDP에서의 성능과 자원 소모 문제를 개선하기 위해, 복잡한 비선형 관계 학습에 강점을 가진 KAN 모델과 파라미터 사용 효율이 높은 BatchEnsemble 기법을 결합한 KAN-BE 모델을 제안한다. 실험 결과, 제안 기법은 비교 모델 대비 전반적인 지표에서 우수한 성능을 보였으며, 특히 KAN-Deep Ensemble 대비 파라미터 수를 약 78% 절감하고 추론속도를 약 2.2배 단축하여 성능과 효율을 동시에 달성하였다. 또한 앙상블 구조의 불확실성 정보를 기반으로 예측 신뢰도를 분석함으로써, 본 연구는 제한된 소프트웨어 품질 보증 자원을 보다 효과적으로 활용하는 데 기여할 수 있을 것으로 기대된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-014,
+  title     = {KAN-BE: 파라미터 효율적 앙상블을 활용한 소프트웨어 결함 예측},
+  author    = {최윤서 and 류덕산 and 백종문},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {101--110},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-014.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabPFN 기반의 소프트웨어 결함 예측 | KCSE 2026</title>
+<meta name="description" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 소프트웨어 품질 향상을 위한 핵심 기술로 이를 위해 다양한 머신러닝 및 딥러닝 기반 예측 모델이 연구되어 왔다. 그러나 기존 모델들은 학습 데이터 의존성, 하이퍼파라미터 튜닝, 모델 재학습 등에서 한계를 가진다. 이러한 한계들은 SDP 환경에서의 예측 성능을 저하시킨다. 따라서 본 연구는 SDP 환경에서 학습 데이터 부족 문제를 해결하고 복잡한 하이퍼파라미터 튜닝에 대한 높은 민감성을 해소하는 것을 목표로 한다. 사전 학습된 인과 기반 분포를 활용해 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-035.html">
+<meta name="citation_title" content="TabPFN 기반의 소프트웨어 결함 예측">
+<meta name="citation_author" content="임창우">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="198">
+<meta name="citation_lastpage" content="201">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-035.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-035.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 소프트웨어 품질 향상을 위한 핵심 기술로 이를 위해 다양한 머신러닝 및 딥러닝 기반 예측 모델이 연구되어 왔다. 그러나 기존 모델들은 학습 데이터 의존성, 하이퍼파라미터 튜닝, 모델 재학습 등에서 한계를 가진다. 이러한 한계들은 SDP 환경에서의 예측 성능을 저하시킨다. 따라서 본 연구는 SDP 환경에서 학습 데이터 부족 문제를 해결하고 복잡한 하이퍼파라미터 튜닝에 대한 높은 민감성을 해소하는 것을 목표로 한다. 사전 학습된 인과 기반 분포를 활용해 추가 학습과 하이퍼파라미터 튜닝 없이도 예측이 가능한 Tabular Prior-data Fitted Network(TabPFN)을 SDP에 적용해 예측 성능을 향상시키고자 한다. 본 연구는 공개된 소프트웨어 결함 데이터셋을 사용하여 TabPFN의 성능을 Random Forest, XGBoost와 비교하였으며 PD, PF, Balance, FIR 4가지 지표를 기반으로 평가를 수행하였다. 연구 결과, TabPFN은 타 모델 대비 PD와 Balance 지표에서는 낮은 성능을 보였지만, PF와 FIR 지표에서 우수한 성능을 보였다. 이를 통해 SDP에 TabPFN을 적용하기 위해서는 PD, Balance 지표의 성능 개선을 위한 추가적인 연구가 필요함을 확인하였다.">
+<meta name="DC.title" content="TabPFN 기반의 소프트웨어 결함 예측">
+<meta name="DC.title.alternative" content="Software Defect Prediction based on TabPFN">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 198–201쪽</p>
+<h1>TabPFN 기반의 소프트웨어 결함 예측</h1>
+<p class="title-en" lang="en">Software Defect Prediction based on TabPFN</p>
+<p class="authors">임창우, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-035.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. SW 결함 I, 2026-02-05 오전 10:00-11:30, 112호</dd></div>
+<div><dt>쪽</dt><dd>198–201</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(Software Defect Prediction, SDP)은 소프트웨어 품질 향상을 위한 핵심 기술로 이를 위해 다양한 머신러닝 및 딥러닝 기반 예측 모델이 연구되어 왔다. 그러나 기존 모델들은 학습 데이터 의존성, 하이퍼파라미터 튜닝, 모델 재학습 등에서 한계를 가진다. 이러한 한계들은 SDP 환경에서의 예측 성능을 저하시킨다. 따라서 본 연구는 SDP 환경에서 학습 데이터 부족 문제를 해결하고 복잡한 하이퍼파라미터 튜닝에 대한 높은 민감성을 해소하는 것을 목표로 한다. 사전 학습된 인과 기반 분포를 활용해 추가 학습과 하이퍼파라미터 튜닝 없이도 예측이 가능한 Tabular Prior-data Fitted Network(TabPFN)을 SDP에 적용해 예측 성능을 향상시키고자 한다. 본 연구는 공개된 소프트웨어 결함 데이터셋을 사용하여 TabPFN의 성능을 Random Forest, XGBoost와 비교하였으며 PD, PF, Balance, FIR 4가지 지표를 기반으로 평가를 수행하였다. 연구 결과, TabPFN은 타 모델 대비 PD와 Balance 지표에서는 낮은 성능을 보였지만, PF와 FIR 지표에서 우수한 성능을 보였다. 이를 통해 SDP에 TabPFN을 적용하기 위해서는 PD, Balance 지표의 성능 개선을 위한 추가적인 연구가 필요함을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-035,
+  title     = {TabPFN 기반의 소프트웨어 결함 예측},
+  author    = {임창우 and 류덕산},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {198--201},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-035.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

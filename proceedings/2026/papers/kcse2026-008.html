@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단일 LLM 기반 테스트 Assertion 생성의 품질 강화: 변이 점수 피드백과 뮤턴트-가드 손실 결합 | KCSE 2026</title>
+<meta name="description" content="대형언어모델(LLM) 기반 자동 테스트 생성은 주로 코드 커버리지로 성능을 평가해 왔으나, 이는 생성된 테스트의 assertion 품질과 결함 탐지 능력을 충분히 반영하지 못합니다. 본 연구는 단일 LLM 환경에서 변이 테스팅 피드백을 반복적으로 활용하여 assertion 품질을 강화하는 테스트 생성 프레임워크를 제안합니다. 제안 방법은 생존 뮤턴트를 타깃으로 한 프롬프트와 변이 점수 및 라인·브랜치 커버리지를 함께 고려하는 뮤턴트-가드 손실, 그리고 비감소 수용 정책을 결합하여 품질 퇴행을 방지합니다. TESTEVAL의 210개 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-008.html">
+<meta name="citation_title" content="단일 LLM 기반 테스트 Assertion 생성의 품질 강화: 변이 점수 피드백과 뮤턴트-가드 손실 결합">
+<meta name="citation_author" content="김윤기">
+<meta name="citation_author_institution" content="한경국립대">
+<meta name="citation_author" content="양근석">
+<meta name="citation_author_institution" content="한경국립대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="51">
+<meta name="citation_lastpage" content="52">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-008.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-008.html">
+<meta name="citation_abstract" content="대형언어모델(LLM) 기반 자동 테스트 생성은 주로 코드 커버리지로 성능을 평가해 왔으나, 이는 생성된 테스트의 assertion 품질과 결함 탐지 능력을 충분히 반영하지 못합니다. 본 연구는 단일 LLM 환경에서 변이 테스팅 피드백을 반복적으로 활용하여 assertion 품질을 강화하는 테스트 생성 프레임워크를 제안합니다. 제안 방법은 생존 뮤턴트를 타깃으로 한 프롬프트와 변이 점수 및 라인·브랜치 커버리지를 함께 고려하는 뮤턴트-가드 손실, 그리고 비감소 수용 정책을 결합하여 품질 퇴행을 방지합니다. TESTEVAL의 210개 Python 프로그램에서 CodeQwen1.5-7B로 평가한 결과, 평균 변이 점수는 71.8%로 기본 설정 대비 65.0%p 향상되었고, 커버리지는 라인/브랜치 89.0%/88.9% 수준을 유지했습니다. 또한 Mutation@1은 54.4%, Mutation@5는 69.2%로, 단일 LLM 기반 테스트의 assertion 품질과 결함 탐지 능력을 효과적으로 개선함을 보였습니다.">
+<meta name="DC.title" content="단일 LLM 기반 테스트 Assertion 생성의 품질 강화: 변이 점수 피드백과 뮤턴트-가드 손실 결합">
+<meta name="DC.title.alternative" content="Enhancing Assertion Quality in Single-LLM-Based Test Generation: Combining Mutation Score Feedback with Mutant-Guard Loss">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 51–52쪽</p>
+<h1>단일 LLM 기반 테스트 Assertion 생성의 품질 강화: 변이 점수 피드백과 뮤턴트-가드 손실 결합</h1>
+<p class="title-en" lang="en">Enhancing Assertion Quality in Single-LLM-Based Test Generation: Combining Mutation Score Feedback with Mutant-Guard Loss</p>
+<p class="authors">김윤기, 양근석 <span class="aff">(한경국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-008.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A4. SE를 위한 AI I, 2026-02-05 오전 10:00-11:30, 106호</dd></div>
+<div><dt>쪽</dt><dd>51–52</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>대형언어모델(LLM) 기반 자동 테스트 생성은 주로 코드 커버리지로 성능을 평가해 왔으나, 이는 생성된 테스트의 assertion 품질과 결함 탐지 능력을 충분히 반영하지 못합니다. 본 연구는 단일 LLM 환경에서 변이 테스팅 피드백을 반복적으로 활용하여 assertion 품질을 강화하는 테스트 생성 프레임워크를 제안합니다. 제안 방법은 생존 뮤턴트를 타깃으로 한 프롬프트와 변이 점수 및 라인·브랜치 커버리지를 함께 고려하는 뮤턴트-가드 손실, 그리고 비감소 수용 정책을 결합하여 품질 퇴행을 방지합니다. TESTEVAL의 210개 Python 프로그램에서 CodeQwen1.5-7B로 평가한 결과, 평균 변이 점수는 71.8%로 기본 설정 대비 65.0%p 향상되었고, 커버리지는 라인/브랜치 89.0%/88.9% 수준을 유지했습니다. 또한 Mutation@1은 54.4%, Mutation@5는 69.2%로, 단일 LLM 기반 테스트의 assertion 품질과 결함 탐지 능력을 효과적으로 개선함을 보였습니다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-008,
+  title     = {단일 LLM 기반 테스트 Assertion 생성의 품질 강화: 변이 점수 피드백과 뮤턴트-가드 손실 결합},
+  author    = {김윤기 and 양근석},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {51--52},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-008.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

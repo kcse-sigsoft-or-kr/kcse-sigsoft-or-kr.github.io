@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExplosionGuard: 예산 제약 심볼릭 실행을 위한 정책 합성 및 가드레일 시스템 | KCSE 2026</title>
+<meta name="description" content="심볼릭 실행은 프로그램 입력을 심볼 변수로 모델링한 뒤, 실행 경로에서 마주치는 분기 조건을 제약식으로 누적하는 기법이다. SMT solver는 각 제약식의 만족 가능성을 판단하며, 만족 가능한 경우 해당 경로로 진입하는 구체 입력을 생성할 수 있다. 그러나 분기와 루프가 많은 코드에서는 상태 수가 빠르게 증가한다. 상태가 늘어나면 제약식도 커지고, 실행 step 비용과 solver 호출 비용이 함께 상승하여 처리량이 떨어진다. 예산이 고정된 환경에서는 커버리지가 정체된 구간에서 자원이 소모되어 탐색이 조기에 종료되기 쉽다. 본 연">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-021.html">
+<meta name="citation_title" content="ExplosionGuard: 예산 제약 심볼릭 실행을 위한 정책 합성 및 가드레일 시스템">
+<meta name="citation_author" content="이재영">
+<meta name="citation_author_institution" content="선린인터넷고등학교">
+<meta name="citation_author" content="이건우">
+<meta name="citation_author_institution" content="충주고등학교">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="149">
+<meta name="citation_lastpage" content="152">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-021.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-021.html">
+<meta name="citation_abstract" content="심볼릭 실행은 프로그램 입력을 심볼 변수로 모델링한 뒤, 실행 경로에서 마주치는 분기 조건을 제약식으로 누적하는 기법이다. SMT solver는 각 제약식의 만족 가능성을 판단하며, 만족 가능한 경우 해당 경로로 진입하는 구체 입력을 생성할 수 있다. 그러나 분기와 루프가 많은 코드에서는 상태 수가 빠르게 증가한다. 상태가 늘어나면 제약식도 커지고, 실행 step 비용과 solver 호출 비용이 함께 상승하여 처리량이 떨어진다. 예산이 고정된 환경에서는 커버리지가 정체된 구간에서 자원이 소모되어 탐색이 조기에 종료되기 쉽다. 본 연구는 예산 제약 환경에서도 탐색이 지속되도록 ExplosionGuard를 설계한다. 시작 직후 단기 프로파일링으로 폭발, 비용, 진전 지표를 수집하고, 이를 정책 파라미터로 변환해 초기 정책을 합성한다. 이후 실행 중에는 스냅샷 기반 컨트롤러가 지표 변화를 반영해 정책을 갱신한다. 폭발 및 비용 신호가 강해지면 제약을 강화해 상태 증가를 억제하고, 일정 기간 커버리지가 증가하지 않으면 제약을 완화하며 보류 상태를 승격해 탐색 다양성을 회복한다. 오픈소스 파서 3종 실험에서 휴리스틱 정책은 활성 상태 피크를 낮추면서 처리량과 커버리지 진전을 개선했다.">
+<meta name="DC.title" content="ExplosionGuard: 예산 제약 심볼릭 실행을 위한 정책 합성 및 가드레일 시스템">
+<meta name="DC.title.alternative" content="ExplosionGuard: Policy Synthesis and Guardrails for Budget-Constrained Symbolic Execution">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 149–152쪽</p>
+<h1>ExplosionGuard: 예산 제약 심볼릭 실행을 위한 정책 합성 및 가드레일 시스템</h1>
+<p class="title-en" lang="en">ExplosionGuard: Policy Synthesis and Guardrails for Budget-Constrained Symbolic Execution</p>
+<p class="authors">이재영 <span class="aff">(선린인터넷고등학교)</span>, 이건우 <span class="aff">(충주고등학교)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-021.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 퍼징 및 기호실행, 2026-02-05 오전 10:00-11:30, 111호</dd></div>
+<div><dt>쪽</dt><dd>149–152</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>심볼릭 실행은 프로그램 입력을 심볼 변수로 모델링한 뒤, 실행 경로에서 마주치는 분기 조건을 제약식으로 누적하는 기법이다. SMT solver는 각 제약식의 만족 가능성을 판단하며, 만족 가능한 경우 해당 경로로 진입하는 구체 입력을 생성할 수 있다. 그러나 분기와 루프가 많은 코드에서는 상태 수가 빠르게 증가한다. 상태가 늘어나면 제약식도 커지고, 실행 step 비용과 solver 호출 비용이 함께 상승하여 처리량이 떨어진다. 예산이 고정된 환경에서는 커버리지가 정체된 구간에서 자원이 소모되어 탐색이 조기에 종료되기 쉽다. 본 연구는 예산 제약 환경에서도 탐색이 지속되도록 ExplosionGuard를 설계한다. 시작 직후 단기 프로파일링으로 폭발, 비용, 진전 지표를 수집하고, 이를 정책 파라미터로 변환해 초기 정책을 합성한다. 이후 실행 중에는 스냅샷 기반 컨트롤러가 지표 변화를 반영해 정책을 갱신한다. 폭발 및 비용 신호가 강해지면 제약을 강화해 상태 증가를 억제하고, 일정 기간 커버리지가 증가하지 않으면 제약을 완화하며 보류 상태를 승격해 탐색 다양성을 회복한다. 오픈소스 파서 3종 실험에서 휴리스틱 정책은 활성 상태 피크를 낮추면서 처리량과 커버리지 진전을 개선했다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-021,
+  title     = {ExplosionGuard: 예산 제약 심볼릭 실행을 위한 정책 합성 및 가드레일 시스템},
+  author    = {이재영 and 이건우},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {149--152},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-021.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

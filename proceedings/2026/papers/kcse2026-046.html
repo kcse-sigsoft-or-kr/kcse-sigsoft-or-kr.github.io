@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>치공구 설계를 위한 RAG-MCP 기반 멀티 에이전트 FreeCAD 오토코딩 시스템 | KCSE 2026</title>
+<meta name="description" content="항공기 생산과 유지정비 수요는 지속적으로 확대되는 반면, 생산가능인구 감소로 인해 업무 자동화가 필수 과제로 전환되고 있다. 치공구 설계는 이러한 자동화 요구가 집중되는 대표적 영역으로, 단일 형상을 한 번 생성하는 문제가 아니라 부속 단위의 반복 생성과 배치, CAD(Computer-Aided Design) 환경에서의 실행–검증–복구, 설계 자산의 재사용과 갱신 등 운영을 포괄하는 자동화 문제이다. 본 연구는 치공구를 부속 단위로 분해하고, RAG(Retrieval-Augmented Generation) 기반 코드 자산 재사용과 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-046.html">
+<meta name="citation_title" content="치공구 설계를 위한 RAG-MCP 기반 멀티 에이전트 FreeCAD 오토코딩 시스템">
+<meta name="citation_author" content="이의천">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="고성진">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이석원">
+<meta name="citation_author_institution" content="(주)씨엘디">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="265">
+<meta name="citation_lastpage" content="272">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-046.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-046.html">
+<meta name="citation_abstract" content="항공기 생산과 유지정비 수요는 지속적으로 확대되는 반면, 생산가능인구 감소로 인해 업무 자동화가 필수 과제로 전환되고 있다. 치공구 설계는 이러한 자동화 요구가 집중되는 대표적 영역으로, 단일 형상을 한 번 생성하는 문제가 아니라 부속 단위의 반복 생성과 배치, CAD(Computer-Aided Design) 환경에서의 실행–검증–복구, 설계 자산의 재사용과 갱신 등 운영을 포괄하는 자동화 문제이다. 본 연구는 치공구를 부속 단위로 분해하고, RAG(Retrieval-Augmented Generation) 기반 코드 자산 재사용과 MCP(Model Context Protocol) 기반 도구 계층화를 결합한 멀티 에이전트 FreeCAD 오토코딩 시스템을 제안한다. 5개의 L자 형상 가공대상에 대한 평가 결과, 서로 다른 크기의 가공대상에 대해 평균 1분 48초에서 2분 1초 범위 내에서 전체 치공구를 자동 생성하였으며, 잠재 사용자 평가를 통해 현장 적용 가능성을 확인하였다. 본 연구는 소프트웨어공학의 운영화 철학이 AI 기반 제조 설계 자동화 영역으로 확산될 수 있음을 보여준다.">
+<meta name="DC.title" content="치공구 설계를 위한 RAG-MCP 기반 멀티 에이전트 FreeCAD 오토코딩 시스템">
+<meta name="DC.title.alternative" content="RAG-MCP Based Multi-Agent FreeCAD Auto-Coding System for Jig and Fixture Design">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 265–272쪽</p>
+<h1>치공구 설계를 위한 RAG-MCP 기반 멀티 에이전트 FreeCAD 오토코딩 시스템</h1>
+<p class="title-en" lang="en">RAG-MCP Based Multi-Agent FreeCAD Auto-Coding System for Jig and Fixture Design</p>
+<p class="authors">이의천, 고성진, 이선아 <span class="aff">(경상국립대)</span>, 이석원 <span class="aff">((주)씨엘디)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-046.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>C4. 제조 AI를 위한 SE, 2026-02-05 오후 2:00-3:00, 106호</dd></div>
+<div><dt>쪽</dt><dd>265–272</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>항공기 생산과 유지정비 수요는 지속적으로 확대되는 반면, 생산가능인구 감소로 인해 업무 자동화가 필수 과제로 전환되고 있다. 치공구 설계는 이러한 자동화 요구가 집중되는 대표적 영역으로, 단일 형상을 한 번 생성하는 문제가 아니라 부속 단위의 반복 생성과 배치, CAD(Computer-Aided Design) 환경에서의 실행–검증–복구, 설계 자산의 재사용과 갱신 등 운영을 포괄하는 자동화 문제이다. 본 연구는 치공구를 부속 단위로 분해하고, RAG(Retrieval-Augmented Generation) 기반 코드 자산 재사용과 MCP(Model Context Protocol) 기반 도구 계층화를 결합한 멀티 에이전트 FreeCAD 오토코딩 시스템을 제안한다. 5개의 L자 형상 가공대상에 대한 평가 결과, 서로 다른 크기의 가공대상에 대해 평균 1분 48초에서 2분 1초 범위 내에서 전체 치공구를 자동 생성하였으며, 잠재 사용자 평가를 통해 현장 적용 가능성을 확인하였다. 본 연구는 소프트웨어공학의 운영화 철학이 AI 기반 제조 설계 자동화 영역으로 확산될 수 있음을 보여준다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-046,
+  title     = {치공구 설계를 위한 RAG-MCP 기반 멀티 에이전트 FreeCAD 오토코딩 시스템},
+  author    = {이의천 and 고성진 and 이선아 and 이석원},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {265--272},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-046.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

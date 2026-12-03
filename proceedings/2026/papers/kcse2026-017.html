@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM 질의를 통한 정적 오염분석 허위경보 제거 | KCSE 2026</title>
+<meta name="description" content="정적분석은 소프트웨어 개발 및 보안 분야에서 널리 활용되고 있는 기술이지만, 실행 의미를 정확히 반영하지 못하는 한계로 인해 과도한 허위경보가 발생하는 문제가 존재한다. 이러한 허위경보 문제를 완화하기 위해 정적분석에 Large Language Model(LLM)을 결합하는 연구에 대한 관심이 꾸준히 증가하고 있다. 다만, 정적 오염분석의 경보 분류는 source–Sink 간 실행 가능성, 제어 흐름, sanitizer 존재 여부 등을 복합적으로 고려해야 하므로 LLM-based 접근이 해당 문제를 다룰 때, 컨텍스트 윈도우 초과 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-017.html">
+<meta name="citation_title" content="LLM 질의를 통한 정적 오염분석 허위경보 제거">
+<meta name="citation_author" content="주강대">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="조한결">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="이우석">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="130">
+<meta name="citation_lastpage" content="138">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-017.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-017.html">
+<meta name="citation_abstract" content="정적분석은 소프트웨어 개발 및 보안 분야에서 널리 활용되고 있는 기술이지만, 실행 의미를 정확히 반영하지 못하는 한계로 인해 과도한 허위경보가 발생하는 문제가 존재한다. 이러한 허위경보 문제를 완화하기 위해 정적분석에 Large Language Model(LLM)을 결합하는 연구에 대한 관심이 꾸준히 증가하고 있다. 다만, 정적 오염분석의 경보 분류는 source–Sink 간 실행 가능성, 제어 흐름, sanitizer 존재 여부 등을 복합적으로 고려해야 하므로 LLM-based 접근이 해당 문제를 다룰 때, 컨텍스트 윈도우 초과 및 환각(hallucination)에 의한 실행 경로 오판 등 여러 문제에 직면한다. 본 연구는 정적 오염분석의 경보 분류 문제를 단일 실행 경로 단위로 분해하여 LLM의 추론 범위를 구조적으로 제한하는 Neuro-symbolic 접근을 제안한다. 제안 방식은 Super Graph 상에서 MAX-SAT 기반 최단 경로 선택을 통해 후보 경로를 순차적으로 노출시키고, LLM은 해당 경로의 의미적 타당성만 판단한다. 판단 결과는 제약으로 누적되어 경로 탐색 공간을 점진적으로 축소하며, 경보의 진위 여부를 판단한다. 또한 제안 방식은 기존 정적도구와 사전 훈련된 LLM을 그대로 활용할 수 있어 높은 엔지니어링 비용을 요구하지 않는다. 본 연구는 22개의 실제 C/C++ 오픈소스 소프트웨어를 대상으로 CodeQL 기반 오염분석을 수행하여 얻은 144개의 경보에 대한 분류 성능을 평가하였다. 또한, 제안 방식의 구조적 이점을 입증하기 위해 LLM만을 사용해 경보를 분류하는 방식의 LLM-Only Baseline을 설계하고 비교 실험을 진행하였다. 그 결과, 본 연구의 제안 방식에서 Baseline 대비 분류 품질의 향상, Baseline에서 발생한 컨텍스트 윈도우 초과 및 경로 오판 문제가 구조적으로 제거됨을 확인하였다.">
+<meta name="DC.title" content="LLM 질의를 통한 정적 오염분석 허위경보 제거">
+<meta name="DC.title.alternative" content="LLM-driven False Alarm Classification for Static Taint Analysis">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 130–138쪽</p>
+<h1>LLM 질의를 통한 정적 오염분석 허위경보 제거</h1>
+<p class="title-en" lang="en">LLM-driven False Alarm Classification for Static Taint Analysis</p>
+<p class="authors">주강대, 조한결, 이우석 <span class="aff">(한양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-017.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. SW 보안 II, 2026-02-05 오후 2:00-3:00, 111호</dd></div>
+<div><dt>쪽</dt><dd>130–138</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>정적분석은 소프트웨어 개발 및 보안 분야에서 널리 활용되고 있는 기술이지만, 실행 의미를 정확히 반영하지 못하는 한계로 인해 과도한 허위경보가 발생하는 문제가 존재한다. 이러한 허위경보 문제를 완화하기 위해 정적분석에 Large Language Model(LLM)을 결합하는 연구에 대한 관심이 꾸준히 증가하고 있다. 다만, 정적 오염분석의 경보 분류는 source–Sink 간 실행 가능성, 제어 흐름, sanitizer 존재 여부 등을 복합적으로 고려해야 하므로 LLM-based 접근이 해당 문제를 다룰 때, 컨텍스트 윈도우 초과 및 환각(hallucination)에 의한 실행 경로 오판 등 여러 문제에 직면한다. 본 연구는 정적 오염분석의 경보 분류 문제를 단일 실행 경로 단위로 분해하여 LLM의 추론 범위를 구조적으로 제한하는 Neuro-symbolic 접근을 제안한다. 제안 방식은 Super Graph 상에서 MAX-SAT 기반 최단 경로 선택을 통해 후보 경로를 순차적으로 노출시키고, LLM은 해당 경로의 의미적 타당성만 판단한다. 판단 결과는 제약으로 누적되어 경로 탐색 공간을 점진적으로 축소하며, 경보의 진위 여부를 판단한다. 또한 제안 방식은 기존 정적도구와 사전 훈련된 LLM을 그대로 활용할 수 있어 높은 엔지니어링 비용을 요구하지 않는다. 본 연구는 22개의 실제 C/C++ 오픈소스 소프트웨어를 대상으로 CodeQL 기반 오염분석을 수행하여 얻은 144개의 경보에 대한 분류 성능을 평가하였다. 또한, 제안 방식의 구조적 이점을 입증하기 위해 LLM만을 사용해 경보를 분류하는 방식의 LLM-Only Baseline을 설계하고 비교 실험을 진행하였다. 그 결과, 본 연구의 제안 방식에서 Baseline 대비 분류 품질의 향상, Baseline에서 발생한 컨텍스트 윈도우 초과 및 경로 오판 문제가 구조적으로 제거됨을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-017,
+  title     = {LLM 질의를 통한 정적 오염분석 허위경보 제거},
+  author    = {주강대 and 조한결 and 이우석},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {130--138},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-017.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

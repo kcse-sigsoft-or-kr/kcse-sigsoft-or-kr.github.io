@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>딥러닝 라이브러리 계산 오류 탐지의 정확도 개선을 위한 차등 테스팅 파이프라인 | KCSE 2026</title>
+<meta name="description" content="딥러닝 라이브러리는 현대 인공지능 응용의 핵심 소프트웨어 인프라로서, 내부 계산의 정확성은 모델의 성능과 시스템 신뢰성에 직접적인 영향을 미친다. 딥러닝 라이브러리의 계산 오류를 자동으로 탐지하기 위해 차등 테스팅이 널리 활용되고 있으나, 기존 차등 테스팅 기법은 부동소수점 수치 연산의 특성으로 인해 허위 양성이 빈번하게 발생하여 실질적인 활용에 한계를 가진다. 본 논문에서는 이러한 한계를 극복하기 위해, 딥러닝 라이브러리의 계산 오류 탐지를 위한 차등 테스팅 기반 퍼징 파이프라인을 제안한다. 제안 기법은 동일한 의미를 갖는 API">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-032.html">
+<meta name="citation_title" content="딥러닝 라이브러리 계산 오류 탐지의 정확도 개선을 위한 차등 테스팅 파이프라인">
+<meta name="citation_author" content="Usmonali Pakhlavonov">
+<meta name="citation_author_institution" content="UNIST">
+<meta name="citation_author" content="김세훈">
+<meta name="citation_author_institution" content="UNIST">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="187">
+<meta name="citation_lastpage" content="189">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-032.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-032.html">
+<meta name="citation_abstract" content="딥러닝 라이브러리는 현대 인공지능 응용의 핵심 소프트웨어 인프라로서, 내부 계산의 정확성은 모델의 성능과 시스템 신뢰성에 직접적인 영향을 미친다. 딥러닝 라이브러리의 계산 오류를 자동으로 탐지하기 위해 차등 테스팅이 널리 활용되고 있으나, 기존 차등 테스팅 기법은 부동소수점 수치 연산의 특성으로 인해 허위 양성이 빈번하게 발생하여 실질적인 활용에 한계를 가진다. 본 논문에서는 이러한 한계를 극복하기 위해, 딥러닝 라이브러리의 계산 오류 탐지를 위한 차등 테스팅 기반 퍼징 파이프라인을 제안한다. 제안 기법은 동일한 의미를 갖는 API 실행 결과를 비교하여 계산 오류를 식별하되, 비결정적 API를 사전에 제거하고, 수치적으로 불안정한 입력 텐서를 실행 중에 필터링하며, 데이터 타입을 고려한 결과 비교 기법을 통합함으로써 허위 양성을 체계적으로 감소시킨다. PyTorch 라이브러리의 781개 API를 대상으로 수행한 실험 결과, 제안 기법은 기존 차등 테스팅 기법 대비 다수의 허위 양성을 제거하면서도 실제 계산 오류를 효과적으로 탐지함을 확인하였다.">
+<meta name="DC.title" content="딥러닝 라이브러리 계산 오류 탐지의 정확도 개선을 위한 차등 테스팅 파이프라인">
+<meta name="DC.title.alternative" content="A Differential Testing Pipeline for Improving the Accuracy of Computation Bug Detection in Deep Learning Libraries">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 187–189쪽</p>
+<h1>딥러닝 라이브러리 계산 오류 탐지의 정확도 개선을 위한 차등 테스팅 파이프라인</h1>
+<p class="title-en" lang="en">A Differential Testing Pipeline for Improving the Accuracy of Computation Bug Detection in Deep Learning Libraries</p>
+<p class="authors">Usmonali Pakhlavonov, 김세훈 <span class="aff">(UNIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-032.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 퍼징 및 기호실행, 2026-02-05 오전 10:00-11:30, 111호</dd></div>
+<div><dt>쪽</dt><dd>187–189</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>딥러닝 라이브러리는 현대 인공지능 응용의 핵심 소프트웨어 인프라로서, 내부 계산의 정확성은 모델의 성능과 시스템 신뢰성에 직접적인 영향을 미친다. 딥러닝 라이브러리의 계산 오류를 자동으로 탐지하기 위해 차등 테스팅이 널리 활용되고 있으나, 기존 차등 테스팅 기법은 부동소수점 수치 연산의 특성으로 인해 허위 양성이 빈번하게 발생하여 실질적인 활용에 한계를 가진다. 본 논문에서는 이러한 한계를 극복하기 위해, 딥러닝 라이브러리의 계산 오류 탐지를 위한 차등 테스팅 기반 퍼징 파이프라인을 제안한다. 제안 기법은 동일한 의미를 갖는 API 실행 결과를 비교하여 계산 오류를 식별하되, 비결정적 API를 사전에 제거하고, 수치적으로 불안정한 입력 텐서를 실행 중에 필터링하며, 데이터 타입을 고려한 결과 비교 기법을 통합함으로써 허위 양성을 체계적으로 감소시킨다. PyTorch 라이브러리의 781개 API를 대상으로 수행한 실험 결과, 제안 기법은 기존 차등 테스팅 기법 대비 다수의 허위 양성을 제거하면서도 실제 계산 오류를 효과적으로 탐지함을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-032,
+  title     = {딥러닝 라이브러리 계산 오류 탐지의 정확도 개선을 위한 차등 테스팅 파이프라인},
+  author    = {Usmonali Pakhlavonov and 김세훈},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {187--189},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-032.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

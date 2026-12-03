@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모델체킹을 위한 강화학습 기반 휴리스틱 학습 | KCSE 2026</title>
+<meta name="description" content="모델체킹은 시스템의 성질을 자동으로 검증하는 기법이지만, 일반적으로 모델체킹에서 반복적으로 검증을 수행하는 경우에 기존의 검증 결과를 재활용하는 기술이 널리 연구되지 않았다. 본 연구는 강화학습을 활용하여 모델체킹의 휴리스틱을 자동으로 학습하는 프레임워크를 제안한다. 술어 요약을 통해 구체적 상태를 고정된 차원의 요약 상태로 변환하고, 이 요약 공간에서 테이블 기반 Q-learning 및 DQN을 적용하여 오류 상태 도달 가능성을 예측하는 휴리스틱을 학습한다. Dining Philosophers 벤치마크에 대한 실험 결과, Q-ta">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-030.html">
+<meta name="citation_title" content="모델체킹을 위한 강화학습 기반 휴리스틱 학습">
+<meta name="citation_author" content="강혜윤">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_author" content="손병호">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_author" content="배경민">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="179">
+<meta name="citation_lastpage" content="182">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-030.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-030.html">
+<meta name="citation_abstract" content="모델체킹은 시스템의 성질을 자동으로 검증하는 기법이지만, 일반적으로 모델체킹에서 반복적으로 검증을 수행하는 경우에 기존의 검증 결과를 재활용하는 기술이 널리 연구되지 않았다. 본 연구는 강화학습을 활용하여 모델체킹의 휴리스틱을 자동으로 학습하는 프레임워크를 제안한다. 술어 요약을 통해 구체적 상태를 고정된 차원의 요약 상태로 변환하고, 이 요약 공간에서 테이블 기반 Q-learning 및 DQN을 적용하여 오류 상태 도달 가능성을 예측하는 휴리스틱을 학습한다. Dining Philosophers 벤치마크에 대한 실험 결과, Q-table 기반 휴리스틱은 임의 탐색 대비 최대 5.6배, DQN 기반 휴리스틱은 최대 48배의 탐색 효율 향상을 보였다.">
+<meta name="DC.title" content="모델체킹을 위한 강화학습 기반 휴리스틱 학습">
+<meta name="DC.title.alternative" content="RL-based Heuristic Learning for Model Checking">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 179–182쪽</p>
+<h1>모델체킹을 위한 강화학습 기반 휴리스틱 학습</h1>
+<p class="title-en" lang="en">RL-based Heuristic Learning for Model Checking</p>
+<p class="authors">강혜윤, 손병호, 배경민 <span class="aff">(POSTECH)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-030.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. SW 테스팅 II, 2026-02-06 오전 10:15-11:45, 102호</dd></div>
+<div><dt>쪽</dt><dd>179–182</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>모델체킹은 시스템의 성질을 자동으로 검증하는 기법이지만, 일반적으로 모델체킹에서 반복적으로 검증을 수행하는 경우에 기존의 검증 결과를 재활용하는 기술이 널리 연구되지 않았다. 본 연구는 강화학습을 활용하여 모델체킹의 휴리스틱을 자동으로 학습하는 프레임워크를 제안한다. 술어 요약을 통해 구체적 상태를 고정된 차원의 요약 상태로 변환하고, 이 요약 공간에서 테이블 기반 Q-learning 및 DQN을 적용하여 오류 상태 도달 가능성을 예측하는 휴리스틱을 학습한다. Dining Philosophers 벤치마크에 대한 실험 결과, Q-table 기반 휴리스틱은 임의 탐색 대비 최대 5.6배, DQN 기반 휴리스틱은 최대 48배의 탐색 효율 향상을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-030,
+  title     = {모델체킹을 위한 강화학습 기반 휴리스틱 학습},
+  author    = {강혜윤 and 손병호 and 배경민},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {179--182},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-030.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

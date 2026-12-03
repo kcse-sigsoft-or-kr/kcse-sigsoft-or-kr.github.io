@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바이트코드 기반 Bugram 기법의 성능 평가 | KCSE 2026</title>
+<meta name="description" content="본 연구는 소스코드 확보가 어려운 환경에서도 통계적 오류 탐지가 가능한지를 검증하기 위해 바이트코드 기반 Bugram 기법의 성능을 실험적으로 평가한다. ASM 프레임워크를 활용하여 추출한 opcode 시퀀스에 n-gram 기반 Bugram을 적용하였다. 실험 결과, 해당 기법은 명령어 시퀀스 자체에 이상이 존재하는 오류 유형에 대해서는 소스코드 기반 모델과 유사한 탐지 성능을 보였다. 이는 바이트코드 표현이 제공하는 구조적 일관성이 통계적 희소성 기반 오류 탐지에 활용될 수 있음을 시사한다. 하지만 의미적 불일치나 제어 흐름의 의">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-024.html">
+<meta name="citation_title" content="바이트코드 기반 Bugram 기법의 성능 평가">
+<meta name="citation_author" content="추새벽">
+<meta name="citation_author_institution" content="실버든든">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="159">
+<meta name="citation_lastpage" content="162">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-024.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-024.html">
+<meta name="citation_abstract" content="본 연구는 소스코드 확보가 어려운 환경에서도 통계적 오류 탐지가 가능한지를 검증하기 위해 바이트코드 기반 Bugram 기법의 성능을 실험적으로 평가한다. ASM 프레임워크를 활용하여 추출한 opcode 시퀀스에 n-gram 기반 Bugram을 적용하였다. 실험 결과, 해당 기법은 명령어 시퀀스 자체에 이상이 존재하는 오류 유형에 대해서는 소스코드 기반 모델과 유사한 탐지 성능을 보였다. 이는 바이트코드 표현이 제공하는 구조적 일관성이 통계적 희소성 기반 오류 탐지에 활용될 수 있음을 시사한다. 하지만 의미적 불일치나 제어 흐름의 의미론적 오류에 대해서는 명령어 시퀀스 수준의 통계 정보만으로는 탐지에 한계를 보였다. 이러한 한계를 극복하기 위해, 향후 연구에서는 제어 흐름 정보나 실행 문맥을 추가로 반영하는 확장된 바이트코드 표현을 고려할 수 있을 것이다.">
+<meta name="DC.title" content="바이트코드 기반 Bugram 기법의 성능 평가">
+<meta name="DC.title.alternative" content="Performance Evaluation of A Bytecode-based Bugram Approach">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 159–162쪽</p>
+<h1>바이트코드 기반 Bugram 기법의 성능 평가</h1>
+<p class="title-en" lang="en">Performance Evaluation of A Bytecode-based Bugram Approach</p>
+<p class="authors">추새벽 <span class="aff">(실버든든)</span>, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-024.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. SW 테스팅 I, 2026-02-05 오전 10:00-11:30, 102호</dd></div>
+<div><dt>쪽</dt><dd>159–162</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 소스코드 확보가 어려운 환경에서도 통계적 오류 탐지가 가능한지를 검증하기 위해 바이트코드 기반 Bugram 기법의 성능을 실험적으로 평가한다. ASM 프레임워크를 활용하여 추출한 opcode 시퀀스에 n-gram 기반 Bugram을 적용하였다. 실험 결과, 해당 기법은 명령어 시퀀스 자체에 이상이 존재하는 오류 유형에 대해서는 소스코드 기반 모델과 유사한 탐지 성능을 보였다. 이는 바이트코드 표현이 제공하는 구조적 일관성이 통계적 희소성 기반 오류 탐지에 활용될 수 있음을 시사한다. 하지만 의미적 불일치나 제어 흐름의 의미론적 오류에 대해서는 명령어 시퀀스 수준의 통계 정보만으로는 탐지에 한계를 보였다. 이러한 한계를 극복하기 위해, 향후 연구에서는 제어 흐름 정보나 실행 문맥을 추가로 반영하는 확장된 바이트코드 표현을 고려할 수 있을 것이다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study evaluates a bytecode-based Bugram approach for statistical bug detection where source code is unavailable. We applied n-gram models to opcode sequences extracted via the ASM framework. Results show that the bytecode&#x27;s structural consistency enables anomaly detection based on data sparsity, achieving performance comparable to source-code models for instruction-level bugs. While limited in capturing complex semantic or control-flow errors, this work suggests that bytecode-level analysis provides a stable statistical baseline. Future models incorporating execution context could further extend these detection capabilities.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-024,
+  title     = {바이트코드 기반 Bugram 기법의 성능 평가},
+  author    = {추새벽 and 남재창},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {159--162},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-024.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diff-only 환경에서 단일 에이전트와 다중 에이전트 기반 커밋 메시지 생성의 비교 분석 | KCSE 2026</title>
+<meta name="description" content="커밋 메시지는 코드 변경의 목적과 범위를 간결하게 전달하는 핵심 산출물이지만, 실제 개발 환경에서는 시간 제약과 작성 습관 등의 이유로 메시지가 과도하게 축약되거나 변경 의도를 충분히 반영하지 못하는 경우가 빈번하다. 이러한 문제를 완화하기 위해 커밋 메시지 자동 생성 연구가 지속되어 왔으며, 최근에는 코드 변경(diff)만을 입력으로 활용하는 LLM 기반 접근이 널리 시도되고 있다. 그러나 동일한 diff-only 조건에서 단일 에이전트(단일 추론으로 즉시 생성) 와 다중 에이전트(초안–비평–수정의 단계적 상호작용) 구조가 생성 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-006.html">
+<meta name="citation_title" content="Diff-only 환경에서 단일 에이전트와 다중 에이전트 기반 커밋 메시지 생성의 비교 분석">
+<meta name="citation_author" content="안도경">
+<meta name="citation_author_institution" content="한경국립대">
+<meta name="citation_author" content="양근석">
+<meta name="citation_author_institution" content="한경국립대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="31">
+<meta name="citation_lastpage" content="40">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-006.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-006.html">
+<meta name="citation_abstract" content="커밋 메시지는 코드 변경의 목적과 범위를 간결하게 전달하는 핵심 산출물이지만, 실제 개발 환경에서는 시간 제약과 작성 습관 등의 이유로 메시지가 과도하게 축약되거나 변경 의도를 충분히 반영하지 못하는 경우가 빈번하다. 이러한 문제를 완화하기 위해 커밋 메시지 자동 생성 연구가 지속되어 왔으며, 최근에는 코드 변경(diff)만을 입력으로 활용하는 LLM 기반 접근이 널리 시도되고 있다. 그러나 동일한 diff-only 조건에서 단일 에이전트(단일 추론으로 즉시 생성) 와 다중 에이전트(초안–비평–수정의 단계적 상호작용) 구조가 생성 결과에 미치는 영향을 체계적으로 비교한 연구는 상대적으로 제한적이다. 본 연구는 생성 구조의 효과만을 분리해 관찰하기 위해, 입력 정보(오직 diff), 데이터 분포, 전처리(최대 6,000자 제한), 모델 및 생성 규칙을 동일하게 통제한 상태에서 두 구조를 비교하였다. MCMD 데이터셋에서 8,000개 커밋을 추출해 실험을 수행하고, BLEU·METEOR·ROUGE-L로 정량 성능을 평가하는 동시에, 동일 입력에 대한 반복 생성 실험을 통해 Self-BLEU 기반 재현성(출력 안정성/변동성)을 분석하였다. 또한 자동 지표가 포착하기 어려운 차이를 보완하기 위해 일부 샘플에 대한 정성 분석과 추론 시간 측정을 병행하였다. 실험 결과, 단일 에이전트는 BLEU 1.28, METEOR 6.73, ROUGE-L 10.55로 다중 에이전트(1.18/6.02/10.08) 대비 자동 평가 지표에서 소폭 우세했으며, Self-BLEU 98.50으로 동일 입력에 대해 매우 높은 출력 일관성을 보였다. 반면 다중 에이전트는 Self-BLEU 1.28로 출력 변동성이 매우 컸고, 정성적으로는 변경 목적(예: 동시성 개선)이나 핵심 주제를 더 명시적으로 드러내며 파일명/구현 세부를 의미적으로 재구성하는 경향이 관찰되었다. 따라서 diff-only 환경에서 생성 구조 선택은 자동 평가 지표의 정답 표현 유사도, 동일 입력 반복 실행에서의 출력 안정성, 그리고 계산 비용 측면에서 서로 다른 특성을 보이며, 적용 목표가 무엇인지에 따라 합리적인 선택이 달라질 수 있음을 확인하였다.">
+<meta name="DC.title" content="Diff-only 환경에서 단일 에이전트와 다중 에이전트 기반 커밋 메시지 생성의 비교 분석">
+<meta name="DC.title.alternative" content="A Comparative Analysis of Single-Agent and Multi-Agent Commit Message Generation in Diff-Only Settings">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 31–40쪽</p>
+<h1>Diff-only 환경에서 단일 에이전트와 다중 에이전트 기반 커밋 메시지 생성의 비교 분석</h1>
+<p class="title-en" lang="en">A Comparative Analysis of Single-Agent and Multi-Agent Commit Message Generation in Diff-Only Settings</p>
+<p class="authors">안도경, 양근석 <span class="aff">(한경국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-006.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 디버깅, 2026-02-06 오전 10:15-11:45, 111호</dd></div>
+<div><dt>쪽</dt><dd>31–40</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>커밋 메시지는 코드 변경의 목적과 범위를 간결하게 전달하는 핵심 산출물이지만, 실제 개발 환경에서는 시간 제약과 작성 습관 등의 이유로 메시지가 과도하게 축약되거나 변경 의도를 충분히 반영하지 못하는 경우가 빈번하다. 이러한 문제를 완화하기 위해 커밋 메시지 자동 생성 연구가 지속되어 왔으며, 최근에는 코드 변경(diff)만을 입력으로 활용하는 LLM 기반 접근이 널리 시도되고 있다. 그러나 동일한 diff-only 조건에서 단일 에이전트(단일 추론으로 즉시 생성) 와 다중 에이전트(초안–비평–수정의 단계적 상호작용) 구조가 생성 결과에 미치는 영향을 체계적으로 비교한 연구는 상대적으로 제한적이다. 본 연구는 생성 구조의 효과만을 분리해 관찰하기 위해, 입력 정보(오직 diff), 데이터 분포, 전처리(최대 6,000자 제한), 모델 및 생성 규칙을 동일하게 통제한 상태에서 두 구조를 비교하였다. MCMD 데이터셋에서 8,000개 커밋을 추출해 실험을 수행하고, BLEU·METEOR·ROUGE-L로 정량 성능을 평가하는 동시에, 동일 입력에 대한 반복 생성 실험을 통해 Self-BLEU 기반 재현성(출력 안정성/변동성)을 분석하였다. 또한 자동 지표가 포착하기 어려운 차이를 보완하기 위해 일부 샘플에 대한 정성 분석과 추론 시간 측정을 병행하였다. 실험 결과, 단일 에이전트는 BLEU 1.28, METEOR 6.73, ROUGE-L 10.55로 다중 에이전트(1.18/6.02/10.08) 대비 자동 평가 지표에서 소폭 우세했으며, Self-BLEU 98.50으로 동일 입력에 대해 매우 높은 출력 일관성을 보였다. 반면 다중 에이전트는 Self-BLEU 1.28로 출력 변동성이 매우 컸고, 정성적으로는 변경 목적(예: 동시성 개선)이나 핵심 주제를 더 명시적으로 드러내며 파일명/구현 세부를 의미적으로 재구성하는 경향이 관찰되었다. 따라서 diff-only 환경에서 생성 구조 선택은 자동 평가 지표의 정답 표현 유사도, 동일 입력 반복 실행에서의 출력 안정성, 그리고 계산 비용 측면에서 서로 다른 특성을 보이며, 적용 목표가 무엇인지에 따라 합리적인 선택이 달라질 수 있음을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-006,
+  title     = {Diff-only 환경에서 단일 에이전트와 다중 에이전트 기반 커밋 메시지 생성의 비교 분석},
+  author    = {안도경 and 양근석},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {31--40},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-006.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

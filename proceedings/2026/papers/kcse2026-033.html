@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabulaRNN 기반의 소프트웨어 결함 예측 | KCSE 2026</title>
+<meta name="description" content="SDP는 소프트웨어 품질 확보와 유지보수 비용 절감을 위해 필수적인 과정이다. 기존의 ML 기반 모델들은 수치형 소프트웨어 메트릭을 입력으로 활용했지만, 이들은 변수 간의 복잡한 상호작용을 충분히 반영하기 어렵다는 한계가 있었다. 이에 본 연구는 정형 메트릭 간 의존성을 보다 효과적으로 학습하기 위한 표현 학습 관점에서, RNN 기반의 TabulaRNN 모델을 SDP에 적용한다. TabulaRNN은 시간적 시계열을 전제로 하는 것이 아니라, 메트릭 벡터를 고정된 특성 순서에 따라 구성된 입력 표현으로 처리하여 변수 간 상호작용 패턴">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-033.html">
+<meta name="citation_title" content="TabulaRNN 기반의 소프트웨어 결함 예측">
+<meta name="citation_author" content="신중현">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="190">
+<meta name="citation_lastpage" content="193">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-033.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-033.html">
+<meta name="citation_abstract" content="SDP는 소프트웨어 품질 확보와 유지보수 비용 절감을 위해 필수적인 과정이다. 기존의 ML 기반 모델들은 수치형 소프트웨어 메트릭을 입력으로 활용했지만, 이들은 변수 간의 복잡한 상호작용을 충분히 반영하기 어렵다는 한계가 있었다. 이에 본 연구는 정형 메트릭 간 의존성을 보다 효과적으로 학습하기 위한 표현 학습 관점에서, RNN 기반의 TabulaRNN 모델을 SDP에 적용한다. TabulaRNN은 시간적 시계열을 전제로 하는 것이 아니라, 메트릭 벡터를 고정된 특성 순서에 따라 구성된 입력 표현으로 처리하여 변수 간 상호작용 패턴을 포착하는 데 강점을 가진다. AEEEM 데이터셋 기반 Stratified 5-Fold 교차검증 실험에서 TabulaRNN은 Random Forest 및 XGBoost 대비 PD 지표에서 소폭 우수한 성능을 보였다. 다만 PF가 증가하는 경향이 함께 관찰되어, 탐지율 향상과 오탐지 감소 사이의 trade-off가 존재함을 확인하였다. 본 연구 결과는 TabulaRNN 계열 접근이 정형 메트릭 기반 SDP에서 활용될 수 있는 가능성을 제시한다.">
+<meta name="DC.title" content="TabulaRNN 기반의 소프트웨어 결함 예측">
+<meta name="DC.title.alternative" content="Software Defect Prediction based on TabulaRNN">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 190–193쪽</p>
+<h1>TabulaRNN 기반의 소프트웨어 결함 예측</h1>
+<p class="title-en" lang="en">Software Defect Prediction based on TabulaRNN</p>
+<p class="authors">신중현, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-033.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. SW 결함 I, 2026-02-05 오전 10:00-11:30, 112호</dd></div>
+<div><dt>쪽</dt><dd>190–193</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>SDP는 소프트웨어 품질 확보와 유지보수 비용 절감을 위해 필수적인 과정이다. 기존의 ML 기반 모델들은 수치형 소프트웨어 메트릭을 입력으로 활용했지만, 이들은 변수 간의 복잡한 상호작용을 충분히 반영하기 어렵다는 한계가 있었다. 이에 본 연구는 정형 메트릭 간 의존성을 보다 효과적으로 학습하기 위한 표현 학습 관점에서, RNN 기반의 TabulaRNN 모델을 SDP에 적용한다. TabulaRNN은 시간적 시계열을 전제로 하는 것이 아니라, 메트릭 벡터를 고정된 특성 순서에 따라 구성된 입력 표현으로 처리하여 변수 간 상호작용 패턴을 포착하는 데 강점을 가진다. AEEEM 데이터셋 기반 Stratified 5-Fold 교차검증 실험에서 TabulaRNN은 Random Forest 및 XGBoost 대비 PD 지표에서 소폭 우수한 성능을 보였다. 다만 PF가 증가하는 경향이 함께 관찰되어, 탐지율 향상과 오탐지 감소 사이의 trade-off가 존재함을 확인하였다. 본 연구 결과는 TabulaRNN 계열 접근이 정형 메트릭 기반 SDP에서 활용될 수 있는 가능성을 제시한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-033,
+  title     = {TabulaRNN 기반의 소프트웨어 결함 예측},
+  author    = {신중현 and 류덕산},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {190--193},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-033.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

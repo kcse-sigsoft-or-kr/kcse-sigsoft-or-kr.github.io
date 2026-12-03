@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>통합 그래프 신경망을 통한 계층적 멀티모달 코드 표현 학습 | KCSE 2026</title>
+<meta name="description" content="현대 소프트웨어 공학의 발전은 복잡한 프로그램의 의미론을 포괄적으로 포착할 수 있는 정교한 자동 코드 분석 시스템을 요구한다. 그러나 기존의 신경망 기반 접근법들은 주로 단일 구조적 관점 또는 텍스트 특징에 의존함으로써 소스 코드의 다면적 본질을 충분히 포착하지 못하는 한계를 보인다. 특히, 이러한 방법론들은 추상 구문 트리(AST), 제어 흐름 그래프(CFG), 데이터 흐름 그래프(DFG) 간의 유기적 상호작용을 간과하여 프로그램 이해가 단편적으로 이루어지는 경향이 있다. 본 연구는 이러한 구조적 단절을 해소하고자 AST, CFG">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-015.html">
+<meta name="citation_title" content="통합 그래프 신경망을 통한 계층적 멀티모달 코드 표현 학습">
+<meta name="citation_author" content="Junaid Khan Kakar">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="Faisal Mohammad">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2026/02/04">
+<meta name="citation_conference_title" content="제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)">
+<meta name="citation_volume" content="28">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="111">
+<meta name="citation_lastpage" content="119">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/pdf/kcse2026-015.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-015.html">
+<meta name="citation_abstract" content="현대 소프트웨어 공학의 발전은 복잡한 프로그램의 의미론을 포괄적으로 포착할 수 있는 정교한 자동 코드 분석 시스템을 요구한다. 그러나 기존의 신경망 기반 접근법들은 주로 단일 구조적 관점 또는 텍스트 특징에 의존함으로써 소스 코드의 다면적 본질을 충분히 포착하지 못하는 한계를 보인다. 특히, 이러한 방법론들은 추상 구문 트리(AST), 제어 흐름 그래프(CFG), 데이터 흐름 그래프(DFG) 간의 유기적 상호작용을 간과하여 프로그램 이해가 단편적으로 이루어지는 경향이 있다. 본 연구는 이러한 구조적 단절을 해소하고자 AST, CFG, DFG를 포괄적인 코드 속성 그래프(CPG)로 통합하고 이를 그래프 신경망을 통해 처리하는 새로운 계층적 다중 모달 프레임워크를 제안한다. 제안된 방법론은 적응형 어텐션 기반 그래프 융합 전략을 채택하여 지역적 구문 패턴과 전역적 의미 의존성을 동시에 보존하도록 설계되었다. OBG-Code2 및 CodeSearchNet 데이터셋을 활용한 실험 평가 결과, 제안된 통합 모델은 단일 관점 기반 베이스라인 대비 코드 검색 과제에서 24.8%의 상대적 성능 향상을 달성하여 우수한 코드 이해 능력을 입증하였다. 이러한 연구 결과는 다중 모달 구조 정보의 통합이 차세대 구조 인식형 신경 코드 지능 시스템 발전을 위한 필수 요소임을 시사한다.">
+<meta name="DC.title" content="통합 그래프 신경망을 통한 계층적 멀티모달 코드 표현 학습">
+<meta name="DC.title.alternative" content="Hierarchical Multi-Modal Code Representation Learning via Unified Graph Neural Networks">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#0F5257">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2026</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제28회 한국 소프트웨어공학 학술대회 논문집</a>, 제28권 제1호, 111–119쪽</p>
+<h1>통합 그래프 신경망을 통한 계층적 멀티모달 코드 표현 학습</h1>
+<p class="title-en" lang="en">Hierarchical Multi-Modal Code Representation Learning via Unified Graph Neural Networks</p>
+<p class="authors">Junaid Khan Kakar, Faisal Mohammad, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2026-015.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. 프로그램 분석 및 모델링, 2026-02-06 오전 10:15-11:45, 112호</dd></div>
+<div><dt>쪽</dt><dd>111–119</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현대 소프트웨어 공학의 발전은 복잡한 프로그램의 의미론을 포괄적으로 포착할 수 있는 정교한 자동 코드 분석 시스템을 요구한다. 그러나 기존의 신경망 기반 접근법들은 주로 단일 구조적 관점 또는 텍스트 특징에 의존함으로써 소스 코드의 다면적 본질을 충분히 포착하지 못하는 한계를 보인다. 특히, 이러한 방법론들은 추상 구문 트리(AST), 제어 흐름 그래프(CFG), 데이터 흐름 그래프(DFG) 간의 유기적 상호작용을 간과하여 프로그램 이해가 단편적으로 이루어지는 경향이 있다. 본 연구는 이러한 구조적 단절을 해소하고자 AST, CFG, DFG를 포괄적인 코드 속성 그래프(CPG)로 통합하고 이를 그래프 신경망을 통해 처리하는 새로운 계층적 다중 모달 프레임워크를 제안한다. 제안된 방법론은 적응형 어텐션 기반 그래프 융합 전략을 채택하여 지역적 구문 패턴과 전역적 의미 의존성을 동시에 보존하도록 설계되었다. OBG-Code2 및 CodeSearchNet 데이터셋을 활용한 실험 평가 결과, 제안된 통합 모델은 단일 관점 기반 베이스라인 대비 코드 검색 과제에서 24.8%의 상대적 성능 향상을 달성하여 우수한 코드 이해 능력을 입증하였다. 이러한 연구 결과는 다중 모달 구조 정보의 통합이 차세대 구조 인식형 신경 코드 지능 시스템 발전을 위한 필수 요소임을 시사한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>The advancement of modern software engineering necessitates automated systems capable of deeply comprehending complex program semantics. However, existing neural approaches often suffer from a critical limitation: reliance on isolated structural views or textual features, which fail to capture the multifaceted nature of source code. By neglecting the interplay between syntactic structures, controlling flows, and data dependencies, current models frequently result in a fragmented understanding of program logic. To overcome this structural disconnect, this study proposes a hierarchical multi-modal framework that integrates Abstract Syntax Tree (ASTs), Control Flow Graph (CFGs), and Data Flow Graph (DFGs) into a comprehensive Code Property Graph (CPG) utilizing a unified graph neural network. Our method employs a novel graph fusion strategy with adaptive attention mechanisms to preserve both local syntactic patterns and global semantic dependencies. Empirical evaluations on the OBG-Code2 and CodeSearchNet datasets demonstrate that this unified approach significantly outperforms single-view baselines, achieving a 24.8% relative improvement in code search tasks. These results confirm that synthesizing multi-modal structural information is essential for advancing structure-aware neural code intelligence.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2026-015,
+  title     = {통합 그래프 신경망을 통한 계층적 멀티모달 코드 표현 학습},
+  author    = {Junaid Khan Kakar and Faisal Mohammad and 류덕산},
+  booktitle = {제28회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2026)},
+  volume    = {28},
+  number    = {1},
+  pages     = {111--119},
+  year      = {2026},
+  address   = {울산},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2026/papers/kcse2026-015.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>
