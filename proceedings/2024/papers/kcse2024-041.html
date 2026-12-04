@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARM-Net 기반의 소프트웨어 결함 예측 | KCSE 2024</title>
+<meta name="description" content="소프트웨어 결함 예측(SDP)은 결함이 발생하기 쉬운 모듈을 식별하여 소프트웨어 품질을 향상시키고 제한된 자원을 효과적으로 사용하는 데 도움을 준다. 최근 연구 사례를 살펴보면 SDP 성능 향상을 위해 딥러닝 기법을 적용한 사례가 많다. 특히 정형데이터 분석에 있어 높은 성능을 보인 딥러닝 기법들이 SDP에서도 우수한 성능을 보이고 있다. ARM-Net은 적응적인 방식으로 특성 간의 관계를 학습하므로 다양한 데이터 셋에 대응하는 능력이 우수하다. 본 연구에서는 ARM-Net을 SDP에 적용하여 타 모델 대비 성능의 우수함을 확인하고">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-041.html">
+<meta name="citation_title" content="ARM-Net 기반의 소프트웨어 결함 예측">
+<meta name="citation_author" content="이정화">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="주은정">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="176">
+<meta name="citation_lastpage" content="179">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-041.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-041.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(SDP)은 결함이 발생하기 쉬운 모듈을 식별하여 소프트웨어 품질을 향상시키고 제한된 자원을 효과적으로 사용하는 데 도움을 준다. 최근 연구 사례를 살펴보면 SDP 성능 향상을 위해 딥러닝 기법을 적용한 사례가 많다. 특히 정형데이터 분석에 있어 높은 성능을 보인 딥러닝 기법들이 SDP에서도 우수한 성능을 보이고 있다. ARM-Net은 적응적인 방식으로 특성 간의 관계를 학습하므로 다양한 데이터 셋에 대응하는 능력이 우수하다. 본 연구에서는 ARM-Net을 SDP에 적용하여 타 모델 대비 성능의 우수함을 확인하고자 한다. 성능 비교를 위해 CatBoost, XGBoost, RandomForest와 비교 실험한다. 실험 결과 ARM-Net은 PF 지표에서 XGBoost 대비 좋은 성능을 보였고 FIR 지표에서 CatBoost 대비 좋은 성능을 보였으며, PD와 Balance 지표에서는 비교 모델보다 낮은 성능을 보였다. ARM-Net의 SDP 적용을 위해서는 성능 향상을 위한 연구가 필요함을 확인하였다.">
+<meta name="DC.title" content="ARM-Net 기반의 소프트웨어 결함 예측">
+<meta name="DC.title.alternative" content="Software Defect Prediction based on ARM-Net">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 176–179쪽</p>
+<h1>ARM-Net 기반의 소프트웨어 결함 예측</h1>
+<p class="title-en" lang="en">Software Defect Prediction based on ARM-Net</p>
+<p class="authors">이정화, 주은정, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-041.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. 결함 예측, 2024-02-01 오전 9:30-10:35, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>176–179</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(SDP)은 결함이 발생하기 쉬운 모듈을 식별하여 소프트웨어 품질을 향상시키고 제한된 자원을 효과적으로 사용하는 데 도움을 준다. 최근 연구 사례를 살펴보면 SDP 성능 향상을 위해 딥러닝 기법을 적용한 사례가 많다. 특히 정형데이터 분석에 있어 높은 성능을 보인 딥러닝 기법들이 SDP에서도 우수한 성능을 보이고 있다. ARM-Net은 적응적인 방식으로 특성 간의 관계를 학습하므로 다양한 데이터 셋에 대응하는 능력이 우수하다. 본 연구에서는 ARM-Net을 SDP에 적용하여 타 모델 대비 성능의 우수함을 확인하고자 한다. 성능 비교를 위해 CatBoost, XGBoost, RandomForest와 비교 실험한다. 실험 결과 ARM-Net은 PF 지표에서 XGBoost 대비 좋은 성능을 보였고 FIR 지표에서 CatBoost 대비 좋은 성능을 보였으며, PD와 Balance 지표에서는 비교 모델보다 낮은 성능을 보였다. ARM-Net의 SDP 적용을 위해서는 성능 향상을 위한 연구가 필요함을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-041,
+  title     = {ARM-Net 기반의 소프트웨어 결함 예측},
+  author    = {이정화 and 주은정 and 류덕산},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {176--179},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-041.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

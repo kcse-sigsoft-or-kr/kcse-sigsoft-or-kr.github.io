@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STPA를 활용한 협업 가상물리시스템의 안전성 테스트 케이스 생성 | KCSE 2024</title>
+<meta name="description" content="가상물리시스템 (Cyber-Physical System, CPS)은 연산 (computation)부, 제어 (control)부, 그리고 통신 (communication)부가 통합되어 동작하는 실시간 시스템으로, 일반적으로 안전성이 중요한 시스템이다. 많은 경우 서로 다른 CPS들이 공동의 목표를 달성하기 위하여 협업 (cooperate)하는데, 이러한 상황에서는 다양한 시스템이 협업할 때 나타날 수 있는 잠재적 위험 (hazard) 또한 고려되어야 한다. 따라서 개별적인 CPS 뿐 아니라 협업하는 CPS들 전체의 안전성을 확보하기 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-008.html">
+<meta name="citation_title" content="STPA를 활용한 협업 가상물리시스템의 안전성 테스트 케이스 생성">
+<meta name="citation_author" content="허윤아">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_author" content="유준범">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="38">
+<meta name="citation_lastpage" content="46">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-008.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-008.html">
+<meta name="citation_abstract" content="가상물리시스템 (Cyber-Physical System, CPS)은 연산 (computation)부, 제어 (control)부, 그리고 통신 (communication)부가 통합되어 동작하는 실시간 시스템으로, 일반적으로 안전성이 중요한 시스템이다. 많은 경우 서로 다른 CPS들이 공동의 목표를 달성하기 위하여 협업 (cooperate)하는데, 이러한 상황에서는 다양한 시스템이 협업할 때 나타날 수 있는 잠재적 위험 (hazard) 또한 고려되어야 한다. 따라서 개별적인 CPS 뿐 아니라 협업하는 CPS들 전체의 안전성을 확보하기 위해 노력할 필요가 있다. 본 연구에서는 안전성을 확보하기 위한 방안 중 하나인 안전성 테스팅을 위하여 위험 분석 기법인 Systems-Theoretic Process Analysis (STPA)를 활용하여 안전성을 검증하기 위한 테스트 케이스를 생성하는 프로세스를 제안한다. 또한, guideword를 제안하여 STPA 결과를 활용해 안전성 테스트 케이스를 작성함에 있어 도움을 줄 수 있도록 한다. 추가로, 기존에 개발한 테스트베드 시스템을 사례 연구 대상 시스템으로 활용하여 안전성 테스트 케이스를 생성하고, 생성한 테스트 케이스를 통해 안전성 테스팅까지 진행한 결과를 통해 제안하는 프로세스를 분석 한다.">
+<meta name="DC.title" content="STPA를 활용한 협업 가상물리시스템의 안전성 테스트 케이스 생성">
+<meta name="DC.title.alternative" content="Generation of Safety Test Cases for Cooperative Cyber-Physical Systems Using STPA">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 38–46쪽</p>
+<h1>STPA를 활용한 협업 가상물리시스템의 안전성 테스트 케이스 생성</h1>
+<p class="title-en" lang="en">Generation of Safety Test Cases for Cooperative Cyber-Physical Systems Using STPA</p>
+<p class="authors">허윤아, 유준범 <span class="aff">(건국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-008.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. SW 안전, 2024-02-01 오후 1:15-2:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>38–46</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>가상물리시스템 (Cyber-Physical System, CPS)은 연산 (computation)부, 제어 (control)부, 그리고 통신 (communication)부가 통합되어 동작하는 실시간 시스템으로, 일반적으로 안전성이 중요한 시스템이다. 많은 경우 서로 다른 CPS들이 공동의 목표를 달성하기 위하여 협업 (cooperate)하는데, 이러한 상황에서는 다양한 시스템이 협업할 때 나타날 수 있는 잠재적 위험 (hazard) 또한 고려되어야 한다. 따라서 개별적인 CPS 뿐 아니라 협업하는 CPS들 전체의 안전성을 확보하기 위해 노력할 필요가 있다. 본 연구에서는 안전성을 확보하기 위한 방안 중 하나인 안전성 테스팅을 위하여 위험 분석 기법인 Systems-Theoretic Process Analysis (STPA)를 활용하여 안전성을 검증하기 위한 테스트 케이스를 생성하는 프로세스를 제안한다. 또한, guideword를 제안하여 STPA 결과를 활용해 안전성 테스트 케이스를 작성함에 있어 도움을 줄 수 있도록 한다. 추가로, 기존에 개발한 테스트베드 시스템을 사례 연구 대상 시스템으로 활용하여 안전성 테스트 케이스를 생성하고, 생성한 테스트 케이스를 통해 안전성 테스팅까지 진행한 결과를 통해 제안하는 프로세스를 분석 한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-008,
+  title     = {STPA를 활용한 협업 가상물리시스템의 안전성 테스트 케이스 생성},
+  author    = {허윤아 and 유준범},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {38--46},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-008.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

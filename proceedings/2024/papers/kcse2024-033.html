@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAND: 거대 언어 모델을 이용한 소프트웨어 요구사항 명세서에서의 비원자 문장 탐지 및 수정 | KCSE 2024</title>
+<meta name="description" content="소프트웨어 요구사항 명세서(SRS)는 소프트웨어 개발의 기초이다. 높은 품질의 SRS는 소프트웨어 개발 과정에서의 오류 발생확률을 감소시키고, 오류 수정과정에서 수반되는 비용과 개발기간 지연을 최소화한다. SRS에서의 비원자 문장은 기능 서술의 독자성을 손상시키고, 모호성과 같은 SRS 평가지표를 악화시키며, 독자의 신속하고 정확한 이해를 어렵게 하여, 궁극적으로 오류 가능성을 증가시킨다. 기존에 인공신경망을 이용해 원자성을 향상하려는 시도가 있었으나, SRS을 분해/분석하는 과정에서 성능이 저해되고, 기울기 갱신(gradient ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-033.html">
+<meta name="citation_title" content="SAND: 거대 언어 모델을 이용한 소프트웨어 요구사항 명세서에서의 비원자 문장 탐지 및 수정">
+<meta name="citation_author" content="박상준">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="이선구">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="123">
+<meta name="citation_lastpage" content="130">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-033.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-033.html">
+<meta name="citation_abstract" content="소프트웨어 요구사항 명세서(SRS)는 소프트웨어 개발의 기초이다. 높은 품질의 SRS는 소프트웨어 개발 과정에서의 오류 발생확률을 감소시키고, 오류 수정과정에서 수반되는 비용과 개발기간 지연을 최소화한다. SRS에서의 비원자 문장은 기능 서술의 독자성을 손상시키고, 모호성과 같은 SRS 평가지표를 악화시키며, 독자의 신속하고 정확한 이해를 어렵게 하여, 궁극적으로 오류 가능성을 증가시킨다. 기존에 인공신경망을 이용해 원자성을 향상하려는 시도가 있었으나, SRS을 분해/분석하는 과정에서 성능이 저해되고, 기울기 갱신(gradient update)이 필연적이므로 사용에 어려움이 있다. 최근에, 거대 언어 모델은 그 강력한 자연 언어 처리 능력을 바탕으로 소프트웨어 개발 영역에서 다양하게 이용되고 있다. 본 논문에서는 SRS 내 비원자 문장을 거대 언어 모델, GPT-4를 이용해 탐지 및 수정하는 새로운 도구, SAND를 제안한다. SAND는 기존의 어휘 기반 인공신경망 모델에 비해 비원자 문장 탐지에서 4.1%의 F1-score 향상과, 83.7%의 수정 정확도를 보였다. SAND는 그래픽 사용자 인터페이스(GUI)를 이용해 소프트웨어 개발자로 하여금 쉽고 정확하며, 한정된 컴퓨터 자원으로도 SRS 내 비원자 문장을 탐지 및 수정할 수 있게 촉진한다. 더 나아가, SAND는 프롬프트 변경 등의 간단한 방법을 통해 모호성, 평가가능성, 측정가능성 등의 다른 SRS 평가지표 또한 향상시킬 수 있는 확장성을 가져, 소프트웨어 개발자에게 상당한 편의를 제공할 수 있다.">
+<meta name="DC.title" content="SAND: 거대 언어 모델을 이용한 소프트웨어 요구사항 명세서에서의 비원자 문장 탐지 및 수정">
+<meta name="DC.title.alternative" content="SAND: Detecting and Correcting Non-Atomic Statements in Software Requirements Specification Using Large Language Model">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 123–130쪽</p>
+<h1>SAND: 거대 언어 모델을 이용한 소프트웨어 요구사항 명세서에서의 비원자 문장 탐지 및 수정</h1>
+<p class="title-en" lang="en">SAND: Detecting and Correcting Non-Atomic Statements in Software Requirements Specification Using Large Language Model</p>
+<p class="authors">박상준, 이선구, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-033.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. 요구 공학 1, 2024-02-01 오전 9:30-10:35, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>123–130</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 요구사항 명세서(SRS)는 소프트웨어 개발의 기초이다. 높은 품질의 SRS는 소프트웨어 개발 과정에서의 오류 발생확률을 감소시키고, 오류 수정과정에서 수반되는 비용과 개발기간 지연을 최소화한다. SRS에서의 비원자 문장은 기능 서술의 독자성을 손상시키고, 모호성과 같은 SRS 평가지표를 악화시키며, 독자의 신속하고 정확한 이해를 어렵게 하여, 궁극적으로 오류 가능성을 증가시킨다. 기존에 인공신경망을 이용해 원자성을 향상하려는 시도가 있었으나, SRS을 분해/분석하는 과정에서 성능이 저해되고, 기울기 갱신(gradient update)이 필연적이므로 사용에 어려움이 있다. 최근에, 거대 언어 모델은 그 강력한 자연 언어 처리 능력을 바탕으로 소프트웨어 개발 영역에서 다양하게 이용되고 있다. 본 논문에서는 SRS 내 비원자 문장을 거대 언어 모델, GPT-4를 이용해 탐지 및 수정하는 새로운 도구, SAND를 제안한다. SAND는 기존의 어휘 기반 인공신경망 모델에 비해 비원자 문장 탐지에서 4.1%의 F1-score 향상과, 83.7%의 수정 정확도를 보였다. SAND는 그래픽 사용자 인터페이스(GUI)를 이용해 소프트웨어 개발자로 하여금 쉽고 정확하며, 한정된 컴퓨터 자원으로도 SRS 내 비원자 문장을 탐지 및 수정할 수 있게 촉진한다. 더 나아가, SAND는 프롬프트 변경 등의 간단한 방법을 통해 모호성, 평가가능성, 측정가능성 등의 다른 SRS 평가지표 또한 향상시킬 수 있는 확장성을 가져, 소프트웨어 개발자에게 상당한 편의를 제공할 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-033,
+  title     = {SAND: 거대 언어 모델을 이용한 소프트웨어 요구사항 명세서에서의 비원자 문장 탐지 및 수정},
+  author    = {박상준 and 이선구 and 백종문},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {123--130},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-033.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

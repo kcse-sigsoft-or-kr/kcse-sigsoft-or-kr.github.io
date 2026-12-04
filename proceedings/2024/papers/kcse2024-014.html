@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클러스터링 알고리즘에 대한 성능 비교 평가 | KCSE 2024</title>
+<meta name="description" content="클러스터링 알고리즘은 방대한 데이터로부터 유의미한 지식을 추출하는데 중요한 방법으로 그 중요성이 확산되고 있다. 그러나, 많은 연구들이 기존 알고리즘을 개선하거나 새로운 알고리즘을 제시하는데 집중되어 있으며, 기존 알고리즘을 비교하여 적합한 알고리즘을 선택하는 가이드라인을 제시하는 연구는 제한적이었다. 본 연구는 다양한 클러스터링 알고리즘들의 성능을 비교하고, 이를 기반으로 알고리즘을 선택하는 가이드라인을 제시하고자 한다. 이를 위해, K-Means, DBSCAN, GMM, AC 알고리즘에 대해 3 개의 데이터셋을 이용하여 SC, ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-014.html">
+<meta name="citation_title" content="클러스터링 알고리즘에 대한 성능 비교 평가">
+<meta name="citation_author" content="문지원">
+<meta name="citation_author_institution" content="애리조나주립대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="69">
+<meta name="citation_lastpage" content="72">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-014.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-014.html">
+<meta name="citation_abstract" content="클러스터링 알고리즘은 방대한 데이터로부터 유의미한 지식을 추출하는데 중요한 방법으로 그 중요성이 확산되고 있다. 그러나, 많은 연구들이 기존 알고리즘을 개선하거나 새로운 알고리즘을 제시하는데 집중되어 있으며, 기존 알고리즘을 비교하여 적합한 알고리즘을 선택하는 가이드라인을 제시하는 연구는 제한적이었다. 본 연구는 다양한 클러스터링 알고리즘들의 성능을 비교하고, 이를 기반으로 알고리즘을 선택하는 가이드라인을 제시하고자 한다. 이를 위해, K-Means, DBSCAN, GMM, AC 알고리즘에 대해 3 개의 데이터셋을 이용하여 SC, CHI, DBI와 수행시간을 측정하였다. 모든 클러스터링 알고리즘은 데이터 축약 방법을 적용하면 그렇지 않은 경우에 비해 성능이 향상되었다.">
+<meta name="DC.title" content="클러스터링 알고리즘에 대한 성능 비교 평가">
+<meta name="DC.title.alternative" content="Comparative Study on Performance of Clustering Algorithm">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 69–72쪽</p>
+<h1>클러스터링 알고리즘에 대한 성능 비교 평가</h1>
+<p class="title-en" lang="en">Comparative Study on Performance of Clustering Algorithm</p>
+<p class="authors">문지원 <span class="aff">(애리조나주립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-014.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>F2. AI와 SE 6, 2024-02-02 오전 9:30-11:20, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>69–72</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>클러스터링 알고리즘은 방대한 데이터로부터 유의미한 지식을 추출하는데 중요한 방법으로 그 중요성이 확산되고 있다. 그러나, 많은 연구들이 기존 알고리즘을 개선하거나 새로운 알고리즘을 제시하는데 집중되어 있으며, 기존 알고리즘을 비교하여 적합한 알고리즘을 선택하는 가이드라인을 제시하는 연구는 제한적이었다. 본 연구는 다양한 클러스터링 알고리즘들의 성능을 비교하고, 이를 기반으로 알고리즘을 선택하는 가이드라인을 제시하고자 한다. 이를 위해, K-Means, DBSCAN, GMM, AC 알고리즘에 대해 3 개의 데이터셋을 이용하여 SC, CHI, DBI와 수행시간을 측정하였다. 모든 클러스터링 알고리즘은 데이터 축약 방법을 적용하면 그렇지 않은 경우에 비해 성능이 향상되었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-014,
+  title     = {클러스터링 알고리즘에 대한 성능 비교 평가},
+  author    = {문지원},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {69--72},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-014.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

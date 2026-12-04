@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIS데이터를 이용한 대형선망어선의 조업 해역 분석 | KCSE 2024</title>
+<meta name="description" content="기존 어선의 조업해역을 파악하기 위해 어선 선장의 위치 보고에만 의존하던 한계를 극복하기 위하여 본 논문에서는 선망어선 선박의 실제 위치 데이터인 AIS 데이터를 수집하고, Python의 Folium 라이브러 리와 Matplot 라이브러리를 이용하여 대형 선망 어선의 조업 어장을 분석한다. 향후 연구에서는 이 논문의 분석 결과와 대형 수협 위판 자료를 결합하여 대형 선망 어선의 실제 조업어장에서의 어획량을 추정하고자 한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-030.html">
+<meta name="citation_title" content="AIS데이터를 이용한 대형선망어선의 조업 해역 분석">
+<meta name="citation_author" content="송은아">
+<meta name="citation_author_institution" content="제주대">
+<meta name="citation_author" content="정은주">
+<meta name="citation_author_institution" content="제주대">
+<meta name="citation_author" content="김광일">
+<meta name="citation_author_institution" content="제주대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="112">
+<meta name="citation_lastpage" content="114">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-030.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-030.html">
+<meta name="citation_abstract" content="기존 어선의 조업해역을 파악하기 위해 어선 선장의 위치 보고에만 의존하던 한계를 극복하기 위하여 본 논문에서는 선망어선 선박의 실제 위치 데이터인 AIS 데이터를 수집하고, Python의 Folium 라이브러 리와 Matplot 라이브러리를 이용하여 대형 선망 어선의 조업 어장을 분석한다. 향후 연구에서는 이 논문의 분석 결과와 대형 수협 위판 자료를 결합하여 대형 선망 어선의 실제 조업어장에서의 어획량을 추정하고자 한다.">
+<meta name="DC.title" content="AIS데이터를 이용한 대형선망어선의 조업 해역 분석">
+<meta name="DC.title.alternative" content="Analysis of Fishing Area of Large Purse Seine Vessels Using AIS Data">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 112–114쪽</p>
+<h1>AIS데이터를 이용한 대형선망어선의 조업 해역 분석</h1>
+<p class="title-en" lang="en">Analysis of Fishing Area of Large Purse Seine Vessels Using AIS Data</p>
+<p class="authors">송은아, 정은주, 김광일 <span class="aff">(제주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-030.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>F1. IoT와 CPS, 2024-02-02 오전 9:30-11:20, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>112–114</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>기존 어선의 조업해역을 파악하기 위해 어선 선장의 위치 보고에만 의존하던 한계를 극복하기 위하여 본 논문에서는 선망어선 선박의 실제 위치 데이터인 AIS 데이터를 수집하고, Python의 Folium 라이브러 리와 Matplot 라이브러리를 이용하여 대형 선망 어선의 조업 어장을 분석한다. 향후 연구에서는 이 논문의 분석 결과와 대형 수협 위판 자료를 결합하여 대형 선망 어선의 실제 조업어장에서의 어획량을 추정하고자 한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-030,
+  title     = {AIS데이터를 이용한 대형선망어선의 조업 해역 분석},
+  author    = {송은아 and 정은주 and 김광일},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {112--114},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-030.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

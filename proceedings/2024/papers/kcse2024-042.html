@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EAGLE: 고가용 AI모델 서빙을 위한 마이크로 서비스 아키텍쳐 기반 API 게이트웨이 연구 | KCSE 2024</title>
+<meta name="description" content="The purpose of this paper is to explore how the performance of API gateway, a core component of a Microservice Architecture (MSA) system for Artificial Intelligence (AI) services, can be improved. The ability to process large amount of data is essential for building reliable commercial AI services, ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-042.html">
+<meta name="citation_title" content="EAGLE: 고가용 AI모델 서빙을 위한 마이크로 서비스 아키텍쳐 기반 API 게이트웨이 연구">
+<meta name="citation_author" content="박진우">
+<meta name="citation_author_institution" content="LG전자">
+<meta name="citation_author" content="이원영">
+<meta name="citation_author_institution" content="LG전자">
+<meta name="citation_author" content="이상정">
+<meta name="citation_author_institution" content="LG전자">
+<meta name="citation_author" content="이동훈">
+<meta name="citation_author_institution" content="LG전자">
+<meta name="citation_author" content="윤형화">
+<meta name="citation_author_institution" content="LG전자">
+<meta name="citation_author" content="최호영">
+<meta name="citation_author_institution" content="LG전자">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="180">
+<meta name="citation_lastpage" content="186">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-042.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-042.html">
+<meta name="citation_abstract" content="The purpose of this paper is to explore how the performance of API gateway, a core component of a Microservice Architecture (MSA) system for Artificial Intelligence (AI) services, can be improved. The ability to process large amount of data is essential for building reliable commercial AI services, and MSA is known as an architecture suitable for processing large-scale data due to its scalability. API gateway, sits at the front of the MSA, exposes a single entry point to clients and provides common functionality. Since all requests are processed through this gateway, its performance affects the overall quality of services. In this study, we propose an Event-driven API Gateway with Low latency Execution (EAGLE) to process large amounts of data, reliably and efficiently with minimum delay. As a verification step, we compared the performance of our method, using metrics such as throughput and error rates, with the thread-based method. It was confirmed that the event-driven processing method applied to EAGLE improves performance, stability, and resource efficiency. The experiment results show that the proposed structure can significantly optimize the API gateway performance and facilitates a highly reliable and accessible AI services.">
+<meta name="DC.title" content="EAGLE: 고가용 AI모델 서빙을 위한 마이크로 서비스 아키텍쳐 기반 API 게이트웨이 연구">
+<meta name="DC.title.alternative" content="EAGLE: Event-Driven API Gateway in Microservice Architecture System for AI Services">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 180–186쪽</p>
+<h1>EAGLE: 고가용 AI모델 서빙을 위한 마이크로 서비스 아키텍쳐 기반 API 게이트웨이 연구</h1>
+<p class="title-en" lang="en">EAGLE: Event-Driven API Gateway in Microservice Architecture System for AI Services</p>
+<p class="authors">박진우, 이원영, 이상정, 이동훈, 윤형화, 최호영 <span class="aff">(LG전자)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-042.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. AI와 데이터 분석, 2024-02-01 오후 1:15-2:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>180–186</dd></div>
+</dl>
+
+<section class="abs" lang="en"><h2>Abstract</h2><p>The purpose of this paper is to explore how the performance of API gateway, a core component of a Microservice Architecture (MSA) system for Artificial Intelligence (AI) services, can be improved. The ability to process large amount of data is essential for building reliable commercial AI services, and MSA is known as an architecture suitable for processing large-scale data due to its scalability. API gateway, sits at the front of the MSA, exposes a single entry point to clients and provides common functionality. Since all requests are processed through this gateway, its performance affects the overall quality of services. In this study, we propose an Event-driven API Gateway with Low latency Execution (EAGLE) to process large amounts of data, reliably and efficiently with minimum delay. As a verification step, we compared the performance of our method, using metrics such as throughput and error rates, with the thread-based method. It was confirmed that the event-driven processing method applied to EAGLE improves performance, stability, and resource efficiency. The experiment results show that the proposed structure can significantly optimize the API gateway performance and facilitates a highly reliable and accessible AI services.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-042,
+  title     = {EAGLE: 고가용 AI모델 서빙을 위한 마이크로 서비스 아키텍쳐 기반 API 게이트웨이 연구},
+  author    = {박진우 and 이원영 and 이상정 and 이동훈 and 윤형화 and 최호영},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {180--186},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-042.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

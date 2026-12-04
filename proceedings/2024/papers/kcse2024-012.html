@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기저선 변동 잡음 제거와 딥러닝을 이용한 심전도 QT 간격 예측 | KCSE 2024</title>
+<meta name="description" content="심전도는 심장에서 발생하는 전기적인 신호를 기록하며, 심장 질환 진단에 필요한 중요한 정보를 제공한다. 심전도에서 QT 간격은 QRS파의 시작에서 T파의 끝까지의 시간으로 계산되어 심장의 전기적 특성을 평가하는 데 사용되는 중요한 지표이며, 부정맥 환자 관련 질환을 판단하는데 활용된다. QT를 활용한 심전도 분석은 심장 전문가가 직접 신호를 보고 판단해야 하며, 이는 판단 오류와 같은 문제가 발생할 수 있다. 이를 해결하기 위해, 저주파 통과 필터와 연속 웨이블릿 변환을 이용해 심전도 측정 시 발생하는 기저선 변동 잡음을 제거하고,">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-012.html">
+<meta name="citation_title" content="기저선 변동 잡음 제거와 딥러닝을 이용한 심전도 QT 간격 예측">
+<meta name="citation_author" content="이승준">
+<meta name="citation_author_institution" content="전남대">
+<meta name="citation_author" content="박진주">
+<meta name="citation_author_institution" content="전남대">
+<meta name="citation_author" content="김유리">
+<meta name="citation_author_institution" content="전남대병원">
+<meta name="citation_author" content="양형정">
+<meta name="citation_author_institution" content="전남대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="64">
+<meta name="citation_lastpage" content="65">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-012.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-012.html">
+<meta name="citation_abstract" content="심전도는 심장에서 발생하는 전기적인 신호를 기록하며, 심장 질환 진단에 필요한 중요한 정보를 제공한다. 심전도에서 QT 간격은 QRS파의 시작에서 T파의 끝까지의 시간으로 계산되어 심장의 전기적 특성을 평가하는 데 사용되는 중요한 지표이며, 부정맥 환자 관련 질환을 판단하는데 활용된다. QT를 활용한 심전도 분석은 심장 전문가가 직접 신호를 보고 판단해야 하며, 이는 판단 오류와 같은 문제가 발생할 수 있다. 이를 해결하기 위해, 저주파 통과 필터와 연속 웨이블릿 변환을 이용해 심전도 측정 시 발생하는 기저선 변동 잡음을 제거하고, 시계열 특성을 고려하기 위해 CNN과 Bi-LSTM을 결합하여 QT 간격을 추정하는 모델을 제안하였다. 제안 모델은 QT Database에서 Accuracy 0.940, Precision 0.977, Recall 0.902, F1-Score 0.938의 성능을 보여주었다.">
+<meta name="DC.title" content="기저선 변동 잡음 제거와 딥러닝을 이용한 심전도 QT 간격 예측">
+<meta name="DC.title.alternative" content="ECG QT interval Prediction Using Baseline Wander Removing and Deep Learning">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 64–65쪽</p>
+<h1>기저선 변동 잡음 제거와 딥러닝을 이용한 심전도 QT 간격 예측</h1>
+<p class="title-en" lang="en">ECG QT interval Prediction Using Baseline Wander Removing and Deep Learning</p>
+<p class="authors">이승준, 박진주 <span class="aff">(전남대)</span>, 김유리 <span class="aff">(전남대병원)</span>, 양형정 <span class="aff">(전남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-012.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. AI와 SE 3, 2024-02-01 오전 10:45-11:45, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>64–65</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>심전도는 심장에서 발생하는 전기적인 신호를 기록하며, 심장 질환 진단에 필요한 중요한 정보를 제공한다. 심전도에서 QT 간격은 QRS파의 시작에서 T파의 끝까지의 시간으로 계산되어 심장의 전기적 특성을 평가하는 데 사용되는 중요한 지표이며, 부정맥 환자 관련 질환을 판단하는데 활용된다. QT를 활용한 심전도 분석은 심장 전문가가 직접 신호를 보고 판단해야 하며, 이는 판단 오류와 같은 문제가 발생할 수 있다. 이를 해결하기 위해, 저주파 통과 필터와 연속 웨이블릿 변환을 이용해 심전도 측정 시 발생하는 기저선 변동 잡음을 제거하고, 시계열 특성을 고려하기 위해 CNN과 Bi-LSTM을 결합하여 QT 간격을 추정하는 모델을 제안하였다. 제안 모델은 QT Database에서 Accuracy 0.940, Precision 0.977, Recall 0.902, F1-Score 0.938의 성능을 보여주었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-012,
+  title     = {기저선 변동 잡음 제거와 딥러닝을 이용한 심전도 QT 간격 예측},
+  author    = {이승준 and 박진주 and 김유리 and 양형정},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {64--65},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-012.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

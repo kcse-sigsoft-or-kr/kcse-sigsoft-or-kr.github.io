@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오토인코더 기반 조인트 상태 진단을 통한 협동 로봇의 작업 수행 성능 및 건전성 평가 기법 | KCSE 2024</title>
+<meta name="description" content="협동 로봇은 다양한 작업의 유연한 수행과 여러 객체와의 협업이 가능한 특성으로 인해 산업 분야의 수요가 증가하고 있다. 하지만, 협동 로봇은 높은 작업 복잡도 및 동적 환경 변화로 인해 일반적인 PHM(Prognostics and Health Management) 기술을 적용하기에는 한계가 존재한다. 따라서, 본 논문은 협동 로봇의 PHM 요구사항을 체계적으로 분석 및 구체화하는 과정 을 통해 조인트 센서 데이터 기반의 건전성 평가 기법을 제안한다. 제안 기법은 오토인코더 모델 기반의 조인트 상태 레벨 평가 단계와 종합된 평가 결과">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-004.html">
+<meta name="citation_title" content="오토인코더 기반 조인트 상태 진단을 통한 협동 로봇의 작업 수행 성능 및 건전성 평가 기법">
+<meta name="citation_author" content="최민서">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="김진세">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="14">
+<meta name="citation_lastpage" content="23">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-004.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-004.html">
+<meta name="citation_abstract" content="협동 로봇은 다양한 작업의 유연한 수행과 여러 객체와의 협업이 가능한 특성으로 인해 산업 분야의 수요가 증가하고 있다. 하지만, 협동 로봇은 높은 작업 복잡도 및 동적 환경 변화로 인해 일반적인 PHM(Prognostics and Health Management) 기술을 적용하기에는 한계가 존재한다. 따라서, 본 논문은 협동 로봇의 PHM 요구사항을 체계적으로 분석 및 구체화하는 과정 을 통해 조인트 센서 데이터 기반의 건전성 평가 기법을 제안한다. 제안 기법은 오토인코더 모델 기반의 조인트 상태 레벨 평가 단계와 종합된 평가 결과 기반의 작업 수행 성능 레벨 도출 단계로 구성되어, 디바이스 통합 상태 및 건전성을 평가할 수 있다. 본 기법의 검증을 위해 협동 로봇의 카 매트 접착 작업 수행 시 과적재된 하중에 의해 발생한 건전성 저하를 조인트 별 토크 데이터를 통해 도출하는 실험을 진행하였다. 실험 결과, 다양한 작업에 대해 효과적인이상성 기준을 도출하여 조인트의 상태를 진단함과 동시에, 과도한 부하에 따라 협동 로봇에 발생한 25.00% 이상의 건전성 저하를 평균 약 72.22%의 정확도로 도출하였다.">
+<meta name="DC.title" content="오토인코더 기반 조인트 상태 진단을 통한 협동 로봇의 작업 수행 성능 및 건전성 평가 기법">
+<meta name="DC.title.alternative" content="Autoencoder-Based Joint State Diagnostics for Collaborative Robot Task Performance and Health Assessment Method">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 14–23쪽</p>
+<h1>오토인코더 기반 조인트 상태 진단을 통한 협동 로봇의 작업 수행 성능 및 건전성 평가 기법</h1>
+<p class="title-en" lang="en">Autoencoder-Based Joint State Diagnostics for Collaborative Robot Task Performance and Health Assessment Method</p>
+<p class="authors">최민서, 김진세, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-004.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>F2. AI와 SE 6, 2024-02-02 오전 9:30-11:20, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>14–23</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>협동 로봇은 다양한 작업의 유연한 수행과 여러 객체와의 협업이 가능한 특성으로 인해 산업 분야의 수요가 증가하고 있다. 하지만, 협동 로봇은 높은 작업 복잡도 및 동적 환경 변화로 인해 일반적인 PHM(Prognostics and Health Management) 기술을 적용하기에는 한계가 존재한다. 따라서, 본 논문은 협동 로봇의 PHM 요구사항을 체계적으로 분석 및 구체화하는 과정 을 통해 조인트 센서 데이터 기반의 건전성 평가 기법을 제안한다. 제안 기법은 오토인코더 모델 기반의 조인트 상태 레벨 평가 단계와 종합된 평가 결과 기반의 작업 수행 성능 레벨 도출 단계로 구성되어, 디바이스 통합 상태 및 건전성을 평가할 수 있다. 본 기법의 검증을 위해 협동 로봇의 카 매트 접착 작업 수행 시 과적재된 하중에 의해 발생한 건전성 저하를 조인트 별 토크 데이터를 통해 도출하는 실험을 진행하였다. 실험 결과, 다양한 작업에 대해 효과적인이상성 기준을 도출하여 조인트의 상태를 진단함과 동시에, 과도한 부하에 따라 협동 로봇에 발생한 25.00% 이상의 건전성 저하를 평균 약 72.22%의 정확도로 도출하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-004,
+  title     = {오토인코더 기반 조인트 상태 진단을 통한 협동 로봇의 작업 수행 성능 및 건전성 평가 기법},
+  author    = {최민서 and 김진세 and 이정원},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {14--23},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-004.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

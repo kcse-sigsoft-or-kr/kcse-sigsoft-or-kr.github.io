@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API Management를 위한LLM 기반 Test Case 자동 생성 기법 | KCSE 2024</title>
+<meta name="description" content="다양한 API를 수용하여 관리하는 API Management(APIM)의 중요성이 증가함에도 불구하고, API에 대한 제한된 지식과 정보 접근의 어려움 등으로 인해 APIM 관리자가 APIM 시스템 내 수용된 모든 API에 대한 품질을 보장하는데 어려움을 가지고 있다. 이러한 문제를 해결하기 위해, 본 논문에서는 Large Language Model(LLM) 기반 Test Case(TC) 자동 생성 기법을 제안한다. 제안하는 방법은 개별 API 정보를 담고 있는 Open API Specification(OAS) 문서와 APIM의 공">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-043.html">
+<meta name="citation_title" content="API Management를 위한LLM 기반 Test Case 자동 생성 기법">
+<meta name="citation_author" content="정하늘">
+<meta name="citation_author_institution" content="KT">
+<meta name="citation_author" content="백두산">
+<meta name="citation_author_institution" content="KT">
+<meta name="citation_author" content="전하영">
+<meta name="citation_author_institution" content="KT">
+<meta name="citation_author" content="박성준">
+<meta name="citation_author_institution" content="KT">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="187">
+<meta name="citation_lastpage" content="194">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-043.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-043.html">
+<meta name="citation_abstract" content="다양한 API를 수용하여 관리하는 API Management(APIM)의 중요성이 증가함에도 불구하고, API에 대한 제한된 지식과 정보 접근의 어려움 등으로 인해 APIM 관리자가 APIM 시스템 내 수용된 모든 API에 대한 품질을 보장하는데 어려움을 가지고 있다. 이러한 문제를 해결하기 위해, 본 논문에서는 Large Language Model(LLM) 기반 Test Case(TC) 자동 생성 기법을 제안한다. 제안하는 방법은 개별 API 정보를 담고 있는 Open API Specification(OAS) 문서와 APIM의 공통된 테스트 시나리오를 통해 프롬프트로 생성하고, LLM에 질의하여 TC를 자동으로 생성한다. 이를 통해 APIM 개발자는 API에 대한 통합 테스트를 자동으로 수행하여, APIM 시스템의 품질을 향상시킨다.">
+<meta name="DC.title" content="API Management를 위한LLM 기반 Test Case 자동 생성 기법">
+<meta name="DC.title.alternative" content="LLM-Based Test Case Automatic Generation for API Management">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 187–194쪽</p>
+<h1>API Management를 위한LLM 기반 Test Case 자동 생성 기법</h1>
+<p class="title-en" lang="en">LLM-Based Test Case Automatic Generation for API Management</p>
+<p class="authors">정하늘, 백두산, 전하영, 박성준 <span class="aff">(KT)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-043.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. AI와 SE 2, 2024-02-01 오전 9:30-10:35, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>187–194</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>다양한 API를 수용하여 관리하는 API Management(APIM)의 중요성이 증가함에도 불구하고, API에 대한 제한된 지식과 정보 접근의 어려움 등으로 인해 APIM 관리자가 APIM 시스템 내 수용된 모든 API에 대한 품질을 보장하는데 어려움을 가지고 있다. 이러한 문제를 해결하기 위해, 본 논문에서는 Large Language Model(LLM) 기반 Test Case(TC) 자동 생성 기법을 제안한다. 제안하는 방법은 개별 API 정보를 담고 있는 Open API Specification(OAS) 문서와 APIM의 공통된 테스트 시나리오를 통해 프롬프트로 생성하고, LLM에 질의하여 TC를 자동으로 생성한다. 이를 통해 APIM 개발자는 API에 대한 통합 테스트를 자동으로 수행하여, APIM 시스템의 품질을 향상시킨다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-043,
+  title     = {API Management를 위한LLM 기반 Test Case 자동 생성 기법},
+  author    = {정하늘 and 백두산 and 전하영 and 박성준},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {187--194},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-043.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

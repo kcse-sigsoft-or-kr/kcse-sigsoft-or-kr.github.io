@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스마트 시티 실현을 위한 성북구 도로의 혼잡시간과 혼잡시간이 아닐 때의 교통사고 비교 분석 | KCSE 2024</title>
+<meta name="description" content="미래 도시 산업으로 주목받고 있는 스마트시티로의 전환에 있어 교통 인프라 구축을 위한 지역 맞춤형 교통 예측 모델은 중요하게 인식되고 있다. 본 연구의 목표는 성북구 맞춤형 교통사고 예측 모델을 만들기 위한 성북구 도로의 혼잡도와 교통사고 발생률의 유의미한 연관성을 파악하는 것이다. 이를 위해 성북구 도로를 혼잡시간대와 혼잡하지 않은 시간대로 분류하여 86개의 도로로 세분화하고 각각의 도로에 성북구 교통사고 데이터를 매핑하여 성북구 도로의 혼잡한 시간대와 혼잡하지 않은 시간대의 교통사고 데이터를 얻어 비교 분석한다. 분석 결과 혼잡">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-038.html">
+<meta name="citation_title" content="스마트 시티 실현을 위한 성북구 도로의 혼잡시간과 혼잡시간이 아닐 때의 교통사고 비교 분석">
+<meta name="citation_author" content="정가은">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="이다영">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="강종구">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="155">
+<meta name="citation_lastpage" content="161">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-038.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-038.html">
+<meta name="citation_abstract" content="미래 도시 산업으로 주목받고 있는 스마트시티로의 전환에 있어 교통 인프라 구축을 위한 지역 맞춤형 교통 예측 모델은 중요하게 인식되고 있다. 본 연구의 목표는 성북구 맞춤형 교통사고 예측 모델을 만들기 위한 성북구 도로의 혼잡도와 교통사고 발생률의 유의미한 연관성을 파악하는 것이다. 이를 위해 성북구 도로를 혼잡시간대와 혼잡하지 않은 시간대로 분류하여 86개의 도로로 세분화하고 각각의 도로에 성북구 교통사고 데이터를 매핑하여 성북구 도로의 혼잡한 시간대와 혼잡하지 않은 시간대의 교통사고 데이터를 얻어 비교 분석한다. 분석 결과 혼잡한 시간대 보다 혼잡하지 않은 시간대에 발생한 교통사고가 더 많았으며, 두 경우 모두 교통사고 발생 시 가장 많은 비율을 차지하는 노면상태와 기상상태가 동일함으로 노면상태 및 기상상태는 혼잡도와 교통사고 발생률의 연관성 도출 과정에서 많은 영향을 끼치지 않는 지표임을 검증했다. 본 연구에서 도출한 성북구 도로의 혼잡도와 교통사고 발생률의 연관성에 관한 분석 결과들은 GRU, LSTM 모델을 이용한 성북구 맞춤형 교통사고 예측 모델 개발 시 효과적인 지표로 사용될 것으로 기대된다.">
+<meta name="DC.title" content="스마트 시티 실현을 위한 성북구 도로의 혼잡시간과 혼잡시간이 아닐 때의 교통사고 비교 분석">
+<meta name="DC.title.alternative" content="Comparative analysis of traffic accidents when congestion and non-congestion hours on roads in Seongbuk-gu for the realization of a smart city">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 155–161쪽</p>
+<h1>스마트 시티 실현을 위한 성북구 도로의 혼잡시간과 혼잡시간이 아닐 때의 교통사고 비교 분석</h1>
+<p class="title-en" lang="en">Comparative analysis of traffic accidents when congestion and non-congestion hours on roads in Seongbuk-gu for the realization of a smart city</p>
+<p class="authors">정가은, 이다영, 강종구 <span class="aff">(성신여대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-038.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. AI와 데이터 분석, 2024-02-01 오후 1:15-2:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>155–161</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>미래 도시 산업으로 주목받고 있는 스마트시티로의 전환에 있어 교통 인프라 구축을 위한 지역 맞춤형 교통 예측 모델은 중요하게 인식되고 있다. 본 연구의 목표는 성북구 맞춤형 교통사고 예측 모델을 만들기 위한 성북구 도로의 혼잡도와 교통사고 발생률의 유의미한 연관성을 파악하는 것이다. 이를 위해 성북구 도로를 혼잡시간대와 혼잡하지 않은 시간대로 분류하여 86개의 도로로 세분화하고 각각의 도로에 성북구 교통사고 데이터를 매핑하여 성북구 도로의 혼잡한 시간대와 혼잡하지 않은 시간대의 교통사고 데이터를 얻어 비교 분석한다. 분석 결과 혼잡한 시간대 보다 혼잡하지 않은 시간대에 발생한 교통사고가 더 많았으며, 두 경우 모두 교통사고 발생 시 가장 많은 비율을 차지하는 노면상태와 기상상태가 동일함으로 노면상태 및 기상상태는 혼잡도와 교통사고 발생률의 연관성 도출 과정에서 많은 영향을 끼치지 않는 지표임을 검증했다. 본 연구에서 도출한 성북구 도로의 혼잡도와 교통사고 발생률의 연관성에 관한 분석 결과들은 GRU, LSTM 모델을 이용한 성북구 맞춤형 교통사고 예측 모델 개발 시 효과적인 지표로 사용될 것으로 기대된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-038,
+  title     = {스마트 시티 실현을 위한 성북구 도로의 혼잡시간과 혼잡시간이 아닐 때의 교통사고 비교 분석},
+  author    = {정가은 and 이다영 and 강종구},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {155--161},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-038.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>확률적 모델 체킹을 이용한 깃허브 기반의 프로젝트 참여자 기여 분석 | KCSE 2024</title>
+<meta name="description" content="본 논문은 이산시간 마코프 체인을 사용하여 GitHub 기반 프로젝트에서 개발팀의 협업을 분석한다. 우리는 모델링의 검증과 프로젝트 관리를 위한 개선점을 확인하고자 확률적 시제 논리를 이용하여 질의를 명세하고 모델 체킹을 수행한다. 이를 통해 프로젝트 참여자의 병합률, 참여 수준, 개발 주기, 평균 커밋에 대한 정량적 수치를 계산하였고 그 결과 프로젝트 관리자와 각 개인 기여자의 특징에 대해 분석할 수 있었다. 이와 같이 제안된 방법이 상위 수준의 기여자를 식별하고 프로젝트에 대한 지속적인 참여를 장려하는데 도움이 될 수 있을 것으">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-002.html">
+<meta name="citation_title" content="확률적 모델 체킹을 이용한 깃허브 기반의 프로젝트 참여자 기여 분석">
+<meta name="citation_author" content="조수희">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="장지영">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="박소희">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="권기현">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="10">
+<meta name="citation_lastpage" content="11">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-002.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-002.html">
+<meta name="citation_abstract" content="본 논문은 이산시간 마코프 체인을 사용하여 GitHub 기반 프로젝트에서 개발팀의 협업을 분석한다. 우리는 모델링의 검증과 프로젝트 관리를 위한 개선점을 확인하고자 확률적 시제 논리를 이용하여 질의를 명세하고 모델 체킹을 수행한다. 이를 통해 프로젝트 참여자의 병합률, 참여 수준, 개발 주기, 평균 커밋에 대한 정량적 수치를 계산하였고 그 결과 프로젝트 관리자와 각 개인 기여자의 특징에 대해 분석할 수 있었다. 이와 같이 제안된 방법이 상위 수준의 기여자를 식별하고 프로젝트에 대한 지속적인 참여를 장려하는데 도움이 될 수 있을 것으로 기대한다.">
+<meta name="DC.title" content="확률적 모델 체킹을 이용한 깃허브 기반의 프로젝트 참여자 기여 분석">
+<meta name="DC.title.alternative" content="Participant Contribution Analysis of GitHub Project using Probabilistic Model Checking">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 10–11쪽</p>
+<h1>확률적 모델 체킹을 이용한 깃허브 기반의 프로젝트 참여자 기여 분석</h1>
+<p class="title-en" lang="en">Participant Contribution Analysis of GitHub Project using Probabilistic Model Checking</p>
+<p class="authors">조수희, 장지영, 박소희, 권기현 <span class="aff">(경기대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-002.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. AI와 SE 1, 2024-01-31 오후 5:40-6:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>10–11</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 이산시간 마코프 체인을 사용하여 GitHub 기반 프로젝트에서 개발팀의 협업을 분석한다. 우리는 모델링의 검증과 프로젝트 관리를 위한 개선점을 확인하고자 확률적 시제 논리를 이용하여 질의를 명세하고 모델 체킹을 수행한다. 이를 통해 프로젝트 참여자의 병합률, 참여 수준, 개발 주기, 평균 커밋에 대한 정량적 수치를 계산하였고 그 결과 프로젝트 관리자와 각 개인 기여자의 특징에 대해 분석할 수 있었다. 이와 같이 제안된 방법이 상위 수준의 기여자를 식별하고 프로젝트에 대한 지속적인 참여를 장려하는데 도움이 될 수 있을 것으로 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-002,
+  title     = {확률적 모델 체킹을 이용한 깃허브 기반의 프로젝트 참여자 기여 분석},
+  author    = {조수희 and 장지영 and 박소희 and 권기현},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {10--11},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-002.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

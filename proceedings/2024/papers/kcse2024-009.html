@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하이브리드 안전 분석을 통한 시각 기반 자율 주행 시스템의 적대적 견고성 향상 | KCSE 2024</title>
+<meta name="description" content="In safety-critical systems, particularly Autonomous Vehicles (AVs), concern is rising over the potential consequences stemming from erroneous decisions made by Deep Learning (DL) models due to adversarial attacks. The inherent inaccuracies in these models pose a substantial threat to human well-bein">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-009.html">
+<meta name="citation_title" content="하이브리드 안전 분석을 통한 시각 기반 자율 주행 시스템의 적대적 견고성 향상">
+<meta name="citation_author" content="후세인 만주루">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="이브라힘 아메드">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="김경민">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="상정위">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="홍장의">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="47">
+<meta name="citation_lastpage" content="55">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-009.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-009.html">
+<meta name="citation_abstract" content="In safety-critical systems, particularly Autonomous Vehicles (AVs), concern is rising over the potential consequences stemming from erroneous decisions made by Deep Learning (DL) models due to adversarial attacks. The inherent inaccuracies in these models pose a substantial threat to human well-being, with the potential for severe outcomes such as injuries or fatalities. Relying only on AI (i.e., ensemble modeling for robust prediction) or traditional safety analysis techniques such as Fault Tree Analysis (FTA) is insufficient for safety critical systems like AVs. Therefore, this study proposed a hybrid safety analysis technique to improve the adversarial robustness of AV by combining two safety analysis methods: the FTA and simulation-based safety analysis technique. In our approach, we first perform FTA to meticulously examine the probability of failure resulting from adversarial attacks on the perception system. Secondly, a simulation-based safety analysis technique is proposed to validate and verify the outcome of safety analysis using a high-fidelity self-driving car simulator. Thirdly, we validated and verified the effectiveness of the proposed hybrid safety analysis by presenting a case study on an end-to-end Autonomous Driving Systems (ADSs) model. Finally, by incorporating the outcomes of hybrid safety analysis and adversarial training, we improved the adversarial robustness of the target ADSs model. The experiment showed that the proposed hybrid safety analysis technique improved the adversarial robustness of the target model after adversarial training. This research endeavors to enhance the resilience of AV systems by analyzing vulnerabilities introduced by adversarial attacks, ultimately contributing to the safety and reliability of autonomous driving technology.">
+<meta name="DC.title" content="하이브리드 안전 분석을 통한 시각 기반 자율 주행 시스템의 적대적 견고성 향상">
+<meta name="DC.title.alternative" content="Improving Adversarial Robustness of Vision-based Autonomous Driving Systems Through Hybrid Safety Analysis">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 47–55쪽</p>
+<h1>하이브리드 안전 분석을 통한 시각 기반 자율 주행 시스템의 적대적 견고성 향상</h1>
+<p class="title-en" lang="en">Improving Adversarial Robustness of Vision-based Autonomous Driving Systems Through Hybrid Safety Analysis</p>
+<p class="authors">후세인 만주루, 이브라힘 아메드, 김경민, 상정위, 홍장의 <span class="aff">(충북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-009.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. SW 안전, 2024-02-01 오후 1:15-2:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>47–55</dd></div>
+</dl>
+
+<section class="abs" lang="en"><h2>Abstract</h2><p>In safety-critical systems, particularly Autonomous Vehicles (AVs), concern is rising over the potential consequences stemming from erroneous decisions made by Deep Learning (DL) models due to adversarial attacks. The inherent inaccuracies in these models pose a substantial threat to human well-being, with the potential for severe outcomes such as injuries or fatalities. Relying only on AI (i.e., ensemble modeling for robust prediction) or traditional safety analysis techniques such as Fault Tree Analysis (FTA) is insufficient for safety critical systems like AVs. Therefore, this study proposed a hybrid safety analysis technique to improve the adversarial robustness of AV by combining two safety analysis methods: the FTA and simulation-based safety analysis technique. In our approach, we first perform FTA to meticulously examine the probability of failure resulting from adversarial attacks on the perception system. Secondly, a simulation-based safety analysis technique is proposed to validate and verify the outcome of safety analysis using a high-fidelity self-driving car simulator. Thirdly, we validated and verified the effectiveness of the proposed hybrid safety analysis by presenting a case study on an end-to-end Autonomous Driving Systems (ADSs) model. Finally, by incorporating the outcomes of hybrid safety analysis and adversarial training, we improved the adversarial robustness of the target ADSs model. The experiment showed that the proposed hybrid safety analysis technique improved the adversarial robustness of the target model after adversarial training. This research endeavors to enhance the resilience of AV systems by analyzing vulnerabilities introduced by adversarial attacks, ultimately contributing to the safety and reliability of autonomous driving technology.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-009,
+  title     = {하이브리드 안전 분석을 통한 시각 기반 자율 주행 시스템의 적대적 견고성 향상},
+  author    = {후세인 만주루 and 이브라힘 아메드 and 김경민 and 상정위 and 홍장의},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {47--55},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-009.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

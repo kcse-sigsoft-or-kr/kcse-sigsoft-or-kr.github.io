@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모바일 환경에서 실시간 족부 불균형 판별을 위한 딥러닝 앙상블 시스템 설계 및 구현 | KCSE 2024</title>
+<meta name="description" content="족부 불균형이 몸 전체의 균형과 관련된 다양한 질환으로 영향을 미칠 수 있음을 인식하고, 이를 효과적으로 진단하며 모니터링할 수 있는 모바일 앱 기반 딥러닝 앙상블 시스템을 설계하고 구현하는 것을 목표로 한다. 족부 불균형의 유형은 과내전, 외전, 중립의 세 유형으로 분류되며, 이를 정확하게 진단하기 위해 전문가의 지식과 경험이 필요하다. 본 연구에서는 불균형한 데이터에 강건한 멀티입력 앙상블 모델과 경량화를 통한 모바일 환경의 실시간 유형 판별하는 시스템을 제안한다. 먼저 모드별 데이터와 전체 데이터에 머신러닝 기법과 딥러닝 기법">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-029.html">
+<meta name="citation_title" content="모바일 환경에서 실시간 족부 불균형 판별을 위한 딥러닝 앙상블 시스템 설계 및 구현">
+<meta name="citation_author" content="정혜선">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="김태구">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="조용훈">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="신기훈">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="신채림">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="이수경">
+<meta name="citation_author_institution" content="동의대">
+<meta name="citation_author" content="백윤주">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="108">
+<meta name="citation_lastpage" content="111">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-029.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-029.html">
+<meta name="citation_abstract" content="족부 불균형이 몸 전체의 균형과 관련된 다양한 질환으로 영향을 미칠 수 있음을 인식하고, 이를 효과적으로 진단하며 모니터링할 수 있는 모바일 앱 기반 딥러닝 앙상블 시스템을 설계하고 구현하는 것을 목표로 한다. 족부 불균형의 유형은 과내전, 외전, 중립의 세 유형으로 분류되며, 이를 정확하게 진단하기 위해 전문가의 지식과 경험이 필요하다. 본 연구에서는 불균형한 데이터에 강건한 멀티입력 앙상블 모델과 경량화를 통한 모바일 환경의 실시간 유형 판별하는 시스템을 제안한다. 먼저 모드별 데이터와 전체 데이터에 머신러닝 기법과 딥러닝 기법을 적용하여 데이터 특성 분석한다. 통합된 Integrated mode 데이터셋에서 MLP 95.7%와 Integrated image 데이터셋에서 CNN 92.9%의 성능을 확인하였으며, 멀티입력을 위한 Integrated mode 데이터셋의 MLP와 CNN모델과 Integrated image 데이터셋의 CNN와 ViT모델을 선정하여 앙상블한 결과 MLP와 ViT가 결합된 모델이 94.5%의 정확도를 가진다. TensorFlow Lite를 사용한 모델의 경량화 및 최적화를 통해 모바일 환경에서의 실시간 추론이 가능하다.">
+<meta name="DC.title" content="모바일 환경에서 실시간 족부 불균형 판별을 위한 딥러닝 앙상블 시스템 설계 및 구현">
+<meta name="DC.title.alternative" content="Design and implementation of deep learning ensemble system for real-time foot imbalance determination in mobile environment">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 108–111쪽</p>
+<h1>모바일 환경에서 실시간 족부 불균형 판별을 위한 딥러닝 앙상블 시스템 설계 및 구현</h1>
+<p class="title-en" lang="en">Design and implementation of deep learning ensemble system for real-time foot imbalance determination in mobile environment</p>
+<p class="authors">정혜선, 김태구, 조용훈, 신기훈, 신채림 <span class="aff">(부산대)</span>, 이수경 <span class="aff">(동의대)</span>, 백윤주 <span class="aff">(부산대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-029.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. AI와 SE 3, 2024-02-01 오전 10:45-11:45, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>108–111</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>족부 불균형이 몸 전체의 균형과 관련된 다양한 질환으로 영향을 미칠 수 있음을 인식하고, 이를 효과적으로 진단하며 모니터링할 수 있는 모바일 앱 기반 딥러닝 앙상블 시스템을 설계하고 구현하는 것을 목표로 한다. 족부 불균형의 유형은 과내전, 외전, 중립의 세 유형으로 분류되며, 이를 정확하게 진단하기 위해 전문가의 지식과 경험이 필요하다. 본 연구에서는 불균형한 데이터에 강건한 멀티입력 앙상블 모델과 경량화를 통한 모바일 환경의 실시간 유형 판별하는 시스템을 제안한다. 먼저 모드별 데이터와 전체 데이터에 머신러닝 기법과 딥러닝 기법을 적용하여 데이터 특성 분석한다. 통합된 Integrated mode 데이터셋에서 MLP 95.7%와 Integrated image 데이터셋에서 CNN 92.9%의 성능을 확인하였으며, 멀티입력을 위한 Integrated mode 데이터셋의 MLP와 CNN모델과 Integrated image 데이터셋의 CNN와 ViT모델을 선정하여 앙상블한 결과 MLP와 ViT가 결합된 모델이 94.5%의 정확도를 가진다. TensorFlow Lite를 사용한 모델의 경량화 및 최적화를 통해 모바일 환경에서의 실시간 추론이 가능하다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-029,
+  title     = {모바일 환경에서 실시간 족부 불균형 판별을 위한 딥러닝 앙상블 시스템 설계 및 구현},
+  author    = {정혜선 and 김태구 and 조용훈 and 신기훈 and 신채림 and 이수경 and 백윤주},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {108--111},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-029.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

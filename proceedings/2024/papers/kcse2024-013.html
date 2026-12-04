@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>차량 횡 방향 제어를 위한 신경망 기반 차량 슬립 각도 예측 | KCSE 2024</title>
+<meta name="description" content="본 연구에서는 차량 상태 중 차량 슬립 각도와 Yaw rate를 추정하는 방법을 탐구한다. 차량에 장착되는 Active Control System(ACS)이 효과적으로 동작하기 위해서는 주행 상황이나 차량 상태를 정확히 획득하는 것이 중요하다. 그 중 차량 슬립 각도는 차량 횡 방향 거동 예측에 중요한 차량 상태이지만 비용 제약으로 인해 일반 차량에서는 센서를 통해 측정할 수 없다. 이에 따라 차량 슬립 각도 추정을 위해 동역학 기반 방법, 칼만 필터 기반 방법, Neural Network 기반 방법 등 다양한 방법들이 연구되었다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-013.html">
+<meta name="citation_title" content="차량 횡 방향 제어를 위한 신경망 기반 차량 슬립 각도 예측">
+<meta name="citation_author" content="김성현">
+<meta name="citation_author_institution" content="한국기술교육대">
+<meta name="citation_author" content="유승한">
+<meta name="citation_author_institution" content="한국기술교육대">
+<meta name="citation_author" content="강승우">
+<meta name="citation_author_institution" content="한국기술교육대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="66">
+<meta name="citation_lastpage" content="68">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-013.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-013.html">
+<meta name="citation_abstract" content="본 연구에서는 차량 상태 중 차량 슬립 각도와 Yaw rate를 추정하는 방법을 탐구한다. 차량에 장착되는 Active Control System(ACS)이 효과적으로 동작하기 위해서는 주행 상황이나 차량 상태를 정확히 획득하는 것이 중요하다. 그 중 차량 슬립 각도는 차량 횡 방향 거동 예측에 중요한 차량 상태이지만 비용 제약으로 인해 일반 차량에서는 센서를 통해 측정할 수 없다. 이에 따라 차량 슬립 각도 추정을 위해 동역학 기반 방법, 칼만 필터 기반 방법, Neural Network 기반 방법 등 다양한 방법들이 연구되었다. 본 연구에서는 2-DOF Single Track Model(Bicycle model)의 매개변수 중 하나인 타이어 코너링 강성을 Self-attention Neural Network로 추정해 모델 기반 방법과 Neural network 기반 방법을 융합하는 방법을 사용한다. 이 방법을 통해 Bicycle 모델의 추정 정확도를 Data-driven 학습으로 향상시킬 수 있고 Black Box 인 End-to-end Neural Network 기반 방법과 달리 모델을 제어 관점에서 해석할 수 있다. 또한, 실제 차량 주행 환경과 유사한 Pure Prediction 시스템에서 발생할 수 있는 누적 오차에 대비하는 Mini Error Accumulated-loop 학습 방법을 제안한다. 실제 차량 주행 데이터에서 학습하고 Pure Prediction 환경에서 검증한 결과 기존 One-step-ahead Prediction 방법과 비교해 성능 향상을 보였다.">
+<meta name="DC.title" content="차량 횡 방향 제어를 위한 신경망 기반 차량 슬립 각도 예측">
+<meta name="DC.title.alternative" content="Estimation of Vehicle Sideslip Angle Using Neural Networks for Vehicle Lateral Dynamics Control Applications">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 66–68쪽</p>
+<h1>차량 횡 방향 제어를 위한 신경망 기반 차량 슬립 각도 예측</h1>
+<p class="title-en" lang="en">Estimation of Vehicle Sideslip Angle Using Neural Networks for Vehicle Lateral Dynamics Control Applications</p>
+<p class="authors">김성현, 유승한, 강승우 <span class="aff">(한국기술교육대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-013.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. AI와 SE 3, 2024-02-01 오전 10:45-11:45, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>66–68</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 차량 상태 중 차량 슬립 각도와 Yaw rate를 추정하는 방법을 탐구한다. 차량에 장착되는 Active Control System(ACS)이 효과적으로 동작하기 위해서는 주행 상황이나 차량 상태를 정확히 획득하는 것이 중요하다. 그 중 차량 슬립 각도는 차량 횡 방향 거동 예측에 중요한 차량 상태이지만 비용 제약으로 인해 일반 차량에서는 센서를 통해 측정할 수 없다. 이에 따라 차량 슬립 각도 추정을 위해 동역학 기반 방법, 칼만 필터 기반 방법, Neural Network 기반 방법 등 다양한 방법들이 연구되었다. 본 연구에서는 2-DOF Single Track Model(Bicycle model)의 매개변수 중 하나인 타이어 코너링 강성을 Self-attention Neural Network로 추정해 모델 기반 방법과 Neural network 기반 방법을 융합하는 방법을 사용한다. 이 방법을 통해 Bicycle 모델의 추정 정확도를 Data-driven 학습으로 향상시킬 수 있고 Black Box 인 End-to-end Neural Network 기반 방법과 달리 모델을 제어 관점에서 해석할 수 있다. 또한, 실제 차량 주행 환경과 유사한 Pure Prediction 시스템에서 발생할 수 있는 누적 오차에 대비하는 Mini Error Accumulated-loop 학습 방법을 제안한다. 실제 차량 주행 데이터에서 학습하고 Pure Prediction 환경에서 검증한 결과 기존 One-step-ahead Prediction 방법과 비교해 성능 향상을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-013,
+  title     = {차량 횡 방향 제어를 위한 신경망 기반 차량 슬립 각도 예측},
+  author    = {김성현 and 유승한 and 강승우},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {66--68},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-013.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

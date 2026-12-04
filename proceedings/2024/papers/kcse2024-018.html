@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘 | KCSE 2024</title>
+<meta name="description" content="본 논문에서는 360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘을 제안한다. 기존 시스템은 영상 정합을 위한 과정에서 기준이 되는 마커 패턴을 차량 주변에 배치하고 수동적인 방식으로 보정이 이루어지기 때문에 많은 시간과 비용이 요구된다. 따라서 본 연구에서는 어라운드 뷰 시스템에 장착된 4개의 어안렌즈 카메라로 촬영된 영상들을 왜곡보정 후, SIFT 기반의 특징점 추출을 통해 인접 영상과의 동일 특징점을 매칭함으로써 고정된 마커 패턴 없이도 영상 정합을 가능하게 한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-018.html">
+<meta name="citation_title" content="360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘">
+<meta name="citation_author" content="강대웅">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="조상훈">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="이학승">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="한정우">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="염지환">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="국중진">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="84">
+<meta name="citation_lastpage" content="85">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-018.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-018.html">
+<meta name="citation_abstract" content="본 논문에서는 360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘을 제안한다. 기존 시스템은 영상 정합을 위한 과정에서 기준이 되는 마커 패턴을 차량 주변에 배치하고 수동적인 방식으로 보정이 이루어지기 때문에 많은 시간과 비용이 요구된다. 따라서 본 연구에서는 어라운드 뷰 시스템에 장착된 4개의 어안렌즈 카메라로 촬영된 영상들을 왜곡보정 후, SIFT 기반의 특징점 추출을 통해 인접 영상과의 동일 특징점을 매칭함으로써 고정된 마커 패턴 없이도 영상 정합을 가능하게 한다.">
+<meta name="DC.title" content="360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘">
+<meta name="DC.title.alternative" content="SIFT Feature-Based Dynamic Calibration Algorithm for 360-Degree Around View System">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 84–85쪽</p>
+<h1>360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘</h1>
+<p class="title-en" lang="en">SIFT Feature-Based Dynamic Calibration Algorithm for 360-Degree Around View System</p>
+<p class="authors">강대웅, 조상훈, 이학승, 한정우, 염지환, 국중진 <span class="aff">(상명대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-018.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>F1. IoT와 CPS, 2024-02-02 오전 9:30-11:20, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>84–85</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문에서는 360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘을 제안한다. 기존 시스템은 영상 정합을 위한 과정에서 기준이 되는 마커 패턴을 차량 주변에 배치하고 수동적인 방식으로 보정이 이루어지기 때문에 많은 시간과 비용이 요구된다. 따라서 본 연구에서는 어라운드 뷰 시스템에 장착된 4개의 어안렌즈 카메라로 촬영된 영상들을 왜곡보정 후, SIFT 기반의 특징점 추출을 통해 인접 영상과의 동일 특징점을 매칭함으로써 고정된 마커 패턴 없이도 영상 정합을 가능하게 한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-018,
+  title     = {360도 어라운드 뷰 시스템의 SIFT 특징점 기반 동적 캘리브레이션 알고리즘},
+  author    = {강대웅 and 조상훈 and 이학승 and 한정우 and 염지환 and 국중진},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {84--85},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-018.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

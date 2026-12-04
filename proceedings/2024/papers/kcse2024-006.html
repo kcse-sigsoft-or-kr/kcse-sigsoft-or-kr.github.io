@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모바일 에지 컴퓨팅환경에서의 서비스 품질 연구 고찰 | KCSE 2024</title>
+<meta name="description" content="모바일 에지 컴퓨팅(Mobile Edge Computing, MEC)은 기존의 중앙 집중 클라우드가 아닌 네트워크 가장자리(Edge)에서 연산을 수행해 성능 향상과 지연 감소를 이루는 기술이다. MEC의 적용을 촉진하기 위해서 MEC 환경에서 QoS(Quality of Service) 관련 연구 현황을 파악할 필요가 있다. 본 연구에서는 사용자에게 최적의 서비스를 제공하기 위한 MEC 관련 연구 현황과 연구 분야에 대해 분석하고, 특징에 따라 분류 후 유형별로 어떤 특징이 있는지 분석한다. 분석 결과, 연구는 크게 보안, QoS 모">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-006.html">
+<meta name="citation_title" content="모바일 에지 컴퓨팅환경에서의 서비스 품질 연구 고찰">
+<meta name="citation_author" content="김지영">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="남준성">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="이재혁">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="34">
+<meta name="citation_lastpage" content="35">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-006.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-006.html">
+<meta name="citation_abstract" content="모바일 에지 컴퓨팅(Mobile Edge Computing, MEC)은 기존의 중앙 집중 클라우드가 아닌 네트워크 가장자리(Edge)에서 연산을 수행해 성능 향상과 지연 감소를 이루는 기술이다. MEC의 적용을 촉진하기 위해서 MEC 환경에서 QoS(Quality of Service) 관련 연구 현황을 파악할 필요가 있다. 본 연구에서는 사용자에게 최적의 서비스를 제공하기 위한 MEC 관련 연구 현황과 연구 분야에 대해 분석하고, 특징에 따라 분류 후 유형별로 어떤 특징이 있는지 분석한다. 분석 결과, 연구는 크게 보안, QoS 모니터링, 에지 서버 위치 선정 세 가지로 구분된다. 보안 분야에서는 보안기법을 적용하기 위한 데이터 전처리 적용 및 보안과 QoS를 동시에 고려하였고, QoS 모니터링 분야는 데이터 종속성 고려, 협업필터링 기반의 서비스 추천 방법이 적용되었다. 에지 서버 위치 선정 분야는 사용자 패턴을 사전에 예측한 연구, 다중 목적 최적화 문제 해결 기법이 활용되었다. 본 연구를 통해 후속 연구 시 MEC 환경에서 QoS 향상을 위한 기존 기법들을 쉽게 파악해 새로운 QoS 향상 연구를 수행할 수 있을 것으로 기대한다.">
+<meta name="DC.title" content="모바일 에지 컴퓨팅환경에서의 서비스 품질 연구 고찰">
+<meta name="DC.title.alternative" content="Service quality research review in mobile edge computing environment">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 34–35쪽</p>
+<h1>모바일 에지 컴퓨팅환경에서의 서비스 품질 연구 고찰</h1>
+<p class="title-en" lang="en">Service quality research review in mobile edge computing environment</p>
+<p class="authors">김지영, 남준성, 이재혁, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-006.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>F3. 구현 및 유지보수, 2024-02-02 오전 9:30-11:20, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>34–35</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>모바일 에지 컴퓨팅(Mobile Edge Computing, MEC)은 기존의 중앙 집중 클라우드가 아닌 네트워크 가장자리(Edge)에서 연산을 수행해 성능 향상과 지연 감소를 이루는 기술이다. MEC의 적용을 촉진하기 위해서 MEC 환경에서 QoS(Quality of Service) 관련 연구 현황을 파악할 필요가 있다. 본 연구에서는 사용자에게 최적의 서비스를 제공하기 위한 MEC 관련 연구 현황과 연구 분야에 대해 분석하고, 특징에 따라 분류 후 유형별로 어떤 특징이 있는지 분석한다. 분석 결과, 연구는 크게 보안, QoS 모니터링, 에지 서버 위치 선정 세 가지로 구분된다. 보안 분야에서는 보안기법을 적용하기 위한 데이터 전처리 적용 및 보안과 QoS를 동시에 고려하였고, QoS 모니터링 분야는 데이터 종속성 고려, 협업필터링 기반의 서비스 추천 방법이 적용되었다. 에지 서버 위치 선정 분야는 사용자 패턴을 사전에 예측한 연구, 다중 목적 최적화 문제 해결 기법이 활용되었다. 본 연구를 통해 후속 연구 시 MEC 환경에서 QoS 향상을 위한 기존 기법들을 쉽게 파악해 새로운 QoS 향상 연구를 수행할 수 있을 것으로 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-006,
+  title     = {모바일 에지 컴퓨팅환경에서의 서비스 품질 연구 고찰},
+  author    = {김지영 and 남준성 and 이재혁 and 류덕산},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {34--35},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-006.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

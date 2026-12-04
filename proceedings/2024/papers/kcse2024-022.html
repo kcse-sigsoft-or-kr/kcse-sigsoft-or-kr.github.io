@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>감정인식 기반 Text-to-Speech : 감정표현 및 인식 훈련을 위한 플랫폼 개발 | KCSE 2024</title>
+<meta name="description" content="본 논문은 감정표현에 어려움을 겪는 사람들을 위한 웹 기반 훈련 플랫폼을 제안한다. 플랫폼은 감정인식모델(HuBERT)과 음성합성모델(VITS)을 통합해 사용자의 감정 상태를 인식하고, 해당 감정을 포함한 음성을 생성한다. HuBERT는 자기지도학습으로 음성의 세부 특징을 분석하며, VITS는 VAE와 GAN을 결합하여 다양한 감정과 스타일의 고품질 음성을 생성한다. 사용자는 훈련하고자 하는 감정을 선택하고 텍스트를 입력하여 음성을 생성한 후, 녹음한 자신의 음성과 생성된 음성을 비교함으로써 감정을 훈련할 수 있다. 감정 표현이 일">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-022.html">
+<meta name="citation_title" content="감정인식 기반 Text-to-Speech : 감정표현 및 인식 훈련을 위한 플랫폼 개발">
+<meta name="citation_author" content="양현지">
+<meta name="citation_author_institution" content="전남대">
+<meta name="citation_author" content="조영우">
+<meta name="citation_author_institution" content="전남대">
+<meta name="citation_author" content="유연수">
+<meta name="citation_author_institution" content="전남대">
+<meta name="citation_author" content="양형정">
+<meta name="citation_author_institution" content="전남대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="94">
+<meta name="citation_lastpage" content="95">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-022.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-022.html">
+<meta name="citation_abstract" content="본 논문은 감정표현에 어려움을 겪는 사람들을 위한 웹 기반 훈련 플랫폼을 제안한다. 플랫폼은 감정인식모델(HuBERT)과 음성합성모델(VITS)을 통합해 사용자의 감정 상태를 인식하고, 해당 감정을 포함한 음성을 생성한다. HuBERT는 자기지도학습으로 음성의 세부 특징을 분석하며, VITS는 VAE와 GAN을 결합하여 다양한 감정과 스타일의 고품질 음성을 생성한다. 사용자는 훈련하고자 하는 감정을 선택하고 텍스트를 입력하여 음성을 생성한 후, 녹음한 자신의 음성과 생성된 음성을 비교함으로써 감정을 훈련할 수 있다. 감정 표현이 일치하면 다른 감정을 훈련하고, 불일치하면 반복 훈련을 진행한다. 실험 결과, 음성감정인식모델은 약 89%의 정확도를, 음성합성모델은 평균 MOS 점수 4.81을 달성하여 높은 음성 품질을 보여주었다.">
+<meta name="DC.title" content="감정인식 기반 Text-to-Speech : 감정표현 및 인식 훈련을 위한 플랫폼 개발">
+<meta name="DC.title.alternative" content="Emotion Recognition Based Text-to-Speech : Development of a Platform for Emotion Expression and Recognition Training">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 94–95쪽</p>
+<h1>감정인식 기반 Text-to-Speech : 감정표현 및 인식 훈련을 위한 플랫폼 개발</h1>
+<p class="title-en" lang="en">Emotion Recognition Based Text-to-Speech : Development of a Platform for Emotion Expression and Recognition Training</p>
+<p class="authors">양현지, 조영우, 유연수, 양형정 <span class="aff">(전남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-022.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. AI와 SE 5, 2024-02-01 오후 3:00-4:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>94–95</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 감정표현에 어려움을 겪는 사람들을 위한 웹 기반 훈련 플랫폼을 제안한다. 플랫폼은 감정인식모델(HuBERT)과 음성합성모델(VITS)을 통합해 사용자의 감정 상태를 인식하고, 해당 감정을 포함한 음성을 생성한다. HuBERT는 자기지도학습으로 음성의 세부 특징을 분석하며, VITS는 VAE와 GAN을 결합하여 다양한 감정과 스타일의 고품질 음성을 생성한다. 사용자는 훈련하고자 하는 감정을 선택하고 텍스트를 입력하여 음성을 생성한 후, 녹음한 자신의 음성과 생성된 음성을 비교함으로써 감정을 훈련할 수 있다. 감정 표현이 일치하면 다른 감정을 훈련하고, 불일치하면 반복 훈련을 진행한다. 실험 결과, 음성감정인식모델은 약 89%의 정확도를, 음성합성모델은 평균 MOS 점수 4.81을 달성하여 높은 음성 품질을 보여주었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-022,
+  title     = {감정인식 기반 Text-to-Speech : 감정표현 및 인식 훈련을 위한 플랫폼 개발},
+  author    = {양현지 and 조영우 and 유연수 and 양형정},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {94--95},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-022.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

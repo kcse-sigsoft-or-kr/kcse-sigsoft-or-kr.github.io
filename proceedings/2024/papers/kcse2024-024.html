@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>비정형 자연어 요구사항으로부터 UML 시퀀스 다이어그램 및 툰 이미지 생성 메커니즘 | KCSE 2024</title>
+<meta name="description" content="AI 이미지 생성 기술에서 자연어 기반 프롬프트 입력으로 이미지 생성이 되고 있다. 현재 대부분의 생성형 AI 도구들은 같은 질의에 동일한 그림을 생성 못한다. 그 이유는 같은 질의에도 같은 데이터 에셋을 사용하지 못하기 때문이다. 이러한 문제점을 해결하기 위해 비정형 자연어 요구사항 분석으로 핵심 개체 및 속성들을 분석 및 적용해 시퀀스 다이어그램 및 이미지 생성 메커니즘을 제안한다. 언어학적 방법을 통해, 자연어 분석으로 형태소 및 의미 역할을 식별하여, 시퀀스 다이어그램의 속성들과 연관성을 추출한다. 이를 이미지 내의 개체와 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-024.html">
+<meta name="citation_title" content="비정형 자연어 요구사항으로부터 UML 시퀀스 다이어그램 및 툰 이미지 생성 메커니즘">
+<meta name="citation_author" content="김현태">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="공지훈">
+<meta name="citation_author_institution" content="툰스퀘어">
+<meta name="citation_author" content="박영식">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="박찬솔">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="이상호">
+<meta name="citation_author_institution" content="라스테크">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="98">
+<meta name="citation_lastpage" content="99">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-024.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-024.html">
+<meta name="citation_abstract" content="AI 이미지 생성 기술에서 자연어 기반 프롬프트 입력으로 이미지 생성이 되고 있다. 현재 대부분의 생성형 AI 도구들은 같은 질의에 동일한 그림을 생성 못한다. 그 이유는 같은 질의에도 같은 데이터 에셋을 사용하지 못하기 때문이다. 이러한 문제점을 해결하기 위해 비정형 자연어 요구사항 분석으로 핵심 개체 및 속성들을 분석 및 적용해 시퀀스 다이어그램 및 이미지 생성 메커니즘을 제안한다. 언어학적 방법을 통해, 자연어 분석으로 형태소 및 의미 역할을 식별하여, 시퀀스 다이어그램의 속성들과 연관성을 추출한다. 이를 이미지 내의 개체와 접목한다. 제안한 메커니즘을 통해 동일한 이미지 요소 에셋을 사용해 일관성 있는 그림 생성을 기대한다.">
+<meta name="DC.title" content="비정형 자연어 요구사항으로부터 UML 시퀀스 다이어그램 및 툰 이미지 생성 메커니즘">
+<meta name="DC.title.alternative" content="A Toon Image and UML Sequence Diagram Generation Mechanism from Informal Natural Language Requirement Specifications">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 98–99쪽</p>
+<h1>비정형 자연어 요구사항으로부터 UML 시퀀스 다이어그램 및 툰 이미지 생성 메커니즘</h1>
+<p class="title-en" lang="en">A Toon Image and UML Sequence Diagram Generation Mechanism from Informal Natural Language Requirement Specifications</p>
+<p class="authors">김현태 <span class="aff">(홍익대)</span>, 공지훈 <span class="aff">(툰스퀘어)</span>, 박영식, 박찬솔 <span class="aff">(홍익대)</span>, 이상호 <span class="aff">(라스테크)</span>, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-024.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. 요구 공학 1, 2024-02-01 오전 9:30-10:35, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>98–99</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>AI 이미지 생성 기술에서 자연어 기반 프롬프트 입력으로 이미지 생성이 되고 있다. 현재 대부분의 생성형 AI 도구들은 같은 질의에 동일한 그림을 생성 못한다. 그 이유는 같은 질의에도 같은 데이터 에셋을 사용하지 못하기 때문이다. 이러한 문제점을 해결하기 위해 비정형 자연어 요구사항 분석으로 핵심 개체 및 속성들을 분석 및 적용해 시퀀스 다이어그램 및 이미지 생성 메커니즘을 제안한다. 언어학적 방법을 통해, 자연어 분석으로 형태소 및 의미 역할을 식별하여, 시퀀스 다이어그램의 속성들과 연관성을 추출한다. 이를 이미지 내의 개체와 접목한다. 제안한 메커니즘을 통해 동일한 이미지 요소 에셋을 사용해 일관성 있는 그림 생성을 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-024,
+  title     = {비정형 자연어 요구사항으로부터 UML 시퀀스 다이어그램 및 툰 이미지 생성 메커니즘},
+  author    = {김현태 and 공지훈 and 박영식 and 박찬솔 and 이상호 and 김영철},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {98--99},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-024.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

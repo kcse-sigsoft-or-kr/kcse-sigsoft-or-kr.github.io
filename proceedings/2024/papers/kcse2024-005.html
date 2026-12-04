@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트웨어 결함 예측을 위한 XAI 기반 특징 공학 | KCSE 2024</title>
+<meta name="description" content="Software Defect Prediction (SDP) is an essential part of software development which is an inevitable factor. Any defect in software can cause harm(s) hence, it becomes essential to remove such defects within a minimal time. Machine Learning (ML) models have made defect prediction practice much easie">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-005.html">
+<meta name="citation_title" content="소프트웨어 결함 예측을 위한 XAI 기반 특징 공학">
+<meta name="citation_author" content="아비섹 차우다리">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="최선오">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="24">
+<meta name="citation_lastpage" content="33">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-005.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-005.html">
+<meta name="citation_abstract" content="Software Defect Prediction (SDP) is an essential part of software development which is an inevitable factor. Any defect in software can cause harm(s) hence, it becomes essential to remove such defects within a minimal time. Machine Learning (ML) models have made defect prediction practice much easier, but those models do not explain the reason behind the prediction which makes it difficult to focus on the direction of optimization. For that, eXplainable Artificial Intelligence (XAI) is an emerging tool for developers which helps in visualization, giving insight into the reason for such prediction. In this research, XAI is used for model optimization in SDP. The objective is to use XAI to explain traditional ML models (Logistic Regression (LR) and Decision Tree Classifiers (DT)) and understand the feature importance through SHapely Additive eXplanations (SHAP) value visualization. After initial prediction, through the SHAP method, the reasons behind the predictions were visualized in the form of feature contribution values to analyze their importance in prediction. After analyzing the feature&#x27;s importance, model optimization was done to increase its performance or efficiency by selecting high-contributing features. In this research, to understand the feature importance, the highest and lowest contributing features were removed to compare the change in outcomes. The result shows that removing the highest contributing feature has a negative impact and vice versa on model performances which were compared by AUC and G-mean performance metrics. Hence, by using SHAP, the optimization of the model&#x27;s performance is possible by understanding feature importance and applying feature engineering techniques.">
+<meta name="DC.title" content="소프트웨어 결함 예측을 위한 XAI 기반 특징 공학">
+<meta name="DC.title.alternative" content="XAI-based Feature Engineering for Software Defect Prediction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 24–33쪽</p>
+<h1>소프트웨어 결함 예측을 위한 XAI 기반 특징 공학</h1>
+<p class="title-en" lang="en">XAI-based Feature Engineering for Software Defect Prediction</p>
+<p class="authors">아비섹 차우다리, 류덕산, 최선오 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-005.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. 결함 예측, 2024-02-01 오전 9:30-10:35, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>24–33</dd></div>
+</dl>
+
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software Defect Prediction (SDP) is an essential part of software development which is an inevitable factor. Any defect in software can cause harm(s) hence, it becomes essential to remove such defects within a minimal time. Machine Learning (ML) models have made defect prediction practice much easier, but those models do not explain the reason behind the prediction which makes it difficult to focus on the direction of optimization. For that, eXplainable Artificial Intelligence (XAI) is an emerging tool for developers which helps in visualization, giving insight into the reason for such prediction. In this research, XAI is used for model optimization in SDP. The objective is to use XAI to explain traditional ML models (Logistic Regression (LR) and Decision Tree Classifiers (DT)) and understand the feature importance through SHapely Additive eXplanations (SHAP) value visualization. After initial prediction, through the SHAP method, the reasons behind the predictions were visualized in the form of feature contribution values to analyze their importance in prediction. After analyzing the feature&#x27;s importance, model optimization was done to increase its performance or efficiency by selecting high-contributing features. In this research, to understand the feature importance, the highest and lowest contributing features were removed to compare the change in outcomes. The result shows that removing the highest contributing feature has a negative impact and vice versa on model performances which were compared by AUC and G-mean performance metrics. Hence, by using SHAP, the optimization of the model&#x27;s performance is possible by understanding feature importance and applying feature engineering techniques.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-005,
+  title     = {소프트웨어 결함 예측을 위한 XAI 기반 특징 공학},
+  author    = {아비섹 차우다리 and 류덕산 and 최선오},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {24--33},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-005.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

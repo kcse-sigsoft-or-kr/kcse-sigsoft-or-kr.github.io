@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDV 개발을 위한 차량 제어 소프트웨어 리팩토링 | KCSE 2024</title>
+<meta name="description" content="“소프트웨어 중심 차량 (SDV, Software Defined Vehicle)”을 지양하는 차량 개발 패러다임의 변화는 다양한 고객 니즈를 반영하기 위해 기존 차량 제어 소프트웨어 아키텍처의 변화를 필요로 한다. 기존 차량 소프트웨어 아키텍처는 제어 기능 (Function) 중심의 아키텍처로 독립적인 단일 제어기간 통신에 기반한 분산형 아키텍처이다. 그러나 SDV에서는 복합적이고 고도화된 고객 니즈를 만족시키기 위해 사용자 중심의 피처 (Feature)에 기반한 중앙 집중형 아키텍처를 필요로 한다. 그러나 아쉽게도 차량 제어 소프">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-044.html">
+<meta name="citation_title" content="SDV 개발을 위한 차량 제어 소프트웨어 리팩토링">
+<meta name="citation_author" content="구태완">
+<meta name="citation_author_institution" content="현대자동차">
+<meta name="citation_author" content="김백준">
+<meta name="citation_author_institution" content="현대자동차">
+<meta name="citation_author" content="성병준">
+<meta name="citation_author_institution" content="현대자동차">
+<meta name="citation_author" content="조광현">
+<meta name="citation_author_institution" content="에어플러그">
+<meta name="citation_author" content="이승준">
+<meta name="citation_author_institution" content="에어플러그">
+<meta name="citation_author" content="손정호">
+<meta name="citation_author_institution" content="에어플러그">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="195">
+<meta name="citation_lastpage" content="202">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-044.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-044.html">
+<meta name="citation_abstract" content="“소프트웨어 중심 차량 (SDV, Software Defined Vehicle)”을 지양하는 차량 개발 패러다임의 변화는 다양한 고객 니즈를 반영하기 위해 기존 차량 제어 소프트웨어 아키텍처의 변화를 필요로 한다. 기존 차량 소프트웨어 아키텍처는 제어 기능 (Function) 중심의 아키텍처로 독립적인 단일 제어기간 통신에 기반한 분산형 아키텍처이다. 그러나 SDV에서는 복합적이고 고도화된 고객 니즈를 만족시키기 위해 사용자 중심의 피처 (Feature)에 기반한 중앙 집중형 아키텍처를 필요로 한다. 그러나 아쉽게도 차량 제어 소프트웨어 아키텍처 변화에 대한 연구 또는 사례가 충분히 제시되지 못한 실정이다. 따라서 본 연구에서는 SDV를 지원하기 위한 차량 제어 소프트웨어 리팩토링에 대한 사례 연구를 진행 하였다. 차량 제어 소프트웨어 리팩토링은 다양한 관점에서 다루어질 수 있지만, 가장 먼저 필요한 기존 단일 제어 기능들을 바 탕으로 사용자 중심 피처를 식별하는 활동에 집중하였다. 즉, 신호 중심의 파편화된 제어 기능들을 어떻게 사용자 중심의 피처로 재정의 할 것이며, 또한 사용자 중심 피처가 얼마나 올바르게 식별되었는지에 대한 결과를 고찰하였다. 마지막으로 SDV에 필요한 추가적이고 지속적인 차량 제어 소프트웨어 리팩토링 방안에 대해 고찰하였다.">
+<meta name="DC.title" content="SDV 개발을 위한 차량 제어 소프트웨어 리팩토링">
+<meta name="DC.title.alternative" content="Vehicle Control Software Refactoring for SDV Development">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 195–202쪽</p>
+<h1>SDV 개발을 위한 차량 제어 소프트웨어 리팩토링</h1>
+<p class="title-en" lang="en">Vehicle Control Software Refactoring for SDV Development</p>
+<p class="authors">구태완, 김백준, 성병준 <span class="aff">(현대자동차)</span>, 조광현, 이승준, 손정호 <span class="aff">(에어플러그)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-044.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. SW 안전, 2024-02-01 오후 1:15-2:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>195–202</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>“소프트웨어 중심 차량 (SDV, Software Defined Vehicle)”을 지양하는 차량 개발 패러다임의 변화는 다양한 고객 니즈를 반영하기 위해 기존 차량 제어 소프트웨어 아키텍처의 변화를 필요로 한다. 기존 차량 소프트웨어 아키텍처는 제어 기능 (Function) 중심의 아키텍처로 독립적인 단일 제어기간 통신에 기반한 분산형 아키텍처이다. 그러나 SDV에서는 복합적이고 고도화된 고객 니즈를 만족시키기 위해 사용자 중심의 피처 (Feature)에 기반한 중앙 집중형 아키텍처를 필요로 한다. 그러나 아쉽게도 차량 제어 소프트웨어 아키텍처 변화에 대한 연구 또는 사례가 충분히 제시되지 못한 실정이다. 따라서 본 연구에서는 SDV를 지원하기 위한 차량 제어 소프트웨어 리팩토링에 대한 사례 연구를 진행 하였다. 차량 제어 소프트웨어 리팩토링은 다양한 관점에서 다루어질 수 있지만, 가장 먼저 필요한 기존 단일 제어 기능들을 바 탕으로 사용자 중심 피처를 식별하는 활동에 집중하였다. 즉, 신호 중심의 파편화된 제어 기능들을 어떻게 사용자 중심의 피처로 재정의 할 것이며, 또한 사용자 중심 피처가 얼마나 올바르게 식별되었는지에 대한 결과를 고찰하였다. 마지막으로 SDV에 필요한 추가적이고 지속적인 차량 제어 소프트웨어 리팩토링 방안에 대해 고찰하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-044,
+  title     = {SDV 개발을 위한 차량 제어 소프트웨어 리팩토링},
+  author    = {구태완 and 김백준 and 성병준 and 조광현 and 이승준 and 손정호},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {195--202},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-044.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

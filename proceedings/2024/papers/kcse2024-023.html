@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자연어 기반 요구 사항을 활용한 UML 상태 다이어그램을 통해 만화 이미지 생성 | KCSE 2024</title>
+<meta name="description" content="현재 소프트웨어 산업에서는 자연어 기반의 요구사항 이슈가 대두되고 있다. 그러나 이러한 요구사항 분석의 정확도가 문제이다. 현재에도 요구사항 단계에서 오류가 가장 많이 발생한다. 자연어 기반의 요구사항 정의 및 분석이 절대적으로 필요한 시점이다. 이러한 문제를 해결하기 위해 자연어 기반 요구사항 분석에 언어학자 Chomsky와 Fillmore 이론의 언어학을 적용한다. 즉 형태소와 명사의 의미를 식별한다. 이러한 메커니즘을 바탕으로 자연어 기반의 만화 이미지를 생성을 제안한다. 이를 통해 만화 이미지 생성에 새로운 접근 방식을 제안">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-023.html">
+<meta name="citation_title" content="자연어 기반 요구 사항을 활용한 UML 상태 다이어그램을 통해 만화 이미지 생성">
+<meta name="citation_author" content="진예진">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="공지훈">
+<meta name="citation_author_institution" content="툰스퀘어">
+<meta name="citation_author" content="김기두">
+<meta name="citation_author_institution" content="한국정보통신기술협회">
+<meta name="citation_author" content="장우성">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="96">
+<meta name="citation_lastpage" content="97">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-023.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-023.html">
+<meta name="citation_abstract" content="현재 소프트웨어 산업에서는 자연어 기반의 요구사항 이슈가 대두되고 있다. 그러나 이러한 요구사항 분석의 정확도가 문제이다. 현재에도 요구사항 단계에서 오류가 가장 많이 발생한다. 자연어 기반의 요구사항 정의 및 분석이 절대적으로 필요한 시점이다. 이러한 문제를 해결하기 위해 자연어 기반 요구사항 분석에 언어학자 Chomsky와 Fillmore 이론의 언어학을 적용한다. 즉 형태소와 명사의 의미를 식별한다. 이러한 메커니즘을 바탕으로 자연어 기반의 만화 이미지를 생성을 제안한다. 이를 통해 만화 이미지 생성에 새로운 접근 방식을 제안한다.">
+<meta name="DC.title" content="자연어 기반 요구 사항을 활용한 UML 상태 다이어그램을 통해 만화 이미지 생성">
+<meta name="DC.title.alternative" content="Generating a Cartoon Image via UML State Diagram with Natural Language-based Requirement Specs.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 96–97쪽</p>
+<h1>자연어 기반 요구 사항을 활용한 UML 상태 다이어그램을 통해 만화 이미지 생성</h1>
+<p class="title-en" lang="en">Generating a Cartoon Image via UML State Diagram with Natural Language-based Requirement Specs.</p>
+<p class="authors">진예진 <span class="aff">(홍익대)</span>, 공지훈 <span class="aff">(툰스퀘어)</span>, 김기두 <span class="aff">(한국정보통신기술협회)</span>, 장우성, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-023.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. 요구 공학 2, 2024-02-01 오전 10:45-11:45, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>96–97</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현재 소프트웨어 산업에서는 자연어 기반의 요구사항 이슈가 대두되고 있다. 그러나 이러한 요구사항 분석의 정확도가 문제이다. 현재에도 요구사항 단계에서 오류가 가장 많이 발생한다. 자연어 기반의 요구사항 정의 및 분석이 절대적으로 필요한 시점이다. 이러한 문제를 해결하기 위해 자연어 기반 요구사항 분석에 언어학자 Chomsky와 Fillmore 이론의 언어학을 적용한다. 즉 형태소와 명사의 의미를 식별한다. 이러한 메커니즘을 바탕으로 자연어 기반의 만화 이미지를 생성을 제안한다. 이를 통해 만화 이미지 생성에 새로운 접근 방식을 제안한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-023,
+  title     = {자연어 기반 요구 사항을 활용한 UML 상태 다이어그램을 통해 만화 이미지 생성},
+  author    = {진예진 and 공지훈 and 김기두 and 장우성 and 김영철},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {96--97},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-023.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

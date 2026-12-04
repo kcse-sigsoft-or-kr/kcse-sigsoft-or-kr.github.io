@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가속도 센서를 이용한 CNN 기반의 스마트폰 터치 에러 감소 기법 개발 | KCSE 2024</title>
+<meta name="description" content="스마트폰의 보급률이 높아지면서 사람들은 일상생활에서 여러 모바일 서비스를 편리하게 이용할 수 있게 되었다. 스마트폰 사용자는 정지된 상황뿐 아니라 이동 중에도 한 손으로 스마트폰을 조작하며 모바일 서비스를 이용하기도 한다. 이동 중에 스마트폰을 사용하면 사용자의 신체 흔들림 등으로 사용자의 한 손 터치 정확도가 떨어지는 불편함이 있다. 본 논문에서는 가속도 센서를 통해 측정되는 스마트폰의 기울어진 정도를 기반으로 사용자가 터치하려는 버튼을 예측하는 CNN 모델을 개발했다. 또한 예측된 버튼의 터치 허용 영역을 유연하게 확장하는 터치">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-037.html">
+<meta name="citation_title" content="가속도 센서를 이용한 CNN 기반의 스마트폰 터치 에러 감소 기법 개발">
+<meta name="citation_author" content="김은호">
+<meta name="citation_author_institution" content="경희대">
+<meta name="citation_author" content="박상근">
+<meta name="citation_author_institution" content="경희대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="149">
+<meta name="citation_lastpage" content="154">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-037.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-037.html">
+<meta name="citation_abstract" content="스마트폰의 보급률이 높아지면서 사람들은 일상생활에서 여러 모바일 서비스를 편리하게 이용할 수 있게 되었다. 스마트폰 사용자는 정지된 상황뿐 아니라 이동 중에도 한 손으로 스마트폰을 조작하며 모바일 서비스를 이용하기도 한다. 이동 중에 스마트폰을 사용하면 사용자의 신체 흔들림 등으로 사용자의 한 손 터치 정확도가 떨어지는 불편함이 있다. 본 논문에서는 가속도 센서를 통해 측정되는 스마트폰의 기울어진 정도를 기반으로 사용자가 터치하려는 버튼을 예측하는 CNN 모델을 개발했다. 또한 예측된 버튼의 터치 허용 영역을 유연하게 확장하는 터치 에러 감소 기법을 제시하고 실험을 통해 그 유용성에 대하여 검증했다.">
+<meta name="DC.title" content="가속도 센서를 이용한 CNN 기반의 스마트폰 터치 에러 감소 기법 개발">
+<meta name="DC.title.alternative" content="Development of a CNN-Based Smartphone Touch Error Reduction Technique Utilizing Acceleration Sensor">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 149–154쪽</p>
+<h1>가속도 센서를 이용한 CNN 기반의 스마트폰 터치 에러 감소 기법 개발</h1>
+<p class="title-en" lang="en">Development of a CNN-Based Smartphone Touch Error Reduction Technique Utilizing Acceleration Sensor</p>
+<p class="authors">김은호, 박상근 <span class="aff">(경희대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-037.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. SW 안전, 2024-02-01 오후 1:15-2:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>149–154</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>스마트폰의 보급률이 높아지면서 사람들은 일상생활에서 여러 모바일 서비스를 편리하게 이용할 수 있게 되었다. 스마트폰 사용자는 정지된 상황뿐 아니라 이동 중에도 한 손으로 스마트폰을 조작하며 모바일 서비스를 이용하기도 한다. 이동 중에 스마트폰을 사용하면 사용자의 신체 흔들림 등으로 사용자의 한 손 터치 정확도가 떨어지는 불편함이 있다. 본 논문에서는 가속도 센서를 통해 측정되는 스마트폰의 기울어진 정도를 기반으로 사용자가 터치하려는 버튼을 예측하는 CNN 모델을 개발했다. 또한 예측된 버튼의 터치 허용 영역을 유연하게 확장하는 터치 에러 감소 기법을 제시하고 실험을 통해 그 유용성에 대하여 검증했다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-037,
+  title     = {가속도 센서를 이용한 CNN 기반의 스마트폰 터치 에러 감소 기법 개발},
+  author    = {김은호 and 박상근},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {149--154},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-037.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

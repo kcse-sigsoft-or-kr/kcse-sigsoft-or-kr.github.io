@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트 랜딩 스케일러: 웹 트래픽 폭주에 대한 효율적 대응을 위한 적응적 자원 할당 전략 | KCSE 2024</title>
+<meta name="description" content="This research paper addresses managing sudden web traffic increases in cloud computing, emphasizing effective resource allocation. Traffic surges can overwhelm servers, leading to service instability and dissatisfaction. The proposed solution, the Soft Landing Scaler (SLS), dynamically adjusts resou">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-001.html">
+<meta name="citation_title" content="소프트 랜딩 스케일러: 웹 트래픽 폭주에 대한 효율적 대응을 위한 적응적 자원 할당 전략">
+<meta name="citation_author" content="강병욱">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="고인영">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="1">
+<meta name="citation_lastpage" content="9">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-001.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-001.html">
+<meta name="citation_abstract" content="This research paper addresses managing sudden web traffic increases in cloud computing, emphasizing effective resource allocation. Traffic surges can overwhelm servers, leading to service instability and dissatisfaction. The proposed solution, the Soft Landing Scaler (SLS), dynamically adjusts resources based on traffic fluctuations using a Kubernetes-based architecture. SLS is designed for optimal resource efficiency and adaptability, maintaining satisfactory response times. The study analyzes traffic patterns such as Sharp Increase then Exponential Decrease (SIED), and Sharp Increase then Linear Decrease (SILD), demonstrating SLS&#x27;s performance. Results show improved resource efficiency and user response times, highlighting SLS&#x27;s effectiveness in handling diverse traffic surges. The study contributes to the field by presenting an adaptive scaling system focused on response times, using real-world traffic data, and emphasizing buffer resources and scaling size limits in downscaling strategies.">
+<meta name="DC.title" content="소프트 랜딩 스케일러: 웹 트래픽 폭주에 대한 효율적 대응을 위한 적응적 자원 할당 전략">
+<meta name="DC.title.alternative" content="Soft Landing Scaler: Adaptive Resource Allocation Strategies for Efficient Handling of Web Traffic Bursts">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 1–9쪽</p>
+<h1>소프트 랜딩 스케일러: 웹 트래픽 폭주에 대한 효율적 대응을 위한 적응적 자원 할당 전략</h1>
+<p class="title-en" lang="en">Soft Landing Scaler: Adaptive Resource Allocation Strategies for Efficient Handling of Web Traffic Bursts</p>
+<p class="authors">강병욱, 고인영 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-001.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>F3. 구현 및 유지보수, 2024-02-02 오전 9:30-11:20, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>1–9</dd></div>
+</dl>
+
+<section class="abs" lang="en"><h2>Abstract</h2><p>This research paper addresses managing sudden web traffic increases in cloud computing, emphasizing effective resource allocation. Traffic surges can overwhelm servers, leading to service instability and dissatisfaction. The proposed solution, the Soft Landing Scaler (SLS), dynamically adjusts resources based on traffic fluctuations using a Kubernetes-based architecture. SLS is designed for optimal resource efficiency and adaptability, maintaining satisfactory response times. The study analyzes traffic patterns such as Sharp Increase then Exponential Decrease (SIED), and Sharp Increase then Linear Decrease (SILD), demonstrating SLS&#x27;s performance. Results show improved resource efficiency and user response times, highlighting SLS&#x27;s effectiveness in handling diverse traffic surges. The study contributes to the field by presenting an adaptive scaling system focused on response times, using real-world traffic data, and emphasizing buffer resources and scaling size limits in downscaling strategies.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-001,
+  title     = {소프트 랜딩 스케일러: 웹 트래픽 폭주에 대한 효율적 대응을 위한 적응적 자원 할당 전략},
+  author    = {강병욱 and 고인영},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {1--9},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-001.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국어 음성으로부터의 조음기관 시각화를 통한 마비말장애 환자의 심각도 측정 | KCSE 2024</title>
+<meta name="description" content="본 논문은 한국어 음성 데이터로부터의 조음기관 시각화를 통한 마비말장애 환자의 발화 심각도를 측정하는 새로운 방법을 제안한다. 기존 파이썬 라이브러리인 Vocal Tract Lab을 한국어 음성에 용이하 도록 변형하여 시각화를 진행하였다. 시각화에 사용되는 파라미터를 활용해 정상인과 환자의 발화 시 혀 위치 차이를 L2 distance로 측정하여 발화 심각도를 정량적으로 평가하였다. 이 실험을 통해, 본 연구에서 제시하는 시각화 데이터가 마비말장애의 진단과 치료 방향성 제시에 의미 있는 역할을 수행할 것으로 기대해본다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-011.html">
+<meta name="citation_title" content="한국어 음성으로부터의 조음기관 시각화를 통한 마비말장애 환자의 심각도 측정">
+<meta name="citation_author" content="주윤지">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_author" content="Rodrigo Piicinini Mexas">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_author" content="심윤섭">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_author" content="박운상">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_publication_date" content="2024/01/31">
+<meta name="citation_conference_title" content="제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="60">
+<meta name="citation_lastpage" content="63">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/pdf/kcse2024-011.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-011.html">
+<meta name="citation_abstract" content="본 논문은 한국어 음성 데이터로부터의 조음기관 시각화를 통한 마비말장애 환자의 발화 심각도를 측정하는 새로운 방법을 제안한다. 기존 파이썬 라이브러리인 Vocal Tract Lab을 한국어 음성에 용이하 도록 변형하여 시각화를 진행하였다. 시각화에 사용되는 파라미터를 활용해 정상인과 환자의 발화 시 혀 위치 차이를 L2 distance로 측정하여 발화 심각도를 정량적으로 평가하였다. 이 실험을 통해, 본 연구에서 제시하는 시각화 데이터가 마비말장애의 진단과 치료 방향성 제시에 의미 있는 역할을 수행할 것으로 기대해본다.">
+<meta name="DC.title" content="한국어 음성으로부터의 조음기관 시각화를 통한 마비말장애 환자의 심각도 측정">
+<meta name="DC.title.alternative" content="Severity Assessment of Dysarthria of Patients with Speech Disorders through Visualization of Articulatory Mechanisms from Korean Speech">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#2E5E4E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2024</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제26회 한국 소프트웨어공학 학술대회 논문집</a>, 제26권 제1호, 60–63쪽</p>
+<h1>한국어 음성으로부터의 조음기관 시각화를 통한 마비말장애 환자의 심각도 측정</h1>
+<p class="title-en" lang="en">Severity Assessment of Dysarthria of Patients with Speech Disorders through Visualization of Articulatory Mechanisms from Korean Speech</p>
+<p class="authors">주윤지, Rodrigo Piicinini Mexas, 심윤섭, 박운상 <span class="aff">(서강대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2024-011.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>F2. AI와 SE 6, 2024-02-02 오전 9:30-11:20, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>60–63</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 한국어 음성 데이터로부터의 조음기관 시각화를 통한 마비말장애 환자의 발화 심각도를 측정하는 새로운 방법을 제안한다. 기존 파이썬 라이브러리인 Vocal Tract Lab을 한국어 음성에 용이하 도록 변형하여 시각화를 진행하였다. 시각화에 사용되는 파라미터를 활용해 정상인과 환자의 발화 시 혀 위치 차이를 L2 distance로 측정하여 발화 심각도를 정량적으로 평가하였다. 이 실험을 통해, 본 연구에서 제시하는 시각화 데이터가 마비말장애의 진단과 치료 방향성 제시에 의미 있는 역할을 수행할 것으로 기대해본다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2024-011,
+  title     = {한국어 음성으로부터의 조음기관 시각화를 통한 마비말장애 환자의 심각도 측정},
+  author    = {주윤지 and Rodrigo Piicinini Mexas and 심윤섭 and 박운상},
+  booktitle = {제26회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2024)},
+  volume    = {26},
+  number    = {1},
+  pages     = {60--63},
+  year      = {2024},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2024/papers/kcse2024-011.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>
