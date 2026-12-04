@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /2026/files/KCSE-2026-proceedings.pdf
 
 Sitemap: https://kcse.sigsoft.or.kr/proceedings/sitemap.xml
