@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>협동 로봇의 예지보전 요구사항 기반 건전성 평가 기법 | KCSE 2021</title>
+<meta name="description" content="협동 로봇은 스마트팩토리의 핵심 설비로, 작업자가 쉽게 프로그래밍하여 다양한 작업을 수행할 수 있는 특징을 가진다. 따라서 일반적인 설비 예지보전 방법과는 달리 다양한 작업에 따라 생성되는 데이터의 복잡한 패턴을 반영할 수 있는 형태의 PHM 기술이 적용되어야 한다. 본 연구에서는 협동 로봇의 체계적인 예지보전을 위해 협동 로봇에서 수행될 수 있는 작업을 분류하고, 이에 따른 예지보전 요구사항을 도출하여 협동 로봇의 작업 처리 성능을 평가할 수 있는 건전성 평가 메트릭을 설계하였다. 제안하는 평가 메트릭을 협동 로봇의 TCP 위치 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-040.html">
+<meta name="citation_title" content="협동 로봇의 예지보전 요구사항 기반 건전성 평가 기법">
+<meta name="citation_author" content="김진세">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="유동연">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="박예슬">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="249">
+<meta name="citation_lastpage" content="256">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-040.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-040.html">
+<meta name="citation_abstract" content="협동 로봇은 스마트팩토리의 핵심 설비로, 작업자가 쉽게 프로그래밍하여 다양한 작업을 수행할 수 있는 특징을 가진다. 따라서 일반적인 설비 예지보전 방법과는 달리 다양한 작업에 따라 생성되는 데이터의 복잡한 패턴을 반영할 수 있는 형태의 PHM 기술이 적용되어야 한다. 본 연구에서는 협동 로봇의 체계적인 예지보전을 위해 협동 로봇에서 수행될 수 있는 작업을 분류하고, 이에 따른 예지보전 요구사항을 도출하여 협동 로봇의 작업 처리 성능을 평가할 수 있는 건전성 평가 메트릭을 설계하였다. 제안하는 평가 메트릭을 협동 로봇의 TCP 위치 데이터 분석을 통한 자동차 매트 제조 프로그램 성능평가에 적용하여, 협동 로봇의 적재 하중을 초과하는 하중 부여를 통해 유발된 건전성 저하를 분석하였다. 하중 부여 전후의 무하중 동작 구간에 대하여 낮은 수준의 건전성을 지닌 구간이 최소 44.7%에서 최대 79.5% 증가하였으며, 그에 따른 건전성 평가 점수는 5점 기준으로 최소 1.07점에서 최대 2.2점 감소함을 확인 하였다.">
+<meta name="DC.title" content="협동 로봇의 예지보전 요구사항 기반 건전성 평가 기법">
+<meta name="DC.title.alternative" content="Health Assessment Method Based on the Predictive Maintenance Requirements of a Collaborative Robot">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 249–256쪽</p>
+<h1>협동 로봇의 예지보전 요구사항 기반 건전성 평가 기법</h1>
+<p class="title-en" lang="en">Health Assessment Method Based on the Predictive Maintenance Requirements of a Collaborative Robot</p>
+<p class="authors">김진세, 유동연, 박예슬, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-040.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. Maintenance &amp; Repair, 2021-02-02 오후 2:10-3:00, Session 1</dd></div>
+<div><dt>쪽</dt><dd>249–256</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>협동 로봇은 스마트팩토리의 핵심 설비로, 작업자가 쉽게 프로그래밍하여 다양한 작업을 수행할 수 있는 특징을 가진다. 따라서 일반적인 설비 예지보전 방법과는 달리 다양한 작업에 따라 생성되는 데이터의 복잡한 패턴을 반영할 수 있는 형태의 PHM 기술이 적용되어야 한다. 본 연구에서는 협동 로봇의 체계적인 예지보전을 위해 협동 로봇에서 수행될 수 있는 작업을 분류하고, 이에 따른 예지보전 요구사항을 도출하여 협동 로봇의 작업 처리 성능을 평가할 수 있는 건전성 평가 메트릭을 설계하였다. 제안하는 평가 메트릭을 협동 로봇의 TCP 위치 데이터 분석을 통한 자동차 매트 제조 프로그램 성능평가에 적용하여, 협동 로봇의 적재 하중을 초과하는 하중 부여를 통해 유발된 건전성 저하를 분석하였다. 하중 부여 전후의 무하중 동작 구간에 대하여 낮은 수준의 건전성을 지닌 구간이 최소 44.7%에서 최대 79.5% 증가하였으며, 그에 따른 건전성 평가 점수는 5점 기준으로 최소 1.07점에서 최대 2.2점 감소함을 확인 하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-040,
+  title     = {협동 로봇의 예지보전 요구사항 기반 건전성 평가 기법},
+  author    = {김진세 and 유동연 and 박예슬 and 이정원},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {249--256},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-040.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

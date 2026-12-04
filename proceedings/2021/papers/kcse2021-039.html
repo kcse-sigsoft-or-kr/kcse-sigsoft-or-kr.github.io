@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>협동 로봇 고장 진단을 위한 요구사항 분석 및 블랙박스 설계 | KCSE 2021</title>
+<meta name="description" content="스마트팩토리는 제품의 불량이나 생산의 중단이 없이 최대 효율로 제품을 생산하는 것을 목표로 한다. 이를 위해 설비 기기에 대한 결함, 비정상, 고장에 대해 정확히 예측하는 것이 필수적으로 요구되지만 데이터를 통해 기기의 상태를 파악할 수 있지만 협동 로봇의 경우 수행된 작업에 따라 센싱되는 데이터의 패턴이 매우 상이하다. 따라서 다양한 센싱된 데이터에 대한 의미(예: 작업 종류, 상태, 통신 등)적인 분석을 위해서 체계적인 데이터 생성과 저장 체계가 필요하다. 따라서 본 논문에서는 이러한 데이터 블랙박스를 제안하는 것으로 협동 로봇">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-039.html">
+<meta name="citation_title" content="협동 로봇 고장 진단을 위한 요구사항 분석 및 블랙박스 설계">
+<meta name="citation_author" content="김양곤">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="유동연">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="박예슬">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="241">
+<meta name="citation_lastpage" content="248">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-039.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-039.html">
+<meta name="citation_abstract" content="스마트팩토리는 제품의 불량이나 생산의 중단이 없이 최대 효율로 제품을 생산하는 것을 목표로 한다. 이를 위해 설비 기기에 대한 결함, 비정상, 고장에 대해 정확히 예측하는 것이 필수적으로 요구되지만 데이터를 통해 기기의 상태를 파악할 수 있지만 협동 로봇의 경우 수행된 작업에 따라 센싱되는 데이터의 패턴이 매우 상이하다. 따라서 다양한 센싱된 데이터에 대한 의미(예: 작업 종류, 상태, 통신 등)적인 분석을 위해서 체계적인 데이터 생성과 저장 체계가 필요하다. 따라서 본 논문에서는 이러한 데이터 블랙박스를 제안하는 것으로 협동 로봇의 고장 진단을 수행하기 위한 제조 시나리오 및 데이터 생명주기에 따른 데이터 요구사항을 도출하고, 이를 기반으로 데이터 블랙박스를 구현한다. 본 연구에서는 블랙박스 개발을 위해 요구사항 기반의 5가지 세부 모듈과 2가지 데이터 생성 체계를 설계하였으며, 기존의 진단 방식에서 수행하던 1레벨 수준(센싱 정보) 정보를 제공할 뿐만 아니라, 2레벨 수준(작업 정보) 및 3레벨 수준(고장 정보)의 정보를 제공함으로써 효과적인 데이터 기반의 고장 진단을 보조함을 검증하였다.">
+<meta name="DC.title" content="협동 로봇 고장 진단을 위한 요구사항 분석 및 블랙박스 설계">
+<meta name="DC.title.alternative" content="Analysis of Requirements and Design of Blackbox for Fault Diagnosis of a Collaborative Robot">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 241–248쪽</p>
+<h1>협동 로봇 고장 진단을 위한 요구사항 분석 및 블랙박스 설계</h1>
+<p class="title-en" lang="en">Analysis of Requirements and Design of Blackbox for Fault Diagnosis of a Collaborative Robot</p>
+<p class="authors">김양곤, 유동연, 박예슬, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-039.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. Software Architecture, 2021-02-02 오후 1:10-2:00, Session 2</dd></div>
+<div><dt>쪽</dt><dd>241–248</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>스마트팩토리는 제품의 불량이나 생산의 중단이 없이 최대 효율로 제품을 생산하는 것을 목표로 한다. 이를 위해 설비 기기에 대한 결함, 비정상, 고장에 대해 정확히 예측하는 것이 필수적으로 요구되지만 데이터를 통해 기기의 상태를 파악할 수 있지만 협동 로봇의 경우 수행된 작업에 따라 센싱되는 데이터의 패턴이 매우 상이하다. 따라서 다양한 센싱된 데이터에 대한 의미(예: 작업 종류, 상태, 통신 등)적인 분석을 위해서 체계적인 데이터 생성과 저장 체계가 필요하다. 따라서 본 논문에서는 이러한 데이터 블랙박스를 제안하는 것으로 협동 로봇의 고장 진단을 수행하기 위한 제조 시나리오 및 데이터 생명주기에 따른 데이터 요구사항을 도출하고, 이를 기반으로 데이터 블랙박스를 구현한다. 본 연구에서는 블랙박스 개발을 위해 요구사항 기반의 5가지 세부 모듈과 2가지 데이터 생성 체계를 설계하였으며, 기존의 진단 방식에서 수행하던 1레벨 수준(센싱 정보) 정보를 제공할 뿐만 아니라, 2레벨 수준(작업 정보) 및 3레벨 수준(고장 정보)의 정보를 제공함으로써 효과적인 데이터 기반의 고장 진단을 보조함을 검증하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-039,
+  title     = {협동 로봇 고장 진단을 위한 요구사항 분석 및 블랙박스 설계},
+  author    = {김양곤 and 유동연 and 박예슬 and 이정원},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {241--248},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-039.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

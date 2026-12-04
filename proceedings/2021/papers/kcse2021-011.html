@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마코프 모델을 이용한 PM 추론 및 행위 분석 | KCSE 2021</title>
+<meta name="description" content="소프트웨어 개발 팀 프로젝트에서 PM은 계획, 개발 및 관리에 대한 책임을 가지므로 소통에 대하여 적극적이고 책임감이 강할 것으로 기대된다. 본 논문에서는 비대면으로 진행된 팀 프로젝트의 채팅 데이터를 받아 확률 모델 체킹으로 PM을 추론하였다. 총 11개의 모든 팀에서 실제 PM을 정확하게 추론하였으며, 확률 논리 언어로 명세한 질의의 확률을 통해 수치적으로 소통에 대해 적극적임을 확인하였다. 또한, 웹 기반 학습 관리 시스템(LMS)의 로그를 분석하여 PM과 이외의 팀원의 행위를 비교하였다. 그 결과 PM이 다른 팀원에 비하여 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-011.html">
+<meta name="citation_title" content="마코프 모델을 이용한 PM 추론 및 행위 분석">
+<meta name="citation_author" content="김소연">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="Tung La-Ngoc">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="권기현">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="83">
+<meta name="citation_lastpage" content="84">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-011.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-011.html">
+<meta name="citation_abstract" content="소프트웨어 개발 팀 프로젝트에서 PM은 계획, 개발 및 관리에 대한 책임을 가지므로 소통에 대하여 적극적이고 책임감이 강할 것으로 기대된다. 본 논문에서는 비대면으로 진행된 팀 프로젝트의 채팅 데이터를 받아 확률 모델 체킹으로 PM을 추론하였다. 총 11개의 모든 팀에서 실제 PM을 정확하게 추론하였으며, 확률 논리 언어로 명세한 질의의 확률을 통해 수치적으로 소통에 대해 적극적임을 확인하였다. 또한, 웹 기반 학습 관리 시스템(LMS)의 로그를 분석하여 PM과 이외의 팀원의 행위를 비교하였다. 그 결과 PM이 다른 팀원에 비하여 공지를 더 자주 확인 하는 등 책임감이 높음을 확인하였다.">
+<meta name="DC.title" content="마코프 모델을 이용한 PM 추론 및 행위 분석">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 83–84쪽</p>
+<h1>마코프 모델을 이용한 PM 추론 및 행위 분석</h1>
+<p class="authors">김소연, Tung La-Ngoc, 권기현 <span class="aff">(경기대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-011.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. Mining Software Repositories 2, 2021-02-02 오후 1:10-2:00, Session 1</dd></div>
+<div><dt>쪽</dt><dd>83–84</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 개발 팀 프로젝트에서 PM은 계획, 개발 및 관리에 대한 책임을 가지므로 소통에 대하여 적극적이고 책임감이 강할 것으로 기대된다. 본 논문에서는 비대면으로 진행된 팀 프로젝트의 채팅 데이터를 받아 확률 모델 체킹으로 PM을 추론하였다. 총 11개의 모든 팀에서 실제 PM을 정확하게 추론하였으며, 확률 논리 언어로 명세한 질의의 확률을 통해 수치적으로 소통에 대해 적극적임을 확인하였다. 또한, 웹 기반 학습 관리 시스템(LMS)의 로그를 분석하여 PM과 이외의 팀원의 행위를 비교하였다. 그 결과 PM이 다른 팀원에 비하여 공지를 더 자주 확인 하는 등 책임감이 높음을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-011,
+  title     = {마코프 모델을 이용한 PM 추론 및 행위 분석},
+  author    = {김소연 and Tung La-Ngoc and 권기현},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {83--84},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-011.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

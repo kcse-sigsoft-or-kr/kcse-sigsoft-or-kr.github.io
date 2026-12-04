@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCTV 영상 무결성 지원을 위한 대용량 이미지 블록체인 저장 방안 | KCSE 2021</title>
+<meta name="description" content="본 연구에서는 사회의 많은 범죄를 해결하기 위해 많이 사용되는 CCTV의 보안관리 부실과 내외부의 악의적 해킹공격으로 인한 영상정보 조작을 방지하기 위해 사설 블록체인을 기반으로 대용량 이미지 블록체인의 무결성을 지원하기 위한 방안을 제시한다. 첫 째로 Hyperledger Fabric을 기반으로 사설 블록체인을 구축하고 영상의 원본을 저장하기 위해 IPFS를 블록체인과 함께 운영한다. 다음으로 대용량 영상의 트랜잭션 최적화를 위해 영상의 I-Frame을 추출 후 이미지용 해쉬 알고리즘과 기존의 해쉬 알고리즘을 조합하여 Hash화를">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-023.html">
+<meta name="citation_title" content="CCTV 영상 무결성 지원을 위한 대용량 이미지 블록체인 저장 방안">
+<meta name="citation_author" content="김태영">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="김순태">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="강민구">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="송성한">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="홍준기">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="167">
+<meta name="citation_lastpage" content="170">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-023.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-023.html">
+<meta name="citation_abstract" content="본 연구에서는 사회의 많은 범죄를 해결하기 위해 많이 사용되는 CCTV의 보안관리 부실과 내외부의 악의적 해킹공격으로 인한 영상정보 조작을 방지하기 위해 사설 블록체인을 기반으로 대용량 이미지 블록체인의 무결성을 지원하기 위한 방안을 제시한다. 첫 째로 Hyperledger Fabric을 기반으로 사설 블록체인을 구축하고 영상의 원본을 저장하기 위해 IPFS를 블록체인과 함께 운영한다. 다음으로 대용량 영상의 트랜잭션 최적화를 위해 영상의 I-Frame을 추출 후 이미지용 해쉬 알고리즘과 기존의 해쉬 알고리즘을 조합하여 Hash화를 수행한다. 그 후 스마트 컨트랙트와 IPFS를 통해 비교하려는 영상의 조작 여부 확인 및 조작 된 부분을 알려주어 영상의 무결성 및 영상 조작의 설명을 가능하게 한다.">
+<meta name="DC.title" content="CCTV 영상 무결성 지원을 위한 대용량 이미지 블록체인 저장 방안">
+<meta name="DC.title.alternative" content="Large-capacity Image Blockchain Storage Approach for CCTV Video Integrity">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 167–170쪽</p>
+<h1>CCTV 영상 무결성 지원을 위한 대용량 이미지 블록체인 저장 방안</h1>
+<p class="title-en" lang="en">Large-capacity Image Blockchain Storage Approach for CCTV Video Integrity</p>
+<p class="authors">김태영, 김순태, 강민구, 송성한, 홍준기 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-023.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. Safety and Security, 2021-02-01 오후 3:10-4:00, Session 2</dd></div>
+<div><dt>쪽</dt><dd>167–170</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 사회의 많은 범죄를 해결하기 위해 많이 사용되는 CCTV의 보안관리 부실과 내외부의 악의적 해킹공격으로 인한 영상정보 조작을 방지하기 위해 사설 블록체인을 기반으로 대용량 이미지 블록체인의 무결성을 지원하기 위한 방안을 제시한다. 첫 째로 Hyperledger Fabric을 기반으로 사설 블록체인을 구축하고 영상의 원본을 저장하기 위해 IPFS를 블록체인과 함께 운영한다. 다음으로 대용량 영상의 트랜잭션 최적화를 위해 영상의 I-Frame을 추출 후 이미지용 해쉬 알고리즘과 기존의 해쉬 알고리즘을 조합하여 Hash화를 수행한다. 그 후 스마트 컨트랙트와 IPFS를 통해 비교하려는 영상의 조작 여부 확인 및 조작 된 부분을 알려주어 영상의 무결성 및 영상 조작의 설명을 가능하게 한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-023,
+  title     = {CCTV 영상 무결성 지원을 위한 대용량 이미지 블록체인 저장 방안},
+  author    = {김태영 and 김순태 and 강민구 and 송성한 and 홍준기},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {167--170},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-023.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

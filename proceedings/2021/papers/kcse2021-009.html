@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다중 사용자 모바일 엣지 클라우드 환경에서 강화학습을 사용한 효율적 서비스 마이그레이션 방법 | KCSE 2021</title>
+<meta name="description" content="모바일 엣지 클라우드(Mobile Edge Cloud, MEC)는 근거리에서 서비스를 제공함으로써 사용자가 낮은 통신지연시간의 서비스를 이용할 수 있게 한다. 하지만 사용자의 위치 이동 때문에 연결되어있는 MEC와의 거리가 멀어지게 되어 낮은 통신지연시간의 서비스를 이용할 수 없게 되는 경우에는 사용자와 근접한 곳에 있는 MEC로 새롭게 연결하여 낮은 통신지연시간의 서비스를 유지할 수 있다. 이때 새롭게 연결할 MEC의 상태에 따라 서비스 마이그레이션이 필요한 경우가 발생하며, 품질 저하 없이 서비스를 받기 위해서는 사용자의 위치를">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-009.html">
+<meta name="citation_title" content="다중 사용자 모바일 엣지 클라우드 환경에서 강화학습을 사용한 효율적 서비스 마이그레이션 방법">
+<meta name="citation_author" content="신준규">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="고인영">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="66">
+<meta name="citation_lastpage" content="74">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-009.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-009.html">
+<meta name="citation_abstract" content="모바일 엣지 클라우드(Mobile Edge Cloud, MEC)는 근거리에서 서비스를 제공함으로써 사용자가 낮은 통신지연시간의 서비스를 이용할 수 있게 한다. 하지만 사용자의 위치 이동 때문에 연결되어있는 MEC와의 거리가 멀어지게 되어 낮은 통신지연시간의 서비스를 이용할 수 없게 되는 경우에는 사용자와 근접한 곳에 있는 MEC로 새롭게 연결하여 낮은 통신지연시간의 서비스를 유지할 수 있다. 이때 새롭게 연결할 MEC의 상태에 따라 서비스 마이그레이션이 필요한 경우가 발생하며, 품질 저하 없이 서비스를 받기 위해서는 사용자의 위치를 예측하여 미리 서비스 마이그레이션을 수행해야 한다. 하지만 사용자의 미래 위치를 예측하기 위해서는 많은 양의 개인정보가 필요하다는 문제가 있다. 또한, 사용자의 위치를 예측하는 것 외에도 다중 사용자 환경에서 특정 MEC가 과부하 되는 현상을 막아야 하는 문제도 있다. 본 연구에서는 다중 사용자 환경에서 사용자와 MEC 사이의 거리, MEC의 가용 자원 상태 정보만을 활용하여 사용자의 위치와 MEC의 가용 자원을 예측함으로써 효율적인 서비스 마이그레이션이 가능하도록 하는 방법을 제안한다. 또한, 실제 환경에서 수집된 위치 데이터를 활용한 실험을 통해 본 연구에서 제시하는 모델이 효율적으로 동작함을 확인하였다.">
+<meta name="DC.title" content="다중 사용자 모바일 엣지 클라우드 환경에서 강화학습을 사용한 효율적 서비스 마이그레이션 방법">
+<meta name="DC.title.alternative" content="Efficient Service Migration Using Reinforcement Learning in Multi-user Mobile Edge Clouds">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 66–74쪽</p>
+<h1>다중 사용자 모바일 엣지 클라우드 환경에서 강화학습을 사용한 효율적 서비스 마이그레이션 방법</h1>
+<p class="title-en" lang="en">Efficient Service Migration Using Reinforcement Learning in Multi-user Mobile Edge Clouds</p>
+<p class="authors">신준규, 고인영 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-009.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. Software Testing 2, 2021-02-01 오후 5:10-6:00, Session 1</dd></div>
+<div><dt>쪽</dt><dd>66–74</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>모바일 엣지 클라우드(Mobile Edge Cloud, MEC)는 근거리에서 서비스를 제공함으로써 사용자가 낮은 통신지연시간의 서비스를 이용할 수 있게 한다. 하지만 사용자의 위치 이동 때문에 연결되어있는 MEC와의 거리가 멀어지게 되어 낮은 통신지연시간의 서비스를 이용할 수 없게 되는 경우에는 사용자와 근접한 곳에 있는 MEC로 새롭게 연결하여 낮은 통신지연시간의 서비스를 유지할 수 있다. 이때 새롭게 연결할 MEC의 상태에 따라 서비스 마이그레이션이 필요한 경우가 발생하며, 품질 저하 없이 서비스를 받기 위해서는 사용자의 위치를 예측하여 미리 서비스 마이그레이션을 수행해야 한다. 하지만 사용자의 미래 위치를 예측하기 위해서는 많은 양의 개인정보가 필요하다는 문제가 있다. 또한, 사용자의 위치를 예측하는 것 외에도 다중 사용자 환경에서 특정 MEC가 과부하 되는 현상을 막아야 하는 문제도 있다. 본 연구에서는 다중 사용자 환경에서 사용자와 MEC 사이의 거리, MEC의 가용 자원 상태 정보만을 활용하여 사용자의 위치와 MEC의 가용 자원을 예측함으로써 효율적인 서비스 마이그레이션이 가능하도록 하는 방법을 제안한다. 또한, 실제 환경에서 수집된 위치 데이터를 활용한 실험을 통해 본 연구에서 제시하는 모델이 효율적으로 동작함을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-009,
+  title     = {다중 사용자 모바일 엣지 클라우드 환경에서 강화학습을 사용한 효율적 서비스 마이그레이션 방법},
+  author    = {신준규 and 고인영},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {66--74},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-009.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

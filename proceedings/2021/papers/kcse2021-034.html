@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TF-IDF 기반 유사도 측정 기법을 이용한 KAI 산업체 요구사항 매핑 테스트케이스 추천 시스템 | KCSE 2021</title>
+<meta name="description" content="KAI 산업체는 항공 전자 분야에서 항공기 설계를 위한 요구 사항과 테스트케이스의 추적성 매핑 관계를 요구 사항 추적성 관리 시스템을 사용하여 관리한다. 이 중에는 요구 사항 Ri에 대한 테스트케이스 Ti의 매핑도 존재한다. KAI 산업체의 테스터들은 이 매핑 관계를 통해 새로운 요구 사항이 들어왔을 때 이와 유사한 내용의 테스트케이스를 추천 받아 새로운 요구 사항에 대한 테스트케이스를 추가할 위치를 찾기를 원한다. 본 논문에서는 해당 KAI 산업체를 위해 요구 사항과 테스트케이스 간의 매핑 관계를 분석하고, TF-IDF를 통한 유">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-034.html">
+<meta name="citation_title" content="TF-IDF 기반 유사도 측정 기법을 이용한 KAI 산업체 요구사항 매핑 테스트케이스 추천 시스템">
+<meta name="citation_author" content="주가희">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="이효원">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="박지성">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="구나영">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="장혁">
+<meta name="citation_author_institution" content="KAI">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="208">
+<meta name="citation_lastpage" content="217">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-034.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-034.html">
+<meta name="citation_abstract" content="KAI 산업체는 항공 전자 분야에서 항공기 설계를 위한 요구 사항과 테스트케이스의 추적성 매핑 관계를 요구 사항 추적성 관리 시스템을 사용하여 관리한다. 이 중에는 요구 사항 Ri에 대한 테스트케이스 Ti의 매핑도 존재한다. KAI 산업체의 테스터들은 이 매핑 관계를 통해 새로운 요구 사항이 들어왔을 때 이와 유사한 내용의 테스트케이스를 추천 받아 새로운 요구 사항에 대한 테스트케이스를 추가할 위치를 찾기를 원한다. 본 논문에서는 해당 KAI 산업체를 위해 요구 사항과 테스트케이스 간의 매핑 관계를 분석하고, TF-IDF를 통한 유사도 측정을 이용하여 테스트케이스를 추천하는 시스템을 제안한다. 테스트케이스 추천을 위한 유사도 측정 방안으로 TF-IDF 방법을 이용한 기본 유사도 측정 방법, 요구 사항과 입력된 요구 사항의 유사도 측정 방법, 테스트케이스와 입력된 요구 사항의 유사도 측정 방법을 점진적으로 제시하고 본 시스템과 가장 적합한 유사도 측정 방법을 결정한다.">
+<meta name="DC.title" content="TF-IDF 기반 유사도 측정 기법을 이용한 KAI 산업체 요구사항 매핑 테스트케이스 추천 시스템">
+<meta name="DC.title.alternative" content="using TF-IDF based Similarity Measurement Techniques">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 208–217쪽</p>
+<h1>TF-IDF 기반 유사도 측정 기법을 이용한 KAI 산업체 요구사항 매핑 테스트케이스 추천 시스템</h1>
+<p class="title-en" lang="en">using TF-IDF based Similarity Measurement Techniques</p>
+<p class="authors">주가희, 이효원, 박지성, 구나영 <span class="aff">(경상대)</span>, 장혁 <span class="aff">(KAI)</span>, 이선아 <span class="aff">(경상대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-034.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. Software Testing 2, 2021-02-01 오후 5:10-6:00, Session 1</dd></div>
+<div><dt>쪽</dt><dd>208–217</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>KAI 산업체는 항공 전자 분야에서 항공기 설계를 위한 요구 사항과 테스트케이스의 추적성 매핑 관계를 요구 사항 추적성 관리 시스템을 사용하여 관리한다. 이 중에는 요구 사항 Ri에 대한 테스트케이스 Ti의 매핑도 존재한다. KAI 산업체의 테스터들은 이 매핑 관계를 통해 새로운 요구 사항이 들어왔을 때 이와 유사한 내용의 테스트케이스를 추천 받아 새로운 요구 사항에 대한 테스트케이스를 추가할 위치를 찾기를 원한다. 본 논문에서는 해당 KAI 산업체를 위해 요구 사항과 테스트케이스 간의 매핑 관계를 분석하고, TF-IDF를 통한 유사도 측정을 이용하여 테스트케이스를 추천하는 시스템을 제안한다. 테스트케이스 추천을 위한 유사도 측정 방안으로 TF-IDF 방법을 이용한 기본 유사도 측정 방법, 요구 사항과 입력된 요구 사항의 유사도 측정 방법, 테스트케이스와 입력된 요구 사항의 유사도 측정 방법을 점진적으로 제시하고 본 시스템과 가장 적합한 유사도 측정 방법을 결정한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>The department of avionics in KAI (Korea Aerospace Industries) manages the mapping relationships between requirements and test cases for aircraft design by using requirement traceability management system, where is a mapping relationship of test case Ti for requirements Ri. Through this mapping relationship, KAI testers want to add test cases for new requirements by getting the recommendation of test cases in similar contents to the new requirements. In this paper, we analyze the mapping relationships between requirements and test cases and also propose a system that recommends test cases by using similarity measurements through TF-IDF. As a similarity measurement method for recommendation of test cases, we gradually present a basic similarity measurement method using TF-IDF method, a weighting method, and a similarity measurement method by extracting keyword from test cases to determine the most suitable similarity measurement method for this system.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-034,
+  title     = {TF-IDF 기반 유사도 측정 기법을 이용한 KAI 산업체 요구사항 매핑 테스트케이스 추천 시스템},
+  author    = {주가희 and 이효원 and 박지성 and 구나영 and 장혁 and 이선아},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {208--217},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-034.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

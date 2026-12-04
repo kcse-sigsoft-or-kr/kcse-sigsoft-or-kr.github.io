@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>입력 키워드 추출을 통한 뮤테이션 기반 Fuzzing의 성능 향상 | KCSE 2021</title>
+<meta name="description" content="본 논문은 퍼징(fuzzing)을 통한 보다 효과적인 테스트 입력 생성을 위하여 퍼징에 사용되는 테스트 입력 값(seed input)에서 특정 분기 달성에 결정적인 역할을 하는 부분문자열을 입력 키워드로 자동 추출하고, 이를 향후 뮤테이션 과정에 사용하여 분기 커버리지를 향상하는 새로운 방법을 제안한다. 입력 키워드를 사용자가 제공하거나 혹은 테스트 대상 프로그램의 정적 정보를 활용하여 추출하는 이전 방식과 달리, 본 논문이 제안하는 방법은 동적 테인트 분석(dynamic taint analysis)을 통해 입력 텍스트로부터 입력 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-032.html">
+<meta name="citation_title" content="입력 키워드 추출을 통한 뮤테이션 기반 Fuzzing의 성능 향상">
+<meta name="citation_author" content="조정인">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="홍신">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="201">
+<meta name="citation_lastpage" content="203">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-032.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-032.html">
+<meta name="citation_abstract" content="본 논문은 퍼징(fuzzing)을 통한 보다 효과적인 테스트 입력 생성을 위하여 퍼징에 사용되는 테스트 입력 값(seed input)에서 특정 분기 달성에 결정적인 역할을 하는 부분문자열을 입력 키워드로 자동 추출하고, 이를 향후 뮤테이션 과정에 사용하여 분기 커버리지를 향상하는 새로운 방법을 제안한다. 입력 키워드를 사용자가 제공하거나 혹은 테스트 대상 프로그램의 정적 정보를 활용하여 추출하는 이전 방식과 달리, 본 논문이 제안하는 방법은 동적 테인트 분석(dynamic taint analysis)을 통해 입력 텍스트로부터 입력 키워드를 자동 추출한다. 본 연구는 제안하는 기법을 Angora 퍼저에 구현하였고, djpeg을 대상으로 한 실험에서 17.6%의 문맥-분기 커버리지 향상을 확인할 수 있었다.">
+<meta name="DC.title" content="입력 키워드 추출을 통한 뮤테이션 기반 Fuzzing의 성능 향상">
+<meta name="DC.title.alternative" content="Improving Mutation-based Fuzzing by Input Keyword Extraction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 201–203쪽</p>
+<h1>입력 키워드 추출을 통한 뮤테이션 기반 Fuzzing의 성능 향상</h1>
+<p class="title-en" lang="en">Improving Mutation-based Fuzzing by Input Keyword Extraction</p>
+<p class="authors">조정인, 홍신 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-032.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. Software Testing 3, 2021-02-02 오전 11:00-11:50, Session 2</dd></div>
+<div><dt>쪽</dt><dd>201–203</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 퍼징(fuzzing)을 통한 보다 효과적인 테스트 입력 생성을 위하여 퍼징에 사용되는 테스트 입력 값(seed input)에서 특정 분기 달성에 결정적인 역할을 하는 부분문자열을 입력 키워드로 자동 추출하고, 이를 향후 뮤테이션 과정에 사용하여 분기 커버리지를 향상하는 새로운 방법을 제안한다. 입력 키워드를 사용자가 제공하거나 혹은 테스트 대상 프로그램의 정적 정보를 활용하여 추출하는 이전 방식과 달리, 본 논문이 제안하는 방법은 동적 테인트 분석(dynamic taint analysis)을 통해 입력 텍스트로부터 입력 키워드를 자동 추출한다. 본 연구는 제안하는 기법을 Angora 퍼저에 구현하였고, djpeg을 대상으로 한 실험에서 17.6%의 문맥-분기 커버리지 향상을 확인할 수 있었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-032,
+  title     = {입력 키워드 추출을 통한 뮤테이션 기반 Fuzzing의 성능 향상},
+  author    = {조정인 and 홍신},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {201--203},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-032.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

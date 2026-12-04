@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML을 활용한 Adaptive Streaming 재생 동기화 | KCSE 2021</title>
+<meta name="description" content="디스플레이 산업 중 비디오월 등의 디지털 사이니즈 제품들에서는 복수의 디스플레이에서 영상을 실시간으로 동시 재생하는 “동기화 재생” 기능이 사용되고 있다. 최근들어 미디어 스트리밍 방식의 동기화 재생에 대한 요구가 늘고 있으며, 이에 대한 솔루션으로는 Server-Side 기반의 IP Multicast 방식이 주로 사용된다. 하지만 IP Multicast 방식은 강력한 서버 성능, 안정적인 네트워크 대역폭 등 충분한 수준의 네트워크 인프라가 요구되며, 해당 스트리밍 프로토콜에 대한 이해를 바탕으로 한 복잡한 구현 난이도로 인해 주로">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-004.html">
+<meta name="citation_title" content="ML을 활용한 Adaptive Streaming 재생 동기화">
+<meta name="citation_author" content="송기혁">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="34">
+<meta name="citation_lastpage" content="41">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-004.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-004.html">
+<meta name="citation_abstract" content="디스플레이 산업 중 비디오월 등의 디지털 사이니즈 제품들에서는 복수의 디스플레이에서 영상을 실시간으로 동시 재생하는 “동기화 재생” 기능이 사용되고 있다. 최근들어 미디어 스트리밍 방식의 동기화 재생에 대한 요구가 늘고 있으며, 이에 대한 솔루션으로는 Server-Side 기반의 IP Multicast 방식이 주로 사용된다. 하지만 IP Multicast 방식은 강력한 서버 성능, 안정적인 네트워크 대역폭 등 충분한 수준의 네트워크 인프라가 요구되며, 해당 스트리밍 프로토콜에 대한 이해를 바탕으로 한 복잡한 구현 난이도로 인해 주로 상용 미디어 솔루션 업체에 의해 제공이 되고 있다. 이에 본 연구는 현재 스트리밍 분야에서 널리 사용되고 있는 “HTTP 기반 적응형 스트리밍(HTTP Adaptive Streaming, HAS)” 즉 Client-Side 기반의 동기화 재생 솔루션을 제안한다. 본 연구에서는 오픈소스 기반의 HTML5 미디어 Player 형태로 동기화 재생 솔루션을 구현하며, 동기화 재생에 반드시 요구되는 통일성, 실시간성을 확보하기 위해 해결해야만하는 난제들을 휴리스틱과 머신러닝 두 가지 방식으로 접근하여 그 성능을 비교한다. 해당 솔루션은 표준 웹 기술을 사용하기 때문에 응용이 쉽고, 클라이언트 구현을 중심으로 일반적인 네트워크 환경에서도 서비스가 가능하며, 기존 HAS의 장점을 그대로 가져와 변화하는 네트워크 환경에 맞춰 동기화 재생을 할 수 있다.">
+<meta name="DC.title" content="ML을 활용한 Adaptive Streaming 재생 동기화">
+<meta name="DC.title.alternative" content="Synchronization Playback of Adaptive Streaming on Multiple Clients using ML">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 34–41쪽</p>
+<h1>ML을 활용한 Adaptive Streaming 재생 동기화</h1>
+<p class="title-en" lang="en">Synchronization Playback of Adaptive Streaming on Multiple Clients using ML</p>
+<p class="authors">송기혁, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-004.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. SE &amp; Machine Learning 1, 2021-02-01 오후 4:10-5:00, Session 2</dd></div>
+<div><dt>쪽</dt><dd>34–41</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>디스플레이 산업 중 비디오월 등의 디지털 사이니즈 제품들에서는 복수의 디스플레이에서 영상을 실시간으로 동시 재생하는 “동기화 재생” 기능이 사용되고 있다. 최근들어 미디어 스트리밍 방식의 동기화 재생에 대한 요구가 늘고 있으며, 이에 대한 솔루션으로는 Server-Side 기반의 IP Multicast 방식이 주로 사용된다. 하지만 IP Multicast 방식은 강력한 서버 성능, 안정적인 네트워크 대역폭 등 충분한 수준의 네트워크 인프라가 요구되며, 해당 스트리밍 프로토콜에 대한 이해를 바탕으로 한 복잡한 구현 난이도로 인해 주로 상용 미디어 솔루션 업체에 의해 제공이 되고 있다. 이에 본 연구는 현재 스트리밍 분야에서 널리 사용되고 있는 “HTTP 기반 적응형 스트리밍(HTTP Adaptive Streaming, HAS)” 즉 Client-Side 기반의 동기화 재생 솔루션을 제안한다. 본 연구에서는 오픈소스 기반의 HTML5 미디어 Player 형태로 동기화 재생 솔루션을 구현하며, 동기화 재생에 반드시 요구되는 통일성, 실시간성을 확보하기 위해 해결해야만하는 난제들을 휴리스틱과 머신러닝 두 가지 방식으로 접근하여 그 성능을 비교한다. 해당 솔루션은 표준 웹 기술을 사용하기 때문에 응용이 쉽고, 클라이언트 구현을 중심으로 일반적인 네트워크 환경에서도 서비스가 가능하며, 기존 HAS의 장점을 그대로 가져와 변화하는 네트워크 환경에 맞춰 동기화 재생을 할 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-004,
+  title     = {ML을 활용한 Adaptive Streaming 재생 동기화},
+  author    = {송기혁 and 백종문},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {34--41},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-004.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

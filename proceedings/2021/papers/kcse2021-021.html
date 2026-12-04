@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>효율적인 웹 정보 수집을 위한 강화학습 기반 스케줄러 설계 | KCSE 2021</title>
+<meta name="description" content="국내의 가격 비교 검색 서비스가 활성화되어 있지만, 상품 옵션을 포함한 상세 정보는 제공하지 않고 있다. 특히 신발 관련 사이즈별 재고와 옵션 가격을 검색하는데 있어서 상당한 시간과 노력이 필요한 상황이다. 이를 개선하기 위해, 각 쇼핑몰들의 상세 정보로부터 신발의 사이즈별 재고와 판매가를 주기적으로 수집하고, 이를 검색할 수 있는 정보화 시스템 구축에 대한 요구가 있다. 하지만 수천 가지 각기 다른 신발 모델에 등록된 수천 만개의 개별 사이트로부터 상세 정보를 주기적으로 수집하여 처리할 경우 상당한 트래픽 용량과 컴퓨팅 자원이 필">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-021.html">
+<meta name="citation_title" content="효율적인 웹 정보 수집을 위한 강화학습 기반 스케줄러 설계">
+<meta name="citation_author" content="정대욱">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="155">
+<meta name="citation_lastpage" content="162">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-021.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-021.html">
+<meta name="citation_abstract" content="국내의 가격 비교 검색 서비스가 활성화되어 있지만, 상품 옵션을 포함한 상세 정보는 제공하지 않고 있다. 특히 신발 관련 사이즈별 재고와 옵션 가격을 검색하는데 있어서 상당한 시간과 노력이 필요한 상황이다. 이를 개선하기 위해, 각 쇼핑몰들의 상세 정보로부터 신발의 사이즈별 재고와 판매가를 주기적으로 수집하고, 이를 검색할 수 있는 정보화 시스템 구축에 대한 요구가 있다. 하지만 수천 가지 각기 다른 신발 모델에 등록된 수천 만개의 개별 사이트로부터 상세 정보를 주기적으로 수집하여 처리할 경우 상당한 트래픽 용량과 컴퓨팅 자원이 필요할 것으로 예상되어 그 실효성에 문제가 있다. 이에 이 논문에서는 상세 검색 서비스 품질을 상당히 높게 유지하면서도, 각 페이지별 수집 주기를 획기적으로 줄일 수 있는 강화학습 기반 스케줄러를 제안하고 있다. 이를 위해 최신 심층강화학습 모델인 IQN (Implicit Quantile Networks) 네트워크를 이용하여, 매 주기마다 페이지별 수집 여부를 결정하는 에이전트와 페이지 수집을 처리하는 작업 스케줄러를 도입하였다. 검증은 국내 온라인 쇼핑몰에서 판매되는 인기 신발 모델들의 상품 페이지를 매 주기마다 실제 수집된 상세 정보를 기초하여, 강화학습으로 수집된 데이터와 비교 진행하였다. 그 결과 강화학습을 이용한 작업 스케줄러가 높은 가격 비교 검색 품질을 유지하면서도 상당히 많은 양의 트래픽을 줄일 수 있음을 보이고 있다.">
+<meta name="DC.title" content="효율적인 웹 정보 수집을 위한 강화학습 기반 스케줄러 설계">
+<meta name="DC.title.alternative" content="Design of Reinforcement Learning-Based Scheduler for Efficient Web Crawling">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 155–162쪽</p>
+<h1>효율적인 웹 정보 수집을 위한 강화학습 기반 스케줄러 설계</h1>
+<p class="title-en" lang="en">Design of Reinforcement Learning-Based Scheduler for Efficient Web Crawling</p>
+<p class="authors">정대욱, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-021.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. Maintenance &amp; Architecture, 2021-02-02 오후 2:10-3:00, Session 2</dd></div>
+<div><dt>쪽</dt><dd>155–162</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>국내의 가격 비교 검색 서비스가 활성화되어 있지만, 상품 옵션을 포함한 상세 정보는 제공하지 않고 있다. 특히 신발 관련 사이즈별 재고와 옵션 가격을 검색하는데 있어서 상당한 시간과 노력이 필요한 상황이다. 이를 개선하기 위해, 각 쇼핑몰들의 상세 정보로부터 신발의 사이즈별 재고와 판매가를 주기적으로 수집하고, 이를 검색할 수 있는 정보화 시스템 구축에 대한 요구가 있다. 하지만 수천 가지 각기 다른 신발 모델에 등록된 수천 만개의 개별 사이트로부터 상세 정보를 주기적으로 수집하여 처리할 경우 상당한 트래픽 용량과 컴퓨팅 자원이 필요할 것으로 예상되어 그 실효성에 문제가 있다. 이에 이 논문에서는 상세 검색 서비스 품질을 상당히 높게 유지하면서도, 각 페이지별 수집 주기를 획기적으로 줄일 수 있는 강화학습 기반 스케줄러를 제안하고 있다. 이를 위해 최신 심층강화학습 모델인 IQN (Implicit Quantile Networks) 네트워크를 이용하여, 매 주기마다 페이지별 수집 여부를 결정하는 에이전트와 페이지 수집을 처리하는 작업 스케줄러를 도입하였다. 검증은 국내 온라인 쇼핑몰에서 판매되는 인기 신발 모델들의 상품 페이지를 매 주기마다 실제 수집된 상세 정보를 기초하여, 강화학습으로 수집된 데이터와 비교 진행하였다. 그 결과 강화학습을 이용한 작업 스케줄러가 높은 가격 비교 검색 품질을 유지하면서도 상당히 많은 양의 트래픽을 줄일 수 있음을 보이고 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-021,
+  title     = {효율적인 웹 정보 수집을 위한 강화학습 기반 스케줄러 설계},
+  author    = {정대욱 and 백종문},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {155--162},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-021.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

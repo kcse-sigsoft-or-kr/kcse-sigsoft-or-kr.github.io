@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이슈 관리를 위한 다중 레이블 분류 봇 | KCSE 2021</title>
+<meta name="description" content="많은 개발자들이 오픈 소스 소프트웨어를 개발할 때 사용하는 GitHub 플랫폼은 이슈 관리 시스템을 제공한다. 이 시스템을 활용하여 관련자들은 소프트웨어 문제가 생기거나 기능적인 요청을 이슈로 보고할 수 있다. GitHub 이슈 관리 시스템은 이슈 보고서 양식 작성을 제공하고 개발자들이 레이블을 만들어 이슈를 분류하도록 허용한다. 그러나 레이블링 작업은 수작업으로 이루어지기 때문에 많은 노력이 들어가고 부정확한 레이블링이 쉽게 발생할 수 있다. 유명한 프로젝트의 경우 하루에 수십 개에서 수백 개의 이슈보고서가 작성되는데 개발자가 이">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-016.html">
+<meta name="citation_title" content="이슈 관리를 위한 다중 레이블 분류 봇">
+<meta name="citation_author" content="박도제">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="양혜진">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="최광현">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="강성원">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="118">
+<meta name="citation_lastpage" content="119">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-016.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-016.html">
+<meta name="citation_abstract" content="많은 개발자들이 오픈 소스 소프트웨어를 개발할 때 사용하는 GitHub 플랫폼은 이슈 관리 시스템을 제공한다. 이 시스템을 활용하여 관련자들은 소프트웨어 문제가 생기거나 기능적인 요청을 이슈로 보고할 수 있다. GitHub 이슈 관리 시스템은 이슈 보고서 양식 작성을 제공하고 개발자들이 레이블을 만들어 이슈를 분류하도록 허용한다. 그러나 레이블링 작업은 수작업으로 이루어지기 때문에 많은 노력이 들어가고 부정확한 레이블링이 쉽게 발생할 수 있다. 유명한 프로젝트의 경우 하루에 수십 개에서 수백 개의 이슈보고서가 작성되는데 개발자가 이슈 보고서를 직접 읽고 피드백을 주기 위해서는 많은 노력과 시간 이 요구된다. 이러한 문제점을 해결하기 위한 기존 연구로 단일한 레이블을 붙이는 연구들이 존재한다. 그러나 실제 이슈 보고서에는 여러 개의 레이블이 붙어야 하는 이슈 보고서들도 적지 않게 존재한다. 따라서 본 연구에서는 GitHub 프로젝트 관리자들이 이슈 보고서를 읽고 피드백 주는데 들이는 노력을 줄일 수 있도록 복수개의 레이블을 자동으로 붙이는 다중 레이블링 봇을 제안한다.">
+<meta name="DC.title" content="이슈 관리를 위한 다중 레이블 분류 봇">
+<meta name="DC.title.alternative" content="A Multi-label Classification Bot for Issue Management">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 118–119쪽</p>
+<h1>이슈 관리를 위한 다중 레이블 분류 봇</h1>
+<p class="title-en" lang="en">A Multi-label Classification Bot for Issue Management</p>
+<p class="authors">박도제, 양혜진, 최광현, 이선아 <span class="aff">(경상대)</span>, 강성원 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-016.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. Maintenance &amp; Architecture, 2021-02-02 오후 2:10-3:00, Session 2</dd></div>
+<div><dt>쪽</dt><dd>118–119</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>많은 개발자들이 오픈 소스 소프트웨어를 개발할 때 사용하는 GitHub 플랫폼은 이슈 관리 시스템을 제공한다. 이 시스템을 활용하여 관련자들은 소프트웨어 문제가 생기거나 기능적인 요청을 이슈로 보고할 수 있다. GitHub 이슈 관리 시스템은 이슈 보고서 양식 작성을 제공하고 개발자들이 레이블을 만들어 이슈를 분류하도록 허용한다. 그러나 레이블링 작업은 수작업으로 이루어지기 때문에 많은 노력이 들어가고 부정확한 레이블링이 쉽게 발생할 수 있다. 유명한 프로젝트의 경우 하루에 수십 개에서 수백 개의 이슈보고서가 작성되는데 개발자가 이슈 보고서를 직접 읽고 피드백을 주기 위해서는 많은 노력과 시간 이 요구된다. 이러한 문제점을 해결하기 위한 기존 연구로 단일한 레이블을 붙이는 연구들이 존재한다. 그러나 실제 이슈 보고서에는 여러 개의 레이블이 붙어야 하는 이슈 보고서들도 적지 않게 존재한다. 따라서 본 연구에서는 GitHub 프로젝트 관리자들이 이슈 보고서를 읽고 피드백 주는데 들이는 노력을 줄일 수 있도록 복수개의 레이블을 자동으로 붙이는 다중 레이블링 봇을 제안한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-016,
+  title     = {이슈 관리를 위한 다중 레이블 분류 봇},
+  author    = {박도제 and 양혜진 and 최광현 and 이선아 and 강성원},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {118--119},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-016.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

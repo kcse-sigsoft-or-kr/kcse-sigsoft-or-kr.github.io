@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유스케이스를 이용한 키워드 기반 테스팅 방안 | KCSE 2021</title>
+<meta name="description" content="키워드 기반 테스트는 값을 기반으로 하는 테스팅 방법과는 달리 키워드를 이용하여 개발자가 아니더라 도 쉽게 테스트 케이스를 작성하고 재사용성이 높다는 면에서 최근 관심을 끌고 있다. 하지만 키워드를 추출하기에 적합한 힌트가 되는 것이 불분명하고, 실행된 소프트웨어를 사용하여 키워드 테스트 케이스를 작성하는 것은 불규칙적이다. 이러한 불편함을 최소화 하기 위해 본 연구에서는 유스케이스에서 키워드를 추출하여 키워드 기반 테스트 케이스를 작성하기 쉽게 만드는 방안을 제안한다. 키워드 기반 테스트 케이스는 오픈소스 기반인 로봇프레임워크를 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-015.html">
+<meta name="citation_title" content="유스케이스를 이용한 키워드 기반 테스팅 방안">
+<meta name="citation_author" content="최승훈">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_author" content="최은만">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="110">
+<meta name="citation_lastpage" content="117">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-015.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-015.html">
+<meta name="citation_abstract" content="키워드 기반 테스트는 값을 기반으로 하는 테스팅 방법과는 달리 키워드를 이용하여 개발자가 아니더라 도 쉽게 테스트 케이스를 작성하고 재사용성이 높다는 면에서 최근 관심을 끌고 있다. 하지만 키워드를 추출하기에 적합한 힌트가 되는 것이 불분명하고, 실행된 소프트웨어를 사용하여 키워드 테스트 케이스를 작성하는 것은 불규칙적이다. 이러한 불편함을 최소화 하기 위해 본 연구에서는 유스케이스에서 키워드를 추출하여 키워드 기반 테스트 케이스를 작성하기 쉽게 만드는 방안을 제안한다. 키워드 기반 테스트 케이스는 오픈소스 기반인 로봇프레임워크를 기준으로 작성되었으며, 유스케이스 다이어그램과 명세 를 확인 후 본 논문에서 주장하는 방법과 규칙에 따라 절차대로 작성하여 키워드 기반 테스팅의 단점을 줄이고 장점을 극대화할 수 있게 하였다. 3장에서는 본 논문에서 제안하는 유스케이스에서 테스트 키워드를 추출하는 방법과 테스트 케이스를 라이브러리화 하여 자동화 하는 방법에 대한 기술을 설명한다. 4장에서는 3장에서 언급한 기법을 사용하여 적용한 방법을 정리하여 설명한다. 마지막으로 5장에서 논문의 결론을 이야기한다.">
+<meta name="DC.title" content="유스케이스를 이용한 키워드 기반 테스팅 방안">
+<meta name="DC.title.alternative" content="Keyword-Driven Testing Method Using Use Cases">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 110–117쪽</p>
+<h1>유스케이스를 이용한 키워드 기반 테스팅 방안</h1>
+<p class="title-en" lang="en">Keyword-Driven Testing Method Using Use Cases</p>
+<p class="authors">최승훈, 최은만 <span class="aff">(동국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-015.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A0. Software Testing 1, 2021-02-01 오후 2:10-3:00, Session 1</dd></div>
+<div><dt>쪽</dt><dd>110–117</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>키워드 기반 테스트는 값을 기반으로 하는 테스팅 방법과는 달리 키워드를 이용하여 개발자가 아니더라 도 쉽게 테스트 케이스를 작성하고 재사용성이 높다는 면에서 최근 관심을 끌고 있다. 하지만 키워드를 추출하기에 적합한 힌트가 되는 것이 불분명하고, 실행된 소프트웨어를 사용하여 키워드 테스트 케이스를 작성하는 것은 불규칙적이다. 이러한 불편함을 최소화 하기 위해 본 연구에서는 유스케이스에서 키워드를 추출하여 키워드 기반 테스트 케이스를 작성하기 쉽게 만드는 방안을 제안한다. 키워드 기반 테스트 케이스는 오픈소스 기반인 로봇프레임워크를 기준으로 작성되었으며, 유스케이스 다이어그램과 명세 를 확인 후 본 논문에서 주장하는 방법과 규칙에 따라 절차대로 작성하여 키워드 기반 테스팅의 단점을 줄이고 장점을 극대화할 수 있게 하였다. 3장에서는 본 논문에서 제안하는 유스케이스에서 테스트 키워드를 추출하는 방법과 테스트 케이스를 라이브러리화 하여 자동화 하는 방법에 대한 기술을 설명한다. 4장에서는 3장에서 언급한 기법을 사용하여 적용한 방법을 정리하여 설명한다. 마지막으로 5장에서 논문의 결론을 이야기한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-015,
+  title     = {유스케이스를 이용한 키워드 기반 테스팅 방안},
+  author    = {최승훈 and 최은만},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {110--117},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-015.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

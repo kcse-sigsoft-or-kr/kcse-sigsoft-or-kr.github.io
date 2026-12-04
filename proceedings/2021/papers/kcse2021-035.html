@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결함 데이터 수집 통합 프레임워크 | KCSE 2021</title>
+<meta name="description" content="4차산업혁명이후, 소프트웨어의시장이급성장함에따라소프트웨어품질향상이중요해지고있다. 이에따라결함 예측에관한연구도활발히진행되고있다. 하지만현재로서는결함예측연구에필요한결함데이터를수집하는공개된 프레임워크를찾기어렵다는문제점이있다. 따라서본논문에서는연구자들이나개발자들이결함관련연구들을위해 편리하게활용할수있는결함데이터수집통합프레임워크를구현하였다. 본프레임워크에서는결함을수정한정보, 결함 정보, 메트릭정보, 최종적으로결함인지아닌지레이블링된파일과머신러닝을돌릴수있는파일을수집한다. 본프레임워크 통해 결함 예측 연구와 실험에 필요한 결함 정보들을 누구나 손쉽">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-035.html">
+<meta name="citation_title" content="결함 데이터 수집 통합 프레임워크">
+<meta name="citation_author" content="한주희">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="윤수빈">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="양수진">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="218">
+<meta name="citation_lastpage" content="222">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-035.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-035.html">
+<meta name="citation_abstract" content="4차산업혁명이후, 소프트웨어의시장이급성장함에따라소프트웨어품질향상이중요해지고있다. 이에따라결함 예측에관한연구도활발히진행되고있다. 하지만현재로서는결함예측연구에필요한결함데이터를수집하는공개된 프레임워크를찾기어렵다는문제점이있다. 따라서본논문에서는연구자들이나개발자들이결함관련연구들을위해 편리하게활용할수있는결함데이터수집통합프레임워크를구현하였다. 본프레임워크에서는결함을수정한정보, 결함 정보, 메트릭정보, 최종적으로결함인지아닌지레이블링된파일과머신러닝을돌릴수있는파일을수집한다. 본프레임워크 통해 결함 예측 연구와 실험에 필요한 결함 정보들을 누구나 손쉽게 얻을 수 있을 것으로 기대된다.">
+<meta name="DC.title" content="결함 데이터 수집 통합 프레임워크">
+<meta name="DC.title.alternative" content="An Integrated Framework for Collecting Defect Data">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 218–222쪽</p>
+<h1>결함 데이터 수집 통합 프레임워크</h1>
+<p class="title-en" lang="en">An Integrated Framework for Collecting Defect Data</p>
+<p class="authors">한주희, 윤수빈, 양수진, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-035.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D4. Mining Software Repositories 3, 2021-02-02 오후 3:10-4:00, Session 2</dd></div>
+<div><dt>쪽</dt><dd>218–222</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>4차산업혁명이후, 소프트웨어의시장이급성장함에따라소프트웨어품질향상이중요해지고있다. 이에따라결함 예측에관한연구도활발히진행되고있다. 하지만현재로서는결함예측연구에필요한결함데이터를수집하는공개된 프레임워크를찾기어렵다는문제점이있다. 따라서본논문에서는연구자들이나개발자들이결함관련연구들을위해 편리하게활용할수있는결함데이터수집통합프레임워크를구현하였다. 본프레임워크에서는결함을수정한정보, 결함 정보, 메트릭정보, 최종적으로결함인지아닌지레이블링된파일과머신러닝을돌릴수있는파일을수집한다. 본프레임워크 통해 결함 예측 연구와 실험에 필요한 결함 정보들을 누구나 손쉽게 얻을 수 있을 것으로 기대된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-035,
+  title     = {결함 데이터 수집 통합 프레임워크},
+  author    = {한주희 and 윤수빈 and 양수진 and 남재창},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {218--222},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-035.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

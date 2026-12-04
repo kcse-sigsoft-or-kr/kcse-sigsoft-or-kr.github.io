@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이상치탐지 모델 학습에서 학습 하이퍼파라미터가 모델의 성능에 미치는 영향 분석 | KCSE 2021</title>
+<meta name="description" content="4차산업혁명에 힘입어 최근 기계학습에 대한 논의가 활발히 진행되고 있으며, 이상치탐지 모델은 침입탐지 및 불량검출 등의 분야에서 활용성이 높을 것으로 예상되고 있다. 본 연구에서는 2020년 기준 SOTA성능을 보여주고 있는 이상치탐지 모델 GOAD를 바탕으로 하이퍼파라미터(배치사이즈, 에포크, 학습률, 데이터변환수, 신경망깊이)를 변화시키고 그에 따른 모델의 성능 변화추이를 관찰 및 t-검정 및 웰쉬 t-검정을 이용해 통계적 유의성을 검정하였다. 검정 결과, 유의 수준 0.05에서, 배치사이즈(0.00), 데이터변환수(0.00) ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-038.html">
+<meta name="citation_title" content="이상치탐지 모델 학습에서 학습 하이퍼파라미터가 모델의 성능에 미치는 영향 분석">
+<meta name="citation_author" content="고영진">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="한성원">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="233">
+<meta name="citation_lastpage" content="240">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-038.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-038.html">
+<meta name="citation_abstract" content="4차산업혁명에 힘입어 최근 기계학습에 대한 논의가 활발히 진행되고 있으며, 이상치탐지 모델은 침입탐지 및 불량검출 등의 분야에서 활용성이 높을 것으로 예상되고 있다. 본 연구에서는 2020년 기준 SOTA성능을 보여주고 있는 이상치탐지 모델 GOAD를 바탕으로 하이퍼파라미터(배치사이즈, 에포크, 학습률, 데이터변환수, 신경망깊이)를 변화시키고 그에 따른 모델의 성능 변화추이를 관찰 및 t-검정 및 웰쉬 t-검정을 이용해 통계적 유의성을 검정하였다. 검정 결과, 유의 수준 0.05에서, 배치사이즈(0.00), 데이터변환수(0.00) 및 신경망깊이(0.00)은 모델의 성능에 영향을 미침을 확인할 수 있었지만, 에포크 (0.15), 학습률(0.36)에 대해서는 모델의 성능에 큰 차이가 없음을 확인할 수 있었다. - 지도학습 이상치탐지(Supervised Anomaly Detecti on) 주어진 학습 데이터 셋의 정상 샘플과 비정상 샘 플에 라벨이 주어져 있는 경우이다. 지도학습 이 상치 탐지 방법의 경우 비정상 샘플을 다양하게 보유하고 있을수록 성능이 더 높아지는 특징이 있 다. 또한, 다른 방법들에 비해 보다 높은 정확도 를 가지고 있다. 하지만 일반적으로 비정상샘플 의 수가 현저하게 적으므로 클래스 불균형(Class- Imbalance) 문제를 자주 겪는 단점이 있다. - 반지도학습 이상치탐지(Semi-supervised Anomal y Detection)">
+<meta name="DC.title" content="이상치탐지 모델 학습에서 학습 하이퍼파라미터가 모델의 성능에 미치는 영향 분석">
+<meta name="DC.title.alternative" content="Analysis on the effect of hyper-parameters in anomaly detection training KAIST(Korea Advanced Institute of Science and Technology)">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 233–240쪽</p>
+<h1>이상치탐지 모델 학습에서 학습 하이퍼파라미터가 모델의 성능에 미치는 영향 분석</h1>
+<p class="title-en" lang="en">Analysis on the effect of hyper-parameters in anomaly detection training KAIST(Korea Advanced Institute of Science and Technology)</p>
+<p class="authors">고영진, 한성원 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-038.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. Mining Software Repository 1, 2021-02-01 오후 4:10-5:00, Session 1</dd></div>
+<div><dt>쪽</dt><dd>233–240</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>4차산업혁명에 힘입어 최근 기계학습에 대한 논의가 활발히 진행되고 있으며, 이상치탐지 모델은 침입탐지 및 불량검출 등의 분야에서 활용성이 높을 것으로 예상되고 있다. 본 연구에서는 2020년 기준 SOTA성능을 보여주고 있는 이상치탐지 모델 GOAD를 바탕으로 하이퍼파라미터(배치사이즈, 에포크, 학습률, 데이터변환수, 신경망깊이)를 변화시키고 그에 따른 모델의 성능 변화추이를 관찰 및 t-검정 및 웰쉬 t-검정을 이용해 통계적 유의성을 검정하였다. 검정 결과, 유의 수준 0.05에서, 배치사이즈(0.00), 데이터변환수(0.00) 및 신경망깊이(0.00)은 모델의 성능에 영향을 미침을 확인할 수 있었지만, 에포크 (0.15), 학습률(0.36)에 대해서는 모델의 성능에 큰 차이가 없음을 확인할 수 있었다. - 지도학습 이상치탐지(Supervised Anomaly Detecti on) 주어진 학습 데이터 셋의 정상 샘플과 비정상 샘 플에 라벨이 주어져 있는 경우이다. 지도학습 이 상치 탐지 방법의 경우 비정상 샘플을 다양하게 보유하고 있을수록 성능이 더 높아지는 특징이 있 다. 또한, 다른 방법들에 비해 보다 높은 정확도 를 가지고 있다. 하지만 일반적으로 비정상샘플 의 수가 현저하게 적으므로 클래스 불균형(Class- Imbalance) 문제를 자주 겪는 단점이 있다. - 반지도학습 이상치탐지(Semi-supervised Anomal y Detection)</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-038,
+  title     = {이상치탐지 모델 학습에서 학습 하이퍼파라미터가 모델의 성능에 미치는 영향 분석},
+  author    = {고영진 and 한성원},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {233--240},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-038.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

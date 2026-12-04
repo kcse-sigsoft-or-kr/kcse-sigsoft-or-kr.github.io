@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access log data 기반의 IT 인프라 이상징후 감지 모델 | KCSE 2021</title>
+<meta name="description" content="IT서비스를 운영하다 보면 시스템 장애를 완전히 피할 수 어렵고, 이를 예견하는 것은 더더욱 어려운 일이다. 더구나 시스템 장애는 그 시스템의 신뢰도 하락과 함께 이용자들이 서비스를 제공받지 못함에 따라 발생하는 회사나 조직 간에 손해배상을 청구하기도 할 정도로 매우 민감한 사항이다. 수년간 현장에서 겪었던 경험에 따르면 장애가 발생하기 전, 소위 말하는 ‘전조현상’이 있는데, 본 연구에서는 이러한 전조현상의 특성을 파악하면 시스템 이상현상을 감지할 수 있다는 가정에서부터 시작한다. 이미 이상징후 탐지 모델에 대해서는 과거부터 꾸준">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-001.html">
+<meta name="citation_title" content="Access log data 기반의 IT 인프라 이상징후 감지 모델">
+<meta name="citation_author" content="김정원">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="최호진">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2021/02/01">
+<meta name="citation_conference_title" content="제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)">
+<meta name="citation_volume" content="23">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="22">
+<meta name="citation_lastpage" content="23">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/pdf/kcse2021-001.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-001.html">
+<meta name="citation_abstract" content="IT서비스를 운영하다 보면 시스템 장애를 완전히 피할 수 어렵고, 이를 예견하는 것은 더더욱 어려운 일이다. 더구나 시스템 장애는 그 시스템의 신뢰도 하락과 함께 이용자들이 서비스를 제공받지 못함에 따라 발생하는 회사나 조직 간에 손해배상을 청구하기도 할 정도로 매우 민감한 사항이다. 수년간 현장에서 겪었던 경험에 따르면 장애가 발생하기 전, 소위 말하는 ‘전조현상’이 있는데, 본 연구에서는 이러한 전조현상의 특성을 파악하면 시스템 이상현상을 감지할 수 있다는 가정에서부터 시작한다. 이미 이상징후 탐지 모델에 대해서는 과거부터 꾸준히 연구되어왔고 지금도 진행중이지만, 본 실험에서는 이상징후 탐지 모델을 구축하는데 사용될 데이터로써 웹서버의 access log를 선택하였고, 기존에 소개된 스펙트럼 잔차 모델을 실시간 IT 서비스 관제에 적용했을 때의 문제점 파악하여 개선된 모델을 제시하는 데에 그 목적이 있다.">
+<meta name="DC.title" content="Access log data 기반의 IT 인프라 이상징후 감지 모델">
+<meta name="DC.title.alternative" content="IT infrastructure abnormal detection model based on the access log data of web server">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#6B4E2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2021</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제23회 한국 소프트웨어공학 학술대회 논문집</a>, 제23권 제1호, 22–23쪽</p>
+<h1>Access log data 기반의 IT 인프라 이상징후 감지 모델</h1>
+<p class="title-en" lang="en">IT infrastructure abnormal detection model based on the access log data of web server</p>
+<p class="authors">김정원, 최호진 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2021-001.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. Maintenance, 2021-02-01 오후 5:10-6:00, Session 2</dd></div>
+<div><dt>쪽</dt><dd>22–23</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>IT서비스를 운영하다 보면 시스템 장애를 완전히 피할 수 어렵고, 이를 예견하는 것은 더더욱 어려운 일이다. 더구나 시스템 장애는 그 시스템의 신뢰도 하락과 함께 이용자들이 서비스를 제공받지 못함에 따라 발생하는 회사나 조직 간에 손해배상을 청구하기도 할 정도로 매우 민감한 사항이다. 수년간 현장에서 겪었던 경험에 따르면 장애가 발생하기 전, 소위 말하는 ‘전조현상’이 있는데, 본 연구에서는 이러한 전조현상의 특성을 파악하면 시스템 이상현상을 감지할 수 있다는 가정에서부터 시작한다. 이미 이상징후 탐지 모델에 대해서는 과거부터 꾸준히 연구되어왔고 지금도 진행중이지만, 본 실험에서는 이상징후 탐지 모델을 구축하는데 사용될 데이터로써 웹서버의 access log를 선택하였고, 기존에 소개된 스펙트럼 잔차 모델을 실시간 IT 서비스 관제에 적용했을 때의 문제점 파악하여 개선된 모델을 제시하는 데에 그 목적이 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2021-001,
+  title     = {Access log data 기반의 IT 인프라 이상징후 감지 모델},
+  author    = {김정원 and 최호진},
+  booktitle = {제23회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2021)},
+  volume    = {23},
+  number    = {1},
+  pages     = {22--23},
+  year      = {2021},
+  address   = {온라인},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2021/papers/kcse2021-001.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>
