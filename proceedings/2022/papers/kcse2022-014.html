@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트웨어 결함 예측을 위한설명 가능한 인공지능 적용 | KCSE 2022</title>
+<meta name="description" content="소프트웨어 결함 예측(SDP)은 결함 모듈을 식별해 한정된 품질 보증 자원을 효과적으로 배분하는 것을 목표로 한다. SDP 성능을 향상시키기 위해 점점 더 복잡한 기계 학습 및 딥러닝 모델이 개발됐다. 이 모델들은 기존의 기법 대비 높은 성능을 보이지만, 블랙박스 형태의 모델로 해석 가능성이 저하된다는 한계를 가지고 있다. XAI(eXplainable Artificial Intelligence) 기법은 모델이 결과를 도출한 이유에 대해 설명함으로써 모델의 신뢰와 투명성을 향상시킬 수 있다. 본 연구는 SDP 연구에서 많이 사용되는 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-014.html">
+<meta name="citation_title" content="소프트웨어 결함 예측을 위한설명 가능한 인공지능 적용">
+<meta name="citation_author" content="최지원">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="이재욱">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="김순태">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="70">
+<meta name="citation_lastpage" content="78">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-014.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-014.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(SDP)은 결함 모듈을 식별해 한정된 품질 보증 자원을 효과적으로 배분하는 것을 목표로 한다. SDP 성능을 향상시키기 위해 점점 더 복잡한 기계 학습 및 딥러닝 모델이 개발됐다. 이 모델들은 기존의 기법 대비 높은 성능을 보이지만, 블랙박스 형태의 모델로 해석 가능성이 저하된다는 한계를 가지고 있다. XAI(eXplainable Artificial Intelligence) 기법은 모델이 결과를 도출한 이유에 대해 설명함으로써 모델의 신뢰와 투명성을 향상시킬 수 있다. 본 연구는 SDP 연구에서 많이 사용되는 랜덤 포레스트 모델에 XAI 기법을 적용하고, 개별 특징과 결함과의 관계성을 연결시켜 설명하는 것을 목표로 한다. 이를 위해, 본 연구에서는 SHapley Additive exPlanations(SHAP)과 moDel Agnostic Language for Exploration and eXplanation(DALEX) 기법을 사용한다. 실험 결과, 모델이 중요하다고 판단한 특징이 두 XAI 기법에 따라 다소 차이가 있음을 보였다. XAI가 도출한 설명력이 높은 특징만을 사용해 모델을 학습하고 성능을 확인한 결과, 모든 특징들을 사용했을 때와 특징 선택 기법을 사용했을 때 우수한 성능을 보였다. XAI 기법을 활용해 SDP 모델의 결과를 설명함으로써 현업에서 소프트웨어 결함 예측 모델이 보다 많이 활용되길 기대한다.">
+<meta name="DC.title" content="소프트웨어 결함 예측을 위한설명 가능한 인공지능 적용">
+<meta name="DC.title.alternative" content="The application of Explainable AI for Software Defect Prediction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 70–78쪽</p>
+<h1>소프트웨어 결함 예측을 위한설명 가능한 인공지능 적용</h1>
+<p class="title-en" lang="en">The application of Explainable AI for Software Defect Prediction</p>
+<p class="authors">최지원, 이재욱, 류덕산, 김순태 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-014.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. AI와 SE I, 2022-01-20 오후 1:40-3:00, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>70–78</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(SDP)은 결함 모듈을 식별해 한정된 품질 보증 자원을 효과적으로 배분하는 것을 목표로 한다. SDP 성능을 향상시키기 위해 점점 더 복잡한 기계 학습 및 딥러닝 모델이 개발됐다. 이 모델들은 기존의 기법 대비 높은 성능을 보이지만, 블랙박스 형태의 모델로 해석 가능성이 저하된다는 한계를 가지고 있다. XAI(eXplainable Artificial Intelligence) 기법은 모델이 결과를 도출한 이유에 대해 설명함으로써 모델의 신뢰와 투명성을 향상시킬 수 있다. 본 연구는 SDP 연구에서 많이 사용되는 랜덤 포레스트 모델에 XAI 기법을 적용하고, 개별 특징과 결함과의 관계성을 연결시켜 설명하는 것을 목표로 한다. 이를 위해, 본 연구에서는 SHapley Additive exPlanations(SHAP)과 moDel Agnostic Language for Exploration and eXplanation(DALEX) 기법을 사용한다. 실험 결과, 모델이 중요하다고 판단한 특징이 두 XAI 기법에 따라 다소 차이가 있음을 보였다. XAI가 도출한 설명력이 높은 특징만을 사용해 모델을 학습하고 성능을 확인한 결과, 모든 특징들을 사용했을 때와 특징 선택 기법을 사용했을 때 우수한 성능을 보였다. XAI 기법을 활용해 SDP 모델의 결과를 설명함으로써 현업에서 소프트웨어 결함 예측 모델이 보다 많이 활용되길 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-014,
+  title     = {소프트웨어 결함 예측을 위한설명 가능한 인공지능 적용},
+  author    = {최지원 and 이재욱 and 류덕산 and 김순태},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {70--78},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-014.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

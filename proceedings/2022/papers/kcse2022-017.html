@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>멀티 청크 버그 정정을 위한 버기 블럭과 Code BERT 활용 | KCSE 2022</title>
+<meta name="description" content="APR(Automated Program Repair)은 버그가 발생한 프로그램의 정정 과정에 대한 자동화 기술이며, 버기 위치를 식별하는 버그 로컬라이제이션(Bug Localization) 단계와 식별된 버그를 정정하는 버그 정정(Bug Repair) 단계 순으로 진행한다. 그리고 버기 청크 개수에 따라 단일 청크 버그(Single-Chunk Bugs)와 다중 청크 버그(Multi-Chunk Bugs)로 구분된다. 본 논문에서는 버기 블럭과 CodeBERT 모델을 적용하여 멀티 청크 버그 정정(Multi-Chunk Bug Repai">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-017.html">
+<meta name="citation_title" content="멀티 청크 버그 정정을 위한 버기 블럭과 Code BERT 활용">
+<meta name="citation_author" content="김지성">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_author" content="호혜민">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_author" content="양근석">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_author" content="이병정">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="86">
+<meta name="citation_lastpage" content="89">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-017.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-017.html">
+<meta name="citation_abstract" content="APR(Automated Program Repair)은 버그가 발생한 프로그램의 정정 과정에 대한 자동화 기술이며, 버기 위치를 식별하는 버그 로컬라이제이션(Bug Localization) 단계와 식별된 버그를 정정하는 버그 정정(Bug Repair) 단계 순으로 진행한다. 그리고 버기 청크 개수에 따라 단일 청크 버그(Single-Chunk Bugs)와 다중 청크 버그(Multi-Chunk Bugs)로 구분된다. 본 논문에서는 버기 블럭과 CodeBERT 모델을 적용하여 멀티 청크 버그 정정(Multi-Chunk Bug Repair) 기법을 제안한다. 먼저 사전 학습된 CodeBERT 모델에 버기 청크를 기준으로 전처리한 버기 블럭으로 미세 조정한다. 그 다음, 미세 조정된 모델을 통해 버기 청크 별로 정정 청크를 생성하고 순서대로 매핑한 뒤 후보 패치 집합을 생성한다. 각각의 후보 패치에 평가를 진행하고, 평가 결과에 따라 정정을 판단한다. 또한 본 논문에서는 기계 학습 기반 멀티 버그 정정의 문제점을 소개하고 해결 방법을 제시하고, 적절성을 평가하기 위해 베이스라인과 정성적으로 비교한다.">
+<meta name="DC.title" content="멀티 청크 버그 정정을 위한 버기 블럭과 Code BERT 활용">
+<meta name="DC.title.alternative" content="Towards Multi-Chunk Bug Repair with Buggy Block and CodeBERT">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 86–89쪽</p>
+<h1>멀티 청크 버그 정정을 위한 버기 블럭과 Code BERT 활용</h1>
+<p class="title-en" lang="en">Towards Multi-Chunk Bug Repair with Buggy Block and CodeBERT</p>
+<p class="authors">김지성, 호혜민 <span class="aff">(서울시립대)</span>, 양근석 <span class="aff">(경남대)</span>, 이병정 <span class="aff">(서울시립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-017.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. 프로그램 수정, 2022-01-20 오후 3:10-4:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>86–89</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>APR(Automated Program Repair)은 버그가 발생한 프로그램의 정정 과정에 대한 자동화 기술이며, 버기 위치를 식별하는 버그 로컬라이제이션(Bug Localization) 단계와 식별된 버그를 정정하는 버그 정정(Bug Repair) 단계 순으로 진행한다. 그리고 버기 청크 개수에 따라 단일 청크 버그(Single-Chunk Bugs)와 다중 청크 버그(Multi-Chunk Bugs)로 구분된다. 본 논문에서는 버기 블럭과 CodeBERT 모델을 적용하여 멀티 청크 버그 정정(Multi-Chunk Bug Repair) 기법을 제안한다. 먼저 사전 학습된 CodeBERT 모델에 버기 청크를 기준으로 전처리한 버기 블럭으로 미세 조정한다. 그 다음, 미세 조정된 모델을 통해 버기 청크 별로 정정 청크를 생성하고 순서대로 매핑한 뒤 후보 패치 집합을 생성한다. 각각의 후보 패치에 평가를 진행하고, 평가 결과에 따라 정정을 판단한다. 또한 본 논문에서는 기계 학습 기반 멀티 버그 정정의 문제점을 소개하고 해결 방법을 제시하고, 적절성을 평가하기 위해 베이스라인과 정성적으로 비교한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-017,
+  title     = {멀티 청크 버그 정정을 위한 버기 블럭과 Code BERT 활용},
+  author    = {김지성 and 호혜민 and 양근석 and 이병정},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {86--89},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-017.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

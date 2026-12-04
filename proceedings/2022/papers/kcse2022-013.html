@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>엣지 클라우드 환경에서 다목적 최적화 알고리즘을 활용하여 비용 및 서비스 지연을 최소화하는 마이크로서비스 배포 방법 | KCSE 2022</title>
+<meta name="description" content="본 연구에서는 엣지 클라우드 환경에서 다수의 마이크로서비스로 구성된 마이크로서비스 아키텍처 기반 애플리케이션을 제공하는 과정에서 배포 비용 및 서비스 지연을 최소화하기 위한 마이크로서비스 배포 방법을 제안하였다. 본 연구는 같은 환경에서의 기존 연구에서 배포 비용 최소화라는 최적화 목표를 추가하여 확장한 연구로, 2개의 최적화 목표를 만족시키기 위하여 다목적 최적화 기법을 활용하였다. 다목적 최적화 기법으로 NSGA-II, ε-MOEA, PESA2를 활용하여 각 알고리즘의 성능과 최적해를 비교 분석하였다. 세 기법 중 ε-MOEA,">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-013.html">
+<meta name="citation_title" content="엣지 클라우드 환경에서 다목적 최적화 알고리즘을 활용하여 비용 및 서비스 지연을 최소화하는 마이크로서비스 배포 방법">
+<meta name="citation_author" content="김민협">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="고인영">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="62">
+<meta name="citation_lastpage" content="69">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-013.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-013.html">
+<meta name="citation_abstract" content="본 연구에서는 엣지 클라우드 환경에서 다수의 마이크로서비스로 구성된 마이크로서비스 아키텍처 기반 애플리케이션을 제공하는 과정에서 배포 비용 및 서비스 지연을 최소화하기 위한 마이크로서비스 배포 방법을 제안하였다. 본 연구는 같은 환경에서의 기존 연구에서 배포 비용 최소화라는 최적화 목표를 추가하여 확장한 연구로, 2개의 최적화 목표를 만족시키기 위하여 다목적 최적화 기법을 활용하였다. 다목적 최적화 기법으로 NSGA-II, ε-MOEA, PESA2를 활용하여 각 알고리즘의 성능과 최적해를 비교 분석하였다. 세 기법 중 ε-MOEA, PESA2는 유사한 분포의 해가 출력되었으나, NSGA-II와 비교했을 때 상대적으로 더 최적화된 해를 생성했다. NSGA-II의 경우 다른 두 기법 보다 넓은 분포의 해를 생성하였으나, 비교적 최적화되지 않은 해를 생성하였다. 세 기법은 어플리케이션 제공자의 총 배치 예산의 변화에도 불구하고 결과를 출력하기까지 큰 차이가 없는 실행시간이 걸리는 것을 확인하였다.">
+<meta name="DC.title" content="엣지 클라우드 환경에서 다목적 최적화 알고리즘을 활용하여 비용 및 서비스 지연을 최소화하는 마이크로서비스 배포 방법">
+<meta name="DC.title.alternative" content="Cost-effective and Latency-efficient deployment of Microservices Using Multi-objective Optimization Algorithms in Edge Cloud Environments">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 62–69쪽</p>
+<h1>엣지 클라우드 환경에서 다목적 최적화 알고리즘을 활용하여 비용 및 서비스 지연을 최소화하는 마이크로서비스 배포 방법</h1>
+<p class="title-en" lang="en">Cost-effective and Latency-efficient deployment of Microservices Using Multi-objective Optimization Algorithms in Edge Cloud Environments</p>
+<p class="authors">김민협, 고인영 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-013.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. 요구사항 및 아키텍처 II, 2022-01-21 오전 9:25-10:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>62–69</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 엣지 클라우드 환경에서 다수의 마이크로서비스로 구성된 마이크로서비스 아키텍처 기반 애플리케이션을 제공하는 과정에서 배포 비용 및 서비스 지연을 최소화하기 위한 마이크로서비스 배포 방법을 제안하였다. 본 연구는 같은 환경에서의 기존 연구에서 배포 비용 최소화라는 최적화 목표를 추가하여 확장한 연구로, 2개의 최적화 목표를 만족시키기 위하여 다목적 최적화 기법을 활용하였다. 다목적 최적화 기법으로 NSGA-II, ε-MOEA, PESA2를 활용하여 각 알고리즘의 성능과 최적해를 비교 분석하였다. 세 기법 중 ε-MOEA, PESA2는 유사한 분포의 해가 출력되었으나, NSGA-II와 비교했을 때 상대적으로 더 최적화된 해를 생성했다. NSGA-II의 경우 다른 두 기법 보다 넓은 분포의 해를 생성하였으나, 비교적 최적화되지 않은 해를 생성하였다. 세 기법은 어플리케이션 제공자의 총 배치 예산의 변화에도 불구하고 결과를 출력하기까지 큰 차이가 없는 실행시간이 걸리는 것을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-013,
+  title     = {엣지 클라우드 환경에서 다목적 최적화 알고리즘을 활용하여 비용 및 서비스 지연을 최소화하는 마이크로서비스 배포 방법},
+  author    = {김민협 and 고인영},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {62--69},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-013.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

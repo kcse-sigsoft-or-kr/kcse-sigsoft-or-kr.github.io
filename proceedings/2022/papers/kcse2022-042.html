@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양방향 메트릭 선택 기반 비지도 학습 결함 예측 | KCSE 2022</title>
+<meta name="description" content="소프트웨어 결함 예측은 개발자들이 결함을 미리 파악하도록 도움으로써 개발의 효율성을 높일 수 있다. 지도 학습 결함 예측의 한계인 데이터 수집 문제를 극복하기 위해 비지도 학습 결함 예측 방법이 활발하게 연구되고 있다. 본 논문에서는 비지도 학습 결함 예측 방법 중 하나인 CLA/CLAMI를 확장한 접근법인 CLABI를 제안한다. CLAMI의 Metric selection 과정에서 CLA의 예측 값과 메트릭 값의 불일치 정도를 나타내는 지표인 MVS (Metric Violation Score) 를 사용하는데, 이 값이 낮으면 CLA">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-042.html">
+<meta name="citation_title" content="양방향 메트릭 선택 기반 비지도 학습 결함 예측">
+<meta name="citation_author" content="백인선">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="권수진">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="박성수">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="박수은">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="200">
+<meta name="citation_lastpage" content="208">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-042.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-042.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측은 개발자들이 결함을 미리 파악하도록 도움으로써 개발의 효율성을 높일 수 있다. 지도 학습 결함 예측의 한계인 데이터 수집 문제를 극복하기 위해 비지도 학습 결함 예측 방법이 활발하게 연구되고 있다. 본 논문에서는 비지도 학습 결함 예측 방법 중 하나인 CLA/CLAMI를 확장한 접근법인 CLABI를 제안한다. CLAMI의 Metric selection 과정에서 CLA의 예측 값과 메트릭 값의 불일치 정도를 나타내는 지표인 MVS (Metric Violation Score) 를 사용하는데, 이 값이 낮으면 CLA의 예측 값과 메트릭이 유사한 성향을 보이 고 높으면 반대의 성향을 보인다. 기존의 CLAMI는 MVS가 가장 작은 메트릭을 선택하는 방법을 사용하였지 만, CLABI는 반대로 MVS 값이 가장 높은 메트릭을 선택하는 방법을 사용하여 CLAMI가 고려하지 못한 부분을 보완하고자 한다. 본 논문에서 제안한 CLABI의 성능을 평가하기 위해 27개의 데이터를 사용해서 CLA/CLAMI와 CLABI를 포함한 7개의 비지도 학습 모델을 비교 분석했다. CLABI는 CLAMI와 반대의 성향을 보이는 메트릭을 포함시킴으로써 더 정밀한 예측을 할 수 있을 것으로 예상했지만, 결과적으로 CLABI는 CLAMI보다 낮은 성능을 보였다. 기존의 CLA/CLAMI의 성능을 높이기 위해서는 데이터에 맞는 모델을 생성 하기 위한 연구가 필요하다.">
+<meta name="DC.title" content="양방향 메트릭 선택 기반 비지도 학습 결함 예측">
+<meta name="DC.title.alternative" content="Bi-metric Selection Based Unsupervised Defect Prediction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 200–208쪽</p>
+<h1>양방향 메트릭 선택 기반 비지도 학습 결함 예측</h1>
+<p class="title-en" lang="en">Bi-metric Selection Based Unsupervised Defect Prediction</p>
+<p class="authors">백인선, 권수진, 박성수, 박수은, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-042.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. 결함 분석 및 예측, 2022-01-20 오전 9:30-10:50, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>200–208</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측은 개발자들이 결함을 미리 파악하도록 도움으로써 개발의 효율성을 높일 수 있다. 지도 학습 결함 예측의 한계인 데이터 수집 문제를 극복하기 위해 비지도 학습 결함 예측 방법이 활발하게 연구되고 있다. 본 논문에서는 비지도 학습 결함 예측 방법 중 하나인 CLA/CLAMI를 확장한 접근법인 CLABI를 제안한다. CLAMI의 Metric selection 과정에서 CLA의 예측 값과 메트릭 값의 불일치 정도를 나타내는 지표인 MVS (Metric Violation Score) 를 사용하는데, 이 값이 낮으면 CLA의 예측 값과 메트릭이 유사한 성향을 보이 고 높으면 반대의 성향을 보인다. 기존의 CLAMI는 MVS가 가장 작은 메트릭을 선택하는 방법을 사용하였지 만, CLABI는 반대로 MVS 값이 가장 높은 메트릭을 선택하는 방법을 사용하여 CLAMI가 고려하지 못한 부분을 보완하고자 한다. 본 논문에서 제안한 CLABI의 성능을 평가하기 위해 27개의 데이터를 사용해서 CLA/CLAMI와 CLABI를 포함한 7개의 비지도 학습 모델을 비교 분석했다. CLABI는 CLAMI와 반대의 성향을 보이는 메트릭을 포함시킴으로써 더 정밀한 예측을 할 수 있을 것으로 예상했지만, 결과적으로 CLABI는 CLAMI보다 낮은 성능을 보였다. 기존의 CLA/CLAMI의 성능을 높이기 위해서는 데이터에 맞는 모델을 생성 하기 위한 연구가 필요하다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-042,
+  title     = {양방향 메트릭 선택 기반 비지도 학습 결함 예측},
+  author    = {백인선 and 권수진 and 박성수 and 박수은 and 남재창},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {200--208},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-042.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

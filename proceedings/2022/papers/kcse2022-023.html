@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FPGA 네트워크 기능 가속기를 지원하기 위한 빠르고 효율적인 소프트웨어 스택 | KCSE 2022</title>
+<meta name="description" content="최근 워크로드(workload)들의 네트워크 성능 요구량이 늘어나게 되면서 100Gbps 수준의 높은 네트워크 대역폭이 일반적으로 사용되고 있다. 이러한 고성능 네트워킹(networking)을 지원할 때 필요한 많은 CPU 사용량을 절약하고 유저 어플리케이션들이 CPU를 더 많이 사용할 수 있도록 하기 위해 네트워킹 기능(function)을 가속하는 하드웨어 기술들이 주목받고 있다. 이 중 유망한 하나의 후보는 네트워크 카드(network interface card)에 FPGA를 설치하여 FPGA로 네트워킹 기능들을 가속하는 것이다">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-023.html">
+<meta name="citation_title" content="FPGA 네트워크 기능 가속기를 지원하기 위한 빠르고 효율적인 소프트웨어 스택">
+<meta name="citation_author" content="부준혁">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_author" content="김장우">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="109">
+<meta name="citation_lastpage" content="112">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-023.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-023.html">
+<meta name="citation_abstract" content="최근 워크로드(workload)들의 네트워크 성능 요구량이 늘어나게 되면서 100Gbps 수준의 높은 네트워크 대역폭이 일반적으로 사용되고 있다. 이러한 고성능 네트워킹(networking)을 지원할 때 필요한 많은 CPU 사용량을 절약하고 유저 어플리케이션들이 CPU를 더 많이 사용할 수 있도록 하기 위해 네트워킹 기능(function)을 가속하는 하드웨어 기술들이 주목받고 있다. 이 중 유망한 하나의 후보는 네트워크 카드(network interface card)에 FPGA를 설치하여 FPGA로 네트워킹 기능들을 가속하는 것이다. 하지만 이러한 하드웨어 가속기를 효율적으로 사용하기 위해서는 이를 뒷받침해주는 소프트웨어 스택 개발이 필요하다. 따라서 본 연구에서는 효율적으로 네트워킹 기능 가속을 하는 하드웨어를 사용할 수 있도록 이에 맞는 소프트웨어 스택이 만족해야 하는 조건들을 나열하고 이를 해결할 수 있도록 하는 한 가지 구현 방법을 제시한다.">
+<meta name="DC.title" content="FPGA 네트워크 기능 가속기를 지원하기 위한 빠르고 효율적인 소프트웨어 스택">
+<meta name="DC.title.alternative" content="Fast and Efficient Software Stack Support for FPGA Networking Function Accelerators">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 109–112쪽</p>
+<h1>FPGA 네트워크 기능 가속기를 지원하기 위한 빠르고 효율적인 소프트웨어 스택</h1>
+<p class="title-en" lang="en">Fast and Efficient Software Stack Support for FPGA Networking Function Accelerators</p>
+<p class="authors">부준혁, 김장우 <span class="aff">(서울대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-023.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 프로그램 이해 및 분석, 2022-01-20 오후 1:40-3:00, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>109–112</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 워크로드(workload)들의 네트워크 성능 요구량이 늘어나게 되면서 100Gbps 수준의 높은 네트워크 대역폭이 일반적으로 사용되고 있다. 이러한 고성능 네트워킹(networking)을 지원할 때 필요한 많은 CPU 사용량을 절약하고 유저 어플리케이션들이 CPU를 더 많이 사용할 수 있도록 하기 위해 네트워킹 기능(function)을 가속하는 하드웨어 기술들이 주목받고 있다. 이 중 유망한 하나의 후보는 네트워크 카드(network interface card)에 FPGA를 설치하여 FPGA로 네트워킹 기능들을 가속하는 것이다. 하지만 이러한 하드웨어 가속기를 효율적으로 사용하기 위해서는 이를 뒷받침해주는 소프트웨어 스택 개발이 필요하다. 따라서 본 연구에서는 효율적으로 네트워킹 기능 가속을 하는 하드웨어를 사용할 수 있도록 이에 맞는 소프트웨어 스택이 만족해야 하는 조건들을 나열하고 이를 해결할 수 있도록 하는 한 가지 구현 방법을 제시한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-023,
+  title     = {FPGA 네트워크 기능 가속기를 지원하기 위한 빠르고 효율적인 소프트웨어 스택},
+  author    = {부준혁 and 김장우},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {109--112},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-023.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

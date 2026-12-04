@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다중 피부병변 검출 심층학습을 위한 피부병변 합성 기반 데이터 증강 기법 | KCSE 2022</title>
+<meta name="description" content="피부 확대경 영상 진단을 위한 심층학습 모델에서 피부병변의 자동 검출은 필수적인 전처리 과정이다. 기존의 피부병변 검출 기법은 대부분 단일 병변에 적용되어 왔고, 여러 질환의 다중 병변이 혼재하는 피부 임상사진에서는 검증된 바 없다. 그러나, 다중 병변의 피부영상 데이터의 부족으로 인하여 심층학습 모델의 훈련에 어려움이 있다. 본 논문에서는 생성적 적대 신경망(GAN)을 사용하여 다중 피부병변 합성영상을 생성함으로써 다중 병변 검출 심층학습 모델 훈련을 위한 학습 데이터를 증강하는 기법을 제안한다. 제안된 기법은 (1) 피부영상에서">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-044.html">
+<meta name="citation_title" content="다중 피부병변 검출 심층학습을 위한 피부병변 합성 기반 데이터 증강 기법">
+<meta name="citation_author" content="박범진">
+<meta name="citation_author_institution" content="선문대">
+<meta name="citation_author" content="이영찬">
+<meta name="citation_author_institution" content="선문대">
+<meta name="citation_author" content="장현재">
+<meta name="citation_author_institution" content="㈜에프앤디파트너스">
+<meta name="citation_author" content="유원상">
+<meta name="citation_author_institution" content="선문대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="216">
+<meta name="citation_lastpage" content="220">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-044.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-044.html">
+<meta name="citation_abstract" content="피부 확대경 영상 진단을 위한 심층학습 모델에서 피부병변의 자동 검출은 필수적인 전처리 과정이다. 기존의 피부병변 검출 기법은 대부분 단일 병변에 적용되어 왔고, 여러 질환의 다중 병변이 혼재하는 피부 임상사진에서는 검증된 바 없다. 그러나, 다중 병변의 피부영상 데이터의 부족으로 인하여 심층학습 모델의 훈련에 어려움이 있다. 본 논문에서는 생성적 적대 신경망(GAN)을 사용하여 다중 피부병변 합성영상을 생성함으로써 다중 병변 검출 심층학습 모델 훈련을 위한 학습 데이터를 증강하는 기법을 제안한다. 제안된 기법은 (1) 피부영상에서 병변영역을 분할하는 단계와 (2) 분할된 병변영역을 피부에 혼합한 합성영상을 생성하는 단계로 구분된다. 실감성 등급 스코어(MOS)에 따른 정성적 평가 결과, 병변-피부 혼합 합성영상은 GP-GAN과 DIB를 사용하였을 때 MOS는 각각 3.72±1.21와 3.27±1.34로 유의미한 차이를 보였다(p=0.015). YOLO를 사용한 다중 병변 검출 실험에서, DIB를 사용하여 생성된 다중 병변-피부 합성영상에 대해 평균 정확도(IoU)와 평균 정밀도(mAP)는 각각 91.6%와 77.8%였다. 실험결과는 제안된 GAN 기반 병변-피부 합성 기법이 피부영상 다중 피부병변 검출 심층학습을 위한 데이터 증강에 사용될 수 있는 가능성을 보여준다.">
+<meta name="DC.title" content="다중 피부병변 검출 심층학습을 위한 피부병변 합성 기반 데이터 증강 기법">
+<meta name="DC.title.alternative" content="A method of data augmentation based on skin lesion synthesis for deep learning of multiple skin lesion detection">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 216–220쪽</p>
+<h1>다중 피부병변 검출 심층학습을 위한 피부병변 합성 기반 데이터 증강 기법</h1>
+<p class="title-en" lang="en">A method of data augmentation based on skin lesion synthesis for deep learning of multiple skin lesion detection</p>
+<p class="authors">박범진, 이영찬 <span class="aff">(선문대)</span>, 장현재 <span class="aff">(㈜에프앤디파트너스)</span>, 유원상 <span class="aff">(선문대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-044.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. AI와 SE II, 2022-01-20 오후 3:10-4:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>216–220</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>피부 확대경 영상 진단을 위한 심층학습 모델에서 피부병변의 자동 검출은 필수적인 전처리 과정이다. 기존의 피부병변 검출 기법은 대부분 단일 병변에 적용되어 왔고, 여러 질환의 다중 병변이 혼재하는 피부 임상사진에서는 검증된 바 없다. 그러나, 다중 병변의 피부영상 데이터의 부족으로 인하여 심층학습 모델의 훈련에 어려움이 있다. 본 논문에서는 생성적 적대 신경망(GAN)을 사용하여 다중 피부병변 합성영상을 생성함으로써 다중 병변 검출 심층학습 모델 훈련을 위한 학습 데이터를 증강하는 기법을 제안한다. 제안된 기법은 (1) 피부영상에서 병변영역을 분할하는 단계와 (2) 분할된 병변영역을 피부에 혼합한 합성영상을 생성하는 단계로 구분된다. 실감성 등급 스코어(MOS)에 따른 정성적 평가 결과, 병변-피부 혼합 합성영상은 GP-GAN과 DIB를 사용하였을 때 MOS는 각각 3.72±1.21와 3.27±1.34로 유의미한 차이를 보였다(p=0.015). YOLO를 사용한 다중 병변 검출 실험에서, DIB를 사용하여 생성된 다중 병변-피부 합성영상에 대해 평균 정확도(IoU)와 평균 정밀도(mAP)는 각각 91.6%와 77.8%였다. 실험결과는 제안된 GAN 기반 병변-피부 합성 기법이 피부영상 다중 피부병변 검출 심층학습을 위한 데이터 증강에 사용될 수 있는 가능성을 보여준다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-044,
+  title     = {다중 피부병변 검출 심층학습을 위한 피부병변 합성 기반 데이터 증강 기법},
+  author    = {박범진 and 이영찬 and 장현재 and 유원상},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {216--220},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-044.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

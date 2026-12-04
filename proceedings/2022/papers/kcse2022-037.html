@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes를 활용한 멀티 클라우드 모니터링 솔루션 | KCSE 2022</title>
+<meta name="description" content="최근 디지털 전환(Digital Transformation)이 기업의 지속 가능성을 위한 필수 조건으로 떠오르면서 다양한 산업 분야에서 디지털 전환이 진행 중이다. 디지털 전환을 가속하는 기반 기술로 클라우드 컴퓨팅 이 있다. 특히 한 개 이상의 클라우드를 사용하는 멀티 클라우드는 장애 발생 시 리스크를 최소화하기 때문에 유용하다. 그러나 멀티 클라우드 환경은 어플리케이션의 구조가 복잡해지기 때문에 클라우드에 대한 전문 지식이 없다면 운영될 수 없다. 본 논문에서는 쿠버네티스를 기반으로 AWS, Azure, GCP로 이루어진 멀티 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-037.html">
+<meta name="citation_title" content="Kubernetes를 활용한 멀티 클라우드 모니터링 솔루션">
+<meta name="citation_author" content="박신영">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_author" content="김병권">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_author" content="배유진">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_author" content="심석인">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="166">
+<meta name="citation_lastpage" content="173">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-037.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-037.html">
+<meta name="citation_abstract" content="최근 디지털 전환(Digital Transformation)이 기업의 지속 가능성을 위한 필수 조건으로 떠오르면서 다양한 산업 분야에서 디지털 전환이 진행 중이다. 디지털 전환을 가속하는 기반 기술로 클라우드 컴퓨팅 이 있다. 특히 한 개 이상의 클라우드를 사용하는 멀티 클라우드는 장애 발생 시 리스크를 최소화하기 때문에 유용하다. 그러나 멀티 클라우드 환경은 어플리케이션의 구조가 복잡해지기 때문에 클라우드에 대한 전문 지식이 없다면 운영될 수 없다. 본 논문에서는 쿠버네티스를 기반으로 AWS, Azure, GCP로 이루어진 멀티 클라우드 환경을 한 눈에 모니터링 할 수 있는 새로운 솔루션을 대시보드 형태로 제안한다. 또한 특정 클라우드에 장애 발생 시 연결된 다른 클라우드에 서비스를 자동으로 복구하는 Auto Healing 기능을 추가하여 개발자의 멀티클라우드 서비스 운영을 돕고, Human error를 제거한다.">
+<meta name="DC.title" content="Kubernetes를 활용한 멀티 클라우드 모니터링 솔루션">
+<meta name="DC.title.alternative" content="A New Solution for Multi Cloud Monitoring using Kubernetes">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 166–173쪽</p>
+<h1>Kubernetes를 활용한 멀티 클라우드 모니터링 솔루션</h1>
+<p class="title-en" lang="en">A New Solution for Multi Cloud Monitoring using Kubernetes</p>
+<p class="authors">박신영, 김병권, 배유진, 심석인 <span class="aff">(동국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-037.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. 프로그램 수정, 2022-01-20 오후 3:10-4:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>166–173</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 디지털 전환(Digital Transformation)이 기업의 지속 가능성을 위한 필수 조건으로 떠오르면서 다양한 산업 분야에서 디지털 전환이 진행 중이다. 디지털 전환을 가속하는 기반 기술로 클라우드 컴퓨팅 이 있다. 특히 한 개 이상의 클라우드를 사용하는 멀티 클라우드는 장애 발생 시 리스크를 최소화하기 때문에 유용하다. 그러나 멀티 클라우드 환경은 어플리케이션의 구조가 복잡해지기 때문에 클라우드에 대한 전문 지식이 없다면 운영될 수 없다. 본 논문에서는 쿠버네티스를 기반으로 AWS, Azure, GCP로 이루어진 멀티 클라우드 환경을 한 눈에 모니터링 할 수 있는 새로운 솔루션을 대시보드 형태로 제안한다. 또한 특정 클라우드에 장애 발생 시 연결된 다른 클라우드에 서비스를 자동으로 복구하는 Auto Healing 기능을 추가하여 개발자의 멀티클라우드 서비스 운영을 돕고, Human error를 제거한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-037,
+  title     = {Kubernetes를 활용한 멀티 클라우드 모니터링 솔루션},
+  author    = {박신영 and 김병권 and 배유진 and 심석인},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {166--173},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-037.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

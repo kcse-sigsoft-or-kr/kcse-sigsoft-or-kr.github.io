@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아동·청소년을 위한 인공지능 스피커: 심리 상담 통합 시스템 개발 | KCSE 2022</title>
+<meta name="description" content="아동·청소년의 우울증 문제와 마음 챙김의 중요성은 지속적으로 강조되고 있다. 그러나 도움받을 수 있는 기관의 부재와, 아동·청소년의 상담에 대한 부정적 정서로 인해 해결이 어려운 실정이다. 이에 본 논문에서는 아동·청소년을 위한 심리 상담 통합 시스템을 제안한다. 본 논문이 제안하는 심리 상담 통합 시스템은 하드웨어 부분과 소프트웨어 부분으로 구성되어 있다. 스피커의 하드웨어는 라즈베리 파이 3B+ 모델을 사용하여 제작되었으며, 외관의 완성도를 높이기 위해 3D 프린터로 케이스를 제작하였다. 소프트웨어 부분은 딥러닝 기반의 자연어 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-038.html">
+<meta name="citation_title" content="아동·청소년을 위한 인공지능 스피커: 심리 상담 통합 시스템 개발">
+<meta name="citation_author" content="김수아">
+<meta name="citation_author_institution" content="이화여대">
+<meta name="citation_author" content="이예빈">
+<meta name="citation_author_institution" content="이화여대">
+<meta name="citation_author" content="정수민">
+<meta name="citation_author_institution" content="이화여대">
+<meta name="citation_author" content="최미소">
+<meta name="citation_author_institution" content="이화여대">
+<meta name="citation_author" content="최혜빈">
+<meta name="citation_author_institution" content="이화여대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="174">
+<meta name="citation_lastpage" content="181">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-038.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-038.html">
+<meta name="citation_abstract" content="아동·청소년의 우울증 문제와 마음 챙김의 중요성은 지속적으로 강조되고 있다. 그러나 도움받을 수 있는 기관의 부재와, 아동·청소년의 상담에 대한 부정적 정서로 인해 해결이 어려운 실정이다. 이에 본 논문에서는 아동·청소년을 위한 심리 상담 통합 시스템을 제안한다. 본 논문이 제안하는 심리 상담 통합 시스템은 하드웨어 부분과 소프트웨어 부분으로 구성되어 있다. 스피커의 하드웨어는 라즈베리 파이 3B+ 모델을 사용하여 제작되었으며, 외관의 완성도를 높이기 위해 3D 프린터로 케이스를 제작하였다. 소프트웨어 부분은 딥러닝 기반의 자연어 처리 모델, 음성 합성 모델, 감정 분석 모델을 포함한다. 모델 학습에 필요한 문답 페어 데이터 셋과 연예인 음성 데이터 셋은 전처리 과정을 거쳐 직접 구축하였으며, 추가로 오픈 데이터 셋을 활용하였다. 최종적으로 완성된 시스템은 내담자가 인공지능 스피커에 고민을 얘기하면 스피커가 그에 합당한 위로와 조언을 건네주는 것부터, 스피커의 유명인 목소리 합성, 웹 애플리케이션을 통한 내담자의 전체 발화 내용 기반의 감정 분석 리포트 확인까지의 통합을 이루고 있다. 타깃 이용자인 아동·청소년 58 명을 대상으로 설문조사를 진행한 결과, 전체 시스템에 대한 만족도 81.7%를 보였다. 따라서 최종 시제품은 아동·청소년의 상담 진입장벽을 낮추고, 친근한 목소리를 사용하여 편하게 감정 상태를 노출할 수 있게 도우며, 입체적인 감정 분석 보고서를 제공하고자 한 본 논문의 목표를 달성하였음을 보인다. 대해 부정적인 견해를 가지기 때문에 도움을 받기 더욱 힘든 상황이다.">
+<meta name="DC.title" content="아동·청소년을 위한 인공지능 스피커: 심리 상담 통합 시스템 개발">
+<meta name="DC.title.alternative" content="Integrated Counseling System for child">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 174–181쪽</p>
+<h1>아동·청소년을 위한 인공지능 스피커: 심리 상담 통합 시스템 개발</h1>
+<p class="title-en" lang="en">Integrated Counseling System for child</p>
+<p class="authors">김수아, 이예빈, 정수민, 최미소, 최혜빈 <span class="aff">(이화여대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-038.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E3. SW 모델링 및 테스팅, 2022-01-21 오전 9:25-10:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>174–181</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>아동·청소년의 우울증 문제와 마음 챙김의 중요성은 지속적으로 강조되고 있다. 그러나 도움받을 수 있는 기관의 부재와, 아동·청소년의 상담에 대한 부정적 정서로 인해 해결이 어려운 실정이다. 이에 본 논문에서는 아동·청소년을 위한 심리 상담 통합 시스템을 제안한다. 본 논문이 제안하는 심리 상담 통합 시스템은 하드웨어 부분과 소프트웨어 부분으로 구성되어 있다. 스피커의 하드웨어는 라즈베리 파이 3B+ 모델을 사용하여 제작되었으며, 외관의 완성도를 높이기 위해 3D 프린터로 케이스를 제작하였다. 소프트웨어 부분은 딥러닝 기반의 자연어 처리 모델, 음성 합성 모델, 감정 분석 모델을 포함한다. 모델 학습에 필요한 문답 페어 데이터 셋과 연예인 음성 데이터 셋은 전처리 과정을 거쳐 직접 구축하였으며, 추가로 오픈 데이터 셋을 활용하였다. 최종적으로 완성된 시스템은 내담자가 인공지능 스피커에 고민을 얘기하면 스피커가 그에 합당한 위로와 조언을 건네주는 것부터, 스피커의 유명인 목소리 합성, 웹 애플리케이션을 통한 내담자의 전체 발화 내용 기반의 감정 분석 리포트 확인까지의 통합을 이루고 있다. 타깃 이용자인 아동·청소년 58 명을 대상으로 설문조사를 진행한 결과, 전체 시스템에 대한 만족도 81.7%를 보였다. 따라서 최종 시제품은 아동·청소년의 상담 진입장벽을 낮추고, 친근한 목소리를 사용하여 편하게 감정 상태를 노출할 수 있게 도우며, 입체적인 감정 분석 보고서를 제공하고자 한 본 논문의 목표를 달성하였음을 보인다. 대해 부정적인 견해를 가지기 때문에 도움을 받기 더욱 힘든 상황이다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-038,
+  title     = {아동·청소년을 위한 인공지능 스피커: 심리 상담 통합 시스템 개발},
+  author    = {김수아 and 이예빈 and 정수민 and 최미소 and 최혜빈},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {174--181},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-038.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

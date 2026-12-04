@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자카드 지수를 이용한 한국어 요구사항 유사도 분석 자동화 | KCSE 2022</title>
+<meta name="description" content="요구공학의 영역에서 중요한 초점 중 하나는 고객의 비정형 요구사항을 올바르게 파악하는 것이다. 하지만 올바른 요구사항의 식별은 매우 어렵다. 그리고 한국어 요구사항 자동 분석 연구는 매우 드문 실정 이다. 우리는 한국어 요구사항 기반의 원인/결과 모델링 및 테스트케이스 자동 생성에 초점을 두고 있다. 이 방법은 요구사항 문장을 단순화가 가장 중요하다. 하지만 요구사항의 원인/결과들의 유사성 식별을 해결하지 못한다. 문제의 해결을 위해 자카드 유사도를 이용한 요구사항 유사성 식별 방법을 제안한다. 이 방법은 유사도를 수학적으로 자동 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-026.html">
+<meta name="citation_title" content="자카드 지수를 이용한 한국어 요구사항 유사도 분석 자동화">
+<meta name="citation_author" content="장우성">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="문소영">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="121">
+<meta name="citation_lastpage" content="124">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-026.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-026.html">
+<meta name="citation_abstract" content="요구공학의 영역에서 중요한 초점 중 하나는 고객의 비정형 요구사항을 올바르게 파악하는 것이다. 하지만 올바른 요구사항의 식별은 매우 어렵다. 그리고 한국어 요구사항 자동 분석 연구는 매우 드문 실정 이다. 우리는 한국어 요구사항 기반의 원인/결과 모델링 및 테스트케이스 자동 생성에 초점을 두고 있다. 이 방법은 요구사항 문장을 단순화가 가장 중요하다. 하지만 요구사항의 원인/결과들의 유사성 식별을 해결하지 못한다. 문제의 해결을 위해 자카드 유사도를 이용한 요구사항 유사성 식별 방법을 제안한다. 이 방법은 유사도를 수학적으로 자동 계산함으로써 유사한 요구사항 내의 원인/결과를 일치화한다.">
+<meta name="DC.title" content="자카드 지수를 이용한 한국어 요구사항 유사도 분석 자동화">
+<meta name="DC.title.alternative" content="Automatic Analysis Method using Jaccard Coefficient for Korean Requirements Similarity">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 121–124쪽</p>
+<h1>자카드 지수를 이용한 한국어 요구사항 유사도 분석 자동화</h1>
+<p class="title-en" lang="en">Automatic Analysis Method using Jaccard Coefficient for Korean Requirements Similarity</p>
+<p class="authors">장우성, 문소영, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-026.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 요구사항 및 아키텍처 I, 2022-01-21 오전 9:25-10:50, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>121–124</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>요구공학의 영역에서 중요한 초점 중 하나는 고객의 비정형 요구사항을 올바르게 파악하는 것이다. 하지만 올바른 요구사항의 식별은 매우 어렵다. 그리고 한국어 요구사항 자동 분석 연구는 매우 드문 실정 이다. 우리는 한국어 요구사항 기반의 원인/결과 모델링 및 테스트케이스 자동 생성에 초점을 두고 있다. 이 방법은 요구사항 문장을 단순화가 가장 중요하다. 하지만 요구사항의 원인/결과들의 유사성 식별을 해결하지 못한다. 문제의 해결을 위해 자카드 유사도를 이용한 요구사항 유사성 식별 방법을 제안한다. 이 방법은 유사도를 수학적으로 자동 계산함으로써 유사한 요구사항 내의 원인/결과를 일치화한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-026,
+  title     = {자카드 지수를 이용한 한국어 요구사항 유사도 분석 자동화},
+  author    = {장우성 and 문소영 and 김영철},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {121--124},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-026.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

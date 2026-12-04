@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use case 명세서 기반 자동 가이드 코드 생성 | KCSE 2022</title>
+<meta name="description" content="소프트웨어의 비가시성으로 인해 요구사항과 설계의 기능들이 제대로 구현되는지 검증은 어렵다. 상위 레벨의 요구사항으로부터 설계 그리고 연속적 구현까지는 점점 더 복잡하므로 추적 및 오류 번식 발생한다. 이런 문제를 해결을 위해, 요구사항에서 상위 레벨 유스 케이스 명세서와 설계 정보인 UML 설계를 통합한 ‘설계 메타 모델’을 제안한다. 이를 통해 가이드 코드 생성과 설계 추적성을 가능하게 한다. 단지 상위 수준의 명세서와 모델로부터 가이드 코드 제공함으로써, 개발자들에게 고품질의 개발이 가능하게 될 것이다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-027.html">
+<meta name="citation_title" content="Use case 명세서 기반 자동 가이드 코드 생성">
+<meta name="citation_author" content="정세준">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="문소영">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="125">
+<meta name="citation_lastpage" content="127">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-027.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-027.html">
+<meta name="citation_abstract" content="소프트웨어의 비가시성으로 인해 요구사항과 설계의 기능들이 제대로 구현되는지 검증은 어렵다. 상위 레벨의 요구사항으로부터 설계 그리고 연속적 구현까지는 점점 더 복잡하므로 추적 및 오류 번식 발생한다. 이런 문제를 해결을 위해, 요구사항에서 상위 레벨 유스 케이스 명세서와 설계 정보인 UML 설계를 통합한 ‘설계 메타 모델’을 제안한다. 이를 통해 가이드 코드 생성과 설계 추적성을 가능하게 한다. 단지 상위 수준의 명세서와 모델로부터 가이드 코드 제공함으로써, 개발자들에게 고품질의 개발이 가능하게 될 것이다.">
+<meta name="DC.title" content="Use case 명세서 기반 자동 가이드 코드 생성">
+<meta name="DC.title.alternative" content="Automatic Guide Code Generation based on High-level Use Case Specifications">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 125–127쪽</p>
+<h1>Use case 명세서 기반 자동 가이드 코드 생성</h1>
+<p class="title-en" lang="en">Automatic Guide Code Generation based on High-level Use Case Specifications</p>
+<p class="authors">정세준, 문소영, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-027.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 요구사항 및 아키텍처 I, 2022-01-21 오전 9:25-10:50, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>125–127</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어의 비가시성으로 인해 요구사항과 설계의 기능들이 제대로 구현되는지 검증은 어렵다. 상위 레벨의 요구사항으로부터 설계 그리고 연속적 구현까지는 점점 더 복잡하므로 추적 및 오류 번식 발생한다. 이런 문제를 해결을 위해, 요구사항에서 상위 레벨 유스 케이스 명세서와 설계 정보인 UML 설계를 통합한 ‘설계 메타 모델’을 제안한다. 이를 통해 가이드 코드 생성과 설계 추적성을 가능하게 한다. 단지 상위 수준의 명세서와 모델로부터 가이드 코드 제공함으로써, 개발자들에게 고품질의 개발이 가능하게 될 것이다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-027,
+  title     = {Use case 명세서 기반 자동 가이드 코드 생성},
+  author    = {정세준 and 문소영 and 김영철},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {125--127},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-027.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

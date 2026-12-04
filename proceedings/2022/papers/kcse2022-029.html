@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keypoint-RCNN을 이용한 반려견 대퇴골 탈구인식을 위한 수의영상판독 시스템 | KCSE 2022</title>
+<meta name="description" content="반려가구가 증가하고 반려견의 평균수명이 늘어나며 노령견의 증가비율이 높아졌다. 퇴행성 관절질환인 대퇴골 탈구는 주로 노령견 혹은 품종의 특성으로 대형견에서 나타나는 질환이다. 기존 수의사들이 대퇴골 탈구 진단을 위해 Norberg angle를 측정하여 대퇴골의 탈구 정도의 여부를 판단하는데 직접 좌표를 선정하여 측정하는 방식에서 나아가 keypoint-RCNN을 사용하여 Keypoint 위치를 찾아 좌표선정 오차를 없애고, 각도측정을 자동으로 수행하는 Norberg Angle 측정기반 대퇴골 탈구 판독시스템을 제안한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-029.html">
+<meta name="citation_title" content="Keypoint-RCNN을 이용한 반려견 대퇴골 탈구인식을 위한 수의영상판독 시스템">
+<meta name="citation_author" content="김민경">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_author" content="김지인">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="130">
+<meta name="citation_lastpage" content="133">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-029.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-029.html">
+<meta name="citation_abstract" content="반려가구가 증가하고 반려견의 평균수명이 늘어나며 노령견의 증가비율이 높아졌다. 퇴행성 관절질환인 대퇴골 탈구는 주로 노령견 혹은 품종의 특성으로 대형견에서 나타나는 질환이다. 기존 수의사들이 대퇴골 탈구 진단을 위해 Norberg angle를 측정하여 대퇴골의 탈구 정도의 여부를 판단하는데 직접 좌표를 선정하여 측정하는 방식에서 나아가 keypoint-RCNN을 사용하여 Keypoint 위치를 찾아 좌표선정 오차를 없애고, 각도측정을 자동으로 수행하는 Norberg Angle 측정기반 대퇴골 탈구 판독시스템을 제안한다.">
+<meta name="DC.title" content="Keypoint-RCNN을 이용한 반려견 대퇴골 탈구인식을 위한 수의영상판독 시스템">
+<meta name="DC.title.alternative" content="A reading System of Veterinary image for diagnosis femur dislocation of dogs using Keypoint-RCNN">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 130–133쪽</p>
+<h1>Keypoint-RCNN을 이용한 반려견 대퇴골 탈구인식을 위한 수의영상판독 시스템</h1>
+<p class="title-en" lang="en">A reading System of Veterinary image for diagnosis femur dislocation of dogs using Keypoint-RCNN</p>
+<p class="authors">김민경, 김지인 <span class="aff">(건국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-029.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. AI와 SE II, 2022-01-20 오후 3:10-4:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>130–133</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>반려가구가 증가하고 반려견의 평균수명이 늘어나며 노령견의 증가비율이 높아졌다. 퇴행성 관절질환인 대퇴골 탈구는 주로 노령견 혹은 품종의 특성으로 대형견에서 나타나는 질환이다. 기존 수의사들이 대퇴골 탈구 진단을 위해 Norberg angle를 측정하여 대퇴골의 탈구 정도의 여부를 판단하는데 직접 좌표를 선정하여 측정하는 방식에서 나아가 keypoint-RCNN을 사용하여 Keypoint 위치를 찾아 좌표선정 오차를 없애고, 각도측정을 자동으로 수행하는 Norberg Angle 측정기반 대퇴골 탈구 판독시스템을 제안한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-029,
+  title     = {Keypoint-RCNN을 이용한 반려견 대퇴골 탈구인식을 위한 수의영상판독 시스템},
+  author    = {김민경 and 김지인},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {130--133},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-029.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

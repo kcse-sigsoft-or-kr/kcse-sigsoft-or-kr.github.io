@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반도체 공정 유지 보수 비용 절감을 위한 공정 레시피 데이터 학습 및 장비 결함 검출 | KCSE 2022</title>
+<meta name="description" content="본 논문은 반도체 제조 설비로부터 나오는 데이터를 이용하여 이상성 검출 모델을 생성하고, 공정이 진행되기 전에 이상성 데이터를 사전 검출하여 유지 보수 비용을 줄이는 방안을 제안한다. 반도체 공정 기술이 고도화되면서, 이전보다 센서 데이터의 종류가 많아지고 짧은 주기로 빠르게 생성되어 체계적인 데이터 수집과 분석이 필요한 실정이다. 뿐만 아니라 반도체 설비 엔지니어가 수많은 센서 알람과 복잡한 제어 로직으로부터 설비 결함의 근본 원인을 빠르게 찾아내거나, RUL(Remaining Useful Life)을 예측하는 등 유지 보수 비용">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-034.html">
+<meta name="citation_title" content="반도체 공정 유지 보수 비용 절감을 위한 공정 레시피 데이터 학습 및 장비 결함 검출">
+<meta name="citation_author" content="최민호">
+<meta name="citation_author_institution" content="(주)피에스케이, 아주대">
+<meta name="citation_author" content="유동연">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="149">
+<meta name="citation_lastpage" content="153">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-034.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-034.html">
+<meta name="citation_abstract" content="본 논문은 반도체 제조 설비로부터 나오는 데이터를 이용하여 이상성 검출 모델을 생성하고, 공정이 진행되기 전에 이상성 데이터를 사전 검출하여 유지 보수 비용을 줄이는 방안을 제안한다. 반도체 공정 기술이 고도화되면서, 이전보다 센서 데이터의 종류가 많아지고 짧은 주기로 빠르게 생성되어 체계적인 데이터 수집과 분석이 필요한 실정이다. 뿐만 아니라 반도체 설비 엔지니어가 수많은 센서 알람과 복잡한 제어 로직으로부터 설비 결함의 근본 원인을 빠르게 찾아내거나, RUL(Remaining Useful Life)을 예측하는 등 유지 보수 비용을 줄이는 요구 사항이 커지고 있다. 본 연구에서는 빠르고 안정적으로 반도체 제조 설비로부터 수집된 데이터를 이용하여 CNN(Convolution Neural Network) 학습을 진행하였다. 공정 진행 중 품질에 영향을 주는 플라즈마를 생성하기 전 단계인 공정 레시피 내의 안정화 단계의 데이터를 CNN 모델로 학습하여, 이상성 데이터의 탐지하고 동시에 결함의 원인을 제시한다. 반도체 설비로부터 획득한 실제 데이터를 가지고 실험한 결과, 정확도 99.9%, 정밀도 99.6%, 재현도 99.7%, 그리고 분류 클래스 간 데이터의 불균형으로 인한 성능을 나타내는 F1 score는 99.7%로 높은 성능을 보였다.">
+<meta name="DC.title" content="반도체 공정 유지 보수 비용 절감을 위한 공정 레시피 데이터 학습 및 장비 결함 검출">
+<meta name="DC.title.alternative" content="Process Recipe Data Learning and Equipment Fault Detection for Maintenance Cost Reduction in Semiconductor Process">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 149–153쪽</p>
+<h1>반도체 공정 유지 보수 비용 절감을 위한 공정 레시피 데이터 학습 및 장비 결함 검출</h1>
+<p class="title-en" lang="en">Process Recipe Data Learning and Equipment Fault Detection for Maintenance Cost Reduction in Semiconductor Process</p>
+<p class="authors">최민호 <span class="aff">((주)피에스케이, 아주대)</span>, 유동연, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-034.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>E3. SW 모델링 및 테스팅, 2022-01-21 오전 9:25-10:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>149–153</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 반도체 제조 설비로부터 나오는 데이터를 이용하여 이상성 검출 모델을 생성하고, 공정이 진행되기 전에 이상성 데이터를 사전 검출하여 유지 보수 비용을 줄이는 방안을 제안한다. 반도체 공정 기술이 고도화되면서, 이전보다 센서 데이터의 종류가 많아지고 짧은 주기로 빠르게 생성되어 체계적인 데이터 수집과 분석이 필요한 실정이다. 뿐만 아니라 반도체 설비 엔지니어가 수많은 센서 알람과 복잡한 제어 로직으로부터 설비 결함의 근본 원인을 빠르게 찾아내거나, RUL(Remaining Useful Life)을 예측하는 등 유지 보수 비용을 줄이는 요구 사항이 커지고 있다. 본 연구에서는 빠르고 안정적으로 반도체 제조 설비로부터 수집된 데이터를 이용하여 CNN(Convolution Neural Network) 학습을 진행하였다. 공정 진행 중 품질에 영향을 주는 플라즈마를 생성하기 전 단계인 공정 레시피 내의 안정화 단계의 데이터를 CNN 모델로 학습하여, 이상성 데이터의 탐지하고 동시에 결함의 원인을 제시한다. 반도체 설비로부터 획득한 실제 데이터를 가지고 실험한 결과, 정확도 99.9%, 정밀도 99.6%, 재현도 99.7%, 그리고 분류 클래스 간 데이터의 불균형으로 인한 성능을 나타내는 F1 score는 99.7%로 높은 성능을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-034,
+  title     = {반도체 공정 유지 보수 비용 절감을 위한 공정 레시피 데이터 학습 및 장비 결함 검출},
+  author    = {최민호 and 유동연 and 이정원},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {149--153},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-034.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

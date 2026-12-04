@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스마트 팩토리 – 가스라이터 제조 공정에서의 스티커 부착과 관련된 불량 검출 프로그램 개선 | KCSE 2022</title>
+<meta name="description" content="최근 외국산 라이터가 가격 경쟁력을 바탕으로 국내 시장을 공략하고 있다. 국내 제조사인 A사는 국내 라이터 시장에서 가장 큰 점유율을 유지하고 있으나, 외국산 라이터 점유율도 계속 오르고 있다. 이러한 상황에서 국산 라이터 제품은 외국산 제품과 가격 폭은 좁히고, 불량률은 줄여서 품질 격차를 벌려가며 시장 수성에 나서고 있다. 불량률을 줄이기 위해서는 불량품을 적절하게 검출해야 한다. 이에 따라, 본 논문에서는 OpenCV를 활용하여 라이터의 불량 사례 중 하나인 스티커의 부착 상태 불량과 훼손 상태에 대한 불량 검출 자동화 시스템">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-040.html">
+<meta name="citation_title" content="스마트 팩토리 – 가스라이터 제조 공정에서의 스티커 부착과 관련된 불량 검출 프로그램 개선">
+<meta name="citation_author" content="신관수">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_author" content="송호준">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_author" content="조영진">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_author" content="신연순">
+<meta name="citation_author_institution" content="동국대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="188">
+<meta name="citation_lastpage" content="194">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-040.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-040.html">
+<meta name="citation_abstract" content="최근 외국산 라이터가 가격 경쟁력을 바탕으로 국내 시장을 공략하고 있다. 국내 제조사인 A사는 국내 라이터 시장에서 가장 큰 점유율을 유지하고 있으나, 외국산 라이터 점유율도 계속 오르고 있다. 이러한 상황에서 국산 라이터 제품은 외국산 제품과 가격 폭은 좁히고, 불량률은 줄여서 품질 격차를 벌려가며 시장 수성에 나서고 있다. 불량률을 줄이기 위해서는 불량품을 적절하게 검출해야 한다. 이에 따라, 본 논문에서는 OpenCV를 활용하여 라이터의 불량 사례 중 하나인 스티커의 부착 상태 불량과 훼손 상태에 대한 불량 검출 자동화 시스템을 제안한다. 해당 시스템을 개발하고, 실험을 통해 정확성을 검증하였으며 결과적으로 실험 대상인 세 종류의 불량 사례에 대해 매우 높은 확률로 불량을 판별할 수 있었다.">
+<meta name="DC.title" content="스마트 팩토리 – 가스라이터 제조 공정에서의 스티커 부착과 관련된 불량 검출 프로그램 개선">
+<meta name="DC.title.alternative" content="Smart factory – Improvement of defect detection program related to sticker attachment in gas lighter">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 188–194쪽</p>
+<h1>스마트 팩토리 – 가스라이터 제조 공정에서의 스티커 부착과 관련된 불량 검출 프로그램 개선</h1>
+<p class="title-en" lang="en">Smart factory – Improvement of defect detection program related to sticker attachment in gas lighter</p>
+<p class="authors">신관수, 송호준, 조영진, 신연순 <span class="aff">(동국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-040.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E3. SW 모델링 및 테스팅, 2022-01-21 오전 9:25-10:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>188–194</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 외국산 라이터가 가격 경쟁력을 바탕으로 국내 시장을 공략하고 있다. 국내 제조사인 A사는 국내 라이터 시장에서 가장 큰 점유율을 유지하고 있으나, 외국산 라이터 점유율도 계속 오르고 있다. 이러한 상황에서 국산 라이터 제품은 외국산 제품과 가격 폭은 좁히고, 불량률은 줄여서 품질 격차를 벌려가며 시장 수성에 나서고 있다. 불량률을 줄이기 위해서는 불량품을 적절하게 검출해야 한다. 이에 따라, 본 논문에서는 OpenCV를 활용하여 라이터의 불량 사례 중 하나인 스티커의 부착 상태 불량과 훼손 상태에 대한 불량 검출 자동화 시스템을 제안한다. 해당 시스템을 개발하고, 실험을 통해 정확성을 검증하였으며 결과적으로 실험 대상인 세 종류의 불량 사례에 대해 매우 높은 확률로 불량을 판별할 수 있었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-040,
+  title     = {스마트 팩토리 – 가스라이터 제조 공정에서의 스티커 부착과 관련된 불량 검출 프로그램 개선},
+  author    = {신관수 and 송호준 and 조영진 and 신연순},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {188--194},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-040.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

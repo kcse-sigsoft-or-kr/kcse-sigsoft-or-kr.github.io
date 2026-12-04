@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수업 질문 자동응답을 위해 KoBert를 이용한 챗봇과 Doc2Vec을 이용한 챗봇과의 성능비교 | KCSE 2022</title>
+<meta name="description" content="2019년부터 지속되고 있는 COVID-19의 영향으로 언택트 교육의 새로운 장이 열렸다. 언택트 교육의 질과 소통을 위한 플랫폼들이 개발되고 있으며 그중 하나의 도구로 챗봇이 손꼽히고 있다. 이전 연구에서 강의자가 수업 중 받은 질문과 답변 데이터셋을 구축해 Doc2Vec모델을 이용한 Q&amp;A챗봇을 구축하였는데, 질문을 예측하고 답변을 제공하는 정확도가 낮은 아쉬움이 있었다. 본 연구에서는 학생에게 좀더 정확한 답변을 제공하는 성능이 높은 Q&amp;A챗봇을 제공하기 위해 KoBert모델을 사용해 Q&amp;A챗봇을 학습 및 평가하여 두 모델의 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-041.html">
+<meta name="citation_title" content="수업 질문 자동응답을 위해 KoBert를 이용한 챗봇과 Doc2Vec을 이용한 챗봇과의 성능비교">
+<meta name="citation_author" content="허주은">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="195">
+<meta name="citation_lastpage" content="199">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-041.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-041.html">
+<meta name="citation_abstract" content="2019년부터 지속되고 있는 COVID-19의 영향으로 언택트 교육의 새로운 장이 열렸다. 언택트 교육의 질과 소통을 위한 플랫폼들이 개발되고 있으며 그중 하나의 도구로 챗봇이 손꼽히고 있다. 이전 연구에서 강의자가 수업 중 받은 질문과 답변 데이터셋을 구축해 Doc2Vec모델을 이용한 Q&amp;A챗봇을 구축하였는데, 질문을 예측하고 답변을 제공하는 정확도가 낮은 아쉬움이 있었다. 본 연구에서는 학생에게 좀더 정확한 답변을 제공하는 성능이 높은 Q&amp;A챗봇을 제공하기 위해 KoBert모델을 사용해 Q&amp;A챗봇을 학습 및 평가하여 두 모델의 성능을 비교한다. 이를 통해 강사와 학생에게 더 좋은 답변 성능을 가진 Q&amp;A챗봇 제공을 기대한다.">
+<meta name="DC.title" content="수업 질문 자동응답을 위해 KoBert를 이용한 챗봇과 Doc2Vec을 이용한 챗봇과의 성능비교">
+<meta name="DC.title.alternative" content="A Chatbot Using a KoBert Model for Automatically Answering of Class Questions">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 195–199쪽</p>
+<h1>수업 질문 자동응답을 위해 KoBert를 이용한 챗봇과 Doc2Vec을 이용한 챗봇과의 성능비교</h1>
+<p class="title-en" lang="en">A Chatbot Using a KoBert Model for Automatically Answering of Class Questions</p>
+<p class="authors">허주은, 이선아 <span class="aff">(경상대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-041.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. AI와 SE II, 2022-01-20 오후 3:10-4:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>195–199</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>2019년부터 지속되고 있는 COVID-19의 영향으로 언택트 교육의 새로운 장이 열렸다. 언택트 교육의 질과 소통을 위한 플랫폼들이 개발되고 있으며 그중 하나의 도구로 챗봇이 손꼽히고 있다. 이전 연구에서 강의자가 수업 중 받은 질문과 답변 데이터셋을 구축해 Doc2Vec모델을 이용한 Q&amp;A챗봇을 구축하였는데, 질문을 예측하고 답변을 제공하는 정확도가 낮은 아쉬움이 있었다. 본 연구에서는 학생에게 좀더 정확한 답변을 제공하는 성능이 높은 Q&amp;A챗봇을 제공하기 위해 KoBert모델을 사용해 Q&amp;A챗봇을 학습 및 평가하여 두 모델의 성능을 비교한다. 이를 통해 강사와 학생에게 더 좋은 답변 성능을 가진 Q&amp;A챗봇 제공을 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-041,
+  title     = {수업 질문 자동응답을 위해 KoBert를 이용한 챗봇과 Doc2Vec을 이용한 챗봇과의 성능비교},
+  author    = {허주은 and 이선아},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {195--199},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-041.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

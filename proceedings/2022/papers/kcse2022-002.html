@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다양한 디스플레이 환경을 위한 적응형 UI 레이아웃 프레임워크 | KCSE 2022</title>
+<meta name="description" content="본 연구에서는 다양한 디스플레이 환경에 따라 적응형으로 동작하는 UI 뷰를 생성하기 위해 필요한 요소들을 제안한다. 그 동안, 모바일 분야와 웹 분야에서는 모바일 혹은 데스크탑을 위한 디스플레이 환경을 중심으로 적응형 레이아웃의 생성 기법을 발전시켜왔다. 하지만, 디스플레이가 다양화 ∙ 대형화되며, 대형 TV ∙ 키오스크 ∙ 전자칠판 등의 디스플레이 환경에서도 사용할 수 있는 적응형 레이아웃 생성 기법을 필요로 하게 되었다. 이에 본 연구에서는 여러 디스플레이 환경에서 적응형 레이아웃을 생성하기 위해 필요한 기술적인 요소들을 확인하">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-002.html">
+<meta name="citation_title" content="다양한 디스플레이 환경을 위한 적응형 UI 레이아웃 프레임워크">
+<meta name="citation_author" content="윤진">
+<meta name="citation_author_institution" content="삼성전자">
+<meta name="citation_author" content="이은영">
+<meta name="citation_author_institution" content="삼성전자">
+<meta name="citation_author" content="이상현">
+<meta name="citation_author_institution" content="삼성전자">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="11">
+<meta name="citation_lastpage" content="20">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-002.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-002.html">
+<meta name="citation_abstract" content="본 연구에서는 다양한 디스플레이 환경에 따라 적응형으로 동작하는 UI 뷰를 생성하기 위해 필요한 요소들을 제안한다. 그 동안, 모바일 분야와 웹 분야에서는 모바일 혹은 데스크탑을 위한 디스플레이 환경을 중심으로 적응형 레이아웃의 생성 기법을 발전시켜왔다. 하지만, 디스플레이가 다양화 ∙ 대형화되며, 대형 TV ∙ 키오스크 ∙ 전자칠판 등의 디스플레이 환경에서도 사용할 수 있는 적응형 레이아웃 생성 기법을 필요로 하게 되었다. 이에 본 연구에서는 여러 디스플레이 환경에서 적응형 레이아웃을 생성하기 위해 필요한 기술적인 요소들을 확인하였다. 그리고, 타이젠 오픈소스 프로젝트에 본 연구에서 제안하는 요소들을 구현한 후, 그 구현 결과물에 대한 평가를 진행하였다. 첫번째 평가로 디자이너의 디자인 의도대로 동작하는 적응형 UI 레이아웃을 개발하기 위해 필요한 비용을 확인하였고, 두번째 평가로 적응형 UI의 도입으로 개발 생산성이 기존 대비 90% 이상 좋아지는 것을 확인하였다.">
+<meta name="DC.title" content="다양한 디스플레이 환경을 위한 적응형 UI 레이아웃 프레임워크">
+<meta name="DC.title.alternative" content="An Adaptive UI Layout Framework for Various Display Environments">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 11–20쪽</p>
+<h1>다양한 디스플레이 환경을 위한 적응형 UI 레이아웃 프레임워크</h1>
+<p class="title-en" lang="en">An Adaptive UI Layout Framework for Various Display Environments</p>
+<p class="authors">윤진, 이은영, 이상현 <span class="aff">(삼성전자)</span>, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-002.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E3. SW 모델링 및 테스팅, 2022-01-21 오전 9:25-10:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>11–20</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 다양한 디스플레이 환경에 따라 적응형으로 동작하는 UI 뷰를 생성하기 위해 필요한 요소들을 제안한다. 그 동안, 모바일 분야와 웹 분야에서는 모바일 혹은 데스크탑을 위한 디스플레이 환경을 중심으로 적응형 레이아웃의 생성 기법을 발전시켜왔다. 하지만, 디스플레이가 다양화 ∙ 대형화되며, 대형 TV ∙ 키오스크 ∙ 전자칠판 등의 디스플레이 환경에서도 사용할 수 있는 적응형 레이아웃 생성 기법을 필요로 하게 되었다. 이에 본 연구에서는 여러 디스플레이 환경에서 적응형 레이아웃을 생성하기 위해 필요한 기술적인 요소들을 확인하였다. 그리고, 타이젠 오픈소스 프로젝트에 본 연구에서 제안하는 요소들을 구현한 후, 그 구현 결과물에 대한 평가를 진행하였다. 첫번째 평가로 디자이너의 디자인 의도대로 동작하는 적응형 UI 레이아웃을 개발하기 위해 필요한 비용을 확인하였고, 두번째 평가로 적응형 UI의 도입으로 개발 생산성이 기존 대비 90% 이상 좋아지는 것을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-002,
+  title     = {다양한 디스플레이 환경을 위한 적응형 UI 레이아웃 프레임워크},
+  author    = {윤진 and 이은영 and 이상현 and 백종문},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {11--20},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-002.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

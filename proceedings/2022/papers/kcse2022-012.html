@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIAG-VDA 방법론 기반 SFMEA: 효과적인 자동차 SW 안전분석 | KCSE 2022</title>
+<meta name="description" content="자율주행에서 가장 기본이 되는 센서는 기능이 잘못 작동하는 경우 큰 사고로 이어지므로 안전성 확보가 요구된다. 잘못된 요구사항 분석과 설계는 소프트웨어 에러의 주요 원인으로 초기에 결함을 제거할 시 낮은 비용으로 안전성 확보가 가능하므로 이를 초기에 확인하는 소프트웨어 안전 분석의 중요성이 강 조된다. 자동차 기능 안전 표준에서는 안전 분석 시 FMEA 기법을 사용하는 것을 권장하며, 이를 위하여 AIAG-VDA FMEA Handbook이 만들어 사용되고 있다. 하지만 이는 소프트웨어 수준에서의 안전 분석을 수행하는데 어려움이 있다">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-012.html">
+<meta name="citation_title" content="AIAG-VDA 방법론 기반 SFMEA: 효과적인 자동차 SW 안전분석">
+<meta name="citation_author" content="김소연">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="권기현">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="60">
+<meta name="citation_lastpage" content="61">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-012.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-012.html">
+<meta name="citation_abstract" content="자율주행에서 가장 기본이 되는 센서는 기능이 잘못 작동하는 경우 큰 사고로 이어지므로 안전성 확보가 요구된다. 잘못된 요구사항 분석과 설계는 소프트웨어 에러의 주요 원인으로 초기에 결함을 제거할 시 낮은 비용으로 안전성 확보가 가능하므로 이를 초기에 확인하는 소프트웨어 안전 분석의 중요성이 강 조된다. 자동차 기능 안전 표준에서는 안전 분석 시 FMEA 기법을 사용하는 것을 권장하며, 이를 위하여 AIAG-VDA FMEA Handbook이 만들어 사용되고 있다. 하지만 이는 소프트웨어 수준에서의 안전 분석을 수행하는데 어려움이 있다. 소프트웨어 안전 분석을 위하여 SFMEA가 제시되었지만 이는 자동차 소프트웨어 개발 프로세스를 반영하기 어렵다. 본 논문에서는 AIAG-VDA FMEA 수행 절차를 소프트웨어 수준의 분석에 적합하게 개선하고 소프트웨어 특성에 따른 분석 수행을 위하여 SFMEA를 적용한 SW- FMEA-DEV를 제안하고 이를 ADAS AK-2 센서 소프트웨어 안전 분석에 적용한다. 적용 결과 소프트웨어 수준에서의 FMEA 수행이 가능하였으며, 기존의 SFMEA로는 식별이 어려웠던 자동차 소프트웨어의 특징을 반영한 분석이 가능하였다.">
+<meta name="DC.title" content="AIAG-VDA 방법론 기반 SFMEA: 효과적인 자동차 SW 안전분석">
+<meta name="DC.title.alternative" content="SFMEA based on AIAG-VDA FMEA methodology : Effective automotive SW safety analysis">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 60–61쪽</p>
+<h1>AIAG-VDA 방법론 기반 SFMEA: 효과적인 자동차 SW 안전분석</h1>
+<p class="title-en" lang="en">SFMEA based on AIAG-VDA FMEA methodology : Effective automotive SW safety analysis</p>
+<p class="authors">김소연, 권기현 <span class="aff">(경기대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-012.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. 요구사항 및 아키텍처 II, 2022-01-21 오전 9:25-10:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>60–61</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>자율주행에서 가장 기본이 되는 센서는 기능이 잘못 작동하는 경우 큰 사고로 이어지므로 안전성 확보가 요구된다. 잘못된 요구사항 분석과 설계는 소프트웨어 에러의 주요 원인으로 초기에 결함을 제거할 시 낮은 비용으로 안전성 확보가 가능하므로 이를 초기에 확인하는 소프트웨어 안전 분석의 중요성이 강 조된다. 자동차 기능 안전 표준에서는 안전 분석 시 FMEA 기법을 사용하는 것을 권장하며, 이를 위하여 AIAG-VDA FMEA Handbook이 만들어 사용되고 있다. 하지만 이는 소프트웨어 수준에서의 안전 분석을 수행하는데 어려움이 있다. 소프트웨어 안전 분석을 위하여 SFMEA가 제시되었지만 이는 자동차 소프트웨어 개발 프로세스를 반영하기 어렵다. 본 논문에서는 AIAG-VDA FMEA 수행 절차를 소프트웨어 수준의 분석에 적합하게 개선하고 소프트웨어 특성에 따른 분석 수행을 위하여 SFMEA를 적용한 SW- FMEA-DEV를 제안하고 이를 ADAS AK-2 센서 소프트웨어 안전 분석에 적용한다. 적용 결과 소프트웨어 수준에서의 FMEA 수행이 가능하였으며, 기존의 SFMEA로는 식별이 어려웠던 자동차 소프트웨어의 특징을 반영한 분석이 가능하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-012,
+  title     = {AIAG-VDA 방법론 기반 SFMEA: 효과적인 자동차 SW 안전분석},
+  author    = {김소연 and 권기현},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {60--61},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-012.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

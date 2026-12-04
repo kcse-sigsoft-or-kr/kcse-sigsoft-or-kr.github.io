@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크 | KCSE 2022</title>
+<meta name="description" content="소프트웨어 내의 취약점을 탐지하기 위한 다양한 기법이 등장한 가운데, 그래프 신경망을 기반으로 하는 취약점 탐지 기법 역시 좋은 성능을 보여주었다. 딥 러닝 기반 취약점 탐지 연구에서는 사용하는 모델이 성능에 영향을 주기 때문에 모델 선정이 매우 중요한 과제이다. 하지만 그래프 신경망을 활용한 취약점 탐지 연구는 비교적 시작된 지 오래되지 않아 참고할 만한 연구가 적어 적합한 모델을 선정하기 쉽지 않다. 본 논문에서는 포인터 관련 6개의 취약점을 선정하고, 그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크를 수행한다. 결과에 따르">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-025.html">
+<meta name="citation_title" content="그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크">
+<meta name="citation_author" content="최유라">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="권영우">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="117">
+<meta name="citation_lastpage" content="120">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-025.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-025.html">
+<meta name="citation_abstract" content="소프트웨어 내의 취약점을 탐지하기 위한 다양한 기법이 등장한 가운데, 그래프 신경망을 기반으로 하는 취약점 탐지 기법 역시 좋은 성능을 보여주었다. 딥 러닝 기반 취약점 탐지 연구에서는 사용하는 모델이 성능에 영향을 주기 때문에 모델 선정이 매우 중요한 과제이다. 하지만 그래프 신경망을 활용한 취약점 탐지 연구는 비교적 시작된 지 오래되지 않아 참고할 만한 연구가 적어 적합한 모델을 선정하기 쉽지 않다. 본 논문에서는 포인터 관련 6개의 취약점을 선정하고, 그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크를 수행한다. 결과에 따르면 GCN이 평균 84.39의 F1 점수로 가장 좋은 성능을 보였다. 이는 취약점 탐지 연구에 적합한 그래프 합성곱 신경망 모델을 선정하는 데 도움이 될 것으로 기대한다.">
+<meta name="DC.title" content="그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크">
+<meta name="DC.title.alternative" content="A Benchmark on Vulnerability Detection with Graph Convolutional Networks">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 117–120쪽</p>
+<h1>그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크</h1>
+<p class="title-en" lang="en">A Benchmark on Vulnerability Detection with Graph Convolutional Networks</p>
+<p class="authors">최유라, 권영우 <span class="aff">(경북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-025.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. AI와 SE II, 2022-01-20 오후 3:10-4:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>117–120</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 내의 취약점을 탐지하기 위한 다양한 기법이 등장한 가운데, 그래프 신경망을 기반으로 하는 취약점 탐지 기법 역시 좋은 성능을 보여주었다. 딥 러닝 기반 취약점 탐지 연구에서는 사용하는 모델이 성능에 영향을 주기 때문에 모델 선정이 매우 중요한 과제이다. 하지만 그래프 신경망을 활용한 취약점 탐지 연구는 비교적 시작된 지 오래되지 않아 참고할 만한 연구가 적어 적합한 모델을 선정하기 쉽지 않다. 본 논문에서는 포인터 관련 6개의 취약점을 선정하고, 그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크를 수행한다. 결과에 따르면 GCN이 평균 84.39의 F1 점수로 가장 좋은 성능을 보였다. 이는 취약점 탐지 연구에 적합한 그래프 합성곱 신경망 모델을 선정하는 데 도움이 될 것으로 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-025,
+  title     = {그래프 합성곱 신경망을 활용한 취약점 탐지 벤치마크},
+  author    = {최유라 and 권영우},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {117--120},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-025.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFG 생성 타당성 검사를 위한 테스트 자동화 연구 | KCSE 2022</title>
+<meta name="description" content="C 프로그램의 제어흐름분석 및 AST(Abstract Syntax Tree) 분석은 프로그램의 분석 및 검증에서 필수 요소이다. 그러나 현존하는 도구를 사이즈가 큰 프로그램에 적용하다 보면 제어흐름분석 부분에서 Loop 구문, 중첩문을 탐색할 수 없는 등의 오류들이 발생하였다. 이를 해결하기 위해 추가적인 수정 작업이 이루어졌지만 제어흐름분석을 통해 도출되는 제어흐름그래프(CFG)가 제대로 생성되었는지에 대한 확신은 할 수 없었다. 이에 본 연구에서는 도출되는 CFG에 대한 타당성 검사를 위해 테스트 자동화 도구를 개발하였다. 개발">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-036.html">
+<meta name="citation_title" content="CFG 생성 타당성 검사를 위한 테스트 자동화 연구">
+<meta name="citation_author" content="정소희">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김동우">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="최윤자">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="161">
+<meta name="citation_lastpage" content="165">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-036.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-036.html">
+<meta name="citation_abstract" content="C 프로그램의 제어흐름분석 및 AST(Abstract Syntax Tree) 분석은 프로그램의 분석 및 검증에서 필수 요소이다. 그러나 현존하는 도구를 사이즈가 큰 프로그램에 적용하다 보면 제어흐름분석 부분에서 Loop 구문, 중첩문을 탐색할 수 없는 등의 오류들이 발생하였다. 이를 해결하기 위해 추가적인 수정 작업이 이루어졌지만 제어흐름분석을 통해 도출되는 제어흐름그래프(CFG)가 제대로 생성되었는지에 대한 확신은 할 수 없었다. 이에 본 연구에서는 도출되는 CFG에 대한 타당성 검사를 위해 테스트 자동화 도구를 개발하였다. 개발된 도구를 Erika IoT 임베디드 운영체제, OSEK/VDX 기반의 개방형 차량용 운영체제인 Trampoline을 포함한 총 95개의 코드에 적용한 결과, 4분 25초만에 총 7184개의 함수 중 7183개의 함수 가 테스트에 통과함을 보임으로써 CFG 생성의 타당성을 확인하였다.">
+<meta name="DC.title" content="CFG 생성 타당성 검사를 위한 테스트 자동화 연구">
+<meta name="DC.title.alternative" content="Test Automation for CFG Generation Validity Check">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 161–165쪽</p>
+<h1>CFG 생성 타당성 검사를 위한 테스트 자동화 연구</h1>
+<p class="title-en" lang="en">Test Automation for CFG Generation Validity Check</p>
+<p class="authors">정소희, 김동우, 최윤자 <span class="aff">(경북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-036.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. SW 테스팅 및 품질관리, 2022-01-20 오후 3:10-4:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>161–165</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>C 프로그램의 제어흐름분석 및 AST(Abstract Syntax Tree) 분석은 프로그램의 분석 및 검증에서 필수 요소이다. 그러나 현존하는 도구를 사이즈가 큰 프로그램에 적용하다 보면 제어흐름분석 부분에서 Loop 구문, 중첩문을 탐색할 수 없는 등의 오류들이 발생하였다. 이를 해결하기 위해 추가적인 수정 작업이 이루어졌지만 제어흐름분석을 통해 도출되는 제어흐름그래프(CFG)가 제대로 생성되었는지에 대한 확신은 할 수 없었다. 이에 본 연구에서는 도출되는 CFG에 대한 타당성 검사를 위해 테스트 자동화 도구를 개발하였다. 개발된 도구를 Erika IoT 임베디드 운영체제, OSEK/VDX 기반의 개방형 차량용 운영체제인 Trampoline을 포함한 총 95개의 코드에 적용한 결과, 4분 25초만에 총 7184개의 함수 중 7183개의 함수 가 테스트에 통과함을 보임으로써 CFG 생성의 타당성을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-036,
+  title     = {CFG 생성 타당성 검사를 위한 테스트 자동화 연구},
+  author    = {정소희 and 김동우 and 최윤자},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {161--165},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-036.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

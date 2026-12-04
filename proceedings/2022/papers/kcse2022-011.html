@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>협동 로봇의 센싱 데이터 특징 기반테스트 데이터셋 구성을 통한 학습 모델 신뢰성 분석 | KCSE 2022</title>
+<meta name="description" content="최근 스마트팩토리의 대표 설비 기기인 협동 로봇의 건전성 관리 기술(PHM)에 인공지능 모델을 접목하여 상태를 진단하고 고장 징후를 포착하는 시도가 이어지고 있다. 하지만 현재 개발되고 있는 진단 모델은 일부 테스트 프로그램에 대해 한정적으로 데이터를 수집하거나, 수집된 데이터에 대한 별도의 체계적인 전처리나 특징에 대한 분석 없이 휴리스틱한 방식으로 개발이 이루어지고 있다. 따라서 본 논문에서는 협동 로봇에서 생성되는 시계열 센싱 데이터의 특징을 분석하여 테스트 데이터셋을 구성하고, 학습 모델의 성능 평가 결과에 따라 개발 과정에">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-011.html">
+<meta name="citation_title" content="협동 로봇의 센싱 데이터 특징 기반테스트 데이터셋 구성을 통한 학습 모델 신뢰성 분석">
+<meta name="citation_author" content="김진세">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="배수빈">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="박예슬">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="58">
+<meta name="citation_lastpage" content="59">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-011.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-011.html">
+<meta name="citation_abstract" content="최근 스마트팩토리의 대표 설비 기기인 협동 로봇의 건전성 관리 기술(PHM)에 인공지능 모델을 접목하여 상태를 진단하고 고장 징후를 포착하는 시도가 이어지고 있다. 하지만 현재 개발되고 있는 진단 모델은 일부 테스트 프로그램에 대해 한정적으로 데이터를 수집하거나, 수집된 데이터에 대한 별도의 체계적인 전처리나 특징에 대한 분석 없이 휴리스틱한 방식으로 개발이 이루어지고 있다. 따라서 본 논문에서는 협동 로봇에서 생성되는 시계열 센싱 데이터의 특징을 분석하여 테스트 데이터셋을 구성하고, 학습 모델의 성능 평가 결과에 따라 개발 과정에 피드백할 수 있는 특징 클러스터 기반 학습 모델 신뢰성 검증 방법을 제안한다. 또한, 이를 실제 분류 모델에 적용하여 효용성을 검증한다.">
+<meta name="DC.title" content="협동 로봇의 센싱 데이터 특징 기반테스트 데이터셋 구성을 통한 학습 모델 신뢰성 분석">
+<meta name="DC.title.alternative" content="Reliability Analysis of Learning Model by Sensing Data Feature-based Test-Dataset Construction for Collaborative Robots">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 58–59쪽</p>
+<h1>협동 로봇의 센싱 데이터 특징 기반테스트 데이터셋 구성을 통한 학습 모델 신뢰성 분석</h1>
+<p class="title-en" lang="en">Reliability Analysis of Learning Model by Sensing Data Feature-based Test-Dataset Construction for Collaborative Robots</p>
+<p class="authors">김진세, 배수빈, 박예슬, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-011.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 프로그램 이해 및 분석, 2022-01-20 오후 1:40-3:00, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>58–59</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 스마트팩토리의 대표 설비 기기인 협동 로봇의 건전성 관리 기술(PHM)에 인공지능 모델을 접목하여 상태를 진단하고 고장 징후를 포착하는 시도가 이어지고 있다. 하지만 현재 개발되고 있는 진단 모델은 일부 테스트 프로그램에 대해 한정적으로 데이터를 수집하거나, 수집된 데이터에 대한 별도의 체계적인 전처리나 특징에 대한 분석 없이 휴리스틱한 방식으로 개발이 이루어지고 있다. 따라서 본 논문에서는 협동 로봇에서 생성되는 시계열 센싱 데이터의 특징을 분석하여 테스트 데이터셋을 구성하고, 학습 모델의 성능 평가 결과에 따라 개발 과정에 피드백할 수 있는 특징 클러스터 기반 학습 모델 신뢰성 검증 방법을 제안한다. 또한, 이를 실제 분류 모델에 적용하여 효용성을 검증한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-011,
+  title     = {협동 로봇의 센싱 데이터 특징 기반테스트 데이터셋 구성을 통한 학습 모델 신뢰성 분석},
+  author    = {김진세 and 배수빈 and 박예슬 and 이정원},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {58--59},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-011.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

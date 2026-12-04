@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해석 가능한 시계열 이상탐지 모델을 활용한 생산 능력 계획 수립 방안 | KCSE 2022</title>
+<meta name="description" content="본 연구는 설명 가능한 이상탐지 기법을 활용하여 재공재고량의 정확한 예측을 통해 기업의 생산능력 계획 수립 방안을 제시한다. 재공재고량은 기업의 생산 운영비용에 직결되며 이에 대한 예측은 설비확장 및 생산량 증대계획에 중요한 기준이다. 본 논문은 재공재고량 데이터의 시계열적 상관성과 데이터 불균형 문제, 그리고 예측결과의 해석 문제를 동시 해결하기 위한 설명가능한 시계열 이상탐지 프레임워크를 제안한다. 기법으로는 LSTM-autoencoder 및 Shapley Additive exPlanations(SHAP)을 활용하였고 정확도 성">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-005.html">
+<meta name="citation_title" content="해석 가능한 시계열 이상탐지 모델을 활용한 생산 능력 계획 수립 방안">
+<meta name="citation_author" content="강민정">
+<meta name="citation_author_institution" content="광운대">
+<meta name="citation_author" content="이상민">
+<meta name="citation_author_institution" content="광운대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="33">
+<meta name="citation_lastpage" content="40">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-005.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-005.html">
+<meta name="citation_abstract" content="본 연구는 설명 가능한 이상탐지 기법을 활용하여 재공재고량의 정확한 예측을 통해 기업의 생산능력 계획 수립 방안을 제시한다. 재공재고량은 기업의 생산 운영비용에 직결되며 이에 대한 예측은 설비확장 및 생산량 증대계획에 중요한 기준이다. 본 논문은 재공재고량 데이터의 시계열적 상관성과 데이터 불균형 문제, 그리고 예측결과의 해석 문제를 동시 해결하기 위한 설명가능한 시계열 이상탐지 프레임워크를 제안한다. 기법으로는 LSTM-autoencoder 및 Shapley Additive exPlanations(SHAP)을 활용하였고 정확도 성능을 높이고자 다수의 이상탐지 알고리즘의 비교실험을 진행하였다. 실험 결과, 제안한 LSTM-autoencoder에서 가장 좋은 성능인 f1 score 98.18을 보였다. 또한 저평가된 재공재고량 예측 시의 중요 원인을 추적하기 위해서 대표적인 불특정 모델 해석 기법인 SHAP을 활용한 해석 모델을 구축하여 생산량 증대 계획에 차질이 되는 병목 자원을 특정 짓는데 활용하였다.">
+<meta name="DC.title" content="해석 가능한 시계열 이상탐지 모델을 활용한 생산 능력 계획 수립 방안">
+<meta name="DC.title.alternative" content="Explainable Time Series Anomaly Detection for Production Capacity Planning">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 33–40쪽</p>
+<h1>해석 가능한 시계열 이상탐지 모델을 활용한 생산 능력 계획 수립 방안</h1>
+<p class="title-en" lang="en">Explainable Time Series Anomaly Detection for Production Capacity Planning</p>
+<p class="authors">강민정, 이상민 <span class="aff">(광운대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-005.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. 결함 분석 및 예측, 2022-01-20 오전 9:30-10:50, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>33–40</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 설명 가능한 이상탐지 기법을 활용하여 재공재고량의 정확한 예측을 통해 기업의 생산능력 계획 수립 방안을 제시한다. 재공재고량은 기업의 생산 운영비용에 직결되며 이에 대한 예측은 설비확장 및 생산량 증대계획에 중요한 기준이다. 본 논문은 재공재고량 데이터의 시계열적 상관성과 데이터 불균형 문제, 그리고 예측결과의 해석 문제를 동시 해결하기 위한 설명가능한 시계열 이상탐지 프레임워크를 제안한다. 기법으로는 LSTM-autoencoder 및 Shapley Additive exPlanations(SHAP)을 활용하였고 정확도 성능을 높이고자 다수의 이상탐지 알고리즘의 비교실험을 진행하였다. 실험 결과, 제안한 LSTM-autoencoder에서 가장 좋은 성능인 f1 score 98.18을 보였다. 또한 저평가된 재공재고량 예측 시의 중요 원인을 추적하기 위해서 대표적인 불특정 모델 해석 기법인 SHAP을 활용한 해석 모델을 구축하여 생산량 증대 계획에 차질이 되는 병목 자원을 특정 짓는데 활용하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-005,
+  title     = {해석 가능한 시계열 이상탐지 모델을 활용한 생산 능력 계획 수립 방안},
+  author    = {강민정 and 이상민},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {33--40},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-005.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

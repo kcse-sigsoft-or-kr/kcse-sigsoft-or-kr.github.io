@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이더리움 스마트 컨트랙트의 업그레이드 전략에 따른 가스 영향도 분석 | KCSE 2022</title>
+<meta name="description" content="이더리움의 스마트 컨트랙트는 탈중앙화 블록체인 네트워크에 배포된 이후에는 코드의 수정이 불가능하다. 따라서 배포 이후에 기능 또는 결함을 수정하기 위한 전략이 필요하다. 이를 위해 배포 후 업그레이드 가능한 컨트랙트 설계 전략들이 연구되고 있다. 그러나 각 전략들이 프로젝트 특징과 가스(gas)에 미치는 영향을 고려하지 않고 적용되고 있다. 가스는 스마트 컨트랙트를 블록체인에 배포하거나 기능을 수행할 때 소모되는 컴퓨팅 파워를 추상화한 개념이다. 즉 이 가스를 기반으로 채굴자에게 금전적인 수수료를 지급하게 된다. 그러므로 각 업그레">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-020.html">
+<meta name="citation_title" content="이더리움 스마트 컨트랙트의 업그레이드 전략에 따른 가스 영향도 분석">
+<meta name="citation_author" content="김진영">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="김미수">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="이은석">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="98">
+<meta name="citation_lastpage" content="101">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-020.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-020.html">
+<meta name="citation_abstract" content="이더리움의 스마트 컨트랙트는 탈중앙화 블록체인 네트워크에 배포된 이후에는 코드의 수정이 불가능하다. 따라서 배포 이후에 기능 또는 결함을 수정하기 위한 전략이 필요하다. 이를 위해 배포 후 업그레이드 가능한 컨트랙트 설계 전략들이 연구되고 있다. 그러나 각 전략들이 프로젝트 특징과 가스(gas)에 미치는 영향을 고려하지 않고 적용되고 있다. 가스는 스마트 컨트랙트를 블록체인에 배포하거나 기능을 수행할 때 소모되는 컴퓨팅 파워를 추상화한 개념이다. 즉 이 가스를 기반으로 채굴자에게 금전적인 수수료를 지급하게 된다. 그러므로 각 업그레이드 전략이 가스에 미치는 영향을 고려하지 않는다면, 기능의 업데이트 마다 지속적으로 낭비되는 금전적인 비용이 발생한다. 따라서 본 논문에서는 업그레이드 전략들이 가스 증감에 미치는 영향을 분석하고, 어떠한 전략이 프로젝트에 효과적으로 적용될 수 있는지 보인다. 대표적인 업그레이드 전략인 Proxy와 Factory 기반 전략들을 기반으로 실험한 결과, 최소 71$ 차이를 확인하였다. 정량적인 결과를 바탕으로 우리는 스마트 컨트랙트에서 업그레이드시 트랜잭션 사용률이 높게 예상되는 상황에서 Factory 전략을 선택하는 것이 경제적으로 더 이득이 됨을 보인다.">
+<meta name="DC.title" content="이더리움 스마트 컨트랙트의 업그레이드 전략에 따른 가스 영향도 분석">
+<meta name="DC.title.alternative" content="Analysis of Gas Impacts on Upgrade Strategy of Ethereum Smart Contract">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 98–101쪽</p>
+<h1>이더리움 스마트 컨트랙트의 업그레이드 전략에 따른 가스 영향도 분석</h1>
+<p class="title-en" lang="en">Analysis of Gas Impacts on Upgrade Strategy of Ethereum Smart Contract</p>
+<p class="authors">김진영, 김미수, 이은석 <span class="aff">(성균관대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-020.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 보안, 2022-01-20 오전 9:30-10:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>98–101</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>이더리움의 스마트 컨트랙트는 탈중앙화 블록체인 네트워크에 배포된 이후에는 코드의 수정이 불가능하다. 따라서 배포 이후에 기능 또는 결함을 수정하기 위한 전략이 필요하다. 이를 위해 배포 후 업그레이드 가능한 컨트랙트 설계 전략들이 연구되고 있다. 그러나 각 전략들이 프로젝트 특징과 가스(gas)에 미치는 영향을 고려하지 않고 적용되고 있다. 가스는 스마트 컨트랙트를 블록체인에 배포하거나 기능을 수행할 때 소모되는 컴퓨팅 파워를 추상화한 개념이다. 즉 이 가스를 기반으로 채굴자에게 금전적인 수수료를 지급하게 된다. 그러므로 각 업그레이드 전략이 가스에 미치는 영향을 고려하지 않는다면, 기능의 업데이트 마다 지속적으로 낭비되는 금전적인 비용이 발생한다. 따라서 본 논문에서는 업그레이드 전략들이 가스 증감에 미치는 영향을 분석하고, 어떠한 전략이 프로젝트에 효과적으로 적용될 수 있는지 보인다. 대표적인 업그레이드 전략인 Proxy와 Factory 기반 전략들을 기반으로 실험한 결과, 최소 71$ 차이를 확인하였다. 정량적인 결과를 바탕으로 우리는 스마트 컨트랙트에서 업그레이드시 트랜잭션 사용률이 높게 예상되는 상황에서 Factory 전략을 선택하는 것이 경제적으로 더 이득이 됨을 보인다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-020,
+  title     = {이더리움 스마트 컨트랙트의 업그레이드 전략에 따른 가스 영향도 분석},
+  author    = {김진영 and 김미수 and 이은석},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {98--101},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-020.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

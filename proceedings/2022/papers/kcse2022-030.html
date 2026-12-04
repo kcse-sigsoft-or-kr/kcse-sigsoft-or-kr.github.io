@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>히스토리 기반 타임뱅크 봉사 파트너 추천 알고리즘 | KCSE 2022</title>
+<meta name="description" content="타임뱅크(timebank)는 봉사활동을 시간 단위의 화폐로 환산하여 상호 호혜적인 봉사활동을 지향하는 시스템이다. 그러나 많은 가입자 중에서 봉사거래를 위한 파트너를 코디네이터의 도움 없이 스스로 찾기는 쉽지 않다. 본 논문에서는 타임뱅크 플랫폼에서 거래 히스토리에 기반하여 자신이 원하는 봉사 거래를 위한 최적의 파트너를 자동으로 추천하는 알고리즘을 제안하였다. 고정기간 동안 이루어진 봉사거래의 횟수에 따른 sigmoid형 스코어를 정의하고, 스코어가 가장 높게 매겨진 순위로 봉사 파트너를 추천하는 방식이다. 제안된 알고리즘을 덕성">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-030.html">
+<meta name="citation_title" content="히스토리 기반 타임뱅크 봉사 파트너 추천 알고리즘">
+<meta name="citation_author" content="선다영">
+<meta name="citation_author_institution" content="선문대">
+<meta name="citation_author" content="손서락">
+<meta name="citation_author_institution" content="타임뱅크코리아">
+<meta name="citation_author" content="양혜란">
+<meta name="citation_author_institution" content="타임뱅크코리아">
+<meta name="citation_author" content="유원상">
+<meta name="citation_author_institution" content="선문대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="134">
+<meta name="citation_lastpage" content="136">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-030.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-030.html">
+<meta name="citation_abstract" content="타임뱅크(timebank)는 봉사활동을 시간 단위의 화폐로 환산하여 상호 호혜적인 봉사활동을 지향하는 시스템이다. 그러나 많은 가입자 중에서 봉사거래를 위한 파트너를 코디네이터의 도움 없이 스스로 찾기는 쉽지 않다. 본 논문에서는 타임뱅크 플랫폼에서 거래 히스토리에 기반하여 자신이 원하는 봉사 거래를 위한 최적의 파트너를 자동으로 추천하는 알고리즘을 제안하였다. 고정기간 동안 이루어진 봉사거래의 횟수에 따른 sigmoid형 스코어를 정의하고, 스코어가 가장 높게 매겨진 순위로 봉사 파트너를 추천하는 방식이다. 제안된 알고리즘을 덕성여대 타임뱅크 데이터에 적용한 결과, 추천된 봉사 파트너에 대한 Top-5 정확도는 과거 300 개의 거래기록을 반영하였을 때 약 70.4%의 정확도를 보였다. 본 연구는 타임뱅크 시스템에서 빅데이터에 기반한 지능화된 봉사거래 코디네이팅의 실현가능성을 보여준다.">
+<meta name="DC.title" content="히스토리 기반 타임뱅크 봉사 파트너 추천 알고리즘">
+<meta name="DC.title.alternative" content="History-based TimeBank Volunteering Partner Recommendation Algorithm">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 134–136쪽</p>
+<h1>히스토리 기반 타임뱅크 봉사 파트너 추천 알고리즘</h1>
+<p class="title-en" lang="en">History-based TimeBank Volunteering Partner Recommendation Algorithm</p>
+<p class="authors">선다영 <span class="aff">(선문대)</span>, 손서락, 양혜란 <span class="aff">(타임뱅크코리아)</span>, 유원상 <span class="aff">(선문대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-030.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 프로그램 이해 및 분석, 2022-01-20 오후 1:40-3:00, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>134–136</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>타임뱅크(timebank)는 봉사활동을 시간 단위의 화폐로 환산하여 상호 호혜적인 봉사활동을 지향하는 시스템이다. 그러나 많은 가입자 중에서 봉사거래를 위한 파트너를 코디네이터의 도움 없이 스스로 찾기는 쉽지 않다. 본 논문에서는 타임뱅크 플랫폼에서 거래 히스토리에 기반하여 자신이 원하는 봉사 거래를 위한 최적의 파트너를 자동으로 추천하는 알고리즘을 제안하였다. 고정기간 동안 이루어진 봉사거래의 횟수에 따른 sigmoid형 스코어를 정의하고, 스코어가 가장 높게 매겨진 순위로 봉사 파트너를 추천하는 방식이다. 제안된 알고리즘을 덕성여대 타임뱅크 데이터에 적용한 결과, 추천된 봉사 파트너에 대한 Top-5 정확도는 과거 300 개의 거래기록을 반영하였을 때 약 70.4%의 정확도를 보였다. 본 연구는 타임뱅크 시스템에서 빅데이터에 기반한 지능화된 봉사거래 코디네이팅의 실현가능성을 보여준다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-030,
+  title     = {히스토리 기반 타임뱅크 봉사 파트너 추천 알고리즘},
+  author    = {선다영 and 손서락 and 양혜란 and 유원상},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {134--136},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-030.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

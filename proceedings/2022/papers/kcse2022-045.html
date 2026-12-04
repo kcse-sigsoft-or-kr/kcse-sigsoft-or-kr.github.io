@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>텍스트 기반의 CAPTCHA 보완 모델 | KCSE 2022</title>
+<meta name="description" content="본 연구에서는 텍스트 기반의 CAPTCHA 보완 모델을 생성하고자 한다. 최근 인공 지능의 발전으로 CAPTCHA를 우회하는 경우가 많아지면서 다양한 형태의 노이즈가 기존 텍스트 기반의 CAPTCHA에 추가되 고 있다. 하지만 이는 실제 사용자의 가독성을 떨어뜨리며 점차 자동화 공격 방지 솔루션으로서 기능을 상실하게 된다. 이를 해결하기 위해 노이즈 추가를 대신해 텍스트 구성 성분 자체에 처리를 가하고 CAPTCHA 내 텍스트 글자 수, 출력 서체의 종류, 텍스트 구성 성분의 조합을 기준으로 CAPTCHA challenge loss">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-045.html">
+<meta name="citation_title" content="텍스트 기반의 CAPTCHA 보완 모델">
+<meta name="citation_author" content="김태호">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="고유라">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="한종대">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="221">
+<meta name="citation_lastpage" content="226">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-045.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-045.html">
+<meta name="citation_abstract" content="본 연구에서는 텍스트 기반의 CAPTCHA 보완 모델을 생성하고자 한다. 최근 인공 지능의 발전으로 CAPTCHA를 우회하는 경우가 많아지면서 다양한 형태의 노이즈가 기존 텍스트 기반의 CAPTCHA에 추가되 고 있다. 하지만 이는 실제 사용자의 가독성을 떨어뜨리며 점차 자동화 공격 방지 솔루션으로서 기능을 상실하게 된다. 이를 해결하기 위해 노이즈 추가를 대신해 텍스트 구성 성분 자체에 처리를 가하고 CAPTCHA 내 텍스트 글자 수, 출력 서체의 종류, 텍스트 구성 성분의 조합을 기준으로 CAPTCHA challenge loss 값을 파악했다. 그 결과, 3가지 기준의 변인을 모두 임의로 설정하고 생성한 CAPTCHA를 학습한 모델에서 CAPTCHA challenge 성공률을 83%로 확인했다. 이에 맞춰 CAPTCHA 해독 성공률을 낮출 수 있는 텍스트 기반의 CAPTCHA 보완 모델을 제안한다.">
+<meta name="DC.title" content="텍스트 기반의 CAPTCHA 보완 모델">
+<meta name="DC.title.alternative" content="Text-based CAPTCHA supplementary model">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 221–226쪽</p>
+<h1>텍스트 기반의 CAPTCHA 보완 모델</h1>
+<p class="title-en" lang="en">Text-based CAPTCHA supplementary model</p>
+<p class="authors">김태호, 고유라, 한종대 <span class="aff">(상명대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-045.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 보안, 2022-01-20 오전 9:30-10:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>221–226</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 텍스트 기반의 CAPTCHA 보완 모델을 생성하고자 한다. 최근 인공 지능의 발전으로 CAPTCHA를 우회하는 경우가 많아지면서 다양한 형태의 노이즈가 기존 텍스트 기반의 CAPTCHA에 추가되 고 있다. 하지만 이는 실제 사용자의 가독성을 떨어뜨리며 점차 자동화 공격 방지 솔루션으로서 기능을 상실하게 된다. 이를 해결하기 위해 노이즈 추가를 대신해 텍스트 구성 성분 자체에 처리를 가하고 CAPTCHA 내 텍스트 글자 수, 출력 서체의 종류, 텍스트 구성 성분의 조합을 기준으로 CAPTCHA challenge loss 값을 파악했다. 그 결과, 3가지 기준의 변인을 모두 임의로 설정하고 생성한 CAPTCHA를 학습한 모델에서 CAPTCHA challenge 성공률을 83%로 확인했다. 이에 맞춰 CAPTCHA 해독 성공률을 낮출 수 있는 텍스트 기반의 CAPTCHA 보완 모델을 제안한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-045,
+  title     = {텍스트 기반의 CAPTCHA 보완 모델},
+  author    = {김태호 and 고유라 and 한종대},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {221--226},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-045.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

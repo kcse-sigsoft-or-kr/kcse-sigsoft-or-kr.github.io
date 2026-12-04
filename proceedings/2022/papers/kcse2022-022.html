@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>경량 뉴럴 네트워크 탐색을 위한 가지치기, 지식증류, 그리고 양자화에 기반한 하이브리드 압축 방법 | KCSE 2022</title>
+<meta name="description" content="최근 딥러닝 모델은 범용적인 문제 해결과 정확도 성능 향상을 위해 점점 더 무겁고 깊어지고 있다. 하지만, 비대해진 딥러닝 모델은 저사양의 디바이스에서 효과적으로 동작하는데 적합하지 않은 문제상황이 자주 제기되고 있고, 특히 모바일 등의 제한된 리소스 환경에서 구동을 위한 모델 경량화 연구가 절실하다. 본 연구는 학습된 뉴럴 네트워크 모델을 효율적으로 압축함과 동시에 기존의 정확도 성능 하락을 최소화하는 하이브리드 압축 방법을 제안한다. 제안 기법은 예측 정확도, 손실의 최소화 및 모델 크기 감소, 그리고 추론 속도 향상 모두를 고">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-022.html">
+<meta name="citation_title" content="경량 뉴럴 네트워크 탐색을 위한 가지치기, 지식증류, 그리고 양자화에 기반한 하이브리드 압축 방법">
+<meta name="citation_author" content="이재원">
+<meta name="citation_author_institution" content="광운대">
+<meta name="citation_author" content="이상민">
+<meta name="citation_author_institution" content="광운대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="105">
+<meta name="citation_lastpage" content="108">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-022.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-022.html">
+<meta name="citation_abstract" content="최근 딥러닝 모델은 범용적인 문제 해결과 정확도 성능 향상을 위해 점점 더 무겁고 깊어지고 있다. 하지만, 비대해진 딥러닝 모델은 저사양의 디바이스에서 효과적으로 동작하는데 적합하지 않은 문제상황이 자주 제기되고 있고, 특히 모바일 등의 제한된 리소스 환경에서 구동을 위한 모델 경량화 연구가 절실하다. 본 연구는 학습된 뉴럴 네트워크 모델을 효율적으로 압축함과 동시에 기존의 정확도 성능 하락을 최소화하는 하이브리드 압축 방법을 제안한다. 제안 기법은 예측 정확도, 손실의 최소화 및 모델 크기 감소, 그리고 추론 속도 향상 모두를 고려하였다. 제안 기법의 효과성 및 우수성을 입증하기 위해 ResNet-34 모델을 기반으로 실험을 진행하였으며, 실험 결과 최근 소개된 기법 대비 더욱 우수한 성능을 보였다.">
+<meta name="DC.title" content="경량 뉴럴 네트워크 탐색을 위한 가지치기, 지식증류, 그리고 양자화에 기반한 하이브리드 압축 방법">
+<meta name="DC.title.alternative" content="Hybrid Compression Method via Pruning, Knowledge Distillation, and Quantization for Identifying Lightweight Neural Networks">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 105–108쪽</p>
+<h1>경량 뉴럴 네트워크 탐색을 위한 가지치기, 지식증류, 그리고 양자화에 기반한 하이브리드 압축 방법</h1>
+<p class="title-en" lang="en">Hybrid Compression Method via Pruning, Knowledge Distillation, and Quantization for Identifying Lightweight Neural Networks</p>
+<p class="authors">이재원, 이상민 <span class="aff">(광운대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-022.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. AI와 SE I, 2022-01-20 오후 1:40-3:00, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>105–108</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 딥러닝 모델은 범용적인 문제 해결과 정확도 성능 향상을 위해 점점 더 무겁고 깊어지고 있다. 하지만, 비대해진 딥러닝 모델은 저사양의 디바이스에서 효과적으로 동작하는데 적합하지 않은 문제상황이 자주 제기되고 있고, 특히 모바일 등의 제한된 리소스 환경에서 구동을 위한 모델 경량화 연구가 절실하다. 본 연구는 학습된 뉴럴 네트워크 모델을 효율적으로 압축함과 동시에 기존의 정확도 성능 하락을 최소화하는 하이브리드 압축 방법을 제안한다. 제안 기법은 예측 정확도, 손실의 최소화 및 모델 크기 감소, 그리고 추론 속도 향상 모두를 고려하였다. 제안 기법의 효과성 및 우수성을 입증하기 위해 ResNet-34 모델을 기반으로 실험을 진행하였으며, 실험 결과 최근 소개된 기법 대비 더욱 우수한 성능을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-022,
+  title     = {경량 뉴럴 네트워크 탐색을 위한 가지치기, 지식증류, 그리고 양자화에 기반한 하이브리드 압축 방법},
+  author    = {이재원 and 이상민},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {105--108},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-022.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

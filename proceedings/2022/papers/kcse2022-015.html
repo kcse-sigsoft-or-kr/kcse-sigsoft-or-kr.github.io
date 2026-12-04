@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>복잡한 버그의 템플릿 생성을 위한Change Action 측면에서의 과거 수정 이력 분석 | KCSE 2022</title>
+<meta name="description" content="템플릿 기반 APR 기법은 좋은 성능을 보이는 APR 종류 중 하나이다. 하지만 템플릿 기반 APR 기법이 고칠 수 있는 버그들이 비교적 단순한 버그에 그친다는 지적이 존재한다. 본 논문에서는 더욱 복잡한 버그에 대한 템플릿 생성을 위해 Change Action 및 AST 노드 유형 측면에서 과거 패치들을 분석하였다. 벤치마크 Defects4j 2.0.0 835개의 버그들을 대상으로 분석한 결과 Change Action이 2개 와 3개인 그룹에 대해 우세한 패턴이 나옴을 확인하였다. AST 노드 유형별 분석 결과 여러 If 스테이트">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-015.html">
+<meta name="citation_title" content="복잡한 버그의 템플릿 생성을 위한Change Action 측면에서의 과거 수정 이력 분석">
+<meta name="citation_author" content="허진석">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="이은석">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_publication_date" content="2022/01/19">
+<meta name="citation_conference_title" content="제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="79">
+<meta name="citation_lastpage" content="82">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/pdf/kcse2022-015.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-015.html">
+<meta name="citation_abstract" content="템플릿 기반 APR 기법은 좋은 성능을 보이는 APR 종류 중 하나이다. 하지만 템플릿 기반 APR 기법이 고칠 수 있는 버그들이 비교적 단순한 버그에 그친다는 지적이 존재한다. 본 논문에서는 더욱 복잡한 버그에 대한 템플릿 생성을 위해 Change Action 및 AST 노드 유형 측면에서 과거 패치들을 분석하였다. 벤치마크 Defects4j 2.0.0 835개의 버그들을 대상으로 분석한 결과 Change Action이 2개 와 3개인 그룹에 대해 우세한 패턴이 나옴을 확인하였다. AST 노드 유형별 분석 결과 여러 If 스테이트먼트를 동시에 고치는 패턴이 가장 우세하며 템플릿 생성 시 가장 큰 효과를 볼 수 있는 가능성을 확인하였다.">
+<meta name="DC.title" content="복잡한 버그의 템플릿 생성을 위한Change Action 측면에서의 과거 수정 이력 분석">
+<meta name="DC.title.alternative" content="An Analysis of Fix History for Template of Complex Bugs: In the Aspect of Change Action">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#3E5C76">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2022</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제24회 한국 소프트웨어공학 학술대회 논문집</a>, 제24권 제1호, 79–82쪽</p>
+<h1>복잡한 버그의 템플릿 생성을 위한Change Action 측면에서의 과거 수정 이력 분석</h1>
+<p class="title-en" lang="en">An Analysis of Fix History for Template of Complex Bugs: In the Aspect of Change Action</p>
+<p class="authors">허진석, 이은석 <span class="aff">(성균관대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2022-015.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. 프로그램 수정, 2022-01-20 오후 3:10-4:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>79–82</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>템플릿 기반 APR 기법은 좋은 성능을 보이는 APR 종류 중 하나이다. 하지만 템플릿 기반 APR 기법이 고칠 수 있는 버그들이 비교적 단순한 버그에 그친다는 지적이 존재한다. 본 논문에서는 더욱 복잡한 버그에 대한 템플릿 생성을 위해 Change Action 및 AST 노드 유형 측면에서 과거 패치들을 분석하였다. 벤치마크 Defects4j 2.0.0 835개의 버그들을 대상으로 분석한 결과 Change Action이 2개 와 3개인 그룹에 대해 우세한 패턴이 나옴을 확인하였다. AST 노드 유형별 분석 결과 여러 If 스테이트먼트를 동시에 고치는 패턴이 가장 우세하며 템플릿 생성 시 가장 큰 효과를 볼 수 있는 가능성을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2022-015,
+  title     = {복잡한 버그의 템플릿 생성을 위한Change Action 측면에서의 과거 수정 이력 분석},
+  author    = {허진석 and 이은석},
+  booktitle = {제24회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2022)},
+  volume    = {24},
+  number    = {1},
+  pages     = {79--82},
+  year      = {2022},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2022/papers/kcse2022-015.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>
