@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>임베딩 기반 특허 유사성 분석을 통한 기술 가치 예측 모델 구축 | KCSE 2025</title>
+<meta name="description" content="본 논문에서는 딥러닝 기반 임베딩 기법을 활용하여 특허 간 유사성을 분석하고 이를 기반으로 기술 가치를 예측하는 새로운 모델을 제안한다. 제안된 모델은 특허 텍스트 데이터를 임베딩 벡터로 변환하여 유사성을 계산하며, 기술의 핵심성, 독창성, 시장성, 파급성을 종합하여 기술 가치를 정량적으로 평가한다. 이 연구는 기술 가치 평가를 위한 새로운 데이터 중심적이고 객관적인 접근법을 제공하며 소프트웨어 기반 자동화 평가 시스템 개발에 기여할 것으로 기대된다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-018.html">
+<meta name="citation_title" content="임베딩 기반 특허 유사성 분석을 통한 기술 가치 예측 모델 구축">
+<meta name="citation_author" content="박채연">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="이철웅">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="84">
+<meta name="citation_lastpage" content="87">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-018.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-018.html">
+<meta name="citation_abstract" content="본 논문에서는 딥러닝 기반 임베딩 기법을 활용하여 특허 간 유사성을 분석하고 이를 기반으로 기술 가치를 예측하는 새로운 모델을 제안한다. 제안된 모델은 특허 텍스트 데이터를 임베딩 벡터로 변환하여 유사성을 계산하며, 기술의 핵심성, 독창성, 시장성, 파급성을 종합하여 기술 가치를 정량적으로 평가한다. 이 연구는 기술 가치 평가를 위한 새로운 데이터 중심적이고 객관적인 접근법을 제공하며 소프트웨어 기반 자동화 평가 시스템 개발에 기여할 것으로 기대된다.">
+<meta name="DC.title" content="임베딩 기반 특허 유사성 분석을 통한 기술 가치 예측 모델 구축">
+<meta name="DC.title.alternative" content="Construction of a Technology Value Prediction Model Using Embedding-Based Patent Similarity Analysis">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 84–87쪽</p>
+<h1>임베딩 기반 특허 유사성 분석을 통한 기술 가치 예측 모델 구축</h1>
+<p class="title-en" lang="en">Construction of a Technology Value Prediction Model Using Embedding-Based Patent Similarity Analysis</p>
+<p class="authors">박채연, 이철웅 <span class="aff">(고려대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-018.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. SW 응용, 2025-01-21 오후 1:00-2:35, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>84–87</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문에서는 딥러닝 기반 임베딩 기법을 활용하여 특허 간 유사성을 분석하고 이를 기반으로 기술 가치를 예측하는 새로운 모델을 제안한다. 제안된 모델은 특허 텍스트 데이터를 임베딩 벡터로 변환하여 유사성을 계산하며, 기술의 핵심성, 독창성, 시장성, 파급성을 종합하여 기술 가치를 정량적으로 평가한다. 이 연구는 기술 가치 평가를 위한 새로운 데이터 중심적이고 객관적인 접근법을 제공하며 소프트웨어 기반 자동화 평가 시스템 개발에 기여할 것으로 기대된다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This paper proposes a novel model that utilizes deep learning-based embedding techniques to analyze patent similarities and predict technological value. The proposed model transforms patent textual data into embedding vectors to compute similarities and evaluates technological value quantitatively by integrating key factors such as core relevance, originality, marketability, and impact. This study provides a new data-driven and objective approach to technology value evaluation and is expected to contribute to the development of software-based automated assessment systems.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-018,
+  title     = {임베딩 기반 특허 유사성 분석을 통한 기술 가치 예측 모델 구축},
+  author    = {박채연 and 이철웅},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {84--87},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-018.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

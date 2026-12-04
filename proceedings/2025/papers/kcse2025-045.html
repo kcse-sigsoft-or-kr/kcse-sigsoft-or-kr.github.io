@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>특허 CPC 분류 성능 향상을 위한 생성형 AI 활용: 긴 텍스트 요약을 통한 데이터 증강 | KCSE 2025</title>
+<meta name="description" content="본 연구는 특허 문헌의 긴 텍스트(‘발명의 상세한 설명’)를 생성형 AI 기반 요약 기법으로 간결하게 변환함으로써, CPC 분류 모델 학습에 보다 적합한 데이터로 활용하는 방안을 제안한다. 이를 통해 대규모 추가 데이터 확보가 어려운 상황에서도 기존 문헌을 효율적으로 재활용하고, 모델 성능을 개선할 수 있음을 확인하였다. 제안한 요약 데이터는 원문 대비 핵심 기술 정보를 보다 효과적으로 반영함으로써 CPC 분류 정확도를 개선하는 데 기여하였다. 본 연구는 긴 텍스트 요약을 통한 데이터 증강 전략을 제시함으로써, 특허 문헌 분석 및 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-045.html">
+<meta name="citation_title" content="특허 CPC 분류 성능 향상을 위한 생성형 AI 활용: 긴 텍스트 요약을 통한 데이터 증강">
+<meta name="citation_author" content="정석호">
+<meta name="citation_author_institution" content="한국특허정보원">
+<meta name="citation_author" content="심우철">
+<meta name="citation_author_institution" content="한국특허정보원">
+<meta name="citation_author" content="채송아">
+<meta name="citation_author_institution" content="한국특허정보원">
+<meta name="citation_author" content="박진우">
+<meta name="citation_author_institution" content="한국특허정보원">
+<meta name="citation_author" content="노한성">
+<meta name="citation_author_institution" content="한국특허정보원">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="244">
+<meta name="citation_lastpage" content="253">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-045.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-045.html">
+<meta name="citation_abstract" content="본 연구는 특허 문헌의 긴 텍스트(‘발명의 상세한 설명’)를 생성형 AI 기반 요약 기법으로 간결하게 변환함으로써, CPC 분류 모델 학습에 보다 적합한 데이터로 활용하는 방안을 제안한다. 이를 통해 대규모 추가 데이터 확보가 어려운 상황에서도 기존 문헌을 효율적으로 재활용하고, 모델 성능을 개선할 수 있음을 확인하였다. 제안한 요약 데이터는 원문 대비 핵심 기술 정보를 보다 효과적으로 반영함으로써 CPC 분류 정확도를 개선하는 데 기여하였다. 본 연구는 긴 텍스트 요약을 통한 데이터 증강 전략을 제시함으로써, 특허 문헌 분석 및 활용 영역에 새로운 가능성을 제시하였다.">
+<meta name="DC.title" content="특허 CPC 분류 성능 향상을 위한 생성형 AI 활용: 긴 텍스트 요약을 통한 데이터 증강">
+<meta name="DC.title.alternative" content="Enhancing Patent CPC Classification Performance Using Generative AI: Long-Text Summarization and Data Augmentation">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 244–253쪽</p>
+<h1>특허 CPC 분류 성능 향상을 위한 생성형 AI 활용: 긴 텍스트 요약을 통한 데이터 증강</h1>
+<p class="title-en" lang="en">Enhancing Patent CPC Classification Performance Using Generative AI: Long-Text Summarization and Data Augmentation</p>
+<p class="authors">정석호, 심우철, 채송아, 박진우, 노한성 <span class="aff">(한국특허정보원)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-045.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. 데이터 엔지니어링, 2025-01-22 오전 9:00-10:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>244–253</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 특허 문헌의 긴 텍스트(‘발명의 상세한 설명’)를 생성형 AI 기반 요약 기법으로 간결하게 변환함으로써, CPC 분류 모델 학습에 보다 적합한 데이터로 활용하는 방안을 제안한다. 이를 통해 대규모 추가 데이터 확보가 어려운 상황에서도 기존 문헌을 효율적으로 재활용하고, 모델 성능을 개선할 수 있음을 확인하였다. 제안한 요약 데이터는 원문 대비 핵심 기술 정보를 보다 효과적으로 반영함으로써 CPC 분류 정확도를 개선하는 데 기여하였다. 본 연구는 긴 텍스트 요약을 통한 데이터 증강 전략을 제시함으로써, 특허 문헌 분석 및 활용 영역에 새로운 가능성을 제시하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study proposes a method to improve CPC classification performance by utilizing a generative AI-based summarization technique that condenses long patent texts (specifically, the &quot;Detailed Description of the Invention&quot;) into concise summaries. By transforming existing patent documents into more suitable data for model training, the approach enables effective data augmentation, even in situations where obtaining large-scale additional data is challenging. The summarized data effectively captures key technical information from the original text, thereby contributing to the improvement of CPC classification accuracy. This research demonstrates that the proposed data augmentation strategy, which leverages long-text summarization, opens up new possibilities for patent document analysis and utilization.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-045,
+  title     = {특허 CPC 분류 성능 향상을 위한 생성형 AI 활용: 긴 텍스트 요약을 통한 데이터 증강},
+  author    = {정석호 and 심우철 and 채송아 and 박진우 and 노한성},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {244--253},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-045.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

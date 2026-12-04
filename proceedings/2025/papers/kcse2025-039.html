@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다국어 SQL 질의생성을 위한 이중 혼합 접근법 | KCSE 2025</title>
+<meta name="description" content="최근 다양한 연구에서 SQL 생성 모델을 만들기 위해 미세조정과 프롬프트 튜닝을 활용하고 있지만, 영어 외 언어에서 좋은 성능을 달성하기 어렵거나 높은 자원 수준을 요구한다. 이러한 한계를 극복하기 위해 본 연구에서는 분할 단계와 생성 단계로 구성된 이중 혼합 생성 방법을 제안한다. 이중 혼합 생성 방법을 통해 오픈소스 모델을 미세 조정 없이 영어에서 최대 10.71%p, 한국어에서 18.50%p 향상된 결과를 확인할 수 있었다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-039.html">
+<meta name="citation_title" content="다국어 SQL 질의생성을 위한 이중 혼합 접근법">
+<meta name="citation_author" content="김혜린">
+<meta name="citation_author_institution" content="에이치디씨랩스">
+<meta name="citation_author" content="송성근">
+<meta name="citation_author_institution" content="에이치디씨랩스">
+<meta name="citation_author" content="박현석">
+<meta name="citation_author_institution" content="에이치디씨랩스">
+<meta name="citation_author" content="이건희">
+<meta name="citation_author_institution" content="에이치디씨랩스">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="217">
+<meta name="citation_lastpage" content="224">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-039.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-039.html">
+<meta name="citation_abstract" content="최근 다양한 연구에서 SQL 생성 모델을 만들기 위해 미세조정과 프롬프트 튜닝을 활용하고 있지만, 영어 외 언어에서 좋은 성능을 달성하기 어렵거나 높은 자원 수준을 요구한다. 이러한 한계를 극복하기 위해 본 연구에서는 분할 단계와 생성 단계로 구성된 이중 혼합 생성 방법을 제안한다. 이중 혼합 생성 방법을 통해 오픈소스 모델을 미세 조정 없이 영어에서 최대 10.71%p, 한국어에서 18.50%p 향상된 결과를 확인할 수 있었다.">
+<meta name="DC.title" content="다국어 SQL 질의생성을 위한 이중 혼합 접근법">
+<meta name="DC.title.alternative" content="Dual-Stage Mixture approach for multilingual SQL query generation">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 217–224쪽</p>
+<h1>다국어 SQL 질의생성을 위한 이중 혼합 접근법</h1>
+<p class="title-en" lang="en">Dual-Stage Mixture approach for multilingual SQL query generation</p>
+<p class="authors">김혜린, 송성근, 박현석, 이건희 <span class="aff">(에이치디씨랩스)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-039.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. SW 개발, 2025-01-22 오전 9:00-10:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>217–224</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 다양한 연구에서 SQL 생성 모델을 만들기 위해 미세조정과 프롬프트 튜닝을 활용하고 있지만, 영어 외 언어에서 좋은 성능을 달성하기 어렵거나 높은 자원 수준을 요구한다. 이러한 한계를 극복하기 위해 본 연구에서는 분할 단계와 생성 단계로 구성된 이중 혼합 생성 방법을 제안한다. 이중 혼합 생성 방법을 통해 오픈소스 모델을 미세 조정 없이 영어에서 최대 10.71%p, 한국어에서 18.50%p 향상된 결과를 확인할 수 있었다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Recently, various studies have used fine-tuning and prompt tuning to create SQL generation models, but it is difficult to achieve good performance in non-English languages or requires high resource levels. To overcome these limitations, this study proposes a Dual-Stage Mixture generation method consisting of a segmentation step and a generation step. Through the Dual-Stage mixture generation method, it was possible to confirm the results of up to 10.71%p improvement in the open-source model in English and 18.50%p in Korean without fine-tuning.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-039,
+  title     = {다국어 SQL 질의생성을 위한 이중 혼합 접근법},
+  author    = {김혜린 and 송성근 and 박현석 and 이건희},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {217--224},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-039.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

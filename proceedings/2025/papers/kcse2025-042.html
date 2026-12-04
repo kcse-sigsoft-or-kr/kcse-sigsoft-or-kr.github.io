@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무기체계 시험 원가를 위한 데이터 모델 접근 방법 | KCSE 2025</title>
+<meta name="description" content="무기체계 시험 수행 시, 시험 비용 중 합리적인 인건비 산정은 매우 중요한 요소이지만, 정확한 추정이 어렵고 비효율적인 자원배분과 예산초과를 초래할 수 있다. 본 연구는 무기체계 시험의 업무와 공수를 표준화하고, 이를 통해 인건비를 체계적으로 관리하고 예측 가능한 원가구조를 설계하는 방안을 제안한다. 본 연구는 기존의 PTS 및 DICE 모델과 같은 비용 예측 기법의 한계를 검토하며, 무기체계 시험의 특수성을 반영한 통합적이고 실용적인 비용 산정 방법인 CEWS를 제안한다. CEWS는 무기체계 시험 유형을 아우르는 공통 표준을 제시">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-042.html">
+<meta name="citation_title" content="무기체계 시험 원가를 위한 데이터 모델 접근 방법">
+<meta name="citation_author" content="문창민">
+<meta name="citation_author_institution" content="국방과학연구소">
+<meta name="citation_author" content="박경원">
+<meta name="citation_author_institution" content="국방과학연구소">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="232">
+<meta name="citation_lastpage" content="235">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-042.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-042.html">
+<meta name="citation_abstract" content="무기체계 시험 수행 시, 시험 비용 중 합리적인 인건비 산정은 매우 중요한 요소이지만, 정확한 추정이 어렵고 비효율적인 자원배분과 예산초과를 초래할 수 있다. 본 연구는 무기체계 시험의 업무와 공수를 표준화하고, 이를 통해 인건비를 체계적으로 관리하고 예측 가능한 원가구조를 설계하는 방안을 제안한다. 본 연구는 기존의 PTS 및 DICE 모델과 같은 비용 예측 기법의 한계를 검토하며, 무기체계 시험의 특수성을 반영한 통합적이고 실용적인 비용 산정 방법인 CEWS를 제안한다. CEWS는 무기체계 시험 유형을 아우르는 공통 표준을 제시함으로써 비용 절감과 생산성 향상을 도모하며, 무기체계 시험 조직의 경쟁력을 강화할 수 있는 기반을 제공한다.">
+<meta name="DC.title" content="무기체계 시험 원가를 위한 데이터 모델 접근 방법">
+<meta name="DC.title.alternative" content="An Approach to Data Modeling for Test Cost Estimation in Weapon System">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 232–235쪽</p>
+<h1>무기체계 시험 원가를 위한 데이터 모델 접근 방법</h1>
+<p class="title-en" lang="en">An Approach to Data Modeling for Test Cost Estimation in Weapon System</p>
+<p class="authors">문창민, 박경원 <span class="aff">(국방과학연구소)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-042.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 테스팅, 2025-01-22 오전 9:00-10:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>232–235</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>무기체계 시험 수행 시, 시험 비용 중 합리적인 인건비 산정은 매우 중요한 요소이지만, 정확한 추정이 어렵고 비효율적인 자원배분과 예산초과를 초래할 수 있다. 본 연구는 무기체계 시험의 업무와 공수를 표준화하고, 이를 통해 인건비를 체계적으로 관리하고 예측 가능한 원가구조를 설계하는 방안을 제안한다. 본 연구는 기존의 PTS 및 DICE 모델과 같은 비용 예측 기법의 한계를 검토하며, 무기체계 시험의 특수성을 반영한 통합적이고 실용적인 비용 산정 방법인 CEWS를 제안한다. CEWS는 무기체계 시험 유형을 아우르는 공통 표준을 제시함으로써 비용 절감과 생산성 향상을 도모하며, 무기체계 시험 조직의 경쟁력을 강화할 수 있는 기반을 제공한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>In weapon system testing, labor costs being a critical yet challenging factor to estimate. This study proposes CEWS, a standardized approach to manage and predict labor costs effectively. Building on existing methods like PTS and DICE, CEWS provide a unified framework for diverse test types, CEWS enhances cost efficiency, transparency, and productivity in weapon system testing organizations.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-042,
+  title     = {무기체계 시험 원가를 위한 데이터 모델 접근 방법},
+  author    = {문창민 and 박경원},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {232--235},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-042.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

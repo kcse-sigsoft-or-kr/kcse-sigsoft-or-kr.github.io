@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM을 활용한 C++ 테스트 케이스 생성을 위한 프롬프트 구성 연구 | KCSE 2025</title>
+<meta name="description" content="C++언어는 높은 성능, 확장성과 유연성을 지원하여 다양한 분야에서 널리 사용되고 있다. 하지만, C++언어 특유의 어려운 문법과 복잡한 응용방법이 C++언어의 테스트 케이스 생성 작업을 어렵게 한다. 기존의 C++ 테스트 자동 생성 도구가 생성한 테스트 케이스는 일부 소스코드를 커버하지 못한다는 한계가 존재한다. 본 연구에서는 LLM을 활용하여 C++언어의 테스트 케이스를 생성할 수 있는지, C++의 어떤 언어적인 특성을 잘 반영하고 어떤 언어적인 특성을 잘 반영하지 못하는지를 확인한다. 이를 위해서 C++ 교재에 수록된 코드 예">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-043.html">
+<meta name="citation_title" content="LLM을 활용한 C++ 테스트 케이스 생성을 위한 프롬프트 구성 연구">
+<meta name="citation_author" content="윤정빈">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="조희태">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="236">
+<meta name="citation_lastpage" content="239">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-043.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-043.html">
+<meta name="citation_abstract" content="C++언어는 높은 성능, 확장성과 유연성을 지원하여 다양한 분야에서 널리 사용되고 있다. 하지만, C++언어 특유의 어려운 문법과 복잡한 응용방법이 C++언어의 테스트 케이스 생성 작업을 어렵게 한다. 기존의 C++ 테스트 자동 생성 도구가 생성한 테스트 케이스는 일부 소스코드를 커버하지 못한다는 한계가 존재한다. 본 연구에서는 LLM을 활용하여 C++언어의 테스트 케이스를 생성할 수 있는지, C++의 어떤 언어적인 특성을 잘 반영하고 어떤 언어적인 특성을 잘 반영하지 못하는지를 확인한다. 이를 위해서 C++ 교재에 수록된 코드 예제를 기반으로 프롬프트를 구성하는 연구를 진행한다. 그 결과 코드 예제를 대상으로 적절한 테스트 케이스를 생성할 수 있는 프롬프트를 제시한다. 이후, 실제 프로젝트의 소스파일을 대상으로 적용하여 추가적으로 필요했던 프롬프트를 보고한다. 본 논문은 테스트하려는 코드의 구성에 따라 프롬프트에 어떤 문장을 추가해야 하는지를 보여준다.">
+<meta name="DC.title" content="LLM을 활용한 C++ 테스트 케이스 생성을 위한 프롬프트 구성 연구">
+<meta name="DC.title.alternative" content="A Study on Prompting for Generating C++ Test Cases with LLM">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 236–239쪽</p>
+<h1>LLM을 활용한 C++ 테스트 케이스 생성을 위한 프롬프트 구성 연구</h1>
+<p class="title-en" lang="en">A Study on Prompting for Generating C++ Test Cases with LLM</p>
+<p class="authors">윤정빈, 조희태, 이선아 <span class="aff">(경상국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-043.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 테스팅, 2025-01-22 오전 9:00-10:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>236–239</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>C++언어는 높은 성능, 확장성과 유연성을 지원하여 다양한 분야에서 널리 사용되고 있다. 하지만, C++언어 특유의 어려운 문법과 복잡한 응용방법이 C++언어의 테스트 케이스 생성 작업을 어렵게 한다. 기존의 C++ 테스트 자동 생성 도구가 생성한 테스트 케이스는 일부 소스코드를 커버하지 못한다는 한계가 존재한다. 본 연구에서는 LLM을 활용하여 C++언어의 테스트 케이스를 생성할 수 있는지, C++의 어떤 언어적인 특성을 잘 반영하고 어떤 언어적인 특성을 잘 반영하지 못하는지를 확인한다. 이를 위해서 C++ 교재에 수록된 코드 예제를 기반으로 프롬프트를 구성하는 연구를 진행한다. 그 결과 코드 예제를 대상으로 적절한 테스트 케이스를 생성할 수 있는 프롬프트를 제시한다. 이후, 실제 프로젝트의 소스파일을 대상으로 적용하여 추가적으로 필요했던 프롬프트를 보고한다. 본 논문은 테스트하려는 코드의 구성에 따라 프롬프트에 어떤 문장을 추가해야 하는지를 보여준다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>The C++ language is widely used in various fields due to its high performance, scalability, and flexibility. However, the difficult syntax and complex application of C++ language make it difficult to generate test cases for C++. Existing C++ test generation tools have limitations such as not covering some code structures. In this study, we investigate whether LLMs can be used to generate test cases for the C++ language. We also wonder which linguistic characteristics of C++ are well covered and which are not by the test cases generated by LLMs. For this purpose, we study the construction of prompts based on code examples from C++ textbooks. As a result, we present the prompts that can generate appropriate test cases. We then apply the prompts to source files selected from a real project and we find that additional prompts are needed. This paper shows which statements should be added to the prompts according to the code structure to be tested.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-043,
+  title     = {LLM을 활용한 C++ 테스트 케이스 생성을 위한 프롬프트 구성 연구},
+  author    = {윤정빈 and 조희태 and 이선아},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {236--239},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-043.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

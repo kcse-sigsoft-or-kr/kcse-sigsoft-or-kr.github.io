@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syzkaller의 swap 메커니즘 커버리지 개선 | KCSE 2025</title>
+<meta name="description" content="본 연구에서는 Syzkaller를 활용하여 swap 메커니즘 관련 서브시스템의 커버리지를 개선하는 방법을 비교 후 제안한다. 첫 번째 방법은 swap 메커니즘 관련 파일 및 시스템 콜 집합을 포함하여 퍼징을 수행하는 방식이며, 두 번째 방법은 Syzkaller가 실행되면서 부팅 초기 특정 시스템 콜을 실행하여 가용 메모리보다 큰 파일을 생성함으로써 swap을 유발한 뒤 퍼징을 진행하는 방식이다. 실험 결과, 기존 방식으로는 탐지되지 않던 함수들까지 퍼징이 가능해졌으며, 전체적인 swap 관련 커버리지가 증가함을 확인하였다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-041.html">
+<meta name="citation_title" content="Syzkaller의 swap 메커니즘 커버리지 개선">
+<meta name="citation_author" content="정하용">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="송빈원">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="조민우">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="조희승">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="홍신">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="229">
+<meta name="citation_lastpage" content="231">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-041.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-041.html">
+<meta name="citation_abstract" content="본 연구에서는 Syzkaller를 활용하여 swap 메커니즘 관련 서브시스템의 커버리지를 개선하는 방법을 비교 후 제안한다. 첫 번째 방법은 swap 메커니즘 관련 파일 및 시스템 콜 집합을 포함하여 퍼징을 수행하는 방식이며, 두 번째 방법은 Syzkaller가 실행되면서 부팅 초기 특정 시스템 콜을 실행하여 가용 메모리보다 큰 파일을 생성함으로써 swap을 유발한 뒤 퍼징을 진행하는 방식이다. 실험 결과, 기존 방식으로는 탐지되지 않던 함수들까지 퍼징이 가능해졌으며, 전체적인 swap 관련 커버리지가 증가함을 확인하였다.">
+<meta name="DC.title" content="Syzkaller의 swap 메커니즘 커버리지 개선">
+<meta name="DC.title.alternative" content="A Study on improving swap mechanism coverage using Syzkaller">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 229–231쪽</p>
+<h1>Syzkaller의 swap 메커니즘 커버리지 개선</h1>
+<p class="title-en" lang="en">A Study on improving swap mechanism coverage using Syzkaller</p>
+<p class="authors">정하용, 송빈원, 조민우, 조희승, 홍신 <span class="aff">(충북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-041.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 테스팅, 2025-01-22 오전 9:00-10:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>229–231</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 Syzkaller를 활용하여 swap 메커니즘 관련 서브시스템의 커버리지를 개선하는 방법을 비교 후 제안한다. 첫 번째 방법은 swap 메커니즘 관련 파일 및 시스템 콜 집합을 포함하여 퍼징을 수행하는 방식이며, 두 번째 방법은 Syzkaller가 실행되면서 부팅 초기 특정 시스템 콜을 실행하여 가용 메모리보다 큰 파일을 생성함으로써 swap을 유발한 뒤 퍼징을 진행하는 방식이다. 실험 결과, 기존 방식으로는 탐지되지 않던 함수들까지 퍼징이 가능해졌으며, 전체적인 swap 관련 커버리지가 증가함을 확인하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study explores methods to enhance the coverage of the swap mechanism&#x27;s subsystems using Syzkaller. Two fuzzing approaches are compared. The first involves directly fuzzing with a set of swap-related files and system calls, while the second triggers swap by executing specific system calls during VM boot to create files exceeding available memory, followed by fuzzing. Results demonstrate increased coverage, including functions not previously tested with conventional methods, confirming the proposed approach’s effectiveness in improving swap-related fuzzing.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-041,
+  title     = {Syzkaller의 swap 메커니즘 커버리지 개선},
+  author    = {정하용 and 송빈원 and 조민우 and 조희승 and 홍신},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {229--231},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-041.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

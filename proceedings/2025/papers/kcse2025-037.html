@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도로 노면 상태에 따른 PPO와 DDPG를 활용한 TORCS 환경에서 SDV 자율주행 연구 | KCSE 2025</title>
+<meta name="description" content="최근 자동차 산업이 기존 전통적 하드웨어 중심 차량 아키텍처에서 소프트웨어 중심 차량 아키텍처로 변화하고 있다. 따라서 SDV(Software-Defined Vehicle) 내에 포함되는 자율주행 소프트웨어 연구 역시 중요해지고 있다. 본 연구는 TORCS 시뮬레이터를 사용하여 건조된 상태의 도로 노면에서 자율주행과 습한 상태의 도로 노면에서 자율주행을 PPO 알고리즘과 DDPG 알고리즘을 활용하여 구현한 뒤 성능을 비교했다. 그 결과, 습한 도로와 건조한 도로 모두 안정성을 고려하면 PPO 알고리즘이 DDPG 알고리즘보다 우수한 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-037.html">
+<meta name="citation_title" content="도로 노면 상태에 따른 PPO와 DDPG를 활용한 TORCS 환경에서 SDV 자율주행 연구">
+<meta name="citation_author" content="최정아">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="이지환">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="강종구">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="이승환">
+<meta name="citation_author_institution" content="현대자동차">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="204">
+<meta name="citation_lastpage" content="207">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-037.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-037.html">
+<meta name="citation_abstract" content="최근 자동차 산업이 기존 전통적 하드웨어 중심 차량 아키텍처에서 소프트웨어 중심 차량 아키텍처로 변화하고 있다. 따라서 SDV(Software-Defined Vehicle) 내에 포함되는 자율주행 소프트웨어 연구 역시 중요해지고 있다. 본 연구는 TORCS 시뮬레이터를 사용하여 건조된 상태의 도로 노면에서 자율주행과 습한 상태의 도로 노면에서 자율주행을 PPO 알고리즘과 DDPG 알고리즘을 활용하여 구현한 뒤 성능을 비교했다. 그 결과, 습한 도로와 건조한 도로 모두 안정성을 고려하면 PPO 알고리즘이 DDPG 알고리즘보다 우수한 성능을 보였다.">
+<meta name="DC.title" content="도로 노면 상태에 따른 PPO와 DDPG를 활용한 TORCS 환경에서 SDV 자율주행 연구">
+<meta name="DC.title.alternative" content="SDV Autonomous Driving Research in the TORCS Environment Using PPO and DDPG Based on Road Surface Conditions">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 204–207쪽</p>
+<h1>도로 노면 상태에 따른 PPO와 DDPG를 활용한 TORCS 환경에서 SDV 자율주행 연구</h1>
+<p class="title-en" lang="en">SDV Autonomous Driving Research in the TORCS Environment Using PPO and DDPG Based on Road Surface Conditions</p>
+<p class="authors">최정아, 이지환, 강종구 <span class="aff">(성신여대)</span>, 이승환 <span class="aff">(현대자동차)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-037.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. 지능형 SW (2), 2025-01-21 오후 2:45-4:20, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>204–207</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 자동차 산업이 기존 전통적 하드웨어 중심 차량 아키텍처에서 소프트웨어 중심 차량 아키텍처로 변화하고 있다. 따라서 SDV(Software-Defined Vehicle) 내에 포함되는 자율주행 소프트웨어 연구 역시 중요해지고 있다. 본 연구는 TORCS 시뮬레이터를 사용하여 건조된 상태의 도로 노면에서 자율주행과 습한 상태의 도로 노면에서 자율주행을 PPO 알고리즘과 DDPG 알고리즘을 활용하여 구현한 뒤 성능을 비교했다. 그 결과, 습한 도로와 건조한 도로 모두 안정성을 고려하면 PPO 알고리즘이 DDPG 알고리즘보다 우수한 성능을 보였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>The automotive industry has recently been transitioning from traditional hardware-centric vehicle architectures to software-centric architectures. Consequently, research on autonomous driving software within SDVs (Software-Defined Vehicles) has also become increasingly important. This study utilized the TORCS simulator to implement and compare the performance of autonomous driving on dry and wet road conditions using the PPO and DDPG algorithms. The results showed that, in both dry and wet road conditions, the PPO algorithm demonstrated superior performance compared to the DDPG algorithm when considering stability.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-037,
+  title     = {도로 노면 상태에 따른 PPO와 DDPG를 활용한 TORCS 환경에서 SDV 자율주행 연구},
+  author    = {최정아 and 이지환 and 강종구 and 이승환},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {204--207},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-037.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

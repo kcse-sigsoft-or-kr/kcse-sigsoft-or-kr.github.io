@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문자열에서의 아벨 복제 탐색을 위한 온라인 기법 설계 및 응용 | KCSE 2025</title>
+<meta name="description" content="본 논문은 인접한 두 부분 문자열이 문자 빈도를 동일하게 공유하되 순서가 달라져도 동일한 패턴으로 간주되는 아벨 복제(Abelian duplication)를 효율적으로 탐색하기 위한 온라인 알고리즘을 제안한다. 제안 기법은 문자 빈도의 국소적 갱신을 통해 𝒪(𝑁2) 시간에 모든 아벨 복제를 찾아낼 수 있으며, 이를 실제 효모균의 RNA 유전자 서열에 적용한 결과 높은 정확도와 빠른 실행 시간을 달성함을 확인했다. 이를 통해 유전자 중복이나 돌연변이와 같은 생물학적 현상을 아벨 동치 관점에서 새롭게 해석할 수 있는 가능성을 제시한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-031.html">
+<meta name="citation_title" content="문자열에서의 아벨 복제 탐색을 위한 온라인 기법 설계 및 응용">
+<meta name="citation_author" content="김현빈">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="조다정">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="176">
+<meta name="citation_lastpage" content="179">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-031.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-031.html">
+<meta name="citation_abstract" content="본 논문은 인접한 두 부분 문자열이 문자 빈도를 동일하게 공유하되 순서가 달라져도 동일한 패턴으로 간주되는 아벨 복제(Abelian duplication)를 효율적으로 탐색하기 위한 온라인 알고리즘을 제안한다. 제안 기법은 문자 빈도의 국소적 갱신을 통해 𝒪(𝑁2) 시간에 모든 아벨 복제를 찾아낼 수 있으며, 이를 실제 효모균의 RNA 유전자 서열에 적용한 결과 높은 정확도와 빠른 실행 시간을 달성함을 확인했다. 이를 통해 유전자 중복이나 돌연변이와 같은 생물학적 현상을 아벨 동치 관점에서 새롭게 해석할 수 있는 가능성을 제시한다.">
+<meta name="DC.title" content="문자열에서의 아벨 복제 탐색을 위한 온라인 기법 설계 및 응용">
+<meta name="DC.title.alternative" content="Online Approaches for Abelian Duplication in Strings : Design and Applications">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 176–179쪽</p>
+<h1>문자열에서의 아벨 복제 탐색을 위한 온라인 기법 설계 및 응용</h1>
+<p class="title-en" lang="en">Online Approaches for Abelian Duplication in Strings : Design and Applications</p>
+<p class="authors">김현빈, 조다정 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-031.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. SE를 위한 AI, 2025-01-21 오후 2:45-4:20, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>176–179</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 인접한 두 부분 문자열이 문자 빈도를 동일하게 공유하되 순서가 달라져도 동일한 패턴으로 간주되는 아벨 복제(Abelian duplication)를 효율적으로 탐색하기 위한 온라인 알고리즘을 제안한다. 제안 기법은 문자 빈도의 국소적 갱신을 통해 𝒪(𝑁2) 시간에 모든 아벨 복제를 찾아낼 수 있으며, 이를 실제 효모균의 RNA 유전자 서열에 적용한 결과 높은 정확도와 빠른 실행 시간을 달성함을 확인했다. 이를 통해 유전자 중복이나 돌연변이와 같은 생물학적 현상을 아벨 동치 관점에서 새롭게 해석할 수 있는 가능성을 제시한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This paper proposes online algorithms to detect Abelian duplication—cases in which two adjacent substrings of the same length are Abelian equivalent—in 𝒪(𝑁2) time. The algorithms exploit the fact that, when the string length is incrementally updated, changes in character frequency affect only 𝒪(1) positions, thereby reducing redundant computations. We validate runtime and detection performance under various string lengths and alphabet sizes using RNA sequences from yeast. Our results show that this method effectively addresses duplication or mutation problems from an Abelian equivalence perspective, offering a novel approach to analyzing genetic sequences.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-031,
+  title     = {문자열에서의 아벨 복제 탐색을 위한 온라인 기법 설계 및 응용},
+  author    = {김현빈 and 조다정},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {176--179},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-031.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흑백 이미지 복원을 위한 Stable Diffusion 및 GAN 기반 하이브리드 프레임워크 | KCSE 2025</title>
+<meta name="description" content="본 연구는 손상된 흑백 이미지를 복원하고 색상화하는 방안을 제안한다. 이미지 복원은 Stable Diffusion을 활용하였으며, 손상된 부분을 마스크 기반으로 복원하였다. 색상화는 GAN을 활용하여 진행하였다. 프롬프트 엔지니어링의 중요성과 복원 단계 품질이 색상화 성능에 미치는 영향을 연구하였으며, 복원-색상화 단계의 상호 의존성을 확인하였다. 본 연구는 손상된 흑백 이미지의 복원과 색상화를 통해 디지털 보존 및 인공지능 기반 이미지 처리 기술의 새로운 가능성을 제시한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-008.html">
+<meta name="citation_title" content="흑백 이미지 복원을 위한 Stable Diffusion 및 GAN 기반 하이브리드 프레임워크">
+<meta name="citation_author" content="박혜인">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="이신화">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="최승효">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="엄다현">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="지정원">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="김준화">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="35">
+<meta name="citation_lastpage" content="38">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-008.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-008.html">
+<meta name="citation_abstract" content="본 연구는 손상된 흑백 이미지를 복원하고 색상화하는 방안을 제안한다. 이미지 복원은 Stable Diffusion을 활용하였으며, 손상된 부분을 마스크 기반으로 복원하였다. 색상화는 GAN을 활용하여 진행하였다. 프롬프트 엔지니어링의 중요성과 복원 단계 품질이 색상화 성능에 미치는 영향을 연구하였으며, 복원-색상화 단계의 상호 의존성을 확인하였다. 본 연구는 손상된 흑백 이미지의 복원과 색상화를 통해 디지털 보존 및 인공지능 기반 이미지 처리 기술의 새로운 가능성을 제시한다.">
+<meta name="DC.title" content="흑백 이미지 복원을 위한 Stable Diffusion 및 GAN 기반 하이브리드 프레임워크">
+<meta name="DC.title.alternative" content="Stable Diffusion and GAN-Based Hybrid Framework for Gray-scale Image Recovery">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 35–38쪽</p>
+<h1>흑백 이미지 복원을 위한 Stable Diffusion 및 GAN 기반 하이브리드 프레임워크</h1>
+<p class="title-en" lang="en">Stable Diffusion and GAN-Based Hybrid Framework for Gray-scale Image Recovery</p>
+<p class="authors">박혜인, 이신화, 최승효, 엄다현, 지정원, 김준화 <span class="aff">(건양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-008.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 지능형 SW (1), 2025-01-21 오전 10:00-11:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>35–38</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 손상된 흑백 이미지를 복원하고 색상화하는 방안을 제안한다. 이미지 복원은 Stable Diffusion을 활용하였으며, 손상된 부분을 마스크 기반으로 복원하였다. 색상화는 GAN을 활용하여 진행하였다. 프롬프트 엔지니어링의 중요성과 복원 단계 품질이 색상화 성능에 미치는 영향을 연구하였으며, 복원-색상화 단계의 상호 의존성을 확인하였다. 본 연구는 손상된 흑백 이미지의 복원과 색상화를 통해 디지털 보존 및 인공지능 기반 이미지 처리 기술의 새로운 가능성을 제시한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study proposes a method for restoring and colorizing damaged grayscale images. Restoration uses Stable Diffusion with mask-based inpainting, while colorization employs a GAN. We investigate the importance of prompt engineering and how restoration quality affects colorization performance, confirming interdependencies between the two stages. Through high-quality restoration and colorization, this approach offers new possibilities for digital preservation and AI-based image processing.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-008,
+  title     = {흑백 이미지 복원을 위한 Stable Diffusion 및 GAN 기반 하이브리드 프레임워크},
+  author    = {박혜인 and 이신화 and 최승효 and 엄다현 and 지정원 and 김준화},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {35--38},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-008.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

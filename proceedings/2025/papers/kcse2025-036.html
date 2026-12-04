@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상관관계 기반 파생변수 생성과 AutoML을 활용한 감귤 착과량 예측 | KCSE 2025</title>
+<meta name="description" content="감귤 착과량 예측은 농업의 스마트화를 위한 핵심 과제로, 수확량 관리와 재배 전략 수립 등 폭넓은 영역에 영향을 미친다. 특히, 정확한 착과량 예측 모델을 확보하는 일은 효율적인 자원 배 분과 생산성 향상을 위해 필수적이다. 본 연구는 새순의 생리적 지표를 활용하고 상관관계 분석 을 통해 착과량 예측에 도움이 되는 파생변수를 생성 및 선택하고, 이를 AutoML 기반 기계 학습 모델에 통합함으로써 예측의 정확성과 실용성을 극대화한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-036.html">
+<meta name="citation_title" content="상관관계 기반 파생변수 생성과 AutoML을 활용한 감귤 착과량 예측">
+<meta name="citation_author" content="서재석">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="강준혁">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="장근혁">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="정아영">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="김준화">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="200">
+<meta name="citation_lastpage" content="203">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-036.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-036.html">
+<meta name="citation_abstract" content="감귤 착과량 예측은 농업의 스마트화를 위한 핵심 과제로, 수확량 관리와 재배 전략 수립 등 폭넓은 영역에 영향을 미친다. 특히, 정확한 착과량 예측 모델을 확보하는 일은 효율적인 자원 배 분과 생산성 향상을 위해 필수적이다. 본 연구는 새순의 생리적 지표를 활용하고 상관관계 분석 을 통해 착과량 예측에 도움이 되는 파생변수를 생성 및 선택하고, 이를 AutoML 기반 기계 학습 모델에 통합함으로써 예측의 정확성과 실용성을 극대화한다.">
+<meta name="DC.title" content="상관관계 기반 파생변수 생성과 AutoML을 활용한 감귤 착과량 예측">
+<meta name="DC.title.alternative" content="Correlation-Based Derivative Generation and Mandarin Yield Prediction Using AutoML">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 200–203쪽</p>
+<h1>상관관계 기반 파생변수 생성과 AutoML을 활용한 감귤 착과량 예측</h1>
+<p class="title-en" lang="en">Correlation-Based Derivative Generation and Mandarin Yield Prediction Using AutoML</p>
+<p class="authors">서재석, 강준혁, 장근혁, 정아영, 김준화 <span class="aff">(건양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-036.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. 지능형 SW (2), 2025-01-21 오후 2:45-4:20, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>200–203</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>감귤 착과량 예측은 농업의 스마트화를 위한 핵심 과제로, 수확량 관리와 재배 전략 수립 등 폭넓은 영역에 영향을 미친다. 특히, 정확한 착과량 예측 모델을 확보하는 일은 효율적인 자원 배 분과 생산성 향상을 위해 필수적이다. 본 연구는 새순의 생리적 지표를 활용하고 상관관계 분석 을 통해 착과량 예측에 도움이 되는 파생변수를 생성 및 선택하고, 이를 AutoML 기반 기계 학습 모델에 통합함으로써 예측의 정확성과 실용성을 극대화한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Mandarin yield prediction is crucial for smart agriculture, influencing harvest management and cultivation strategies. Accurate prediction ensures efficient resource allocation and boosts productivity. This study leverages physiological indicators of new shoots and correlation analysis to create and select derived variables, then integrates them into an AutoML-based machine learning model, thereby enhancing both prediction accuracy and practical utility.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-036,
+  title     = {상관관계 기반 파생변수 생성과 AutoML을 활용한 감귤 착과량 예측},
+  author    = {서재석 and 강준혁 and 장근혁 and 정아영 and 김준화},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {200--203},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-036.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

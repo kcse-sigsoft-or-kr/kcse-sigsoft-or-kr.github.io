@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>메디컬 트윈 활용을 위한 폐 혈관 분할 시스템 개발 연구 | KCSE 2025</title>
+<meta name="description" content="본 연구는 폐 CT 영상을 기반으로 폐 혈관을 추출하고 이를 3D 모델로 자동 생성하는 시스템을 개발하였다. 메디컬 트윈 기술에 활용하기 위한 데이터 처리, 영상 처리, HU 값 범위 설정, 3D 모델링의 네 단계로 구성된 시스템을 설계하였다. 해당 시스템은 정밀 의료를 위한 효율적이고 직관적인 도구를 제공하며, 향후 3D CNN 기반 딥러닝 분석을 통해 폐 질환 자동 진단 및 분류 모델로 확장할 예정이다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-014.html">
+<meta name="citation_title" content="메디컬 트윈 활용을 위한 폐 혈관 분할 시스템 개발 연구">
+<meta name="citation_author" content="주승호">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="채경민">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="정재엽">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="이창우">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="이승형">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="송기원">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="58">
+<meta name="citation_lastpage" content="61">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-014.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-014.html">
+<meta name="citation_abstract" content="본 연구는 폐 CT 영상을 기반으로 폐 혈관을 추출하고 이를 3D 모델로 자동 생성하는 시스템을 개발하였다. 메디컬 트윈 기술에 활용하기 위한 데이터 처리, 영상 처리, HU 값 범위 설정, 3D 모델링의 네 단계로 구성된 시스템을 설계하였다. 해당 시스템은 정밀 의료를 위한 효율적이고 직관적인 도구를 제공하며, 향후 3D CNN 기반 딥러닝 분석을 통해 폐 질환 자동 진단 및 분류 모델로 확장할 예정이다.">
+<meta name="DC.title" content="메디컬 트윈 활용을 위한 폐 혈관 분할 시스템 개발 연구">
+<meta name="DC.title.alternative" content="A study on the development of a pulmonary vascular segmentation system for medical twin utilization">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 58–61쪽</p>
+<h1>메디컬 트윈 활용을 위한 폐 혈관 분할 시스템 개발 연구</h1>
+<p class="title-en" lang="en">A study on the development of a pulmonary vascular segmentation system for medical twin utilization</p>
+<p class="authors">주승호, 채경민, 정재엽, 이창우, 이승형, 송기원 <span class="aff">(건양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-014.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. 시뮬레이션 SW, 2025-01-21 오전 10:00-11:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>58–61</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 폐 CT 영상을 기반으로 폐 혈관을 추출하고 이를 3D 모델로 자동 생성하는 시스템을 개발하였다. 메디컬 트윈 기술에 활용하기 위한 데이터 처리, 영상 처리, HU 값 범위 설정, 3D 모델링의 네 단계로 구성된 시스템을 설계하였다. 해당 시스템은 정밀 의료를 위한 효율적이고 직관적인 도구를 제공하며, 향후 3D CNN 기반 딥러닝 분석을 통해 폐 질환 자동 진단 및 분류 모델로 확장할 예정이다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>In this study, we developed a system to extract lung blood vessels based on lung CT images and automatically generate 3D models of them. We designed a system consisting of four steps: data processing, image processing, HU value ranging, and 3D modeling for use in medical twin technology. The system provides an efficient and intuitive tool for precision medicine and will be expanded into an automatic diagnosis and classification model for lung diseases through 3D CNN-based deep learning analysis in the future.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-014,
+  title     = {메디컬 트윈 활용을 위한 폐 혈관 분할 시스템 개발 연구},
+  author    = {주승호 and 채경민 and 정재엽 and 이창우 and 이승형 and 송기원},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {58--61},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-014.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

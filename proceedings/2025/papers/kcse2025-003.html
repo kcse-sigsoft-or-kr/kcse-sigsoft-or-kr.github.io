@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>패치 피드백과 조합을 사용한 LLM 기반 다중 함수 프로그램 정정 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 버그 수정은 소프트웨어 개발에서 도전적이지만 필수적인 부분이다. 예기치 않은 동작을 유발하는 버그는 단일 함수 내에서 발생할 수 있거나 여러 함수에 걸쳐 일어날 수 있다. 단순한 단일 함수 버그와 달리 다중 함수 버그는 더 포괄적인 분석과 수정을 필요로 한다. 최근 대형 언어 모델(LLM)의 발전은 자동 프로그램 정정(APR)에 새로운 가능성을 열어, 더 스마트하고 맥락을 인식한 정정이 가능하게 되었다. 본 논문에서는 다중 함수 버그가 제기하는 몇 가지 도전 과제를 검토하고 다중 함수 버그를 해결하기 위한 LLM 기반 접">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-003.html">
+<meta name="citation_title" content="패치 피드백과 조합을 사용한 LLM 기반 다중 함수 프로그램 정정">
+<meta name="citation_author" content="Abdinabiev Aslan Safarovich">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_author" content="정은서">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_author" content="이병정">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="15">
+<meta name="citation_lastpage" content="18">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-003.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-003.html">
+<meta name="citation_abstract" content="소프트웨어 버그 수정은 소프트웨어 개발에서 도전적이지만 필수적인 부분이다. 예기치 않은 동작을 유발하는 버그는 단일 함수 내에서 발생할 수 있거나 여러 함수에 걸쳐 일어날 수 있다. 단순한 단일 함수 버그와 달리 다중 함수 버그는 더 포괄적인 분석과 수정을 필요로 한다. 최근 대형 언어 모델(LLM)의 발전은 자동 프로그램 정정(APR)에 새로운 가능성을 열어, 더 스마트하고 맥락을 인식한 정정이 가능하게 되었다. 본 논문에서는 다중 함수 버그가 제기하는 몇 가지 도전 과제를 검토하고 다중 함수 버그를 해결하기 위한 LLM 기반 접근 방식을 소개한다. 본 방법은 LLM의 생성 능력을 활용함으로써 여러 결함을 동시에 해결하는 효율적인 패치를 생성한다. 실험을 통해 본 방법이 기존 연구보다 우수하다는 것을 보인다.">
+<meta name="DC.title" content="패치 피드백과 조합을 사용한 LLM 기반 다중 함수 프로그램 정정">
+<meta name="DC.title.alternative" content="LLM-based Multi-function Program Repair using Patch Feedback and Combination">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 15–18쪽</p>
+<h1>패치 피드백과 조합을 사용한 LLM 기반 다중 함수 프로그램 정정</h1>
+<p class="title-en" lang="en">LLM-based Multi-function Program Repair using Patch Feedback and Combination</p>
+<p class="authors">Abdinabiev Aslan Safarovich, 정은서, 이병정 <span class="aff">(서울시립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-003.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. 디버깅, 2025-01-21 오전 10:00-11:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>15–18</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 버그 수정은 소프트웨어 개발에서 도전적이지만 필수적인 부분이다. 예기치 않은 동작을 유발하는 버그는 단일 함수 내에서 발생할 수 있거나 여러 함수에 걸쳐 일어날 수 있다. 단순한 단일 함수 버그와 달리 다중 함수 버그는 더 포괄적인 분석과 수정을 필요로 한다. 최근 대형 언어 모델(LLM)의 발전은 자동 프로그램 정정(APR)에 새로운 가능성을 열어, 더 스마트하고 맥락을 인식한 정정이 가능하게 되었다. 본 논문에서는 다중 함수 버그가 제기하는 몇 가지 도전 과제를 검토하고 다중 함수 버그를 해결하기 위한 LLM 기반 접근 방식을 소개한다. 본 방법은 LLM의 생성 능력을 활용함으로써 여러 결함을 동시에 해결하는 효율적인 패치를 생성한다. 실험을 통해 본 방법이 기존 연구보다 우수하다는 것을 보인다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Fixing software bugs is a challenging but essential part of software development. Bugs that cause unexpected behavior can exist within a single function or span across multiple functions. Unlike simpler single-function bugs, multi-function bugs require more comprehensive analysis and repairs. Recent advances in large language models (LLMs) have opened new possibilities for Automated Program Repair (APR), enabling smarter, context-aware fixes. In this paper, we review some challenges posed by multi-function bugs, and design an LLM-driven repair approach to tackle multi-function bugs. By leveraging the generative power of LLMs, our method produces efficient patches that address multiple defects at once. Through experiments, we show that our approach outperforms its baselines.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-003,
+  title     = {패치 피드백과 조합을 사용한 LLM 기반 다중 함수 프로그램 정정},
+  author    = {Abdinabiev Aslan Safarovich and 정은서 and 이병정},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {15--18},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-003.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

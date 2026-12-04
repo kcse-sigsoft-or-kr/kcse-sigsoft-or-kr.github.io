@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트웨어 엔지니어링 분야에서 Retrieval-Augmented Generation 구현에 대한 고찰 | KCSE 2025</title>
+<meta name="description" content="Retrieval-Augmented Generation (RAG)은 외부 지식 소스를 활용하여 대규모 언어 모델(LLM)의 정확성과 문맥 이해 능력을 향상시키는 혁신적인 기술로 주목받고 있다. 본 포괄적인 문헌 검토는 소프트웨어 엔지니어링(SE) 분야에서 RAG의 적용 사례, 장점, 도전 과제, 그리고 모범 사례를 심층적으로 분석하는 것을 목표로 한다. 이를 위해 총 24편의 소프트웨어 엔지니어링 관련 과학 논문을 체계적으로 검토하였다. 연구 결과, RAG는 SE 도구의 성능을 개선하는 동시에 계산 비용, 문맥 크기, 외부 데이터베">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-030.html">
+<meta name="citation_title" content="소프트웨어 엔지니어링 분야에서 Retrieval-Augmented Generation 구현에 대한 고찰">
+<meta name="citation_author" content="Dimitri Romain Bekale Be Ndong">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="168">
+<meta name="citation_lastpage" content="175">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-030.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-030.html">
+<meta name="citation_abstract" content="Retrieval-Augmented Generation (RAG)은 외부 지식 소스를 활용하여 대규모 언어 모델(LLM)의 정확성과 문맥 이해 능력을 향상시키는 혁신적인 기술로 주목받고 있다. 본 포괄적인 문헌 검토는 소프트웨어 엔지니어링(SE) 분야에서 RAG의 적용 사례, 장점, 도전 과제, 그리고 모범 사례를 심층적으로 분석하는 것을 목표로 한다. 이를 위해 총 24편의 소프트웨어 엔지니어링 관련 과학 논문을 체계적으로 검토하였다. 연구 결과, RAG는 SE 도구의 성능을 개선하는 동시에 계산 비용, 문맥 크기, 외부 데이터베이스의 품질, 지식 충돌 등과 같은 실질적인 문제점을 노출시켰다. 이 연구는 하이브리드 검색 전략, 정제된 데이터베이스 구축, 그리고 에이전트 기반 RAG 접근법이 SE 분야에서 최적의 해결책으로 활용될 수 있음을 강조한다. 이를 통해 실무자와 연구자들은 개발 및 배포 프로세스를 개선할 수 있는 실행 가능한 통찰력을 얻을 수 있다.">
+<meta name="DC.title" content="소프트웨어 엔지니어링 분야에서 Retrieval-Augmented Generation 구현에 대한 고찰">
+<meta name="DC.title.alternative" content="Survey on Implementing Retrieval-Augmented Generation in Software Engineering">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 168–175쪽</p>
+<h1>소프트웨어 엔지니어링 분야에서 Retrieval-Augmented Generation 구현에 대한 고찰</h1>
+<p class="title-en" lang="en">Survey on Implementing Retrieval-Augmented Generation in Software Engineering</p>
+<p class="authors">Dimitri Romain Bekale Be Ndong, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-030.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. SE를 위한 AI, 2025-01-21 오후 2:45-4:20, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>168–175</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>Retrieval-Augmented Generation (RAG)은 외부 지식 소스를 활용하여 대규모 언어 모델(LLM)의 정확성과 문맥 이해 능력을 향상시키는 혁신적인 기술로 주목받고 있다. 본 포괄적인 문헌 검토는 소프트웨어 엔지니어링(SE) 분야에서 RAG의 적용 사례, 장점, 도전 과제, 그리고 모범 사례를 심층적으로 분석하는 것을 목표로 한다. 이를 위해 총 24편의 소프트웨어 엔지니어링 관련 과학 논문을 체계적으로 검토하였다. 연구 결과, RAG는 SE 도구의 성능을 개선하는 동시에 계산 비용, 문맥 크기, 외부 데이터베이스의 품질, 지식 충돌 등과 같은 실질적인 문제점을 노출시켰다. 이 연구는 하이브리드 검색 전략, 정제된 데이터베이스 구축, 그리고 에이전트 기반 RAG 접근법이 SE 분야에서 최적의 해결책으로 활용될 수 있음을 강조한다. 이를 통해 실무자와 연구자들은 개발 및 배포 프로세스를 개선할 수 있는 실행 가능한 통찰력을 얻을 수 있다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Retrieval-augmented generation (RAG) is revolutionizing large language models (LLMs) by incorporating external knowledge sources to deliver accurate, context-aware outputs. This comprehensive literature review aims to investigate the existing implementations of RAG in software engineering (SE), as well as its benefits, challenges, and best practices. The study shows that RAG enhances SE tools while revealing significant challenges such as computational cost, context size, and knowledge conflict. We highlighted hybrid search, refined databases, and agentic RAG as optimal approaches when leveraging RAG in SE. This study gives practitioners and researchers actionable insights to refine their development and deployment processes.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-030,
+  title     = {소프트웨어 엔지니어링 분야에서 Retrieval-Augmented Generation 구현에 대한 고찰},
+  author    = {Dimitri Romain Bekale Be Ndong and 류덕산},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {168--175},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-030.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

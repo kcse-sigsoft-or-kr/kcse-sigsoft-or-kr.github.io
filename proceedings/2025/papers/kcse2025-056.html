@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISO/IEC TS 4213 AI 성능 측정 표준을 이용한 비교 숙련도 프로그램 개발에 관한 연구 | KCSE 2025</title>
+<meta name="description" content="본 연구는 ISO/IEC TS 4213 표준과 KOLAS 숙련도 평가 절차 기준으로 다중 클래스 분류 모델의 성능을 객관적이고 정량적으로 평가할 수 있는 비교 숙련도 프로그램을 제안한다. 이는 다양한 시험기관 간 신뢰성과 일관성을 확보함으로써, 인공지능 모델의 품질 평가 체계를 강화하는 데 기여하고자 한다. 이를 위해, CIFAR-10 데이터셋을 ResNet-20 모델로 사전학습한 분류 모델을 시험 대상 시료로 활용하였으며, 성능 평가지표로는 Precision, Recall, F1-Score와 이를 기반으로 계산된 Macro-ave">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-056.html">
+<meta name="citation_title" content="ISO/IEC TS 4213 AI 성능 측정 표준을 이용한 비교 숙련도 프로그램 개발에 관한 연구">
+<meta name="citation_author" content="황현후">
+<meta name="citation_author_institution" content="한국정보통신기술협회">
+<meta name="citation_author" content="김광훈">
+<meta name="citation_author_institution" content="한국정보통신기술협회">
+<meta name="citation_author" content="김한결">
+<meta name="citation_author_institution" content="한국정보통신기술협회">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="305">
+<meta name="citation_lastpage" content="308">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-056.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-056.html">
+<meta name="citation_abstract" content="본 연구는 ISO/IEC TS 4213 표준과 KOLAS 숙련도 평가 절차 기준으로 다중 클래스 분류 모델의 성능을 객관적이고 정량적으로 평가할 수 있는 비교 숙련도 프로그램을 제안한다. 이는 다양한 시험기관 간 신뢰성과 일관성을 확보함으로써, 인공지능 모델의 품질 평가 체계를 강화하는 데 기여하고자 한다. 이를 위해, CIFAR-10 데이터셋을 ResNet-20 모델로 사전학습한 분류 모델을 시험 대상 시료로 활용하였으며, 성능 평가지표로는 Precision, Recall, F1-Score와 이를 기반으로 계산된 Macro-average, Weighted-average, Micro-average의 3가지 평균 지표를 적용하였다. 총 6개 시험기관을 대상으로 수행한 비교 숙련도 프로그램의 평가 결과, 모든 기관이 동일한 평가 결과를 도출하여 시험 결과의 신뢰성과 재현성을 확인하였다.">
+<meta name="DC.title" content="ISO/IEC TS 4213 AI 성능 측정 표준을 이용한 비교 숙련도 프로그램 개발에 관한 연구">
+<meta name="DC.title.alternative" content="A Study on the Development of Proficiency Program Using the ISO/IEC TS 4213 AI Performance Measurement Standard">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 305–308쪽</p>
+<h1>ISO/IEC TS 4213 AI 성능 측정 표준을 이용한 비교 숙련도 프로그램 개발에 관한 연구</h1>
+<p class="title-en" lang="en">A Study on the Development of Proficiency Program Using the ISO/IEC TS 4213 AI Performance Measurement Standard</p>
+<p class="authors">황현후, 김광훈, 김한결 <span class="aff">(한국정보통신기술협회)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-056.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. 지능형 SW 품질, 2025-01-22 오전 10:40-11:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>305–308</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 ISO/IEC TS 4213 표준과 KOLAS 숙련도 평가 절차 기준으로 다중 클래스 분류 모델의 성능을 객관적이고 정량적으로 평가할 수 있는 비교 숙련도 프로그램을 제안한다. 이는 다양한 시험기관 간 신뢰성과 일관성을 확보함으로써, 인공지능 모델의 품질 평가 체계를 강화하는 데 기여하고자 한다. 이를 위해, CIFAR-10 데이터셋을 ResNet-20 모델로 사전학습한 분류 모델을 시험 대상 시료로 활용하였으며, 성능 평가지표로는 Precision, Recall, F1-Score와 이를 기반으로 계산된 Macro-average, Weighted-average, Micro-average의 3가지 평균 지표를 적용하였다. 총 6개 시험기관을 대상으로 수행한 비교 숙련도 프로그램의 평가 결과, 모든 기관이 동일한 평가 결과를 도출하여 시험 결과의 신뢰성과 재현성을 확인하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study suggests a proficiency program that can objectively and quantitatively evaluate the performance of multi-class classification models based on the ISO/IEC TS 4213 standard and the KOLAS proficiency evaluation procedure. It strengthens the quality evaluation system of artificial intelligence models by ensuring reliability and consistency among various test institutions. For this purpose, the CIFAR-10 dataset was used as a test sample for the classification model pre-trained with the ResNet-20 model, and the performance evaluation metrics were Precision, Recall, F1-Score, and three average metrics calculated based on them: Macro-average, Weighted-average, and Micro-average. As a result of the evaluation of the proficiency program conducted with a total of six test institutions, all institutions achieved the same evaluation results, confirming the reliability and reproducibility of the test results.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-056,
+  title     = {ISO/IEC TS 4213 AI 성능 측정 표준을 이용한 비교 숙련도 프로그램 개발에 관한 연구},
+  author    = {황현후 and 김광훈 and 김한결},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {305--308},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-056.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

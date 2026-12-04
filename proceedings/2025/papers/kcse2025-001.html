@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현실적인 소프트웨어 디버깅 시나리오에서 대규모 언어 모델의 성능 평가 | KCSE 2025</title>
+<meta name="description" content="최근 LLM을 활용한 소프트웨어 디버깅 기법들이 많이 제안되었으나, 이런 기법들은 실제 디버깅 업무 과정에서 적용하기 어려운 정보나 가정을 토대로 개발되어 보다 현실적인 시나리오에서 LLM의 디버깅 성능을 확인할 필요성이 존재한다. 본 연구에서는 프롬프트에 에러 메시지, 테스트 코드, 의심스러운 코드만을 제시했을 때 Defects4J의 널 포인터 버그에 대한 디버깅 성능을 확인하였다. 분석 결과 LLM은 결함 위치나 근본 원인은 약 70%의 버그에 대해 정확히 설명하나 패치는 약 55%의 버그에 대해서만 적절히 생성해 상대적으로 성">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-001.html">
+<meta name="citation_title" content="현실적인 소프트웨어 디버깅 시나리오에서 대규모 언어 모델의 성능 평가">
+<meta name="citation_author" content="박효근">
+<meta name="citation_author_institution" content="서울과학기술대">
+<meta name="citation_author" content="정호연">
+<meta name="citation_author_institution" content="서울과학기술대">
+<meta name="citation_author" content="김진대">
+<meta name="citation_author_institution" content="서울과학기술대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="1">
+<meta name="citation_lastpage" content="10">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-001.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-001.html">
+<meta name="citation_abstract" content="최근 LLM을 활용한 소프트웨어 디버깅 기법들이 많이 제안되었으나, 이런 기법들은 실제 디버깅 업무 과정에서 적용하기 어려운 정보나 가정을 토대로 개발되어 보다 현실적인 시나리오에서 LLM의 디버깅 성능을 확인할 필요성이 존재한다. 본 연구에서는 프롬프트에 에러 메시지, 테스트 코드, 의심스러운 코드만을 제시했을 때 Defects4J의 널 포인터 버그에 대한 디버깅 성능을 확인하였다. 분석 결과 LLM은 결함 위치나 근본 원인은 약 70%의 버그에 대해 정확히 설명하나 패치는 약 55%의 버그에 대해서만 적절히 생성해 상대적으로 성능이 떨어짐을 확인할 수 있었다.">
+<meta name="DC.title" content="현실적인 소프트웨어 디버깅 시나리오에서 대규모 언어 모델의 성능 평가">
+<meta name="DC.title.alternative" content="A Performance Evaluation of Large Language Models in Practical Software Debugging Scenarios">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 1–10쪽</p>
+<h1>현실적인 소프트웨어 디버깅 시나리오에서 대규모 언어 모델의 성능 평가</h1>
+<p class="title-en" lang="en">A Performance Evaluation of Large Language Models in Practical Software Debugging Scenarios</p>
+<p class="authors">박효근, 정호연, 김진대 <span class="aff">(서울과학기술대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-001.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. 디버깅, 2025-01-21 오전 10:00-11:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>1–10</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 LLM을 활용한 소프트웨어 디버깅 기법들이 많이 제안되었으나, 이런 기법들은 실제 디버깅 업무 과정에서 적용하기 어려운 정보나 가정을 토대로 개발되어 보다 현실적인 시나리오에서 LLM의 디버깅 성능을 확인할 필요성이 존재한다. 본 연구에서는 프롬프트에 에러 메시지, 테스트 코드, 의심스러운 코드만을 제시했을 때 Defects4J의 널 포인터 버그에 대한 디버깅 성능을 확인하였다. 분석 결과 LLM은 결함 위치나 근본 원인은 약 70%의 버그에 대해 정확히 설명하나 패치는 약 55%의 버그에 대해서만 적절히 생성해 상대적으로 성능이 떨어짐을 확인할 수 있었다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Many debugging techniques using Large Language Models (LLMs) have been proposed, but they often rely on unrealistic assumptions, limiting their practical application. This study evaluated LLMs&#x27; debugging performance on Defects4J null pointer bugs using only error messages, test code, and suspicious code as input. Results showed that LLMs accurately identified fault locations and root causes for about 70% of the bugs but generated appropriate patches for only 55%, highlighting weaker performance in patch creation.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-001,
+  title     = {현실적인 소프트웨어 디버깅 시나리오에서 대규모 언어 모델의 성능 평가},
+  author    = {박효근 and 정호연 and 김진대},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {1--10},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-001.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

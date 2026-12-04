@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>산업용 로터리 설비의 유지보수를 위한 머신러닝 기반 이상 감지 기법 | KCSE 2025</title>
+<meta name="description" content="산업용 로터리(Rotary) 설비는 회전 운동을 통해 연속 작업을 수행하는 자동화 설비로, 높은 생산성과 간단한 제어를 제공하지만 공차에 민감하고 이상 발생 시 생산성 저하와 손실이 발생한다. 본 연구는 로터리 설비 가압 공정을 대상으로 로드셀(Loadcell) 데이터를 활용한 CBM(Condition Based Maintenance) 기반 이상 검출 기법을 제안한다. k-NN, Random Forest, Autoencoder 모델을 비교한 결과 k-NN이 정확도(Accuracy) 99.96%으로 OK, NG를 가장 정확하게 분류했">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-007.html">
+<meta name="citation_title" content="산업용 로터리 설비의 유지보수를 위한 머신러닝 기반 이상 감지 기법">
+<meta name="citation_author" content="박효정">
+<meta name="citation_author_institution" content="LG전자">
+<meta name="citation_author" content="유동연">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="31">
+<meta name="citation_lastpage" content="34">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-007.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-007.html">
+<meta name="citation_abstract" content="산업용 로터리(Rotary) 설비는 회전 운동을 통해 연속 작업을 수행하는 자동화 설비로, 높은 생산성과 간단한 제어를 제공하지만 공차에 민감하고 이상 발생 시 생산성 저하와 손실이 발생한다. 본 연구는 로터리 설비 가압 공정을 대상으로 로드셀(Loadcell) 데이터를 활용한 CBM(Condition Based Maintenance) 기반 이상 검출 기법을 제안한다. k-NN, Random Forest, Autoencoder 모델을 비교한 결과 k-NN이 정확도(Accuracy) 99.96%으로 OK, NG를 가장 정확하게 분류했으며, 이를 통해 유사 설비에도 적용 가능한 CBM 체계를 구축했다.">
+<meta name="DC.title" content="산업용 로터리 설비의 유지보수를 위한 머신러닝 기반 이상 감지 기법">
+<meta name="DC.title.alternative" content="Anomaly Detection Methods for Industrial Rotary Equipment using Machine Learning">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 31–34쪽</p>
+<h1>산업용 로터리 설비의 유지보수를 위한 머신러닝 기반 이상 감지 기법</h1>
+<p class="title-en" lang="en">Anomaly Detection Methods for Industrial Rotary Equipment using Machine Learning</p>
+<p class="authors">박효정 <span class="aff">(LG전자)</span>, 유동연, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-007.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 지능형 SW (1), 2025-01-21 오전 10:00-11:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>31–34</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>산업용 로터리(Rotary) 설비는 회전 운동을 통해 연속 작업을 수행하는 자동화 설비로, 높은 생산성과 간단한 제어를 제공하지만 공차에 민감하고 이상 발생 시 생산성 저하와 손실이 발생한다. 본 연구는 로터리 설비 가압 공정을 대상으로 로드셀(Loadcell) 데이터를 활용한 CBM(Condition Based Maintenance) 기반 이상 검출 기법을 제안한다. k-NN, Random Forest, Autoencoder 모델을 비교한 결과 k-NN이 정확도(Accuracy) 99.96%으로 OK, NG를 가장 정확하게 분류했으며, 이를 통해 유사 설비에도 적용 가능한 CBM 체계를 구축했다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Industrial rotary equipment performs continuous operations through rotational motion, offering high productivity and simple control. However, it is sensitive to tolerances, and abnormalities can lead to productivity losses. This study proposes a CBM-based anomaly detection method for the pressing process in rotary equipment using loadcell data. Among k-NN, Random Forest, and Autoencoder models, k-NN achieved the highest accuracy of 99.96% for OK/NG classification, demonstrating its effectiveness in establishing a CBM system applicable to similar equipment.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-007,
+  title     = {산업용 로터리 설비의 유지보수를 위한 머신러닝 기반 이상 감지 기법},
+  author    = {박효정 and 유동연 and 이정원},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {31--34},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-007.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

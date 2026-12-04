@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>복잡한 문맥 개선을 위한 C3Tree 모델 기반 F1-Score 개선 사례 | KCSE 2025</title>
+<meta name="description" content="현재, 다양한 인공지능 기반 도구들이 증가한다. 특히, 음성인식, 텍스트 분석, 감성분석 등 자연어 처리 분야의 관심이 증가하고 있다. 하지만, 한국어 자연어 처리 학습모델들은 대부분 정제되지 않은 초거대 데이터로 학습이 되고 있다. 한국어의 특성상 학습모델의 정확도나 성능 등 제한점이 존재한다. 이를 개선하기 위해, 한국어 자연어 처리 모델의 F1-Score 향상을 위해 C3Tree 모델 기반 텍스트 분류 방법을 활용하여 데이터를 정제한다. 이 정제된 텍스트 데이터는 소규모 데이터 환경에서도 안정적 학습을 위해 랜덤포레스트(Ran">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-053.html">
+<meta name="citation_title" content="복잡한 문맥 개선을 위한 C3Tree 모델 기반 F1-Score 개선 사례">
+<meta name="citation_author" content="김장환">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="양진모">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="장우성">
+<meta name="citation_author_institution" content="넥스트솔">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="293">
+<meta name="citation_lastpage" content="296">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-053.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-053.html">
+<meta name="citation_abstract" content="현재, 다양한 인공지능 기반 도구들이 증가한다. 특히, 음성인식, 텍스트 분석, 감성분석 등 자연어 처리 분야의 관심이 증가하고 있다. 하지만, 한국어 자연어 처리 학습모델들은 대부분 정제되지 않은 초거대 데이터로 학습이 되고 있다. 한국어의 특성상 학습모델의 정확도나 성능 등 제한점이 존재한다. 이를 개선하기 위해, 한국어 자연어 처리 모델의 F1-Score 향상을 위해 C3Tree 모델 기반 텍스트 분류 방법을 활용하여 데이터를 정제한다. 이 정제된 텍스트 데이터는 소규모 데이터 환경에서도 안정적 학습을 위해 랜덤포레스트(Random Forest) 기법으로 학습한다. 이를 통해, 한국어의 복잡성을 효과적으로 처리한다, 향후, 자연어 기반 3D 저작 환경과 같은 멀티모달 인터페이스 제어 기술에 활용될 수 있기를 기대한다. 또한, 한국어로 다양한 도메인에 적용할 수 있기를 기대한다.">
+<meta name="DC.title" content="복잡한 문맥 개선을 위한 C3Tree 모델 기반 F1-Score 개선 사례">
+<meta name="DC.title.alternative" content="Best Practices on Enhancing F1-Score Based on C3Tree Model for complex Sentence Refinement">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 293–296쪽</p>
+<h1>복잡한 문맥 개선을 위한 C3Tree 모델 기반 F1-Score 개선 사례</h1>
+<p class="title-en" lang="en">Best Practices on Enhancing F1-Score Based on C3Tree Model for complex Sentence Refinement</p>
+<p class="authors">김장환, 양진모 <span class="aff">(홍익대)</span>, 장우성 <span class="aff">(넥스트솔)</span>, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-053.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 요구사항 분석, 2025-01-22 오전 10:40-11:50, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>293–296</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현재, 다양한 인공지능 기반 도구들이 증가한다. 특히, 음성인식, 텍스트 분석, 감성분석 등 자연어 처리 분야의 관심이 증가하고 있다. 하지만, 한국어 자연어 처리 학습모델들은 대부분 정제되지 않은 초거대 데이터로 학습이 되고 있다. 한국어의 특성상 학습모델의 정확도나 성능 등 제한점이 존재한다. 이를 개선하기 위해, 한국어 자연어 처리 모델의 F1-Score 향상을 위해 C3Tree 모델 기반 텍스트 분류 방법을 활용하여 데이터를 정제한다. 이 정제된 텍스트 데이터는 소규모 데이터 환경에서도 안정적 학습을 위해 랜덤포레스트(Random Forest) 기법으로 학습한다. 이를 통해, 한국어의 복잡성을 효과적으로 처리한다, 향후, 자연어 기반 3D 저작 환경과 같은 멀티모달 인터페이스 제어 기술에 활용될 수 있기를 기대한다. 또한, 한국어로 다양한 도메인에 적용할 수 있기를 기대한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Currently, many AI-based tools are being developed. Natural Language Processing (NLP) fields like speech recognition, text analysis, and sentiment analysis are gaining more attention. However, most Korean NLP models are trained with large-scale data. Due to the characteristics of the Korean language, these models have limitations in accuracy and performance. To improve this, we use a C3Tree-based text classification method to refine data and enhance the F1-score of Korean NLP models. The refined data is trained with a Random Forest method, which ensures stable learning even in small data environments. This approach effectively handles the complexity of the Korean language. In the future, this method could be applied to multimodal interface technologies, such as natural language-based 3D authoring environments. It is also expected to support various domains in Korean.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-053,
+  title     = {복잡한 문맥 개선을 위한 C3Tree 모델 기반 F1-Score 개선 사례},
+  author    = {김장환 and 양진모 and 장우성 and 김영철},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {293--296},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-053.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

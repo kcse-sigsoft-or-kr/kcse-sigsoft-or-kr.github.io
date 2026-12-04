@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>추적성 데이터베이스 구축을 통한 추적성 질의 연구 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 추적성은 서로 다른 산출물 사이를 연결하고 링크를 유지하며 제품과 개발 과정에 대한 질문에 대답하는 능력이지만, 개발 과정에서 이를 개발자가 직접 삽입하는 것은 추가적인 시간과 노력을 요구한다. 이를 해결하기 위해 연구자들은 추적성의 자동 도출을 연구하고 있으나, 주로 두 가지 산출물을 연결하고자 하는 시도가 대부분이다. 본 연구에서는 추적성 링크를 자동 도출, 각 추적성 링크에서 중복되는 산출물을 이용하여 추적성 네트워크를 구성하여 Neo4j를 활용한 그래프 데이터베이스로 표현한다. 또한 변경 영향 분석 분야의 추적성 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-038.html">
+<meta name="citation_title" content="추적성 데이터베이스 구축을 통한 추적성 질의 연구">
+<meta name="citation_author" content="유지현">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="208">
+<meta name="citation_lastpage" content="216">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-038.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-038.html">
+<meta name="citation_abstract" content="소프트웨어 추적성은 서로 다른 산출물 사이를 연결하고 링크를 유지하며 제품과 개발 과정에 대한 질문에 대답하는 능력이지만, 개발 과정에서 이를 개발자가 직접 삽입하는 것은 추가적인 시간과 노력을 요구한다. 이를 해결하기 위해 연구자들은 추적성의 자동 도출을 연구하고 있으나, 주로 두 가지 산출물을 연결하고자 하는 시도가 대부분이다. 본 연구에서는 추적성 링크를 자동 도출, 각 추적성 링크에서 중복되는 산출물을 이용하여 추적성 네트워크를 구성하여 Neo4j를 활용한 그래프 데이터베이스로 표현한다. 또한 변경 영향 분석 분야의 추적성 질의를 선정하여 구축한 추적성 데이터베이스가 이러한 질문에 유효한 답변을 돌려줄 수 있는지 확인한다.">
+<meta name="DC.title" content="추적성 데이터베이스 구축을 통한 추적성 질의 연구">
+<meta name="DC.title.alternative" content="A Study on Traceability Queries based on a Traceability Database Construction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 208–216쪽</p>
+<h1>추적성 데이터베이스 구축을 통한 추적성 질의 연구</h1>
+<p class="title-en" lang="en">A Study on Traceability Queries based on a Traceability Database Construction</p>
+<p class="authors">유지현, 이선아 <span class="aff">(경상국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-038.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. SW 개발, 2025-01-22 오전 9:00-10:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>208–216</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 추적성은 서로 다른 산출물 사이를 연결하고 링크를 유지하며 제품과 개발 과정에 대한 질문에 대답하는 능력이지만, 개발 과정에서 이를 개발자가 직접 삽입하는 것은 추가적인 시간과 노력을 요구한다. 이를 해결하기 위해 연구자들은 추적성의 자동 도출을 연구하고 있으나, 주로 두 가지 산출물을 연결하고자 하는 시도가 대부분이다. 본 연구에서는 추적성 링크를 자동 도출, 각 추적성 링크에서 중복되는 산출물을 이용하여 추적성 네트워크를 구성하여 Neo4j를 활용한 그래프 데이터베이스로 표현한다. 또한 변경 영향 분석 분야의 추적성 질의를 선정하여 구축한 추적성 데이터베이스가 이러한 질문에 유효한 답변을 돌려줄 수 있는지 확인한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software traceability is the ability to connect and maintain links between different deliverables and answer questions about the product and its development process, but it requires additional time and effort for developers to insert it manually during development. To address this, researchers have been studying the automatic derivation of traceability, but most of the attempts have been to link two deliverables. In this study, we automatically generate traceability links and construct a traceability network using overlapping outputs in each traceability link and represent it as a graph database using Neo4j. We also select traceability queries from the field of change impact analysis and verify that the constructed traceability database can return valid answers to these questions.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-038,
+  title     = {추적성 데이터베이스 구축을 통한 추적성 질의 연구},
+  author    = {유지현 and 이선아},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {208--216},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-038.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

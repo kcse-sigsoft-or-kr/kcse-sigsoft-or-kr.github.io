@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>간호 기록 데이터를 활용한 입원 중인 환자의 사망 예측 | KCSE 2025</title>
+<meta name="description" content="입원 중인 환자의 사망을 예측하는 것은 치료 방법과 환자 관리의 효율성 개선 측면에서 매우 중요하다. 간호 노트는 환자에 대한 상세한 설명과 상태 변화를 포함하므로 환자의 사망을 예측하는 모델에 사용하기에 적합하다. 본 연구에서는 환자 별로 초기 10개의 간호 노트를 활용하여 입원 중인 환자의 사망을 예측하고, 간호 노트의 내용을 기반으로 모델의 예측 성공과 실패 요인을 분석한다. 사망을 예측하는 LSTM 모델의 정확도는 77%를 달성하였다. 또한 Large Language Model(LLM)로 전처리한 간호 노트와 전처리하지 않은">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-020.html">
+<meta name="citation_title" content="간호 기록 데이터를 활용한 입원 중인 환자의 사망 예측">
+<meta name="citation_author" content="김수연">
+<meta name="citation_author_institution" content="한림대">
+<meta name="citation_author" content="김유섭">
+<meta name="citation_author_institution" content="한림대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="92">
+<meta name="citation_lastpage" content="95">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-020.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-020.html">
+<meta name="citation_abstract" content="입원 중인 환자의 사망을 예측하는 것은 치료 방법과 환자 관리의 효율성 개선 측면에서 매우 중요하다. 간호 노트는 환자에 대한 상세한 설명과 상태 변화를 포함하므로 환자의 사망을 예측하는 모델에 사용하기에 적합하다. 본 연구에서는 환자 별로 초기 10개의 간호 노트를 활용하여 입원 중인 환자의 사망을 예측하고, 간호 노트의 내용을 기반으로 모델의 예측 성공과 실패 요인을 분석한다. 사망을 예측하는 LSTM 모델의 정확도는 77%를 달성하였다. 또한 Large Language Model(LLM)로 전처리한 간호 노트와 전처리하지 않은 간호 노트의 모델 성능을 비교한 결과, LLM으로 전처리한 노트로 학습한 경우 성능이 향상되지는 않았지만 학습 과정에서 과적합 시점이 늦추어짐을 확인했다.">
+<meta name="DC.title" content="간호 기록 데이터를 활용한 입원 중인 환자의 사망 예측">
+<meta name="DC.title.alternative" content="Predicting Mortality of Hospitalized Patients Using Nursing Notes">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 92–95쪽</p>
+<h1>간호 기록 데이터를 활용한 입원 중인 환자의 사망 예측</h1>
+<p class="title-en" lang="en">Predicting Mortality of Hospitalized Patients Using Nursing Notes</p>
+<p class="authors">김수연, 김유섭 <span class="aff">(한림대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-020.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. SW 응용, 2025-01-21 오후 1:00-2:35, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>92–95</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>입원 중인 환자의 사망을 예측하는 것은 치료 방법과 환자 관리의 효율성 개선 측면에서 매우 중요하다. 간호 노트는 환자에 대한 상세한 설명과 상태 변화를 포함하므로 환자의 사망을 예측하는 모델에 사용하기에 적합하다. 본 연구에서는 환자 별로 초기 10개의 간호 노트를 활용하여 입원 중인 환자의 사망을 예측하고, 간호 노트의 내용을 기반으로 모델의 예측 성공과 실패 요인을 분석한다. 사망을 예측하는 LSTM 모델의 정확도는 77%를 달성하였다. 또한 Large Language Model(LLM)로 전처리한 간호 노트와 전처리하지 않은 간호 노트의 모델 성능을 비교한 결과, LLM으로 전처리한 노트로 학습한 경우 성능이 향상되지는 않았지만 학습 과정에서 과적합 시점이 늦추어짐을 확인했다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Predicting in-hospital mortality is crucial for improving the efficiency of treatment strategies and patient management. Nursing notes, which include detailed descriptions and changes in patient status, are well-suited for use in mortality prediction models. In this study, we utilized the first 10 nursing notes for each patient to predict in-hospital mortality and analyzed the factors contributing to the model&#x27;s prediction success and failure based on the content of the nursing notes. The LSTM model for mortality prediction achieved an accuracy of 77%. When comparing model performance using nursing notes preprocessed with a Large Language Model (LLM) and those without preprocessing, we found that while performance did not improve with LLM preprocessing, the overfitting onset was delayed during the training process.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-020,
+  title     = {간호 기록 데이터를 활용한 입원 중인 환자의 사망 예측},
+  author    = {김수연 and 김유섭},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {92--95},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-020.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

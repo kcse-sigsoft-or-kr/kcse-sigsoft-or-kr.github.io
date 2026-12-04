@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도메인 특화 LLM 모델의 프롬프트 최적화를 위한 에이전트형 프롬프트 | KCSE 2025</title>
+<meta name="description" content="본 연구는 도메인 특화 대규모 언어 모델(LLM)의 최적화를 위한 에이전트 기반 프롬프트의 효과를 탐구하며 반복적 추론, 피드백 루프, 역할극 기법을 활용하여 복잡한 도메인에서 모델의 맥락 이해와 정확성을 개선한다. 의료, 법률, 금융 데이터셋을 활용한 실험 결과, 표준 및 연쇄적 사고 프롬프트 대비 높은 정확성과 관련성을 달성했다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-057.html">
+<meta name="citation_title" content="도메인 특화 LLM 모델의 프롬프트 최적화를 위한 에이전트형 프롬프트">
+<meta name="citation_author" content="이지웅">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="이철웅">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="309">
+<meta name="citation_lastpage" content="312">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-057.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-057.html">
+<meta name="citation_abstract" content="본 연구는 도메인 특화 대규모 언어 모델(LLM)의 최적화를 위한 에이전트 기반 프롬프트의 효과를 탐구하며 반복적 추론, 피드백 루프, 역할극 기법을 활용하여 복잡한 도메인에서 모델의 맥락 이해와 정확성을 개선한다. 의료, 법률, 금융 데이터셋을 활용한 실험 결과, 표준 및 연쇄적 사고 프롬프트 대비 높은 정확성과 관련성을 달성했다.">
+<meta name="DC.title" content="도메인 특화 LLM 모델의 프롬프트 최적화를 위한 에이전트형 프롬프트">
+<meta name="DC.title.alternative" content="Agent-Based Prompt Optimization for Domain-Specific Large Language Models">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 309–312쪽</p>
+<h1>도메인 특화 LLM 모델의 프롬프트 최적화를 위한 에이전트형 프롬프트</h1>
+<p class="title-en" lang="en">Agent-Based Prompt Optimization for Domain-Specific Large Language Models</p>
+<p class="authors">이지웅, 이철웅 <span class="aff">(고려대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-057.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. 지능형 SW 품질, 2025-01-22 오전 10:40-11:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>309–312</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 도메인 특화 대규모 언어 모델(LLM)의 최적화를 위한 에이전트 기반 프롬프트의 효과를 탐구하며 반복적 추론, 피드백 루프, 역할극 기법을 활용하여 복잡한 도메인에서 모델의 맥락 이해와 정확성을 개선한다. 의료, 법률, 금융 데이터셋을 활용한 실험 결과, 표준 및 연쇄적 사고 프롬프트 대비 높은 정확성과 관련성을 달성했다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study explores agent-based prompting to optimize domain-specific large language models (LLMs). By employing iterative reasoning, feedback loops, and role-playing techniques, the approach enhances contextual understanding and accuracy in specialized domains. Experiments on medical, legal, and financial datasets demonstrate superior performance in accuracy and relevance compared to standard and chain-of-thought prompts. Agent-based prompting highlights new opportunities for domain adaptation and invites future research integrating reinforcement learning and transfer learning to enhance scalability and adaptability.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-057,
+  title     = {도메인 특화 LLM 모델의 프롬프트 최적화를 위한 에이전트형 프롬프트},
+  author    = {이지웅 and 이철웅},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {309--312},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-057.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>거대 언어 모델 기반 소프트웨어 결함 예측을 위한 프롬프트 전략 비교 연구 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 결함 예측은 오류 가능성이 높은 소프트웨어 모듈을 식별하여 테스트 자원을 효율적으로 배분하는 핵심 기술이다. 기존의 언어 모델 기반 결함 예측에서 널리 사용되는 CodeBERT와 같은 모델은 토큰 길이 제한으로 인해 긴 소스 코드를 분석하는 데 어려움이 있다. 반면, ChatGPT와 같은 대화형 거대 언어 모델(LLM)은 이러한 제한을 극복할 수 있는 가능성을 제공한다. 본 연구는 대화형 LLM 기반 결함 예측의 성능을 체계적으로 평가하고, 데이터 형태와 프롬프트 전략을 조합하여 총 9가지 실험 전략을 설계하였다. 실험 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-024.html">
+<meta name="citation_title" content="거대 언어 모델 기반 소프트웨어 결함 예측을 위한 프롬프트 전략 비교 연구">
+<meta name="citation_author" content="홍현선">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="강종구">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="123">
+<meta name="citation_lastpage" content="130">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-024.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-024.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측은 오류 가능성이 높은 소프트웨어 모듈을 식별하여 테스트 자원을 효율적으로 배분하는 핵심 기술이다. 기존의 언어 모델 기반 결함 예측에서 널리 사용되는 CodeBERT와 같은 모델은 토큰 길이 제한으로 인해 긴 소스 코드를 분석하는 데 어려움이 있다. 반면, ChatGPT와 같은 대화형 거대 언어 모델(LLM)은 이러한 제한을 극복할 수 있는 가능성을 제공한다. 본 연구는 대화형 LLM 기반 결함 예측의 성능을 체계적으로 평가하고, 데이터 형태와 프롬프트 전략을 조합하여 총 9가지 실험 전략을 설계하였다. 실험 결과, 데이터 형태와 전략이 성능에 유의미한 영향을 미치며, 데이터 특성과 전략 간의 상호작용이 성능 변동을 초래함을 확인하였다. 이러한 결과를 바탕으로 프롬프트 설계의 개선을 통해 대화형 LLM 기반 결함 예측의 성능을 더욱 향상시킬 필요성을 제시하였다.">
+<meta name="DC.title" content="거대 언어 모델 기반 소프트웨어 결함 예측을 위한 프롬프트 전략 비교 연구">
+<meta name="DC.title.alternative" content="A Comparative Study on Prompt Strategies for LLM-based Software Defect Prediction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 123–130쪽</p>
+<h1>거대 언어 모델 기반 소프트웨어 결함 예측을 위한 프롬프트 전략 비교 연구</h1>
+<p class="title-en" lang="en">A Comparative Study on Prompt Strategies for LLM-based Software Defect Prediction</p>
+<p class="authors">홍현선 <span class="aff">(KAIST)</span>, 강종구 <span class="aff">(성신여대)</span>, 류덕산 <span class="aff">(전북대)</span>, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-024.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. SW 결함 (2), 2025-01-21 오후 2:45-4:20, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>123–130</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측은 오류 가능성이 높은 소프트웨어 모듈을 식별하여 테스트 자원을 효율적으로 배분하는 핵심 기술이다. 기존의 언어 모델 기반 결함 예측에서 널리 사용되는 CodeBERT와 같은 모델은 토큰 길이 제한으로 인해 긴 소스 코드를 분석하는 데 어려움이 있다. 반면, ChatGPT와 같은 대화형 거대 언어 모델(LLM)은 이러한 제한을 극복할 수 있는 가능성을 제공한다. 본 연구는 대화형 LLM 기반 결함 예측의 성능을 체계적으로 평가하고, 데이터 형태와 프롬프트 전략을 조합하여 총 9가지 실험 전략을 설계하였다. 실험 결과, 데이터 형태와 전략이 성능에 유의미한 영향을 미치며, 데이터 특성과 전략 간의 상호작용이 성능 변동을 초래함을 확인하였다. 이러한 결과를 바탕으로 프롬프트 설계의 개선을 통해 대화형 LLM 기반 결함 예측의 성능을 더욱 향상시킬 필요성을 제시하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software defect prediction is a critical technique for identifying error-prone software modules and efficiently allocating testing resources. Language models like CodeBERT, commonly used in defect prediction, face challenges in analyzing lengthy source code due to token length limitations. In contrast, conversational large language models (LLMs) like ChatGPT offer potential solutions to overcome these constraints. This study systematically evaluates the performance of conversational LLM-based defect prediction by designing nine experimental strategies combining different data formats and prompt techniques. Results show that both data format and strategy significantly influence performance, with interactions between these factors causing performance variations. The findings highlight the need to improve prompt design to enhance the effectiveness of conversational LLM-based defect prediction.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-024,
+  title     = {거대 언어 모델 기반 소프트웨어 결함 예측을 위한 프롬프트 전략 비교 연구},
+  author    = {홍현선 and 강종구 and 류덕산 and 백종문},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {123--130},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-024.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

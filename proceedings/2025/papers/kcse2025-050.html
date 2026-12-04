@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>드론 충돌 회피에 대한 초기 안전성 분석 기법에서의 GPT-4o 활용 연구 | KCSE 2025</title>
+<meta name="description" content="항공 산업이 소프트웨어 집약적 시스템으로 급속히 전환됨에 따라, 항공 분야의 안전 필수 시스템에서의 소프트웨어 비중과 중요성이 높아지고 있다. 본 연구는 초기 안전성 분석 기법인 SFHA(System Functional Hazard Assessment)와 SAC(Safety Assurance Cases)에서 GPT-4o와 같은 대규모 언어 모델 (LLM)을 활용하는 방법을 제안하고, 이를 드론 충돌 회피 시스템의 안전성 분석에 적용하였다. 연구 결과, LLM은 SFHA에서 시스템 기능의 위험성을 분석하는 체계적인 접근 방법으로 다양">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-050.html">
+<meta name="citation_title" content="드론 충돌 회피에 대한 초기 안전성 분석 기법에서의 GPT-4o 활용 연구">
+<meta name="citation_author" content="김태환">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="270">
+<meta name="citation_lastpage" content="278">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-050.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-050.html">
+<meta name="citation_abstract" content="항공 산업이 소프트웨어 집약적 시스템으로 급속히 전환됨에 따라, 항공 분야의 안전 필수 시스템에서의 소프트웨어 비중과 중요성이 높아지고 있다. 본 연구는 초기 안전성 분석 기법인 SFHA(System Functional Hazard Assessment)와 SAC(Safety Assurance Cases)에서 GPT-4o와 같은 대규모 언어 모델 (LLM)을 활용하는 방법을 제안하고, 이를 드론 충돌 회피 시스템의 안전성 분석에 적용하였다. 연구 결과, LLM은 SFHA에서 시스템 기능의 위험성을 분석하는 체계적인 접근 방법으로 다양한 기능 맥락을 반영해 창의적이고 구체적인 접근 방식을 제공했다. 다만, 범위가 넓게 잡혀서 결과 간 변동성이 크고 일관성이 부족하였다. LLM은 SAC에서 안전 목표, 전략, 솔루션을 단계적으로 적용했을 때, 높은 일관성과 안정성을 제공하며, 구조화된 결과를 생성하였다. 또한, 우리는 SFHA에서는 안전 목표가 산출물이고, SAC에서는 입력물로서 두 기법이 상호 보완적으로 활용할 수 있다는 가능성을 확인하였다.">
+<meta name="DC.title" content="드론 충돌 회피에 대한 초기 안전성 분석 기법에서의 GPT-4o 활용 연구">
+<meta name="DC.title.alternative" content="GPT-4o Utilization in Early Safety Analysis Techniques for Drone Collision Avoidance">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 270–278쪽</p>
+<h1>드론 충돌 회피에 대한 초기 안전성 분석 기법에서의 GPT-4o 활용 연구</h1>
+<p class="title-en" lang="en">GPT-4o Utilization in Early Safety Analysis Techniques for Drone Collision Avoidance</p>
+<p class="authors">김태환, 이정원, 이선아 <span class="aff">(경상국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-050.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 요구사항 분석, 2025-01-22 오전 10:40-11:50, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>270–278</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>항공 산업이 소프트웨어 집약적 시스템으로 급속히 전환됨에 따라, 항공 분야의 안전 필수 시스템에서의 소프트웨어 비중과 중요성이 높아지고 있다. 본 연구는 초기 안전성 분석 기법인 SFHA(System Functional Hazard Assessment)와 SAC(Safety Assurance Cases)에서 GPT-4o와 같은 대규모 언어 모델 (LLM)을 활용하는 방법을 제안하고, 이를 드론 충돌 회피 시스템의 안전성 분석에 적용하였다. 연구 결과, LLM은 SFHA에서 시스템 기능의 위험성을 분석하는 체계적인 접근 방법으로 다양한 기능 맥락을 반영해 창의적이고 구체적인 접근 방식을 제공했다. 다만, 범위가 넓게 잡혀서 결과 간 변동성이 크고 일관성이 부족하였다. LLM은 SAC에서 안전 목표, 전략, 솔루션을 단계적으로 적용했을 때, 높은 일관성과 안정성을 제공하며, 구조화된 결과를 생성하였다. 또한, 우리는 SFHA에서는 안전 목표가 산출물이고, SAC에서는 입력물로서 두 기법이 상호 보완적으로 활용할 수 있다는 가능성을 확인하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>As the aviation industry rapidly transitions into software-intensive systems, the proportion and importance of software in safety-critical systems are increasing. We propose a method for utilizing large language models (LLMs) such as GPT-4o in early safety analysis techniques, specifically System Functional Hazard Assessment (SFHA) and Safety Assurance Cases (SAC). We also apply the proposed approach to the safety analysis of a drone collision avoidance system. The results showed that LLMs with SFHA provided creative and detailed approaches by reflecting various contexts; however, the results exhibited significant variability and lacked consistency with a large scope. on the other hand, LLMs with SAC demonstrated high consistency and stability, producing well-structured outcomes, when we applied the SAC questions about safety goals, strategies, and solutions step by step in prompts. We also found that these two methods could complement each other based on safety objectives which are the outputs of SFHA and the inputs of SAC.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-050,
+  title     = {드론 충돌 회피에 대한 초기 안전성 분석 기법에서의 GPT-4o 활용 연구},
+  author    = {김태환 and 이정원 and 이선아},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {270--278},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-050.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

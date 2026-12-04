@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TableBERT를 활용한 표 형식 데이터셋에서 소프트웨어 결함 예측 | KCSE 2025</title>
+<meta name="description" content="사전 학습된 언어 모델(LM)을 구조화된 테이블 데이터에 적용하는 것이 최근 주목받고 있다. 소프트웨어 결함 예측(SDP)은 구조화된 소프트웨어 메트릭과 텍스트 설명을 동시에 이해해야 하는 어려운 과제이다. 이 연구의 목적은 Table BERT라는 사전 학습된 언어 모델을 분석하고, 이를 SDP 작업에 활용하는데 얼마나 효과적인지 평가하는 것이다. Table BERT와 더 간단한 버전인 Vanilla Table BERT를 비교하고, 성능을 높이기 위해 입자 군집 최적화(PSO)를 사용해 하이퍼파라미터를 튜닝했다. 주요 평가 지표로는">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-023.html">
+<meta name="citation_title" content="TableBERT를 활용한 표 형식 데이터셋에서 소프트웨어 결함 예측">
+<meta name="citation_author" content="Sriman Mohapatra">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="114">
+<meta name="citation_lastpage" content="122">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-023.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-023.html">
+<meta name="citation_abstract" content="사전 학습된 언어 모델(LM)을 구조화된 테이블 데이터에 적용하는 것이 최근 주목받고 있다. 소프트웨어 결함 예측(SDP)은 구조화된 소프트웨어 메트릭과 텍스트 설명을 동시에 이해해야 하는 어려운 과제이다. 이 연구의 목적은 Table BERT라는 사전 학습된 언어 모델을 분석하고, 이를 SDP 작업에 활용하는데 얼마나 효과적인지 평가하는 것이다. Table BERT와 더 간단한 버전인 Vanilla Table BERT를 비교하고, 성능을 높이기 위해 입자 군집 최적화(PSO)를 사용해 하이퍼파라미터를 튜닝했다. 주요 평가 지표로는 PD, PF, Balance, FIR 등이 사용되었다. 또한, 모델 해석력을 높이기 위해 LIME 기법을 통합하여 모델이 의사결정을 내리는 과정을 이해할 수 있도록 했다. 실험 결과, PSO로 최적화된 Table BERT가 모든 지표에서 Vanilla Table BERT보다 뛰어난 성능을 보였다. LIME 통합은 모델의 투 명성을 더욱 강화하여 SDP 작업에 신뢰할 수 있는 해석 가능한 솔루션이 되었다. 결론적으로, Table BERT는 텍스트 데이터와 구조화된 데이터를 효과적으로 연결하여 실용적인 소프트웨어 엔지니어링 작업에 가치 있는 도구로 활용될 수 있음을 보여준다.">
+<meta name="DC.title" content="TableBERT를 활용한 표 형식 데이터셋에서 소프트웨어 결함 예측">
+<meta name="DC.title.alternative" content="Software Defect Prediction using Table BERT on Tabular Datasets">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 114–122쪽</p>
+<h1>TableBERT를 활용한 표 형식 데이터셋에서 소프트웨어 결함 예측</h1>
+<p class="title-en" lang="en">Software Defect Prediction using Table BERT on Tabular Datasets</p>
+<p class="authors">Sriman Mohapatra, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-023.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. SW 결함 (1), 2025-01-21 오후 1:00-2:35, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>114–122</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>사전 학습된 언어 모델(LM)을 구조화된 테이블 데이터에 적용하는 것이 최근 주목받고 있다. 소프트웨어 결함 예측(SDP)은 구조화된 소프트웨어 메트릭과 텍스트 설명을 동시에 이해해야 하는 어려운 과제이다. 이 연구의 목적은 Table BERT라는 사전 학습된 언어 모델을 분석하고, 이를 SDP 작업에 활용하는데 얼마나 효과적인지 평가하는 것이다. Table BERT와 더 간단한 버전인 Vanilla Table BERT를 비교하고, 성능을 높이기 위해 입자 군집 최적화(PSO)를 사용해 하이퍼파라미터를 튜닝했다. 주요 평가 지표로는 PD, PF, Balance, FIR 등이 사용되었다. 또한, 모델 해석력을 높이기 위해 LIME 기법을 통합하여 모델이 의사결정을 내리는 과정을 이해할 수 있도록 했다. 실험 결과, PSO로 최적화된 Table BERT가 모든 지표에서 Vanilla Table BERT보다 뛰어난 성능을 보였다. LIME 통합은 모델의 투 명성을 더욱 강화하여 SDP 작업에 신뢰할 수 있는 해석 가능한 솔루션이 되었다. 결론적으로, Table BERT는 텍스트 데이터와 구조화된 데이터를 효과적으로 연결하여 실용적인 소프트웨어 엔지니어링 작업에 가치 있는 도구로 활용될 수 있음을 보여준다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>The application of pretrained language models (LMs) to structured tabular data has garnered increasing attention in recent years. Software Defect Prediction (SDP) presents a challenging task that requires reasoning over both structured software metrics and textual descriptions. The objective of this study is to investigate Table BERT, a pretrained LM designed to jointly learn representations for both natural language and tabular data and assess its efficacy for SDP tasks. We compare Table BERT with its simpler baseline, Vanilla Table BERT, and enhance its performance by employing Particle Swarm Optimization (PSO) for hyperparameter tuning. Key evaluation metrics, including Prediction Detection (PD), Prediction False Alarm (PF), Balance, and FIR, are used to assess model performance. Additionally, Local Interpretable Model- Agnostic Explanations (LIME) are integrated to improve model interpretability, offering insights into the decision-making process. Experimental results show that Table BERT, optimized with PSO, consistently outperforms Vanilla Table BERT across all metrics. The incorporation of LIME further enhances model transparency, making it a reliable and interpretable solution for SDP tasks. In conclusion, Table BERT effectively bridges the gap between textual and structured data, providing a valuable tool for practical software engineering applications.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-023,
+  title     = {TableBERT를 활용한 표 형식 데이터셋에서 소프트웨어 결함 예측},
+  author    = {Sriman Mohapatra and 류덕산},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {114--122},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-023.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

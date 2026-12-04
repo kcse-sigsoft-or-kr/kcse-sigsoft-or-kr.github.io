@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트웨어 결함 예측에서 대형 언어 모델의 활용: 범용 모델과 프로그래밍 전용 모델의 성능 평가 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 결함 예측(SDP)은 결함이 예상되는 코드를 사전에 식별하여 테스트와 디버깅을 효율화하고 소프트웨어 신뢰성을 높이는 기술이다. 기존 연구는 전통적 기계 학습과 딥러닝 접근법을 사용했으나 코드의 구조적·의미적 특징을 충분히 반영하지 못했다. 대형 언어 모델(LLM)이 도입된 후에도 범용 모델과 프로그래밍 전용 모델 간의 성능 비교는 부족했다. 본 연구는 이 두 모델의 SDP 성능을 비교하여 프로그래밍 전용 모델이 더 우수한 성능을 보임을 확인했다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-062.html">
+<meta name="citation_title" content="소프트웨어 결함 예측에서 대형 언어 모델의 활용: 범용 모델과 프로그래밍 전용 모델의 성능 평가">
+<meta name="citation_author" content="박지민">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="이선구">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="344">
+<meta name="citation_lastpage" content="347">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-062.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-062.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(SDP)은 결함이 예상되는 코드를 사전에 식별하여 테스트와 디버깅을 효율화하고 소프트웨어 신뢰성을 높이는 기술이다. 기존 연구는 전통적 기계 학습과 딥러닝 접근법을 사용했으나 코드의 구조적·의미적 특징을 충분히 반영하지 못했다. 대형 언어 모델(LLM)이 도입된 후에도 범용 모델과 프로그래밍 전용 모델 간의 성능 비교는 부족했다. 본 연구는 이 두 모델의 SDP 성능을 비교하여 프로그래밍 전용 모델이 더 우수한 성능을 보임을 확인했다.">
+<meta name="DC.title" content="소프트웨어 결함 예측에서 대형 언어 모델의 활용: 범용 모델과 프로그래밍 전용 모델의 성능 평가">
+<meta name="DC.title.alternative" content="Leveraging Large Language Models for Software Defect Prediction: A Performance Evaluation of General-Purpose Models and Programming-Specific Models">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 344–347쪽</p>
+<h1>소프트웨어 결함 예측에서 대형 언어 모델의 활용: 범용 모델과 프로그래밍 전용 모델의 성능 평가</h1>
+<p class="title-en" lang="en">Leveraging Large Language Models for Software Defect Prediction: A Performance Evaluation of General-Purpose Models and Programming-Specific Models</p>
+<p class="authors">박지민, 이선구, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-062.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E3. SW 결함 (3), 2025-01-22 오전 10:40-11:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>344–347</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(SDP)은 결함이 예상되는 코드를 사전에 식별하여 테스트와 디버깅을 효율화하고 소프트웨어 신뢰성을 높이는 기술이다. 기존 연구는 전통적 기계 학습과 딥러닝 접근법을 사용했으나 코드의 구조적·의미적 특징을 충분히 반영하지 못했다. 대형 언어 모델(LLM)이 도입된 후에도 범용 모델과 프로그래밍 전용 모델 간의 성능 비교는 부족했다. 본 연구는 이 두 모델의 SDP 성능을 비교하여 프로그래밍 전용 모델이 더 우수한 성능을 보임을 확인했다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software Defect Prediction (SDP) aims to identify potentially defective code early, optimizing testing and debugging processes to enhance software reliability. While traditional machine learning and deep learning methods have been applied, they often fail to capture the structural and semantic features of code, resulting in limited prediction accuracy. The emergence of Large Language Models (LLMs) has opened new possibilities, yet comparisons between general-purpose models and code-specific models remain insufficient. This study systematically evaluates the SDP performance of general-purpose LLMs and code-specific models, demonstrating that code-specific models consistently outperform their general counterparts.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-062,
+  title     = {소프트웨어 결함 예측에서 대형 언어 모델의 활용: 범용 모델과 프로그래밍 전용 모델의 성능 평가},
+  author    = {박지민 and 이선구 and 백종문},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {344--347},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-062.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

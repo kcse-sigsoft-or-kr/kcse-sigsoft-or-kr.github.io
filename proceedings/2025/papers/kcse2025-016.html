@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>취약점의 발견: 적대적 견고성 툴박스의 버그에 대한 다각적 분석 | KCSE 2025</title>
+<meta name="description" content="최근 들어 AI 모델의 적대적 견고성에 초점을 맞춘 연구가 점점 더 많아지고 있습니다. AI 모델은 다양한 공격에 취약하기 때문에 안전이 중요한 시스템에서 잘못된 동작을 저지르지 않도록 하는 것이 중요합니다. 그러 나적대적 견고성을 분석하는 것은 쉽지 않으며, 애플리케이션의 소스 코드에는 분석의 효율성에 영향을 미치는 버그가 있을 수 있습니다. 최근에는 견고성 툴박스의 버그를 분석하는 연구가 없었기 때문에 본 논문에서는 프 로그래머가 AI 모델의 적대적 견고성을 검증하는 데 도움이 되는 오픈소스 소프트웨어인 적대적 견고성 툴박스의 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-016.html">
+<meta name="citation_title" content="취약점의 발견: 적대적 견고성 툴박스의 버그에 대한 다각적 분석">
+<meta name="citation_author" content="Zhengyu Shang">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="Manzoor Hussain">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="Ahmed Dawod Mohammed Ibrahum">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="홍장의">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="71">
+<meta name="citation_lastpage" content="79">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-016.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-016.html">
+<meta name="citation_abstract" content="최근 들어 AI 모델의 적대적 견고성에 초점을 맞춘 연구가 점점 더 많아지고 있습니다. AI 모델은 다양한 공격에 취약하기 때문에 안전이 중요한 시스템에서 잘못된 동작을 저지르지 않도록 하는 것이 중요합니다. 그러 나적대적 견고성을 분석하는 것은 쉽지 않으며, 애플리케이션의 소스 코드에는 분석의 효율성에 영향을 미치는 버그가 있을 수 있습니다. 최근에는 견고성 툴박스의 버그를 분석하는 연구가 없었기 때문에 본 논문에서는 프 로그래머가 AI 모델의 적대적 견고성을 검증하는 데 도움이 되는 오픈소스 소프트웨어인 적대적 견고성 툴박스의 취약성을 분석합니다. 이 취약성에 대한 보다 포괄적인 검토를 수행하기 위해 우리는 도서관 개발자, 도서관 사용자, LLM의 세 측면에서 적대적 견고성 툴박스의 버그를 분석했습니다. 우리의 결과를 통해, 적대적 견고성 분석에서 자주 발생하는 새로운 버그를 발견했으며, 이러한 종류의 버그는 LLM 모델로는 감지하기 어렵습니다.">
+<meta name="DC.title" content="취약점의 발견: 적대적 견고성 툴박스의 버그에 대한 다각적 분석">
+<meta name="DC.title.alternative" content="Unmasking the Vulnerabilities: A Multi-Faceted Analysis of Bugs in the Adversarial Robustness Toolbox">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 71–79쪽</p>
+<h1>취약점의 발견: 적대적 견고성 툴박스의 버그에 대한 다각적 분석</h1>
+<p class="title-en" lang="en">Unmasking the Vulnerabilities: A Multi-Faceted Analysis of Bugs in the Adversarial Robustness Toolbox</p>
+<p class="authors">Zhengyu Shang, Manzoor Hussain, Ahmed Dawod Mohammed Ibrahum, 홍장의 <span class="aff">(충북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-016.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. SW 안전과 보안, 2025-01-21 오후 1:00-2:35, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>71–79</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 들어 AI 모델의 적대적 견고성에 초점을 맞춘 연구가 점점 더 많아지고 있습니다. AI 모델은 다양한 공격에 취약하기 때문에 안전이 중요한 시스템에서 잘못된 동작을 저지르지 않도록 하는 것이 중요합니다. 그러 나적대적 견고성을 분석하는 것은 쉽지 않으며, 애플리케이션의 소스 코드에는 분석의 효율성에 영향을 미치는 버그가 있을 수 있습니다. 최근에는 견고성 툴박스의 버그를 분석하는 연구가 없었기 때문에 본 논문에서는 프 로그래머가 AI 모델의 적대적 견고성을 검증하는 데 도움이 되는 오픈소스 소프트웨어인 적대적 견고성 툴박스의 취약성을 분석합니다. 이 취약성에 대한 보다 포괄적인 검토를 수행하기 위해 우리는 도서관 개발자, 도서관 사용자, LLM의 세 측면에서 적대적 견고성 툴박스의 버그를 분석했습니다. 우리의 결과를 통해, 적대적 견고성 분석에서 자주 발생하는 새로운 버그를 발견했으며, 이러한 종류의 버그는 LLM 모델로는 감지하기 어렵습니다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Recently, more and more studies have focused on the adversarial robustness of the AI model. Due to the vulnerability of the AI models to various attacks, it is important to make sure they won’t make misbehaviors in safety-critical systems. However, analyzing the adversarial robustness is not easy, and the source codes in applications may have bugs that influence the efficiency of analysis. Also recently there has been no study analyzing the bugs in the robustness toolbox, so this paper analyzes the vulnerabilities in the adversarial robustness toolbox which is an open-source software for helping programmers validate the adversarial robustness of the AI models. To conduct a more comprehensive examination of this vulnerability, we analyzed the bugs in the adversarial robustness toolbox from three sides of library developers, library users, and LLMs. From our result, we found new bugs that frequently happened from adversarial robustness analysis, and this kind of bug is difficult to detect by the LLM model.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-016,
+  title     = {취약점의 발견: 적대적 견고성 툴박스의 버그에 대한 다각적 분석},
+  author    = {Zhengyu Shang and Manzoor Hussain and Ahmed Dawod Mohammed Ibrahum and 홍장의},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {71--79},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-016.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

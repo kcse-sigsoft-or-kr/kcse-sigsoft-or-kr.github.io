@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>진화하는 시스템을 위한 조합론적 밴딧 알고리즘 | KCSE 2025</title>
+<meta name="description" content="본 논문은 반복 선택에 따라 보상이 증가하는 조합론적 밴딧 문제를 다룬다. 이러한 문제는 로봇, 네트워크 라우팅 등 다양한 실생활 예시에서 관찰할 수 있는 문제지만, 과거에 제시된 여러 프레임워크는 이러한 문제를 푸는 데 어려움을 겪었다. 따라서, 본 논문은 이러한 문제를 풀기 위해 CRUCB(Combinatorial Rising Upper Confidence Bound) 알고리즘을 제안한다. CRUCB는 각 base arm의 보상 기울기와 평균을 추정해 최적의 조합을 선택하며, 이론적으로 regret의 upper bound와 lo">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-029.html">
+<meta name="citation_title" content="진화하는 시스템을 위한 조합론적 밴딧 알고리즘">
+<meta name="citation_author" content="송석빈">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_author" content="윤영식">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_author" content="옥정슬">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="158">
+<meta name="citation_lastpage" content="167">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-029.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-029.html">
+<meta name="citation_abstract" content="본 논문은 반복 선택에 따라 보상이 증가하는 조합론적 밴딧 문제를 다룬다. 이러한 문제는 로봇, 네트워크 라우팅 등 다양한 실생활 예시에서 관찰할 수 있는 문제지만, 과거에 제시된 여러 프레임워크는 이러한 문제를 푸는 데 어려움을 겪었다. 따라서, 본 논문은 이러한 문제를 풀기 위해 CRUCB(Combinatorial Rising Upper Confidence Bound) 알고리즘을 제안한다. CRUCB는 각 base arm의 보상 기울기와 평균을 추정해 최적의 조합을 선택하며, 이론적으로 regret의 upper bound와 lower bound가 거의 일치함을 증명한다. 또한, 다양한 실험을 통해 CRUCB가 기존 알고리즘 대비 우수한 성능을 보임을 입증한다.">
+<meta name="DC.title" content="진화하는 시스템을 위한 조합론적 밴딧 알고리즘">
+<meta name="DC.title.alternative" content="Provably Efficient Combinatorial Bandit Algorithm for Evolving Systems">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 158–167쪽</p>
+<h1>진화하는 시스템을 위한 조합론적 밴딧 알고리즘</h1>
+<p class="title-en" lang="en">Provably Efficient Combinatorial Bandit Algorithm for Evolving Systems</p>
+<p class="authors">송석빈, 윤영식, 옥정슬 <span class="aff">(POSTECH)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-029.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. SE를 위한 AI, 2025-01-21 오후 2:45-4:20, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>158–167</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 반복 선택에 따라 보상이 증가하는 조합론적 밴딧 문제를 다룬다. 이러한 문제는 로봇, 네트워크 라우팅 등 다양한 실생활 예시에서 관찰할 수 있는 문제지만, 과거에 제시된 여러 프레임워크는 이러한 문제를 푸는 데 어려움을 겪었다. 따라서, 본 논문은 이러한 문제를 풀기 위해 CRUCB(Combinatorial Rising Upper Confidence Bound) 알고리즘을 제안한다. CRUCB는 각 base arm의 보상 기울기와 평균을 추정해 최적의 조합을 선택하며, 이론적으로 regret의 upper bound와 lower bound가 거의 일치함을 증명한다. 또한, 다양한 실험을 통해 CRUCB가 기존 알고리즘 대비 우수한 성능을 보임을 입증한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This paper addresses the combinatorial bandit problem with rising rewards, where repeated selections increase future rewards. We propose CRUCB (Combinatorial Rising Upper Confidence Bound), which estimates the slope and mean of each base arm to select optimal combinations. Theoretically, CRUCB achieves a regret upper bound near the lower bound. Experiments on synthetic data and deep reinforcement learning environments show CRUCB’s superiority over existing algorithms, even without concave rewards. This research offers theoretical insights and demonstrates practical efficiency, establishing CRUCB as a versatile solution to combinatorial rising bandit problems.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-029,
+  title     = {진화하는 시스템을 위한 조합론적 밴딧 알고리즘},
+  author    = {송석빈 and 윤영식 and 옥정슬},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {158--167},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-029.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

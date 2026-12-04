@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux Kernel 패치에서의 CXL 연관 버그 분석 | KCSE 2025</title>
+<meta name="description" content="인공지능과 검색 엔진의 발전에 따라 대용량 메모리 워크로드의 중요성이 증가하면서, CXL 메모리 기술이 새로운 해결책으로 부각되었다. 이에 따라, Linux Kernel 오픈소스 커뮤니티에서 CXL에 대응하기 위한 다양한 패치가 적용되었으나, 새로운 기술의 도입은 여러 버그의 발생 가능성을 내포하고 있음을 부정할 수 없다. 본 연구에서는 키워드 기반 패치 탐색 방식을 채택하여 CXL과 관련된 약 50만개의 패치를 수집하고, 685개의 커널 버그 패치를 정제하였다. 이를 바탕으로 CXL 관련 버그를 memory, semantic, c">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-026.html">
+<meta name="citation_title" content="Linux Kernel 패치에서의 CXL 연관 버그 분석">
+<meta name="citation_author" content="조민우">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="송빈원">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="정하용">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="홍신">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="조희승">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="141">
+<meta name="citation_lastpage" content="143">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-026.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-026.html">
+<meta name="citation_abstract" content="인공지능과 검색 엔진의 발전에 따라 대용량 메모리 워크로드의 중요성이 증가하면서, CXL 메모리 기술이 새로운 해결책으로 부각되었다. 이에 따라, Linux Kernel 오픈소스 커뮤니티에서 CXL에 대응하기 위한 다양한 패치가 적용되었으나, 새로운 기술의 도입은 여러 버그의 발생 가능성을 내포하고 있음을 부정할 수 없다. 본 연구에서는 키워드 기반 패치 탐색 방식을 채택하여 CXL과 관련된 약 50만개의 패치를 수집하고, 685개의 커널 버그 패치를 정제하였다. 이를 바탕으로 CXL 관련 버그를 memory, semantic, concurrency 등 5가지 카테고리로 분류하여 분석하였다. 분석 결과, CXL 관련 버그의 대부분은 hardware dependent(36.2%)와 semantic(26.1%) 문제로 나타났으며, 특히 driver 관련 파일에서 버그 패치가 가장 빈번히 발생하였고 NUMA 스케줄링 정책과 관련된 파일에서도 주요 버그가 발견되었다. 이러한 분석 결과는 새로운 하드웨어 기술 도입 시 발생할 수 있는 버그 유형과 주의해야 할 영역을 제시하여, 향후 CXL 기술의 안정적인 구현과 발전에 기여할 것으로 기대된다.">
+<meta name="DC.title" content="Linux Kernel 패치에서의 CXL 연관 버그 분석">
+<meta name="DC.title.alternative" content="Analysis of CXL Related Bugs on Linux Kernel Patches">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 141–143쪽</p>
+<h1>Linux Kernel 패치에서의 CXL 연관 버그 분석</h1>
+<p class="title-en" lang="en">Analysis of CXL Related Bugs on Linux Kernel Patches</p>
+<p class="authors">조민우, 송빈원, 정하용, 홍신, 조희승 <span class="aff">(충북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-026.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. SW 결함 (2), 2025-01-21 오후 2:45-4:20, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>141–143</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>인공지능과 검색 엔진의 발전에 따라 대용량 메모리 워크로드의 중요성이 증가하면서, CXL 메모리 기술이 새로운 해결책으로 부각되었다. 이에 따라, Linux Kernel 오픈소스 커뮤니티에서 CXL에 대응하기 위한 다양한 패치가 적용되었으나, 새로운 기술의 도입은 여러 버그의 발생 가능성을 내포하고 있음을 부정할 수 없다. 본 연구에서는 키워드 기반 패치 탐색 방식을 채택하여 CXL과 관련된 약 50만개의 패치를 수집하고, 685개의 커널 버그 패치를 정제하였다. 이를 바탕으로 CXL 관련 버그를 memory, semantic, concurrency 등 5가지 카테고리로 분류하여 분석하였다. 분석 결과, CXL 관련 버그의 대부분은 hardware dependent(36.2%)와 semantic(26.1%) 문제로 나타났으며, 특히 driver 관련 파일에서 버그 패치가 가장 빈번히 발생하였고 NUMA 스케줄링 정책과 관련된 파일에서도 주요 버그가 발견되었다. 이러한 분석 결과는 새로운 하드웨어 기술 도입 시 발생할 수 있는 버그 유형과 주의해야 할 영역을 제시하여, 향후 CXL 기술의 안정적인 구현과 발전에 기여할 것으로 기대된다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>With the advancement of artificial intelligence and search engines, the importance of large memory workloads has increased, leading to the emergence of CXL memory technology as a new solution. Consequently, the Linux Kernel open-source community has applied various patches to support CXL. However, it is undeniable that the introduction of new technologies carries the potential for the occurrence of multiple bugs. This study adopts a keyword-based patch exploration method to collect approximately 500,000 patches related to CXL and refines them down to 685 kernel bug patches. Based on this, CXL-related bugs were classified and analyzed into five categories: hardware dependent, memory, semantic, concurrency, and others. The analysis revealed that most CXL-related bugs were related to hardware dependent (36.2%) and semantic (26.1%) issues. Additionally, bug patches were most frequent in driver-related files, with significant bugs also found in files related to NUMA scheduling policies. These findings provide insights into the types of bugs that may occur when introducing new hardware technologies and highlight areas that require particular attention. The results are expected to contribute to the stable implementation and development of CXL technology in the future.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-026,
+  title     = {Linux Kernel 패치에서의 CXL 연관 버그 분석},
+  author    = {조민우 and 송빈원 and 정하용 and 홍신 and 조희승},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {141--143},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-026.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

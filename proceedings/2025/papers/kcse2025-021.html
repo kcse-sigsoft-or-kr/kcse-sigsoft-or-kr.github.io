@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>딥러닝 기반 PCB 불량 자동 탐지 기술에 관한 성능 향상 연구 | KCSE 2025</title>
+<meta name="description" content="인쇄 회로 기판(PCB)의 생산 공정은 전자 부품 중 일부를 작업자가 수동으로 삽입하는 수삽 과정을 포 함하며, 이때 미삽, 오삽 등의 문제가 발생한다. 따라서 PCB의 불량을 검사하는 단계에 본 연구에서 개발한 자동 검사 시스템을 도입함으로써 생산의 효율화를 달성하였다. Yolo와 EfficientNet을 활용한 비전 모델과 텍스트 OCR 모델을 적용해 조립 오류와 용량 오류를 판독하며 성능은 99%를 달성하였다. 자체 제작한 오토 라벨링 도구와 객체 복사 증강을 활용하여 라벨링 속도와 모델의 성능을 향상시켰다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-021.html">
+<meta name="citation_title" content="딥러닝 기반 PCB 불량 자동 탐지 기술에 관한 성능 향상 연구">
+<meta name="citation_author" content="이수민">
+<meta name="citation_author_institution" content="미래아이티">
+<meta name="citation_author" content="김동한">
+<meta name="citation_author_institution" content="미래아이티">
+<meta name="citation_author" content="박예은">
+<meta name="citation_author_institution" content="미래아이티">
+<meta name="citation_author" content="임성훈">
+<meta name="citation_author_institution" content="미래아이티">
+<meta name="citation_author" content="박길주">
+<meta name="citation_author_institution" content="미래아이티">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="96">
+<meta name="citation_lastpage" content="104">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-021.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-021.html">
+<meta name="citation_abstract" content="인쇄 회로 기판(PCB)의 생산 공정은 전자 부품 중 일부를 작업자가 수동으로 삽입하는 수삽 과정을 포 함하며, 이때 미삽, 오삽 등의 문제가 발생한다. 따라서 PCB의 불량을 검사하는 단계에 본 연구에서 개발한 자동 검사 시스템을 도입함으로써 생산의 효율화를 달성하였다. Yolo와 EfficientNet을 활용한 비전 모델과 텍스트 OCR 모델을 적용해 조립 오류와 용량 오류를 판독하며 성능은 99%를 달성하였다. 자체 제작한 오토 라벨링 도구와 객체 복사 증강을 활용하여 라벨링 속도와 모델의 성능을 향상시켰다.">
+<meta name="DC.title" content="딥러닝 기반 PCB 불량 자동 탐지 기술에 관한 성능 향상 연구">
+<meta name="DC.title.alternative" content="A Performance Improvement Study of the Automatic PCB Defect Detection based on Deep-Learning">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 96–104쪽</p>
+<h1>딥러닝 기반 PCB 불량 자동 탐지 기술에 관한 성능 향상 연구</h1>
+<p class="title-en" lang="en">A Performance Improvement Study of the Automatic PCB Defect Detection based on Deep-Learning</p>
+<p class="authors">이수민, 김동한, 박예은, 임성훈, 박길주 <span class="aff">(미래아이티)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-021.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. SW 응용, 2025-01-21 오후 1:00-2:35, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>96–104</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>인쇄 회로 기판(PCB)의 생산 공정은 전자 부품 중 일부를 작업자가 수동으로 삽입하는 수삽 과정을 포 함하며, 이때 미삽, 오삽 등의 문제가 발생한다. 따라서 PCB의 불량을 검사하는 단계에 본 연구에서 개발한 자동 검사 시스템을 도입함으로써 생산의 효율화를 달성하였다. Yolo와 EfficientNet을 활용한 비전 모델과 텍스트 OCR 모델을 적용해 조립 오류와 용량 오류를 판독하며 성능은 99%를 달성하였다. 자체 제작한 오토 라벨링 도구와 객체 복사 증강을 활용하여 라벨링 속도와 모델의 성능을 향상시켰다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>The production process of printed circuit boards (PCBs) includes a manual insertion process in which workers manually insert some of the electronic components, which can cause problems such as incorrect insertion. Therefore, the automatic inspection system developed in this study was introduced to the stage of inspecting PCB defects, thereby improving production efficiency. By applying a vision and a text OCR model utilizing Yolo and EfficientNet, assembly errors and capacity errors were read, and a performance of 99% was achieved. The speed of labelling and performance of model were improved by utilizing a self-developed auto-labeling tool and copy-paste augmentation.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-021,
+  title     = {딥러닝 기반 PCB 불량 자동 탐지 기술에 관한 성능 향상 연구},
+  author    = {이수민 and 김동한 and 박예은 and 임성훈 and 박길주},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {96--104},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-021.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

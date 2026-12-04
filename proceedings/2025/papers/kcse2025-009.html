@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DenseNet을 활용한 교통수단 판별 성능에 관한 연구 | KCSE 2025</title>
+<meta name="description" content="스마트 시티에서는 다양한 교통수단이 사용되며, 교통수단 판별(TMD)은 지능형 교통 시스템(ITS)의 필수 애플리케이션 중 하나로 중요하다. 이러한 교통수단 판별의 정확도를 향상시키기 위해 AI Hub에서 제공하는 교통수단 판별 데이터와 DenseNet 모델을 활용하여 실험을 진행하였다. 이를 통해 스마트 시티 구현에 기여할 수 있는 정확도 높은 교통수단 분류 모델을 생성하는 것을 목표로, 교통수단 판별 모델의 성능 개선을 위한 기반을 마련하였다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-009.html">
+<meta name="citation_title" content="DenseNet을 활용한 교통수단 판별 성능에 관한 연구">
+<meta name="citation_author" content="정민서">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="송치영">
+<meta name="citation_author_institution" content="모토브">
+<meta name="citation_author" content="고원준">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="강종구">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="39">
+<meta name="citation_lastpage" content="42">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-009.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-009.html">
+<meta name="citation_abstract" content="스마트 시티에서는 다양한 교통수단이 사용되며, 교통수단 판별(TMD)은 지능형 교통 시스템(ITS)의 필수 애플리케이션 중 하나로 중요하다. 이러한 교통수단 판별의 정확도를 향상시키기 위해 AI Hub에서 제공하는 교통수단 판별 데이터와 DenseNet 모델을 활용하여 실험을 진행하였다. 이를 통해 스마트 시티 구현에 기여할 수 있는 정확도 높은 교통수단 분류 모델을 생성하는 것을 목표로, 교통수단 판별 모델의 성능 개선을 위한 기반을 마련하였다.">
+<meta name="DC.title" content="DenseNet을 활용한 교통수단 판별 성능에 관한 연구">
+<meta name="DC.title.alternative" content="A Study on Performance of Transportation Mode Detection Using DenseNet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 39–42쪽</p>
+<h1>DenseNet을 활용한 교통수단 판별 성능에 관한 연구</h1>
+<p class="title-en" lang="en">A Study on Performance of Transportation Mode Detection Using DenseNet</p>
+<p class="authors">정민서 <span class="aff">(성신여대)</span>, 송치영 <span class="aff">(모토브)</span>, 고원준, 강종구 <span class="aff">(성신여대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-009.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 지능형 SW (1), 2025-01-21 오전 10:00-11:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>39–42</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>스마트 시티에서는 다양한 교통수단이 사용되며, 교통수단 판별(TMD)은 지능형 교통 시스템(ITS)의 필수 애플리케이션 중 하나로 중요하다. 이러한 교통수단 판별의 정확도를 향상시키기 위해 AI Hub에서 제공하는 교통수단 판별 데이터와 DenseNet 모델을 활용하여 실험을 진행하였다. 이를 통해 스마트 시티 구현에 기여할 수 있는 정확도 높은 교통수단 분류 모델을 생성하는 것을 목표로, 교통수단 판별 모델의 성능 개선을 위한 기반을 마련하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Various transportation modes are utilized in smart cities, and Transportation Mode Detection(TMD) is a critical application of Intelligent Transportation Systems(ITS). To enhance the accuracy of transportation mode detection, this study conducted experiments using transportation mode detection data provided by AI Hub and the DenseNet model. The goal is to develop a highly accurate transportation mode classification model that contributes to the realization of smart cities and establishes a foundation for improving the performance of transportation mode detection models.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-009,
+  title     = {DenseNet을 활용한 교통수단 판별 성능에 관한 연구},
+  author    = {정민서 and 송치영 and 고원준 and 강종구},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {39--42},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-009.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

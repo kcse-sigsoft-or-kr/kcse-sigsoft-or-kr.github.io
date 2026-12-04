@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개선된 평가 체계 및 시각화 맵을 적용한 보안 취약점 탐지 시스템 개발 | KCSE 2025</title>
+<meta name="description" content="보안 취약점을 평가하는 보안 취약점 평가 체계는 사이버 공격으로부터 기업 시스템을 보호하는 매우 효과적인 수단이다. 하지만 대표적인 평가 체계인 CVSS는 다양한 맥락적 요소를 고려하지 않고 기술적 심각도만을 고려해 실제 평가가 왜곡될 수 있다. 이러한 한계를 극복하기 위해 본 논문에서는 여러 취약점 평가 기준을 결합하는 개선된 보안 취약점 평가 체계를 제안한다. 또한 취약점의 심각성을 직관적으로 분석할 수 있는 시각화 맵을 제안한다. 이는 보안 담당자가 취약점 우선순위를 설정하고 대응하도록 지원한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-017.html">
+<meta name="citation_title" content="개선된 평가 체계 및 시각화 맵을 적용한 보안 취약점 탐지 시스템 개발">
+<meta name="citation_author" content="김태영">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="신준규">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="신혜승">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="정욱">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="이광재">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="80">
+<meta name="citation_lastpage" content="83">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-017.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-017.html">
+<meta name="citation_abstract" content="보안 취약점을 평가하는 보안 취약점 평가 체계는 사이버 공격으로부터 기업 시스템을 보호하는 매우 효과적인 수단이다. 하지만 대표적인 평가 체계인 CVSS는 다양한 맥락적 요소를 고려하지 않고 기술적 심각도만을 고려해 실제 평가가 왜곡될 수 있다. 이러한 한계를 극복하기 위해 본 논문에서는 여러 취약점 평가 기준을 결합하는 개선된 보안 취약점 평가 체계를 제안한다. 또한 취약점의 심각성을 직관적으로 분석할 수 있는 시각화 맵을 제안한다. 이는 보안 담당자가 취약점 우선순위를 설정하고 대응하도록 지원한다.">
+<meta name="DC.title" content="개선된 평가 체계 및 시각화 맵을 적용한 보안 취약점 탐지 시스템 개발">
+<meta name="DC.title.alternative" content="A Development of a Security Vulnerability Detection System adopting Improved Assessment Systems and Visualization Map">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 80–83쪽</p>
+<h1>개선된 평가 체계 및 시각화 맵을 적용한 보안 취약점 탐지 시스템 개발</h1>
+<p class="title-en" lang="en">A Development of a Security Vulnerability Detection System adopting Improved Assessment Systems and Visualization Map</p>
+<p class="authors">김태영, 신준규, 신혜승, 정욱, 이광재 <span class="aff">(상명대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-017.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. SW 안전과 보안, 2025-01-21 오후 1:00-2:35, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>80–83</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>보안 취약점을 평가하는 보안 취약점 평가 체계는 사이버 공격으로부터 기업 시스템을 보호하는 매우 효과적인 수단이다. 하지만 대표적인 평가 체계인 CVSS는 다양한 맥락적 요소를 고려하지 않고 기술적 심각도만을 고려해 실제 평가가 왜곡될 수 있다. 이러한 한계를 극복하기 위해 본 논문에서는 여러 취약점 평가 기준을 결합하는 개선된 보안 취약점 평가 체계를 제안한다. 또한 취약점의 심각성을 직관적으로 분석할 수 있는 시각화 맵을 제안한다. 이는 보안 담당자가 취약점 우선순위를 설정하고 대응하도록 지원한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>The security vulnerability assessment system is a very effective means of protecting corporate systems from cyber-attacks. However, the representative assessment system, CVSS, may distort the actual assessment by considering only technical severity without considering various contextual factors. To solve this limitation, this paper proposes an improved security vulnerability assessment system that combines multiple vulnerability assessment criteria. In addition, a visualization map that can intuitively analyze the severity of vulnerabilities is proposed. This supports security personnel to set vulnerability priorities and respond.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-017,
+  title     = {개선된 평가 체계 및 시각화 맵을 적용한 보안 취약점 탐지 시스템 개발},
+  author    = {김태영 and 신준규 and 신혜승 and 정욱 and 이광재},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {80--83},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-017.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

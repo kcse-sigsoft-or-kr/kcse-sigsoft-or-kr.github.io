@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안전 중요 분야에서 FPGA 기반 시스템의 확인 및 검증과 위험 분석에 관한 조사 연구 | KCSE 2025</title>
+<meta name="description" content="Field-Programmable Gate Array (FPGA)는 높은 재구성 가능성과 신뢰성으로 안전 중요 시스템에서 핵심 기술로 자리 잡고 있다. 본 논문은 FPGA의 적용 사례를 통해 구조와 설계 원리를 분석하고, FPGA 기반 시스템의 확인 및 검증 (Verification and Validation, V&amp;V)과 위험 분석의 중요성을 논의한다. 또한, FPGA 기술의 한계를 분석하고, 안전 중요 시스템에서의 역할을 강화하기 위한 발전 방향을 제시한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-015.html">
+<meta name="citation_title" content="안전 중요 분야에서 FPGA 기반 시스템의 확인 및 검증과 위험 분석에 관한 조사 연구">
+<meta name="citation_author" content="이영규">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_author" content="김대원">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_author" content="허윤아">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_author" content="유준범">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="62">
+<meta name="citation_lastpage" content="70">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-015.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-015.html">
+<meta name="citation_abstract" content="Field-Programmable Gate Array (FPGA)는 높은 재구성 가능성과 신뢰성으로 안전 중요 시스템에서 핵심 기술로 자리 잡고 있다. 본 논문은 FPGA의 적용 사례를 통해 구조와 설계 원리를 분석하고, FPGA 기반 시스템의 확인 및 검증 (Verification and Validation, V&amp;V)과 위험 분석의 중요성을 논의한다. 또한, FPGA 기술의 한계를 분석하고, 안전 중요 시스템에서의 역할을 강화하기 위한 발전 방향을 제시한다.">
+<meta name="DC.title" content="안전 중요 분야에서 FPGA 기반 시스템의 확인 및 검증과 위험 분석에 관한 조사 연구">
+<meta name="DC.title.alternative" content="A Survey on V&amp;V and Hazard analysis of FPGA-Based Systems in Safety-Critical Domain">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 62–70쪽</p>
+<h1>안전 중요 분야에서 FPGA 기반 시스템의 확인 및 검증과 위험 분석에 관한 조사 연구</h1>
+<p class="title-en" lang="en">A Survey on V&amp;V and Hazard analysis of FPGA-Based Systems in Safety-Critical Domain</p>
+<p class="authors">이영규, 김대원, 허윤아, 유준범 <span class="aff">(건국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-015.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. SW 안전과 보안, 2025-01-21 오후 1:00-2:35, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>62–70</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>Field-Programmable Gate Array (FPGA)는 높은 재구성 가능성과 신뢰성으로 안전 중요 시스템에서 핵심 기술로 자리 잡고 있다. 본 논문은 FPGA의 적용 사례를 통해 구조와 설계 원리를 분석하고, FPGA 기반 시스템의 확인 및 검증 (Verification and Validation, V&amp;V)과 위험 분석의 중요성을 논의한다. 또한, FPGA 기술의 한계를 분석하고, 안전 중요 시스템에서의 역할을 강화하기 위한 발전 방향을 제시한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Field-Programmable Gate Array (FPGA) has established itself as a key technology in safety-critical systems due to its high reconfigurability and reliability. This paper analyzes FPGA&#x27;s application cases, focusing on its structure and design principles. It also discusses the importance of verification and validation (V&amp;V) and hazard analysis in ensuring reliability and safety. Furthermore, this paper examines the limitations of FPGA technology and proposes future directions to enhance its role in safety-critical systems, aiming to address current challenges and support its continued development as a foundational technology in these environments.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-015,
+  title     = {안전 중요 분야에서 FPGA 기반 시스템의 확인 및 검증과 위험 분석에 관한 조사 연구},
+  author    = {이영규 and 김대원 and 허윤아 and 유준범},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {62--70},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-015.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

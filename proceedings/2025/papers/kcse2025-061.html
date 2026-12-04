@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAMBA-SCL 기반의 소프트웨어 결함 예측 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 결함 예측은 품질 개선과 비용 절감이 목표이나 기존 모델은 불균형 데이터 처리의 한계와 낮은 계산 효율성으로 인해 실제 활용에 어려움이 있었다. 본 연구는 Mamba 모델과 지도 대조 학습을 결합한 MAMBA-SCL을 제안하여 이러한 문제를 해결하고자 한다. MAMBA- SCL은 효과적인 특징 학습과 데이터 불균형 완화를 통해 결함 탐지 성능 개선하고 추론 시간을 단축하였다. PROMISE 데이터셋 실험 결과, MAMBA-SCL은 기존 모델 대비 우수한 성능을 보였으며, 소프트웨어 품질 보증 자원의 효율적 할당에 기여할 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-061.html">
+<meta name="citation_title" content="MAMBA-SCL 기반의 소프트웨어 결함 예측">
+<meta name="citation_author" content="주은정">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="이정화">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="강종구">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="335">
+<meta name="citation_lastpage" content="343">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-061.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-061.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측은 품질 개선과 비용 절감이 목표이나 기존 모델은 불균형 데이터 처리의 한계와 낮은 계산 효율성으로 인해 실제 활용에 어려움이 있었다. 본 연구는 Mamba 모델과 지도 대조 학습을 결합한 MAMBA-SCL을 제안하여 이러한 문제를 해결하고자 한다. MAMBA- SCL은 효과적인 특징 학습과 데이터 불균형 완화를 통해 결함 탐지 성능 개선하고 추론 시간을 단축하였다. PROMISE 데이터셋 실험 결과, MAMBA-SCL은 기존 모델 대비 우수한 성능을 보였으며, 소프트웨어 품질 보증 자원의 효율적 할당에 기여할 가능성을 확인하였다.">
+<meta name="DC.title" content="MAMBA-SCL 기반의 소프트웨어 결함 예측">
+<meta name="DC.title.alternative" content="Software Defect Prediction Based on MAMBA-SCL">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 335–343쪽</p>
+<h1>MAMBA-SCL 기반의 소프트웨어 결함 예측</h1>
+<p class="title-en" lang="en">Software Defect Prediction Based on MAMBA-SCL</p>
+<p class="authors">주은정, 이정화, 류덕산 <span class="aff">(전북대)</span>, 강종구 <span class="aff">(성신여대)</span>, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-061.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E3. SW 결함 (3), 2025-01-22 오전 10:40-11:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>335–343</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측은 품질 개선과 비용 절감이 목표이나 기존 모델은 불균형 데이터 처리의 한계와 낮은 계산 효율성으로 인해 실제 활용에 어려움이 있었다. 본 연구는 Mamba 모델과 지도 대조 학습을 결합한 MAMBA-SCL을 제안하여 이러한 문제를 해결하고자 한다. MAMBA- SCL은 효과적인 특징 학습과 데이터 불균형 완화를 통해 결함 탐지 성능 개선하고 추론 시간을 단축하였다. PROMISE 데이터셋 실험 결과, MAMBA-SCL은 기존 모델 대비 우수한 성능을 보였으며, 소프트웨어 품질 보증 자원의 효율적 할당에 기여할 가능성을 확인하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software defect prediction is critical for improving quality, optimizing resources, and reducing costs. However, existing models struggle with imbalanced datasets and computational inefficiencies, limiting their practical application. This study proposes MAMBA-SCL, which combines the Mamba model with supervised contrastive learning to address these challenges. By leveraging efficient feature extraction and enhanced representation learning, MAMBA-SCL improves defect detection performance while reducing inference time. Experimental results on the PROMISE dataset demonstrate its superiority over existing models, showcasing its potential for effective defect detection and efficient resource allocation in software quality assurance. This approach provides a practical solution for real-world software development environments.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-061,
+  title     = {MAMBA-SCL 기반의 소프트웨어 결함 예측},
+  author    = {주은정 and 이정화 and 류덕산 and 강종구 and 백종문},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {335--343},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-061.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

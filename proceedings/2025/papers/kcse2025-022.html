@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사전 학습 언어 모델 기반 소프트웨어 결함 예측: 슬라이딩 윈도우 기법을 통한 성능 향상 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 테스트 전 결함이 있을 가능성이 높은 코드를 찾아 제한된 자원을 효율적으로 활용하게 해주는 중요한 연구 분야이다. 최근 트랜스포머 기반 사전 학습 언어 모델(Pretrained Language Models, PLMs)은 SDP에서 우수한 성능을 보여주지만, 입력 길이 제한(예: CodeT5의 경우 512 토큰)으로 인해 긴 코드의 경우 코드 전체를 활용하지 못하는 문제가 있다. 본 연구에서는 슬라이딩 윈도우 기법을 제안하여, 모델이 코드 전체를 활용한">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-022.html">
+<meta name="citation_title" content="사전 학습 언어 모델 기반 소프트웨어 결함 예측: 슬라이딩 윈도우 기법을 통한 성능 향상">
+<meta name="citation_author" content="남도하">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="강종구">
+<meta name="citation_author_institution" content="성신여대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="105">
+<meta name="citation_lastpage" content="113">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-022.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-022.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(Software Defect Prediction, SDP)은 테스트 전 결함이 있을 가능성이 높은 코드를 찾아 제한된 자원을 효율적으로 활용하게 해주는 중요한 연구 분야이다. 최근 트랜스포머 기반 사전 학습 언어 모델(Pretrained Language Models, PLMs)은 SDP에서 우수한 성능을 보여주지만, 입력 길이 제한(예: CodeT5의 경우 512 토큰)으로 인해 긴 코드의 경우 코드 전체를 활용하지 못하는 문제가 있다. 본 연구에서는 슬라이딩 윈도우 기법을 제안하여, 모델이 코드 전체를 활용한 결함 예측을 할 수 있도록 하였다. 모델의 학습 단계는 기존과 동일하게 진행되지만, 예측 단계에 슬라이딩 윈도우 기법이 도입되어 전체 코드를 윈도우 단위 로 나누고 각 윈도우의 예측 결과를 종합해 결함 여부를 판단하는 방식이다. 본 방법은 기존 보다 약 1~2% 높은 정확도와 최대 20% 향상된 F1-Score를 기록하였으며, 현존하는 대부분의 SDP 모델에 적용 가능하다. 본 연구를 통해 소프트웨어 결함 예측의 성능을 높여, 한정된 테스트 자원의 효과적 활용에 기여할 수 있을 것으로 기대된다.">
+<meta name="DC.title" content="사전 학습 언어 모델 기반 소프트웨어 결함 예측: 슬라이딩 윈도우 기법을 통한 성능 향상">
+<meta name="DC.title.alternative" content="Software Defect Prediction Using Pretrained Language Models: Enhancing Performance with a Sliding Window Approach">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 105–113쪽</p>
+<h1>사전 학습 언어 모델 기반 소프트웨어 결함 예측: 슬라이딩 윈도우 기법을 통한 성능 향상</h1>
+<p class="title-en" lang="en">Software Defect Prediction Using Pretrained Language Models: Enhancing Performance with a Sliding Window Approach</p>
+<p class="authors">남도하 <span class="aff">(KAIST)</span>, 강종구 <span class="aff">(성신여대)</span>, 류덕산 <span class="aff">(전북대)</span>, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-022.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. SW 결함 (1), 2025-01-21 오후 1:00-2:35, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>105–113</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(Software Defect Prediction, SDP)은 테스트 전 결함이 있을 가능성이 높은 코드를 찾아 제한된 자원을 효율적으로 활용하게 해주는 중요한 연구 분야이다. 최근 트랜스포머 기반 사전 학습 언어 모델(Pretrained Language Models, PLMs)은 SDP에서 우수한 성능을 보여주지만, 입력 길이 제한(예: CodeT5의 경우 512 토큰)으로 인해 긴 코드의 경우 코드 전체를 활용하지 못하는 문제가 있다. 본 연구에서는 슬라이딩 윈도우 기법을 제안하여, 모델이 코드 전체를 활용한 결함 예측을 할 수 있도록 하였다. 모델의 학습 단계는 기존과 동일하게 진행되지만, 예측 단계에 슬라이딩 윈도우 기법이 도입되어 전체 코드를 윈도우 단위 로 나누고 각 윈도우의 예측 결과를 종합해 결함 여부를 판단하는 방식이다. 본 방법은 기존 보다 약 1~2% 높은 정확도와 최대 20% 향상된 F1-Score를 기록하였으며, 현존하는 대부분의 SDP 모델에 적용 가능하다. 본 연구를 통해 소프트웨어 결함 예측의 성능을 높여, 한정된 테스트 자원의 효과적 활용에 기여할 수 있을 것으로 기대된다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software Defect Prediction (SDP) is a critical research area that identifies potentially defective code before testing. Recently, transformer-based Pretrained Language Models (PLMs) have demonstrated the highest performance in SDP. However, input length limits (e.g., 512 tokens for CodeT5) often restrict these models to using only the initial portion of lengthy code, missing essential information. This study addresses the issue by enabling models to utilize entire code files for defect prediction. While the training process remains unchanged, a sliding window technique is introduced during the prediction phase. The input code is divided into manageable windows within the length limit, and predictions are aggregated across windows to determine defect likelihood. This approach improves accuracy by approximately 1–2%, F1-Score by at most 20%, and is applicable to most existing SDP models. By enhancing SDP performance, this study contributes to the effective utilization of limited testing resources in software engineering.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-022,
+  title     = {사전 학습 언어 모델 기반 소프트웨어 결함 예측: 슬라이딩 윈도우 기법을 통한 성능 향상},
+  author    = {남도하 and 강종구 and 류덕산 and 백종문},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {105--113},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-022.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

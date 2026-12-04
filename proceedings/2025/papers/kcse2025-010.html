@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOLOv11 기반 고추 자동 수확 로봇 시스템: 성숙도 판별 및 최적 파지점 검출 알고리즘 | KCSE 2025</title>
+<meta name="description" content="고추 자동 수확 로봇을 위한 시스템을 개발하여 고추의 성숙도 판단 및 최적의 파지점 탐지를 자동화하는 알고리즘을 제안한다. YOLOv11 기반의 객체 탐지 및 이미지 처리 기술을 활용하여 고추의 기울기, 상단부 위치 및 파지점, 그리퍼의 이동 각도를 정확히 계산한다. 성숙도는 HSV 색공간을 통해 분석하고, 고추의 기울기 및 상단부 위치를 정밀하게 검출하여 효율적인 자동 수확을 가능하게 한다. 이 시스템은 고추 수확의 효율성을 높이고 농업 자동화에 기여할 수 있다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-010.html">
+<meta name="citation_title" content="YOLOv11 기반 고추 자동 수확 로봇 시스템: 성숙도 판별 및 최적 파지점 검출 알고리즘">
+<meta name="citation_author" content="양다은">
+<meta name="citation_author_institution" content="한양대 ERICA">
+<meta name="citation_author" content="안선우">
+<meta name="citation_author_institution" content="한양대 ERICA">
+<meta name="citation_author" content="이은주">
+<meta name="citation_author_institution" content="한양대 ERICA">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="43">
+<meta name="citation_lastpage" content="46">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-010.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-010.html">
+<meta name="citation_abstract" content="고추 자동 수확 로봇을 위한 시스템을 개발하여 고추의 성숙도 판단 및 최적의 파지점 탐지를 자동화하는 알고리즘을 제안한다. YOLOv11 기반의 객체 탐지 및 이미지 처리 기술을 활용하여 고추의 기울기, 상단부 위치 및 파지점, 그리퍼의 이동 각도를 정확히 계산한다. 성숙도는 HSV 색공간을 통해 분석하고, 고추의 기울기 및 상단부 위치를 정밀하게 검출하여 효율적인 자동 수확을 가능하게 한다. 이 시스템은 고추 수확의 효율성을 높이고 농업 자동화에 기여할 수 있다.">
+<meta name="DC.title" content="YOLOv11 기반 고추 자동 수확 로봇 시스템: 성숙도 판별 및 최적 파지점 검출 알고리즘">
+<meta name="DC.title.alternative" content="YOLOv11-Based Chili Pepper Harvesting Robot: Maturity Assessment and Optimal Gripping Point Detection Algorithm">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 43–46쪽</p>
+<h1>YOLOv11 기반 고추 자동 수확 로봇 시스템: 성숙도 판별 및 최적 파지점 검출 알고리즘</h1>
+<p class="title-en" lang="en">YOLOv11-Based Chili Pepper Harvesting Robot: Maturity Assessment and Optimal Gripping Point Detection Algorithm</p>
+<p class="authors">양다은, 안선우, 이은주 <span class="aff">(한양대 ERICA)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-010.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 지능형 SW (1), 2025-01-21 오전 10:00-11:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>43–46</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>고추 자동 수확 로봇을 위한 시스템을 개발하여 고추의 성숙도 판단 및 최적의 파지점 탐지를 자동화하는 알고리즘을 제안한다. YOLOv11 기반의 객체 탐지 및 이미지 처리 기술을 활용하여 고추의 기울기, 상단부 위치 및 파지점, 그리퍼의 이동 각도를 정확히 계산한다. 성숙도는 HSV 색공간을 통해 분석하고, 고추의 기울기 및 상단부 위치를 정밀하게 검출하여 효율적인 자동 수확을 가능하게 한다. 이 시스템은 고추 수확의 효율성을 높이고 농업 자동화에 기여할 수 있다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study presents an algorithm for automating chili pepper maturity assessment and optimal gripping point detection in robotic harvesting. Leveraging YOLOv11 and image processing, the system determines tilt, top position, gripping points, and gripper angles, while maturity is analyzed in the HSV color space. The solution enhances harvest efficiency and advances agricultural automation.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-010,
+  title     = {YOLOv11 기반 고추 자동 수확 로봇 시스템: 성숙도 판별 및 최적 파지점 검출 알고리즘},
+  author    = {양다은 and 안선우 and 이은주},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {43--46},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-010.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

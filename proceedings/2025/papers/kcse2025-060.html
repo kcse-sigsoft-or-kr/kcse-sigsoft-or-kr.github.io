@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHAP 및 반사실적 분석을 사용한 TABNET을 통한 소프트웨어 결함 예측의 해석 가능성 향상 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 결함 예측(SDP)은 소프트웨어 시스템 내에서 결함이 있는 구성 요소를 식별하고 품질을 개선하며 유지보수 위험을 줄이는 데 필수적입니다. 그러나 결함 데이터셋의 클래스 불균형은 여전히 중요한 과제로 남아 있으며, 이는 소수 클래스 인스턴스의 식별 저하와 모델 신뢰성 저하로 이어진다. 본 연구는 SDP 성능을 향상시키기 위한 새로운 데이터 샘플링 접근 방식을 도입하여 이 문제를 해결하는 것을 목표로 한다. 제안된 방법은 주의 깊게 해석 가능한 표 형식 학습(TabNet), 설명 가능한 AI 기법(SHAP), 반사실적 합성 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-060.html">
+<meta name="citation_title" content="SHAP 및 반사실적 분석을 사용한 TABNET을 통한 소프트웨어 결함 예측의 해석 가능성 향상">
+<meta name="citation_author" content="Junaid Khan Kakar">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="325">
+<meta name="citation_lastpage" content="334">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-060.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-060.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(SDP)은 소프트웨어 시스템 내에서 결함이 있는 구성 요소를 식별하고 품질을 개선하며 유지보수 위험을 줄이는 데 필수적입니다. 그러나 결함 데이터셋의 클래스 불균형은 여전히 중요한 과제로 남아 있으며, 이는 소수 클래스 인스턴스의 식별 저하와 모델 신뢰성 저하로 이어진다. 본 연구는 SDP 성능을 향상시키기 위한 새로운 데이터 샘플링 접근 방식을 도입하여 이 문제를 해결하는 것을 목표로 한다. 제안된 방법은 주의 깊게 해석 가능한 표 형식 학습(TabNet), 설명 가능한 AI 기법(SHAP), 반사실적 합성 표 형식 네트워크(Counterfactual Synthesized Tabular Networks), 합성 소수 오버샘플링 기법(SMOTE)을 결합하여 클래스 불균형을 완화한다. PROMISE와 Automotive 저장소의 벤치마크 데이터셋을 사용하여 정확도, 정밀도, 재현율, F1 점수와 같은 지표를 평가에 사용했다. 실험 결과, 제안된 방법이불균형 데이터셋에 비해 균형 잡힌 데이터셋에서 예측 성능이 크게 향상되었음을 입증했다. 또한, CodeBERT와 비교했을 때 제안된 모델은 0.86의 높은 정확도, 0.89의 정밀도, 0.87의 F1 점수 등 주요 지표에서 우수한 성능을 달성했다. 이러한 발견은 제안된 접근 방식이 클래스 불균형을 해결하고 결함 예측정확도를 향상시키는 데 효과적임을 강조하며, SDP에 대한 보다 신뢰할 수 있는 솔루션을 제공한다. 이연구는 소프트웨어 결함 예측 및 더 높은 소프트웨어 품질 보장을 위한 방법론을 발전시키는 데 기여한다.">
+<meta name="DC.title" content="SHAP 및 반사실적 분석을 사용한 TABNET을 통한 소프트웨어 결함 예측의 해석 가능성 향상">
+<meta name="DC.title.alternative" content="Enhancing Interpretability in Software Defect Prediction Using TABNET with SHAP and Counterfactual Analysis">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 325–334쪽</p>
+<h1>SHAP 및 반사실적 분석을 사용한 TABNET을 통한 소프트웨어 결함 예측의 해석 가능성 향상</h1>
+<p class="title-en" lang="en">Enhancing Interpretability in Software Defect Prediction Using TABNET with SHAP and Counterfactual Analysis</p>
+<p class="authors">Junaid Khan Kakar, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-060.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E3. SW 결함 (3), 2025-01-22 오전 10:40-11:50, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>325–334</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(SDP)은 소프트웨어 시스템 내에서 결함이 있는 구성 요소를 식별하고 품질을 개선하며 유지보수 위험을 줄이는 데 필수적입니다. 그러나 결함 데이터셋의 클래스 불균형은 여전히 중요한 과제로 남아 있으며, 이는 소수 클래스 인스턴스의 식별 저하와 모델 신뢰성 저하로 이어진다. 본 연구는 SDP 성능을 향상시키기 위한 새로운 데이터 샘플링 접근 방식을 도입하여 이 문제를 해결하는 것을 목표로 한다. 제안된 방법은 주의 깊게 해석 가능한 표 형식 학습(TabNet), 설명 가능한 AI 기법(SHAP), 반사실적 합성 표 형식 네트워크(Counterfactual Synthesized Tabular Networks), 합성 소수 오버샘플링 기법(SMOTE)을 결합하여 클래스 불균형을 완화한다. PROMISE와 Automotive 저장소의 벤치마크 데이터셋을 사용하여 정확도, 정밀도, 재현율, F1 점수와 같은 지표를 평가에 사용했다. 실험 결과, 제안된 방법이불균형 데이터셋에 비해 균형 잡힌 데이터셋에서 예측 성능이 크게 향상되었음을 입증했다. 또한, CodeBERT와 비교했을 때 제안된 모델은 0.86의 높은 정확도, 0.89의 정밀도, 0.87의 F1 점수 등 주요 지표에서 우수한 성능을 달성했다. 이러한 발견은 제안된 접근 방식이 클래스 불균형을 해결하고 결함 예측정확도를 향상시키는 데 효과적임을 강조하며, SDP에 대한 보다 신뢰할 수 있는 솔루션을 제공한다. 이연구는 소프트웨어 결함 예측 및 더 높은 소프트웨어 품질 보장을 위한 방법론을 발전시키는 데 기여한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software defect prediction (SDP) is essential for identifying defective components within software systems, improving quality, and reducing maintenance risks. However, the issue of class imbalance in defective datasets remains a significant challenge, leading to poor identification of minority class instances and reduced model reliability. This study introduces a novel data sampling approach to address this challenge and enhance SDP performance. The proposed method combines Attentive Interpretable Tabular Learning (TabNet), explainable AI techniques (SHAP), Counterfactual Synthesized Tabular Networks, and the Synthetic Minority Oversampling Technique (SMOTE) to mitigate class imbalance. Benchmark datasets from the PROMISE and AUTOMOTIVE repositories were used to evaluate the method with metrics such as accuracy, precision, recall, and F1 score. Experimental results demonstrated that the proposed approach significantly improves predictive performance on balanced datasets compared to imbalanced ones. Furthermore, when compared with CodeBERT, the proposed model achieved superior performance across key metrics, including an accuracy of 0.86, precision of 0.89, and F1 score of 0.87. These findings emphasize the effectiveness of the proposed approach in addressing class imbalance and improving defect prediction accuracy, providing a more reliable solution for SDP.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-060,
+  title     = {SHAP 및 반사실적 분석을 사용한 TABNET을 통한 소프트웨어 결함 예측의 해석 가능성 향상},
+  author    = {Junaid Khan Kakar and 류덕산},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {325--334},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-060.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

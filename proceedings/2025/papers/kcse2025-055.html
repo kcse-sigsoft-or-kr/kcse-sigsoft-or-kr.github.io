@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문맥 상호 연관 가중치의 중요성 : 구조화된 데이터에서 RAG 시스템의 환각 현상 완화를 위한 최적화 연구 | KCSE 2025</title>
+<meta name="description" content="구조화된 데이터는 관계형 데이터베이스 또는 표 형식과 같이 명확히 정의된 스키마를 기반으로 구성되어, 일반적으로 사용되는 비구조화된 데이터의 정보 검색 및 처리 방식과 다른 접근이 요구될 수 있다. 본 연구는 구조화된 데이터 기반의 새로운 검색 기법을 제안하여 환각 현상을 완화하고자 하였으며, 직접 제작 한 벤치마크를 통해 환각 현상의 원인을 탐구해 보았다. 이를 바탕으로 저 학습 영역에서 구조화된 데이터 활용에 있어 효율성을 높이는 데 기여할 수 있을 것으로 기대된다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-055.html">
+<meta name="citation_title" content="문맥 상호 연관 가중치의 중요성 : 구조화된 데이터에서 RAG 시스템의 환각 현상 완화를 위한 최적화 연구">
+<meta name="citation_author" content="이재문">
+<meta name="citation_author_institution" content="(주)시즌">
+<meta name="citation_author" content="김예은">
+<meta name="citation_author_institution" content="(주)시즌">
+<meta name="citation_author" content="김현지">
+<meta name="citation_author_institution" content="(주)시즌">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="301">
+<meta name="citation_lastpage" content="304">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-055.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-055.html">
+<meta name="citation_abstract" content="구조화된 데이터는 관계형 데이터베이스 또는 표 형식과 같이 명확히 정의된 스키마를 기반으로 구성되어, 일반적으로 사용되는 비구조화된 데이터의 정보 검색 및 처리 방식과 다른 접근이 요구될 수 있다. 본 연구는 구조화된 데이터 기반의 새로운 검색 기법을 제안하여 환각 현상을 완화하고자 하였으며, 직접 제작 한 벤치마크를 통해 환각 현상의 원인을 탐구해 보았다. 이를 바탕으로 저 학습 영역에서 구조화된 데이터 활용에 있어 효율성을 높이는 데 기여할 수 있을 것으로 기대된다.">
+<meta name="DC.title" content="문맥 상호 연관 가중치의 중요성 : 구조화된 데이터에서 RAG 시스템의 환각 현상 완화를 위한 최적화 연구">
+<meta name="DC.title.alternative" content="The Importance of Contextual Interrelation Weights: Optimization Study for Reducing Hallucination in RAG Systems on Structured Data">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 301–304쪽</p>
+<h1>문맥 상호 연관 가중치의 중요성 : 구조화된 데이터에서 RAG 시스템의 환각 현상 완화를 위한 최적화 연구</h1>
+<p class="title-en" lang="en">The Importance of Contextual Interrelation Weights: Optimization Study for Reducing Hallucination in RAG Systems on Structured Data</p>
+<p class="authors">이재문, 김예은, 김현지 <span class="aff">((주)시즌)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-055.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. 지능형 SW 품질, 2025-01-22 오전 10:40-11:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>301–304</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>구조화된 데이터는 관계형 데이터베이스 또는 표 형식과 같이 명확히 정의된 스키마를 기반으로 구성되어, 일반적으로 사용되는 비구조화된 데이터의 정보 검색 및 처리 방식과 다른 접근이 요구될 수 있다. 본 연구는 구조화된 데이터 기반의 새로운 검색 기법을 제안하여 환각 현상을 완화하고자 하였으며, 직접 제작 한 벤치마크를 통해 환각 현상의 원인을 탐구해 보았다. 이를 바탕으로 저 학습 영역에서 구조화된 데이터 활용에 있어 효율성을 높이는 데 기여할 수 있을 것으로 기대된다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Structured and unstructured data differ in retrieval and processing. Experiments show improved RAG performance for structured data with a proposed method.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-055,
+  title     = {문맥 상호 연관 가중치의 중요성 : 구조화된 데이터에서 RAG 시스템의 환각 현상 완화를 위한 최적화 연구},
+  author    = {이재문 and 김예은 and 김현지},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {301--304},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-055.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

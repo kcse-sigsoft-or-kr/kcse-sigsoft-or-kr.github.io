@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데이터 포맷에 따른 RAG 성능 비교와 LLM 기반 평가 체계의 실증적 분석 | KCSE 2025</title>
+<meta name="description" content="Retrieval-Augmented Generation(RAG) 시스템은 정보 검색과 텍스트 생성을 결합해 지식 집약적 과제를 해결한다. 그러나 JSON, XML 등 입력 데이터 포맷의 성능 영향은 충분히 검토되지 않았다. 본 연구는 RAG 시스템의 검색 성공률을 Recall@K, Precision, F1 Score, LLM 기반 평가 지표로 비교하였으며, 응답 품질 평가는 ROUGE와 Peer Review를 활용하여 모델과 데이터 포맷 간의 성능 차이를 분석하였다. 결과적으로 JSON 과 XML 은 검색 정확성과 응답 일관성을 향">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-054.html">
+<meta name="citation_title" content="데이터 포맷에 따른 RAG 성능 비교와 LLM 기반 평가 체계의 실증적 분석">
+<meta name="citation_author" content="김민지">
+<meta name="citation_author_institution" content="펀진">
+<meta name="citation_author" content="강승식">
+<meta name="citation_author_institution" content="국민대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="297">
+<meta name="citation_lastpage" content="300">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-054.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-054.html">
+<meta name="citation_abstract" content="Retrieval-Augmented Generation(RAG) 시스템은 정보 검색과 텍스트 생성을 결합해 지식 집약적 과제를 해결한다. 그러나 JSON, XML 등 입력 데이터 포맷의 성능 영향은 충분히 검토되지 않았다. 본 연구는 RAG 시스템의 검색 성공률을 Recall@K, Precision, F1 Score, LLM 기반 평가 지표로 비교하였으며, 응답 품질 평가는 ROUGE와 Peer Review를 활용하여 모델과 데이터 포맷 간의 성능 차이를 분석하였다. 결과적으로 JSON 과 XML 은 검색 정확성과 응답 일관성을 향상시키며 비구조화 텍스트보다 뛰어난 성능을 보였다. Peer Review 는 정량적 평가와 높은 상관성을 보여 보완적인 평가 체계로서의 가능성을 입증했다.">
+<meta name="DC.title" content="데이터 포맷에 따른 RAG 성능 비교와 LLM 기반 평가 체계의 실증적 분석">
+<meta name="DC.title.alternative" content="An Empirical Analysis of RAG Performance Across Data Formats and LLM-Based Evaluation Frameworks">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 297–300쪽</p>
+<h1>데이터 포맷에 따른 RAG 성능 비교와 LLM 기반 평가 체계의 실증적 분석</h1>
+<p class="title-en" lang="en">An Empirical Analysis of RAG Performance Across Data Formats and LLM-Based Evaluation Frameworks</p>
+<p class="authors">김민지 <span class="aff">(펀진)</span>, 강승식 <span class="aff">(국민대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-054.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. 지능형 SW 품질, 2025-01-22 오전 10:40-11:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>297–300</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>Retrieval-Augmented Generation(RAG) 시스템은 정보 검색과 텍스트 생성을 결합해 지식 집약적 과제를 해결한다. 그러나 JSON, XML 등 입력 데이터 포맷의 성능 영향은 충분히 검토되지 않았다. 본 연구는 RAG 시스템의 검색 성공률을 Recall@K, Precision, F1 Score, LLM 기반 평가 지표로 비교하였으며, 응답 품질 평가는 ROUGE와 Peer Review를 활용하여 모델과 데이터 포맷 간의 성능 차이를 분석하였다. 결과적으로 JSON 과 XML 은 검색 정확성과 응답 일관성을 향상시키며 비구조화 텍스트보다 뛰어난 성능을 보였다. Peer Review 는 정량적 평가와 높은 상관성을 보여 보완적인 평가 체계로서의 가능성을 입증했다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Retrieval-Augmented Generation (RAG) systems combine information retrieval and text generation to effectively address knowledge-intensive tasks. However, the impact of input data formats such as JSON, XML, and unstructured text on RAG performance has not been sufficiently explored. This study compares retrieval success rates across different data formats using quantitative metrics (Recall@K, Precision, F1 Score) and LLM-based qualitative assessments, while also evaluating response quality through ROUGE metrics and LLM-based Peer Review. The results demonstrate that structured formats (JSON, XML) significantly improve retrieval accuracy and response coherence compared to unstructured text. Furthermore, Peer Review shows strong alignment with traditional quantitative metrics, suggesting its potential as a complementary evaluation method.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-054,
+  title     = {데이터 포맷에 따른 RAG 성능 비교와 LLM 기반 평가 체계의 실증적 분석},
+  author    = {김민지 and 강승식},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {297--300},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-054.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

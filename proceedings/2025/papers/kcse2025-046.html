@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자율주행 분야에서 특수차량 탐지 성능 향상을 위한 방향 정보 기반 객체 데이터 증강기법 | KCSE 2025</title>
+<meta name="description" content="본 연구는 자율주행 분야에서 경찰차, 소방차, 구급차와 같은 특수차량의 실시간 객체 탐지를 위한 방향 정보 기반 데이터 증강기법을 제안한다. 특수차량은 일반차량에 비해 도로에서 흔히 볼 수 없기에 데이터 수집이 어렵고 독특한 외형적 특징으로 인해 단순 copy-paste 증강기법을 적용했을 때는 이미지의 현실성이 떨어진다. 이를 해결하기 위해, SAM2 모델을 활용하여 소방차, 구급차, 경찰차의 front, side, rear view의 객체를 추출하여 주행 차량의 camera view에 따라 original image의 norma">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-046.html">
+<meta name="citation_title" content="자율주행 분야에서 특수차량 탐지 성능 향상을 위한 방향 정보 기반 객체 데이터 증강기법">
+<meta name="citation_author" content="정다혜">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="한웅">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="김민재">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="진민혁">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="박지훈">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="254">
+<meta name="citation_lastpage" content="257">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-046.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-046.html">
+<meta name="citation_abstract" content="본 연구는 자율주행 분야에서 경찰차, 소방차, 구급차와 같은 특수차량의 실시간 객체 탐지를 위한 방향 정보 기반 데이터 증강기법을 제안한다. 특수차량은 일반차량에 비해 도로에서 흔히 볼 수 없기에 데이터 수집이 어렵고 독특한 외형적 특징으로 인해 단순 copy-paste 증강기법을 적용했을 때는 이미지의 현실성이 떨어진다. 이를 해결하기 위해, SAM2 모델을 활용하여 소방차, 구급차, 경찰차의 front, side, rear view의 객체를 추출하여 주행 차량의 camera view에 따라 original image의 normal car의 bounding box에 삽입하는 방식으로 데이터를 증강했다. 그 결과, YOLOv8s 모델에서 증강하기 전과 비교하여 약 37% 성능 향상을 보였다.">
+<meta name="DC.title" content="자율주행 분야에서 특수차량 탐지 성능 향상을 위한 방향 정보 기반 객체 데이터 증강기법">
+<meta name="DC.title.alternative" content="Direction-Aware data augmentation method for Improving Emergency Vehicle Detection in Autonomous Driving Environments">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 254–257쪽</p>
+<h1>자율주행 분야에서 특수차량 탐지 성능 향상을 위한 방향 정보 기반 객체 데이터 증강기법</h1>
+<p class="title-en" lang="en">Direction-Aware data augmentation method for Improving Emergency Vehicle Detection in Autonomous Driving Environments</p>
+<p class="authors">정다혜, 한웅, 김민재, 진민혁, 박지훈 <span class="aff">(충남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-046.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. 데이터 엔지니어링, 2025-01-22 오전 9:00-10:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>254–257</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 자율주행 분야에서 경찰차, 소방차, 구급차와 같은 특수차량의 실시간 객체 탐지를 위한 방향 정보 기반 데이터 증강기법을 제안한다. 특수차량은 일반차량에 비해 도로에서 흔히 볼 수 없기에 데이터 수집이 어렵고 독특한 외형적 특징으로 인해 단순 copy-paste 증강기법을 적용했을 때는 이미지의 현실성이 떨어진다. 이를 해결하기 위해, SAM2 모델을 활용하여 소방차, 구급차, 경찰차의 front, side, rear view의 객체를 추출하여 주행 차량의 camera view에 따라 original image의 normal car의 bounding box에 삽입하는 방식으로 데이터를 증강했다. 그 결과, YOLOv8s 모델에서 증강하기 전과 비교하여 약 37% 성능 향상을 보였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study proposes a direction-aware data augmentation technique for real-time detection of emergency vehicles, such as police cars, fire trucks, and ambulances, in autonomous driving. Emergency vehicles are less common than regular vehicles, making data collection challenging, and their unique features reduce realism when applying simple copy-paste techniques. To address this, the SAM2 model was used to extract front, side, and rear views of emergency vehicles, which were then inserted into the bounding boxes of normal cars in the original images based on the driving camera view. This approach improved YOLOv8s model performance by approximately 37% compared to non-augmented data.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-046,
+  title     = {자율주행 분야에서 특수차량 탐지 성능 향상을 위한 방향 정보 기반 객체 데이터 증강기법},
+  author    = {정다혜 and 한웅 and 김민재 and 진민혁 and 박지훈},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {254--257},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-046.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

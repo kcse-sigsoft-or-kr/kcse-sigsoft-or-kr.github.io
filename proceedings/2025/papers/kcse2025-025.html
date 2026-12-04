@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트웨어 결함 예측을 위한 Feature 선택에서 Feature 상호작용의 중요성 | KCSE 2025</title>
+<meta name="description" content="소프트웨어 결함 예측(SDP)은 소프트웨어 품질과 신뢰성을 확보하는 데 중요한 역할을 한다. SDP의 효과적인 수행을 위해서는 관련 특징을 선택하고 데이터 차원을 축소하는 것이 핵심이다. 그러나 특징과 클래스 간의 복잡한 상호 작용과 의존성을 간과하면 중요한 정보를 손실하여 모델 성능이 저하될 수 있다. 본 논문의 주요 목적은 이러한 문제를 해결하기 위해 특징 간 상호 작용을 강조하는 특징 선택 접근법을 연구하는 것이다. 이를 위해, 우리는 특징 간 상호 작용을 포착하고 활용할 수 있도록 주의 메커니즘(attention mechan">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-025.html">
+<meta name="citation_title" content="소프트웨어 결함 예측을 위한 Feature 선택에서 Feature 상호작용의 중요성">
+<meta name="citation_author" content="마니칸단 사란야">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="안성수">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="131">
+<meta name="citation_lastpage" content="140">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-025.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-025.html">
+<meta name="citation_abstract" content="소프트웨어 결함 예측(SDP)은 소프트웨어 품질과 신뢰성을 확보하는 데 중요한 역할을 한다. SDP의 효과적인 수행을 위해서는 관련 특징을 선택하고 데이터 차원을 축소하는 것이 핵심이다. 그러나 특징과 클래스 간의 복잡한 상호 작용과 의존성을 간과하면 중요한 정보를 손실하여 모델 성능이 저하될 수 있다. 본 논문의 주요 목적은 이러한 문제를 해결하기 위해 특징 간 상호 작용을 강조하는 특징 선택 접근법을 연구하는 것이다. 이를 위해, 우리는 특징 간 상호 작용을 포착하고 활용할 수 있도록 주의 메커니즘(attention mechanism)을 활용한 특징 선택 접근법을 제안한다. NASA 소프트웨어 결함 데이터셋을 사용한 실험에서제안된 방법으로 선택된 특징이 모든 특징을 사용하는 경우보다 더 우수한 성능을 발휘함을 확인하였다. 이러한 결과는 특징 상호 작용의 중요성을 강조하며, 모델 복잡성을 줄이면서도 우수한 성능을 유지할 수 있음을 보여준다.">
+<meta name="DC.title" content="소프트웨어 결함 예측을 위한 Feature 선택에서 Feature 상호작용의 중요성">
+<meta name="DC.title.alternative" content="Importance of Feature Interaction in Feature Selection for Software Defect Prediction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 131–140쪽</p>
+<h1>소프트웨어 결함 예측을 위한 Feature 선택에서 Feature 상호작용의 중요성</h1>
+<p class="title-en" lang="en">Importance of Feature Interaction in Feature Selection for Software Defect Prediction</p>
+<p class="authors">마니칸단 사란야, 류덕산 <span class="aff">(전북대)</span>, 안성수 <span class="aff">(경상국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-025.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. SW 결함 (2), 2025-01-21 오후 2:45-4:20, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>131–140</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 결함 예측(SDP)은 소프트웨어 품질과 신뢰성을 확보하는 데 중요한 역할을 한다. SDP의 효과적인 수행을 위해서는 관련 특징을 선택하고 데이터 차원을 축소하는 것이 핵심이다. 그러나 특징과 클래스 간의 복잡한 상호 작용과 의존성을 간과하면 중요한 정보를 손실하여 모델 성능이 저하될 수 있다. 본 논문의 주요 목적은 이러한 문제를 해결하기 위해 특징 간 상호 작용을 강조하는 특징 선택 접근법을 연구하는 것이다. 이를 위해, 우리는 특징 간 상호 작용을 포착하고 활용할 수 있도록 주의 메커니즘(attention mechanism)을 활용한 특징 선택 접근법을 제안한다. NASA 소프트웨어 결함 데이터셋을 사용한 실험에서제안된 방법으로 선택된 특징이 모든 특징을 사용하는 경우보다 더 우수한 성능을 발휘함을 확인하였다. 이러한 결과는 특징 상호 작용의 중요성을 강조하며, 모델 복잡성을 줄이면서도 우수한 성능을 유지할 수 있음을 보여준다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Software Defect Prediction (SDP) is vital for ensuring software quality and reliability. A key aspect of effective SDP lies in selecting relevant features and reducing data dimensionality. However, overlooking complex interactions and dependencies among features, and between features and classes, can reduce model performance by losing critical information. The primary objective of this paper is to address this issue by investigating a feature selection approach that emphasizes feature interactions. To achieve this, we propose a feature selection approach leverages attention mechanisms to capture and utilize these interactions. Experiments conducted on the NASA software defect dataset using a Logistic Regression model demonstrate that features selected via our method gives equal performance to those using all features. These findings highlight the importance of feature interaction, reducing model complexity while maintaining superior performance.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-025,
+  title     = {소프트웨어 결함 예측을 위한 Feature 선택에서 Feature 상호작용의 중요성},
+  author    = {마니칸단 사란야 and 류덕산 and 안성수},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {131--140},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-025.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>딥페이크 탐지를 위한 지식 증류 기반 경량화 모델 | KCSE 2025</title>
+<meta name="description" content="딥페이크 기술은 허위 콘텐츠의 빠르고 광범위한 확산으로 인해 사회적 문제가 야기되며 이에 따라 신속하고 정확한 탐지 기술이 요구된다. 본 연구는 지식 증류 기법으로 경량화된 소형 모델을 통해 딥페이크 이미지 악용으로 인한 피해를 줄이는 데 기여하고자 한다. 그 결과 기존 Teacher 모델 대비 FPS가 약 3배 증가하며 실시간 응용 가능성을 입증하였고 모델 파라미터 수는 99.73% 감소하였음에도 불구하고 테스트 정확도 94.29%를 기록하며 높은 성능을 보였다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-058.html">
+<meta name="citation_title" content="딥페이크 탐지를 위한 지식 증류 기반 경량화 모델">
+<meta name="citation_author" content="이지수">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="김지우">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_author" content="김준화">
+<meta name="citation_author_institution" content="건양대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="313">
+<meta name="citation_lastpage" content="316">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-058.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-058.html">
+<meta name="citation_abstract" content="딥페이크 기술은 허위 콘텐츠의 빠르고 광범위한 확산으로 인해 사회적 문제가 야기되며 이에 따라 신속하고 정확한 탐지 기술이 요구된다. 본 연구는 지식 증류 기법으로 경량화된 소형 모델을 통해 딥페이크 이미지 악용으로 인한 피해를 줄이는 데 기여하고자 한다. 그 결과 기존 Teacher 모델 대비 FPS가 약 3배 증가하며 실시간 응용 가능성을 입증하였고 모델 파라미터 수는 99.73% 감소하였음에도 불구하고 테스트 정확도 94.29%를 기록하며 높은 성능을 보였다.">
+<meta name="DC.title" content="딥페이크 탐지를 위한 지식 증류 기반 경량화 모델">
+<meta name="DC.title.alternative" content="Knowledge Distillation-Based Lightweight Model for Deepfake Detection">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 313–316쪽</p>
+<h1>딥페이크 탐지를 위한 지식 증류 기반 경량화 모델</h1>
+<p class="title-en" lang="en">Knowledge Distillation-Based Lightweight Model for Deepfake Detection</p>
+<p class="authors">이지수, 김지우, 김준화 <span class="aff">(건양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-058.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. 지능형 SW 품질, 2025-01-22 오전 10:40-11:50, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>313–316</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>딥페이크 기술은 허위 콘텐츠의 빠르고 광범위한 확산으로 인해 사회적 문제가 야기되며 이에 따라 신속하고 정확한 탐지 기술이 요구된다. 본 연구는 지식 증류 기법으로 경량화된 소형 모델을 통해 딥페이크 이미지 악용으로 인한 피해를 줄이는 데 기여하고자 한다. 그 결과 기존 Teacher 모델 대비 FPS가 약 3배 증가하며 실시간 응용 가능성을 입증하였고 모델 파라미터 수는 99.73% 감소하였음에도 불구하고 테스트 정확도 94.29%를 기록하며 높은 성능을 보였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Deepfake technology can rapidly disseminate false content, posing significant social risks and necessitating prompt, accurate detection. This study employs a knowledge-distilled, lightweight model to mitigate deepfake image misuse. Results show a threefold increase in FPS compared to the teacher model, validating real-time applicability. Additionally, parameters are reduced by 99.73%, yet the model achieves a 94.29% test accuracy, indicating strong performance.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-058,
+  title     = {딥페이크 탐지를 위한 지식 증류 기반 경량화 모델},
+  author    = {이지수 and 김지우 and 김준화},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {313--316},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-058.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

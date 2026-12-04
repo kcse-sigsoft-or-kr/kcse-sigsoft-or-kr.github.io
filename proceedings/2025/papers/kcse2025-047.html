@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arma 3로 생성한 군사 가상 데이터를 활용한 실세계 일반 객체탐지 성능 향상에 관한 연구 | KCSE 2025</title>
+<meta name="description" content="본 연구는 군사 전술 슈팅 게임 Arma 3로 생성한 가상 데이터가 실세계 일반 객체 탐지의 성능 향상에 미치는 영향을 분석하였다. 구체적으로, Arma 3로 구축한 광학 및 열화상 모달리티의 항공 영상 데이터를 사전 학습(Pretraining)에 활용한 후, DOTA 및 HIT-UAV와 같은 실세계 데이터셋에서 미세 조정(Finetuning)하는 전략의 효과를 평가하였다. 분석 결과, Arma 3 데이터로 사전 학습된 모델은 모달리티에 관계없이 민간 도메인의 실세계 데이터셋에서도 베이스라인 모델과 비교하여 일관된 성능 향상을 보여">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-047.html">
+<meta name="citation_title" content="Arma 3로 생성한 군사 가상 데이터를 활용한 실세계 일반 객체탐지 성능 향상에 관한 연구">
+<meta name="citation_author" content="김수연">
+<meta name="citation_author_institution" content="GIST">
+<meta name="citation_author" content="김예찬">
+<meta name="citation_author_institution" content="GIST">
+<meta name="citation_author" content="박종현">
+<meta name="citation_author_institution" content="GIST">
+<meta name="citation_author" content="김성헌">
+<meta name="citation_author_institution" content="GIST">
+<meta name="citation_author" content="김기웅">
+<meta name="citation_author_institution" content="GIST">
+<meta name="citation_author" content="전문구">
+<meta name="citation_author_institution" content="GIST">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="258">
+<meta name="citation_lastpage" content="261">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-047.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-047.html">
+<meta name="citation_abstract" content="본 연구는 군사 전술 슈팅 게임 Arma 3로 생성한 가상 데이터가 실세계 일반 객체 탐지의 성능 향상에 미치는 영향을 분석하였다. 구체적으로, Arma 3로 구축한 광학 및 열화상 모달리티의 항공 영상 데이터를 사전 학습(Pretraining)에 활용한 후, DOTA 및 HIT-UAV와 같은 실세계 데이터셋에서 미세 조정(Finetuning)하는 전략의 효과를 평가하였다. 분석 결과, Arma 3 데이터로 사전 학습된 모델은 모달리티에 관계없이 민간 도메인의 실세계 데이터셋에서도 베이스라인 모델과 비교하여 일관된 성능 향상을 보여주었다. 특히, 열화상 모달리티의 HIT-UAV 데이터셋에서 모델의 성능이 +5.1mAP 향상되는 것을 확인하였다. 이는 Arma 3로 생성한 가상 데이터가 군사 도메인을 넘어 다른 도메인에서도 모델의 특징 추출 및 일반화 능력을 강화할 수 있음을 시사한다. 즉, 같은 모달리티 내에서 특수한 도메인에 집중된 데이터가 다른 도메인의 일반화 성능을 높이는 데 기여할 수 있음을 보여준다. 향후에는 가상 데이터와 실세계 데이터, 또 서로 다른 도메인의 데이터 간의 상호 보완적 활용을 중심으로 추가적인 연구를 수행하는 것이 유망할 것으로 판단된다.">
+<meta name="DC.title" content="Arma 3로 생성한 군사 가상 데이터를 활용한 실세계 일반 객체탐지 성능 향상에 관한 연구">
+<meta name="DC.title.alternative" content="Improving Real-World General Object Detection Performance with Synthetic Military Data Generated from Arma 3">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 258–261쪽</p>
+<h1>Arma 3로 생성한 군사 가상 데이터를 활용한 실세계 일반 객체탐지 성능 향상에 관한 연구</h1>
+<p class="title-en" lang="en">Improving Real-World General Object Detection Performance with Synthetic Military Data Generated from Arma 3</p>
+<p class="authors">김수연, 김예찬, 박종현, 김성헌, 김기웅, 전문구 <span class="aff">(GIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-047.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. 데이터 엔지니어링, 2025-01-22 오전 9:00-10:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>258–261</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 군사 전술 슈팅 게임 Arma 3로 생성한 가상 데이터가 실세계 일반 객체 탐지의 성능 향상에 미치는 영향을 분석하였다. 구체적으로, Arma 3로 구축한 광학 및 열화상 모달리티의 항공 영상 데이터를 사전 학습(Pretraining)에 활용한 후, DOTA 및 HIT-UAV와 같은 실세계 데이터셋에서 미세 조정(Finetuning)하는 전략의 효과를 평가하였다. 분석 결과, Arma 3 데이터로 사전 학습된 모델은 모달리티에 관계없이 민간 도메인의 실세계 데이터셋에서도 베이스라인 모델과 비교하여 일관된 성능 향상을 보여주었다. 특히, 열화상 모달리티의 HIT-UAV 데이터셋에서 모델의 성능이 +5.1mAP 향상되는 것을 확인하였다. 이는 Arma 3로 생성한 가상 데이터가 군사 도메인을 넘어 다른 도메인에서도 모델의 특징 추출 및 일반화 능력을 강화할 수 있음을 시사한다. 즉, 같은 모달리티 내에서 특수한 도메인에 집중된 데이터가 다른 도메인의 일반화 성능을 높이는 데 기여할 수 있음을 보여준다. 향후에는 가상 데이터와 실세계 데이터, 또 서로 다른 도메인의 데이터 간의 상호 보완적 활용을 중심으로 추가적인 연구를 수행하는 것이 유망할 것으로 판단된다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study analyzes the impact of synthetic data generated using the military FPS game, Arma 3 on improving the performance of real-world general object detection. Specifically, optical and thermal aerial image datasets constructed with Arma 3 are utilized for pretraining, followed by an evaluation of the effectiveness of fine-tuning strategies on real-world datasets including DOTA and HIT-UAV. The analysis reveals that models pretrained on Arma 3 data consistently outperformed baseline models across modalities, even in real-world datasets within civilian domains. Notably, significant performance improvement is observed in the HIT-UAV dataset with the thermal modality. This finding suggests that synthetic data generated from Arma 3 can enhance feature extraction and generalization capabilities in models, extending beyond the military domain. In other words, in the same modality, data focused on a specific domain can also contribute to improving generalization performance in other domains. In the future, we will focus on the complementary utilization of synthetic and real-world data, as well as cross-domain data integration, to further enhance object detection performance.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-047,
+  title     = {Arma 3로 생성한 군사 가상 데이터를 활용한 실세계 일반 객체탐지 성능 향상에 관한 연구},
+  author    = {김수연 and 김예찬 and 박종현 and 김성헌 and 김기웅 and 전문구},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {258--261},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-047.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

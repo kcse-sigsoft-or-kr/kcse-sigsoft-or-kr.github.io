@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CVD 공정에 대한 이상탐지 알고리즘 및 RCA 시각화 방안 제안 | KCSE 2025</title>
+<meta name="description" content="반도체 제조 공정은 상태 변수 식별자(SVID)로 불리는 센서에 의존하며, 방대한 양의 시계열 데이터를 생성한다. 기존의 이상 탐지 방법은 SVID 간의 상호 연관성을 고려하지 않아 정확도가 낮았다. 본 연구는 SVIDs를 그래프 노드로, 상호 관계를 엣지로 모델링한 그래프 기반 이상 탐지 알고리즘을 제안한다. 그래프 학습과 재구성 오차를 통해 비정상 센서를 탐지하고 근본 원인을 분석한다. 화학 기상 증착(CVD) 데이터셋 검증 결과, 제안된 방법은 결함 웨이퍼를 정확히 탐지하고 근본 원인과 증상 센서를 효과적으로 찾아내어 시스템 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-002.html">
+<meta name="citation_title" content="CVD 공정에 대한 이상탐지 알고리즘 및 RCA 시각화 방안 제안">
+<meta name="citation_author" content="하주은">
+<meta name="citation_author_institution" content="숭실대">
+<meta name="citation_author" content="최현진">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="11">
+<meta name="citation_lastpage" content="14">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-002.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-002.html">
+<meta name="citation_abstract" content="반도체 제조 공정은 상태 변수 식별자(SVID)로 불리는 센서에 의존하며, 방대한 양의 시계열 데이터를 생성한다. 기존의 이상 탐지 방법은 SVID 간의 상호 연관성을 고려하지 않아 정확도가 낮았다. 본 연구는 SVIDs를 그래프 노드로, 상호 관계를 엣지로 모델링한 그래프 기반 이상 탐지 알고리즘을 제안한다. 그래프 학습과 재구성 오차를 통해 비정상 센서를 탐지하고 근본 원인을 분석한다. 화학 기상 증착(CVD) 데이터셋 검증 결과, 제안된 방법은 결함 웨이퍼를 정확히 탐지하고 근본 원인과 증상 센서를 효과적으로 찾아내어 시스템 성능을 향상시켰다.">
+<meta name="DC.title" content="CVD 공정에 대한 이상탐지 알고리즘 및 RCA 시각화 방안 제안">
+<meta name="DC.title.alternative" content="Proposal of Anomaly Detection Algorithm and RCA Visualization for CVD Manufacturing Process">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 11–14쪽</p>
+<h1>CVD 공정에 대한 이상탐지 알고리즘 및 RCA 시각화 방안 제안</h1>
+<p class="title-en" lang="en">Proposal of Anomaly Detection Algorithm and RCA Visualization for CVD Manufacturing Process</p>
+<p class="authors">하주은 <span class="aff">(숭실대)</span>, 최현진 <span class="aff">(고려대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-002.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. 디버깅, 2025-01-21 오전 10:00-11:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>11–14</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>반도체 제조 공정은 상태 변수 식별자(SVID)로 불리는 센서에 의존하며, 방대한 양의 시계열 데이터를 생성한다. 기존의 이상 탐지 방법은 SVID 간의 상호 연관성을 고려하지 않아 정확도가 낮았다. 본 연구는 SVIDs를 그래프 노드로, 상호 관계를 엣지로 모델링한 그래프 기반 이상 탐지 알고리즘을 제안한다. 그래프 학습과 재구성 오차를 통해 비정상 센서를 탐지하고 근본 원인을 분석한다. 화학 기상 증착(CVD) 데이터셋 검증 결과, 제안된 방법은 결함 웨이퍼를 정확히 탐지하고 근본 원인과 증상 센서를 효과적으로 찾아내어 시스템 성능을 향상시켰다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>We propose a graph-based anomaly detection algorithm for semiconductor manufacturing. Sensors (SVIDs) are modeled as graph nodes with edges representing relationships. The method calculates anomaly scores to identify faulty sensors and root causes. Evaluated on CVD data, it improves fault detection accuracy and system reliability.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-002,
+  title     = {CVD 공정에 대한 이상탐지 알고리즘 및 RCA 시각화 방안 제안},
+  author    = {하주은 and 최현진},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {11--14},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-002.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>건전성 테스팅을 위한 공간 및 운용 요구사항 분석 및 테스트 프로그램 설계 방법 | KCSE 2025</title>
+<meta name="description" content="본 논문은 협동 로봇의 상태 기반 유지 보수를 위한 건전성 평가 프로그램 설계 방법을 제안한다. 제안하는 방법은 ISO 9283 표준 및 협동 로봇의 유지관리 요구사항을 고려한 건전성 평가프로그램 설계 방법을 제공하여 체계적인 협동 로봇의 건전성 평가를 지원한다. 이에 대한효용성 검증을 위해, 실제 협동 로봇에 적용하여 수집한 동작 데이터를 학습한 건전성 평가 모델의 성능평가를 통해 상태 변화 감지 및 건전성 평가에 활용 가능함을 확인하였다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-051.html">
+<meta name="citation_title" content="건전성 테스팅을 위한 공간 및 운용 요구사항 분석 및 테스트 프로그램 설계 방법">
+<meta name="citation_author" content="양희찬">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="최민서">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="김진세">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="279">
+<meta name="citation_lastpage" content="288">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-051.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-051.html">
+<meta name="citation_abstract" content="본 논문은 협동 로봇의 상태 기반 유지 보수를 위한 건전성 평가 프로그램 설계 방법을 제안한다. 제안하는 방법은 ISO 9283 표준 및 협동 로봇의 유지관리 요구사항을 고려한 건전성 평가프로그램 설계 방법을 제공하여 체계적인 협동 로봇의 건전성 평가를 지원한다. 이에 대한효용성 검증을 위해, 실제 협동 로봇에 적용하여 수집한 동작 데이터를 학습한 건전성 평가 모델의 성능평가를 통해 상태 변화 감지 및 건전성 평가에 활용 가능함을 확인하였다.">
+<meta name="DC.title" content="건전성 테스팅을 위한 공간 및 운용 요구사항 분석 및 테스트 프로그램 설계 방법">
+<meta name="DC.title.alternative" content="Analysis of Space and Operation Requirements for Robot Health Testing and Design of Test Programs">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 279–288쪽</p>
+<h1>건전성 테스팅을 위한 공간 및 운용 요구사항 분석 및 테스트 프로그램 설계 방법</h1>
+<p class="title-en" lang="en">Analysis of Space and Operation Requirements for Robot Health Testing and Design of Test Programs</p>
+<p class="authors">양희찬, 최민서, 김진세, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-051.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 요구사항 분석, 2025-01-22 오전 10:40-11:50, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>279–288</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 협동 로봇의 상태 기반 유지 보수를 위한 건전성 평가 프로그램 설계 방법을 제안한다. 제안하는 방법은 ISO 9283 표준 및 협동 로봇의 유지관리 요구사항을 고려한 건전성 평가프로그램 설계 방법을 제공하여 체계적인 협동 로봇의 건전성 평가를 지원한다. 이에 대한효용성 검증을 위해, 실제 협동 로봇에 적용하여 수집한 동작 데이터를 학습한 건전성 평가 모델의 성능평가를 통해 상태 변화 감지 및 건전성 평가에 활용 가능함을 확인하였다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This paper proposes a design method for a health assessment program aimed at condition-based maintenance of collaborative robots. The proposed method provides a systematic approach to designing health assessment programs by considering the ISO 9283 standard and the maintenance requirements of collaborative robots. To verify its effectiveness, the proposed method was applied to actual collaborative robots, and the collected operational data was used to train a health assessment model. Performance evaluations of the model confirmed its applicability for detecting condition changes and assessing the health of the robots.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-051,
+  title     = {건전성 테스팅을 위한 공간 및 운용 요구사항 분석 및 테스트 프로그램 설계 방법},
+  author    = {양희찬 and 최민서 and 김진세 and 이정원},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {279--288},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-051.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

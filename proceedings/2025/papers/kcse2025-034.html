@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>멀티모달 EO/IR 객체 인식 모델을 통한 방산 분야의 효율적인 객체 탐지 시스템 개발 | KCSE 2025</title>
+<meta name="description" content="본 연구는 전자광학 (EO) 및 적외선 (IR) 카메라 데이터를 동시에 처리할 수 있는 방산 도메인의 멀티모달 객체 인식 모델을 제시한다. 기존의 시스템에서는 EO와 IR 데이터를 각각 처리하기 위해 별도의 객체 인식 모델을 개발 및 학습해야 했지만, 본 연구는 EO와 IR 데이터를 동시에 처리할 수 있는 멀티모달 객체 인식 모델을 구현하여, 데이터 유형에 상관 없이 처리가 가능하면서도 성능은 보존된 시스템을 제안한다. 실험적으로도 EO 데이터만 학습한 모델과 IR 데이터만 학습한 모델의 성능 변화가 거의 없으면서도, EO/IR 멀">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-034.html">
+<meta name="citation_title" content="멀티모달 EO/IR 객체 인식 모델을 통한 방산 분야의 효율적인 객체 탐지 시스템 개발">
+<meta name="citation_author" content="이로사">
+<meta name="citation_author_institution" content="한화에어로스페이스">
+<meta name="citation_author" content="김연수">
+<meta name="citation_author_institution" content="한화에어로스페이스">
+<meta name="citation_author" content="송진모">
+<meta name="citation_author_institution" content="한화에어로스페이스">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="192">
+<meta name="citation_lastpage" content="195">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-034.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-034.html">
+<meta name="citation_abstract" content="본 연구는 전자광학 (EO) 및 적외선 (IR) 카메라 데이터를 동시에 처리할 수 있는 방산 도메인의 멀티모달 객체 인식 모델을 제시한다. 기존의 시스템에서는 EO와 IR 데이터를 각각 처리하기 위해 별도의 객체 인식 모델을 개발 및 학습해야 했지만, 본 연구는 EO와 IR 데이터를 동시에 처리할 수 있는 멀티모달 객체 인식 모델을 구현하여, 데이터 유형에 상관 없이 처리가 가능하면서도 성능은 보존된 시스템을 제안한다. 실험적으로도 EO 데이터만 학습한 모델과 IR 데이터만 학습한 모델의 성능 변화가 거의 없으면서도, EO/IR 멀티모달 모델을 적용하여 주간과 야간 환경 모두에서 효과적으로 객체를 탐지할 수 있음을 확인하였다. 본 연구는 방산 분야에서 객체 탐지의 신뢰성을 높이고, 효율적인 데이터 처리를 가능하게 하는 중요한 기술적 진전을 보여준다.">
+<meta name="DC.title" content="멀티모달 EO/IR 객체 인식 모델을 통한 방산 분야의 효율적인 객체 탐지 시스템 개발">
+<meta name="DC.title.alternative" content="Efficient Object Detection for Defense Using a Multimodal EO/IR Recognition Model">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 192–195쪽</p>
+<h1>멀티모달 EO/IR 객체 인식 모델을 통한 방산 분야의 효율적인 객체 탐지 시스템 개발</h1>
+<p class="title-en" lang="en">Efficient Object Detection for Defense Using a Multimodal EO/IR Recognition Model</p>
+<p class="authors">이로사, 김연수, 송진모 <span class="aff">(한화에어로스페이스)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-034.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. 지능형 SW (2), 2025-01-21 오후 2:45-4:20, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>192–195</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 전자광학 (EO) 및 적외선 (IR) 카메라 데이터를 동시에 처리할 수 있는 방산 도메인의 멀티모달 객체 인식 모델을 제시한다. 기존의 시스템에서는 EO와 IR 데이터를 각각 처리하기 위해 별도의 객체 인식 모델을 개발 및 학습해야 했지만, 본 연구는 EO와 IR 데이터를 동시에 처리할 수 있는 멀티모달 객체 인식 모델을 구현하여, 데이터 유형에 상관 없이 처리가 가능하면서도 성능은 보존된 시스템을 제안한다. 실험적으로도 EO 데이터만 학습한 모델과 IR 데이터만 학습한 모델의 성능 변화가 거의 없으면서도, EO/IR 멀티모달 모델을 적용하여 주간과 야간 환경 모두에서 효과적으로 객체를 탐지할 수 있음을 확인하였다. 본 연구는 방산 분야에서 객체 탐지의 신뢰성을 높이고, 효율적인 데이터 처리를 가능하게 하는 중요한 기술적 진전을 보여준다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>This study improves multimodal object recognition technology for the defense industry and presents a model capable of processing both Electro-Optical (EO) and Infra-Red (IR) camera data simultaneously. In existing systems, separate object recognition models had to be trained to process EO and IR data individually. However, this research implements a multimodal object recognition model that can process both EO and IR data simultaneously, preserving the performance of both camera systems while enabling simultaneous operation without separate training. Experimental results show that the performance of models trained on EO data alone and IR data alone remains nearly unchanged, while the EO/IR multimodal model effectively detects objects in both day and night environments. This research represents a significant technological advancement that enhances the reliability of object detection in the defense industry and enables more efficient data processing.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-034,
+  title     = {멀티모달 EO/IR 객체 인식 모델을 통한 방산 분야의 효율적인 객체 탐지 시스템 개발},
+  author    = {이로사 and 김연수 and 송진모},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {192--195},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-034.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

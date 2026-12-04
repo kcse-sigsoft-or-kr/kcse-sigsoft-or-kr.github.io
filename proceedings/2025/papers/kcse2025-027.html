@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>웹기반 어플리케이션의 라이트 모드와 다크 모드 불일치 자동 탐지 | KCSE 2025</title>
+<meta name="description" content="Users of web applications often resort to dark-mode graphical user interfaces (GUIs) as they may reduce battery consumption and provide more comfortable views of the applications. Thus, developers provide built-in dark modes or users use browser extensions themselves that automatically switch the GU">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-027.html">
+<meta name="citation_title" content="웹기반 어플리케이션의 라이트 모드와 다크 모드 불일치 자동 탐지">
+<meta name="citation_author" content="K C Shweta">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="탁병철">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김동선">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_publication_date" content="2025/01/20">
+<meta name="citation_conference_title" content="제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)">
+<meta name="citation_volume" content="27">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="144">
+<meta name="citation_lastpage" content="147">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-027.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-027.html">
+<meta name="citation_abstract" content="Users of web applications often resort to dark-mode graphical user interfaces (GUIs) as they may reduce battery consumption and provide more comfortable views of the applications. Thus, developers provide built-in dark modes or users use browser extensions themselves that automatically switch the GUI into a dark mode on the fly. Both approaches convert the properties of the original GUIs, such as foreground and background colors, or replace specific icons instead of building the dark mode GUIs from scratch. The users expect the dark mode GUIs to be consistent with original GUIs, so-called, light mode. However, the conversion approaches are vulnerable to producing inconsistent GUI element renderings between light and dark modes. For example, a button or some text is made invisible after converting to the dark mode. This paper presents a novel approach to the automated detection of inconsistencies between light and dark mode GUIs. This approach compares screenshots captured from the two modes and applies two image analysis techniques to the screenshots: (1) edge detection and (2) text identification. The approach is evaluated on 80 real-world web applications. The results show that our approach is useful to automatically identify inconsistencies between light and dark modes as it achieves 93% accuracy.">
+<meta name="DC.title" content="웹기반 어플리케이션의 라이트 모드와 다크 모드 불일치 자동 탐지">
+<meta name="DC.title.alternative" content="Automated Detection of Inconsistencies between Light and Dark Modes in Web-based Applications">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#7A3B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2025</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제27회 한국 소프트웨어공학 학술대회 논문집</a>, 제27권 제1호, 144–147쪽</p>
+<h1>웹기반 어플리케이션의 라이트 모드와 다크 모드 불일치 자동 탐지</h1>
+<p class="title-en" lang="en">Automated Detection of Inconsistencies between Light and Dark Modes in Web-based Applications</p>
+<p class="authors">K C Shweta, 탁병철 <span class="aff">(경북대)</span>, 김동선 <span class="aff">(고려대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2025-027.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. SW 결함 (2), 2025-01-21 오후 2:45-4:20, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>144–147</dd></div>
+</dl>
+
+<section class="abs" lang="en"><h2>Abstract</h2><p>Users of web applications often resort to dark-mode graphical user interfaces (GUIs) as they may reduce battery consumption and provide more comfortable views of the applications. Thus, developers provide built-in dark modes or users use browser extensions themselves that automatically switch the GUI into a dark mode on the fly. Both approaches convert the properties of the original GUIs, such as foreground and background colors, or replace specific icons instead of building the dark mode GUIs from scratch. The users expect the dark mode GUIs to be consistent with original GUIs, so-called, light mode. However, the conversion approaches are vulnerable to producing inconsistent GUI element renderings between light and dark modes. For example, a button or some text is made invisible after converting to the dark mode. This paper presents a novel approach to the automated detection of inconsistencies between light and dark mode GUIs. This approach compares screenshots captured from the two modes and applies two image analysis techniques to the screenshots: (1) edge detection and (2) text identification. The approach is evaluated on 80 real-world web applications. The results show that our approach is useful to automatically identify inconsistencies between light and dark modes as it achieves 93% accuracy.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2025-027,
+  title     = {웹기반 어플리케이션의 라이트 모드와 다크 모드 불일치 자동 탐지},
+  author    = {K C Shweta and 탁병철 and 김동선},
+  booktitle = {제27회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2025)},
+  volume    = {27},
+  number    = {1},
+  pages     = {144--147},
+  year      = {2025},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2025/papers/kcse2025-027.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>
