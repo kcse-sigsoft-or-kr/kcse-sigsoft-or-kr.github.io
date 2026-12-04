@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>질의 제어를 통한 자연스러운 질의 중심 텍스트 요약 | KCSE 2023</title>
+<meta name="description" content="본 연구에서는 자연스러운 질의 중심 텍스트 요약을 위한 방법을 제안한다. 기존의 질의 중심 텍스트 요약문에는 사용자의 질의가 그대로 요약문에 출력되어 자연스럽지 않은 어색한 요약문이 생성된다. 질의가 요약문에 출력되지 않는 자연스러운 요약문을 생성하기 위해 질의와 결합하는 세그먼트의 길이를 조절하고, 세그먼트와 결합하는 질의의 비율을 랜덤하게 조절하고, 질의의 단어들을 랜덤하게 마스킹하는 방법을 제안한다. 제안한 방법을 통해 ROUGE 점수는 유지한 채 자연스러운 요약문을 생성하였다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-039.html">
+<meta name="citation_title" content="질의 제어를 통한 자연스러운 질의 중심 텍스트 요약">
+<meta name="citation_author" content="류상원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="손경아">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="189">
+<meta name="citation_lastpage" content="192">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-039.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-039.html">
+<meta name="citation_abstract" content="본 연구에서는 자연스러운 질의 중심 텍스트 요약을 위한 방법을 제안한다. 기존의 질의 중심 텍스트 요약문에는 사용자의 질의가 그대로 요약문에 출력되어 자연스럽지 않은 어색한 요약문이 생성된다. 질의가 요약문에 출력되지 않는 자연스러운 요약문을 생성하기 위해 질의와 결합하는 세그먼트의 길이를 조절하고, 세그먼트와 결합하는 질의의 비율을 랜덤하게 조절하고, 질의의 단어들을 랜덤하게 마스킹하는 방법을 제안한다. 제안한 방법을 통해 ROUGE 점수는 유지한 채 자연스러운 요약문을 생성하였다.">
+<meta name="DC.title" content="질의 제어를 통한 자연스러운 질의 중심 텍스트 요약">
+<meta name="DC.title.alternative" content="Query Control for Fluent Query Focused Summarization">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 189–192쪽</p>
+<h1>질의 제어를 통한 자연스러운 질의 중심 텍스트 요약</h1>
+<p class="title-en" lang="en">Query Control for Fluent Query Focused Summarization</p>
+<p class="authors">류상원, 손경아 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-039.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. AI와 SE II, 2023-02-09 오후 1:15-2:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>189–192</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 자연스러운 질의 중심 텍스트 요약을 위한 방법을 제안한다. 기존의 질의 중심 텍스트 요약문에는 사용자의 질의가 그대로 요약문에 출력되어 자연스럽지 않은 어색한 요약문이 생성된다. 질의가 요약문에 출력되지 않는 자연스러운 요약문을 생성하기 위해 질의와 결합하는 세그먼트의 길이를 조절하고, 세그먼트와 결합하는 질의의 비율을 랜덤하게 조절하고, 질의의 단어들을 랜덤하게 마스킹하는 방법을 제안한다. 제안한 방법을 통해 ROUGE 점수는 유지한 채 자연스러운 요약문을 생성하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-039,
+  title     = {질의 제어를 통한 자연스러운 질의 중심 텍스트 요약},
+  author    = {류상원 and 손경아},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {189--192},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-039.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

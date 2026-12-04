@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>비지도 학습 기반 이상치 탐지 및 불량 검출 기술과 실제 공정 데이터 적용을 통한 실증 연구 | KCSE 2023</title>
+<meta name="description" content="본 연구는 현대사회의 핵심 산업 중 하나인 제조산업의 불량검사로 인한 병목현상을 딥러닝을 사용해 해 결하기위해 얻기 힘든 불량데이터에 대한 의존도를 획기적으로 줄이고 상대적으로 얻기 쉬운 정상데이터만을 사용해 학습이 가능한 비지도 학습 기반 이상치 탐지 및 불량 검출 기술인 Reverse Distillation 방식을 사용한 분류 및 시각화 프레임워크를 제안한다. 또한 실제 제조공정에서 발생하는 데이터를 모델에 적용시 켜 높은 정확도를 보여주며 해당 방식의 실용성을 증명한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-013.html">
+<meta name="citation_title" content="비지도 학습 기반 이상치 탐지 및 불량 검출 기술과 실제 공정 데이터 적용을 통한 실증 연구">
+<meta name="citation_author" content="이승재">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="윤종완">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="고병진">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="강승림">
+<meta name="citation_author_institution" content="현대모비스">
+<meta name="citation_author" content="박성현">
+<meta name="citation_author_institution" content="현대모비스">
+<meta name="citation_author" content="허찬">
+<meta name="citation_author_institution" content="현대모비스">
+<meta name="citation_author" content="박태준">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="79">
+<meta name="citation_lastpage" content="82">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-013.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-013.html">
+<meta name="citation_abstract" content="본 연구는 현대사회의 핵심 산업 중 하나인 제조산업의 불량검사로 인한 병목현상을 딥러닝을 사용해 해 결하기위해 얻기 힘든 불량데이터에 대한 의존도를 획기적으로 줄이고 상대적으로 얻기 쉬운 정상데이터만을 사용해 학습이 가능한 비지도 학습 기반 이상치 탐지 및 불량 검출 기술인 Reverse Distillation 방식을 사용한 분류 및 시각화 프레임워크를 제안한다. 또한 실제 제조공정에서 발생하는 데이터를 모델에 적용시 켜 높은 정확도를 보여주며 해당 방식의 실용성을 증명한다.">
+<meta name="DC.title" content="비지도 학습 기반 이상치 탐지 및 불량 검출 기술과 실제 공정 데이터 적용을 통한 실증 연구">
+<meta name="DC.title.alternative" content="Anomaly Detection and Defect Inspection Based on Unsupervised Learning &amp; An Empirical Study on the Application of Actual Manufacturing Data">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 79–82쪽</p>
+<h1>비지도 학습 기반 이상치 탐지 및 불량 검출 기술과 실제 공정 데이터 적용을 통한 실증 연구</h1>
+<p class="title-en" lang="en">Anomaly Detection and Defect Inspection Based on Unsupervised Learning &amp; An Empirical Study on the Application of Actual Manufacturing Data</p>
+<p class="authors">이승재, 윤종완, 고병진 <span class="aff">(한양대)</span>, 강승림, 박성현, 허찬 <span class="aff">(현대모비스)</span>, 박태준 <span class="aff">(한양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-013.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. AI와 SE I, 2023-02-09 오전 9:30-10:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>79–82</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 현대사회의 핵심 산업 중 하나인 제조산업의 불량검사로 인한 병목현상을 딥러닝을 사용해 해 결하기위해 얻기 힘든 불량데이터에 대한 의존도를 획기적으로 줄이고 상대적으로 얻기 쉬운 정상데이터만을 사용해 학습이 가능한 비지도 학습 기반 이상치 탐지 및 불량 검출 기술인 Reverse Distillation 방식을 사용한 분류 및 시각화 프레임워크를 제안한다. 또한 실제 제조공정에서 발생하는 데이터를 모델에 적용시 켜 높은 정확도를 보여주며 해당 방식의 실용성을 증명한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-013,
+  title     = {비지도 학습 기반 이상치 탐지 및 불량 검출 기술과 실제 공정 데이터 적용을 통한 실증 연구},
+  author    = {이승재 and 윤종완 and 고병진 and 강승림 and 박성현 and 허찬 and 박태준},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {79--82},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-013.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

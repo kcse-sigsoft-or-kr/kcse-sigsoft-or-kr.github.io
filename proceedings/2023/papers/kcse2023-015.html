@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BCE(Boundary-Control-Entity) 패턴이 적용된 마이크로서비스 아키텍처 오류 검출 기법 | KCSE 2023</title>
+<meta name="description" content="최근 클라우드 서비스 구축 환경은 네이티브 애플리케이션 개발을 위해 마이크로서비스 아키텍처의 중요성이 증가하고 있다. 그러나 약결합으로 구성되는 마이크로서비스 결합 구조에서는 마이크로서비스가 독립적으로 유지되며, 다른 마이크로서비스의 입출력 타입 불일치, 서비스 간 연결 오류, 서비스 내부 오류와 같은 이상점 탐지에 어려움이 있다. 이러한 마이크로서비스 구조의 안정성을 확보하기 위해서 이 논문은 BCE 패턴이 적용된 마이크로서비스들을 Trace ID와 Span ID 같은 오류 검출 요소를 추가하여 모니터링하는 기법을 제시한다. 이 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-015.html">
+<meta name="citation_title" content="BCE(Boundary-Control-Entity) 패턴이 적용된 마이크로서비스 아키텍처 오류 검출 기법">
+<meta name="citation_author" content="송규원">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="정수민">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="박준석">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="염근혁">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="87">
+<meta name="citation_lastpage" content="90">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-015.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-015.html">
+<meta name="citation_abstract" content="최근 클라우드 서비스 구축 환경은 네이티브 애플리케이션 개발을 위해 마이크로서비스 아키텍처의 중요성이 증가하고 있다. 그러나 약결합으로 구성되는 마이크로서비스 결합 구조에서는 마이크로서비스가 독립적으로 유지되며, 다른 마이크로서비스의 입출력 타입 불일치, 서비스 간 연결 오류, 서비스 내부 오류와 같은 이상점 탐지에 어려움이 있다. 이러한 마이크로서비스 구조의 안정성을 확보하기 위해서 이 논문은 BCE 패턴이 적용된 마이크로서비스들을 Trace ID와 Span ID 같은 오류 검출 요소를 추가하여 모니터링하는 기법을 제시한다. 이 기법은 BCE 패턴 기반 명세와 마이크로서비스 애플리케이션에서 수집한 데이터를 기반으로 마이크로서비스 아키텍처를 분석하고, 마이크로서비스 애플리케이션을 모니터링한 다. 또한, 마이크로서비스 구조가 적용된 영화 예매 애플리케이션 사례연구를 바탕으로 오류 검출을 확인하였다. 본 논문의 기법 및 아키텍처는 클라우드 네이티브 마이크로서비스 애플리케이션의 운영 시 발생하는 이상점을 검출하는 기반 구조로 적용될 것으로 기대된다.">
+<meta name="DC.title" content="BCE(Boundary-Control-Entity) 패턴이 적용된 마이크로서비스 아키텍처 오류 검출 기법">
+<meta name="DC.title.alternative" content="Error Detection Method for Microservice Architecture Based on BCE(Boundary-Control-Entity)">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 87–90쪽</p>
+<h1>BCE(Boundary-Control-Entity) 패턴이 적용된 마이크로서비스 아키텍처 오류 검출 기법</h1>
+<p class="title-en" lang="en">Error Detection Method for Microservice Architecture Based on BCE(Boundary-Control-Entity)</p>
+<p class="authors">송규원, 정수민, 박준석, 염근혁 <span class="aff">(부산대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-015.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 엣지 클라우드 컴퓨팅 및 아키텍처, 2023-02-09 오전 9:30-10:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>87–90</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 클라우드 서비스 구축 환경은 네이티브 애플리케이션 개발을 위해 마이크로서비스 아키텍처의 중요성이 증가하고 있다. 그러나 약결합으로 구성되는 마이크로서비스 결합 구조에서는 마이크로서비스가 독립적으로 유지되며, 다른 마이크로서비스의 입출력 타입 불일치, 서비스 간 연결 오류, 서비스 내부 오류와 같은 이상점 탐지에 어려움이 있다. 이러한 마이크로서비스 구조의 안정성을 확보하기 위해서 이 논문은 BCE 패턴이 적용된 마이크로서비스들을 Trace ID와 Span ID 같은 오류 검출 요소를 추가하여 모니터링하는 기법을 제시한다. 이 기법은 BCE 패턴 기반 명세와 마이크로서비스 애플리케이션에서 수집한 데이터를 기반으로 마이크로서비스 아키텍처를 분석하고, 마이크로서비스 애플리케이션을 모니터링한 다. 또한, 마이크로서비스 구조가 적용된 영화 예매 애플리케이션 사례연구를 바탕으로 오류 검출을 확인하였다. 본 논문의 기법 및 아키텍처는 클라우드 네이티브 마이크로서비스 애플리케이션의 운영 시 발생하는 이상점을 검출하는 기반 구조로 적용될 것으로 기대된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-015,
+  title     = {BCE(Boundary-Control-Entity) 패턴이 적용된 마이크로서비스 아키텍처 오류 검출 기법},
+  author    = {송규원 and 정수민 and 박준석 and 염근혁},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {87--90},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-015.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

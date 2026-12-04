@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>협동 로봇 모션 결함 진단 학습 모델 구축을 위한 위치 편차 모의 결함 주입 방법 | KCSE 2023</title>
+<meta name="description" content="스마트팩토리의 핵심 설비인 협동 로봇에는 기기의 고장을 진단하기 위해 내부, 외부 센서로부터 데이터를 실시간으로 수집하고 결함을 예측하는 데이터 기반 결함 진단 방법이 도입되고 있다. 데이터 기반 결함 진단 방법은 적용 범위가 넓지만 학습을 위한 많은 양의 데이터가 필요하며, 특히 결함 상태로 레이블링된 대량의 데이터가 필수적으로 요구된다. 그러나, 산업 현장에서 각각의 결함에 해당하는 실제 데이터를 대량으로 얻기 어렵다. 따라서 본 논문에서는 비전 센서를 기반으로 협동 로봇의 결함 상태의 출력 신호의 특성을 정상 상태의 출력 신호">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-009.html">
+<meta name="citation_title" content="협동 로봇 모션 결함 진단 학습 모델 구축을 위한 위치 편차 모의 결함 주입 방법">
+<meta name="citation_author" content="윤동희">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="유동연">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="56">
+<meta name="citation_lastpage" content="57">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-009.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-009.html">
+<meta name="citation_abstract" content="스마트팩토리의 핵심 설비인 협동 로봇에는 기기의 고장을 진단하기 위해 내부, 외부 센서로부터 데이터를 실시간으로 수집하고 결함을 예측하는 데이터 기반 결함 진단 방법이 도입되고 있다. 데이터 기반 결함 진단 방법은 적용 범위가 넓지만 학습을 위한 많은 양의 데이터가 필요하며, 특히 결함 상태로 레이블링된 대량의 데이터가 필수적으로 요구된다. 그러나, 산업 현장에서 각각의 결함에 해당하는 실제 데이터를 대량으로 얻기 어렵다. 따라서 본 논문에서는 비전 센서를 기반으로 협동 로봇의 결함 상태의 출력 신호의 특성을 정상 상태의 출력 신호와 비교 분석하고, 분석된 신호간 편차를 바탕으로 모의 결함 주입 방법을 제안한다. 실제 결함 상태에서 수집된 구동 데이터와 모의 결함 주입으로부터 수집된 구동 데이터를 기반으로 결함 진단 모델 구축에 적용하여, 제안하는 결함 주입 방법의 효용성을 검증한다.">
+<meta name="DC.title" content="협동 로봇 모션 결함 진단 학습 모델 구축을 위한 위치 편차 모의 결함 주입 방법">
+<meta name="DC.title.alternative" content="Position Deviation-based Fault Injection Method for Building a Learning Model for Motion Fault Detection of Collaborative Robots">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 56–57쪽</p>
+<h1>협동 로봇 모션 결함 진단 학습 모델 구축을 위한 위치 편차 모의 결함 주입 방법</h1>
+<p class="title-en" lang="en">Position Deviation-based Fault Injection Method for Building a Learning Model for Motion Fault Detection of Collaborative Robots</p>
+<p class="authors">윤동희, 유동연, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-009.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 품질관리, 2023-02-09 오후 2:50-4:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>56–57</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>스마트팩토리의 핵심 설비인 협동 로봇에는 기기의 고장을 진단하기 위해 내부, 외부 센서로부터 데이터를 실시간으로 수집하고 결함을 예측하는 데이터 기반 결함 진단 방법이 도입되고 있다. 데이터 기반 결함 진단 방법은 적용 범위가 넓지만 학습을 위한 많은 양의 데이터가 필요하며, 특히 결함 상태로 레이블링된 대량의 데이터가 필수적으로 요구된다. 그러나, 산업 현장에서 각각의 결함에 해당하는 실제 데이터를 대량으로 얻기 어렵다. 따라서 본 논문에서는 비전 센서를 기반으로 협동 로봇의 결함 상태의 출력 신호의 특성을 정상 상태의 출력 신호와 비교 분석하고, 분석된 신호간 편차를 바탕으로 모의 결함 주입 방법을 제안한다. 실제 결함 상태에서 수집된 구동 데이터와 모의 결함 주입으로부터 수집된 구동 데이터를 기반으로 결함 진단 모델 구축에 적용하여, 제안하는 결함 주입 방법의 효용성을 검증한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-009,
+  title     = {협동 로봇 모션 결함 진단 학습 모델 구축을 위한 위치 편차 모의 결함 주입 방법},
+  author    = {윤동희 and 유동연 and 이정원},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {56--57},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-009.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

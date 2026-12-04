@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스텁 자동 생성을 위한 입출력 예제 기반 점증적 제약 조건 추출 기법 | KCSE 2023</title>
+<meta name="description" content="본 논문은 PBE (Programming-By-Example) 기반 프로그램 합성 기법을 이용하여 다양한 입력에 대해 처리 가능하고 비교적 정확한 행동을 수행할 수 있는 스텁을 자동 생성하는 방안을 제안한다. 제안하는 방법은 매 합성된 스텁이 커버하지 못하는 출력값을 가진 입출력 예제를 점증적으로 추출하여 합성하는 방식으로, 실험에서 출력 범위를 최대한으로 높이면서도 비교적 높은 정확도를 가지는 스텁을 효율적으로 자동 생성하는 것이 가능함을 보인다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-026.html">
+<meta name="citation_title" content="스텁 자동 생성을 위한 입출력 예제 기반 점증적 제약 조건 추출 기법">
+<meta name="citation_author" content="김요엘">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="최윤자">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="125">
+<meta name="citation_lastpage" content="126">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-026.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-026.html">
+<meta name="citation_abstract" content="본 논문은 PBE (Programming-By-Example) 기반 프로그램 합성 기법을 이용하여 다양한 입력에 대해 처리 가능하고 비교적 정확한 행동을 수행할 수 있는 스텁을 자동 생성하는 방안을 제안한다. 제안하는 방법은 매 합성된 스텁이 커버하지 못하는 출력값을 가진 입출력 예제를 점증적으로 추출하여 합성하는 방식으로, 실험에서 출력 범위를 최대한으로 높이면서도 비교적 높은 정확도를 가지는 스텁을 효율적으로 자동 생성하는 것이 가능함을 보인다.">
+<meta name="DC.title" content="스텁 자동 생성을 위한 입출력 예제 기반 점증적 제약 조건 추출 기법">
+<meta name="DC.title.alternative" content="An Approach of Incremental Constraint Extraction Based on I/O Examples for Automatic Stub Generation">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 125–126쪽</p>
+<h1>스텁 자동 생성을 위한 입출력 예제 기반 점증적 제약 조건 추출 기법</h1>
+<p class="title-en" lang="en">An Approach of Incremental Constraint Extraction Based on I/O Examples for Automatic Stub Generation</p>
+<p class="authors">김요엘, 최윤자 <span class="aff">(경북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-026.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. SW 검증 및 테스팅, 2023-02-10 오전 9:30-11:15, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>125–126</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 PBE (Programming-By-Example) 기반 프로그램 합성 기법을 이용하여 다양한 입력에 대해 처리 가능하고 비교적 정확한 행동을 수행할 수 있는 스텁을 자동 생성하는 방안을 제안한다. 제안하는 방법은 매 합성된 스텁이 커버하지 못하는 출력값을 가진 입출력 예제를 점증적으로 추출하여 합성하는 방식으로, 실험에서 출력 범위를 최대한으로 높이면서도 비교적 높은 정확도를 가지는 스텁을 효율적으로 자동 생성하는 것이 가능함을 보인다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-026,
+  title     = {스텁 자동 생성을 위한 입출력 예제 기반 점증적 제약 조건 추출 기법},
+  author    = {김요엘 and 최윤자},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {125--126},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-026.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

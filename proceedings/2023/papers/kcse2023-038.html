@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바이트코드 분석을 통한 보안 취약점 검출 기술 동향 | KCSE 2023</title>
+<meta name="description" content="본 연구는 보안 취약점 검출과 관련된 연구의 필요성을 조명한다. 조사 결과, 소스 코드 분석이나 바이너리 코드 분석을 통한 취약점 검출은 이미 상당수 진행되어 의미있는 성과들을 확인할 수 있었다. 그러나, 이러한 노력에도 불구하고 기존 연구들의 한계점들을 확인할 수 있었다. 본 문헌조사는 새로운 연구 방식의 방향성을 제시하기 위해 상대적으로 연구가 적게 이뤄진 보안 취약점 관련 자바 바이트코드 기반 연구 문헌조사에 집중했다. 문헌조사를 통해, 각 연구 방식에 따른 방향성과 한계점을 언급하고 선행 연구가 부족한 분야인 자바 바이트코드">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-038.html">
+<meta name="citation_title" content="바이트코드 분석을 통한 보안 취약점 검출 기술 동향">
+<meta name="citation_author" content="김대석">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="장주영">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="배재호">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="183">
+<meta name="citation_lastpage" content="188">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-038.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-038.html">
+<meta name="citation_abstract" content="본 연구는 보안 취약점 검출과 관련된 연구의 필요성을 조명한다. 조사 결과, 소스 코드 분석이나 바이너리 코드 분석을 통한 취약점 검출은 이미 상당수 진행되어 의미있는 성과들을 확인할 수 있었다. 그러나, 이러한 노력에도 불구하고 기존 연구들의 한계점들을 확인할 수 있었다. 본 문헌조사는 새로운 연구 방식의 방향성을 제시하기 위해 상대적으로 연구가 적게 이뤄진 보안 취약점 관련 자바 바이트코드 기반 연구 문헌조사에 집중했다. 문헌조사를 통해, 각 연구 방식에 따른 방향성과 한계점을 언급하고 선행 연구가 부족한 분야인 자바 바이트코드 연구를 통한 보안 취약점 검출이 필요하다는 결론에 도달했다.">
+<meta name="DC.title" content="바이트코드 분석을 통한 보안 취약점 검출 기술 동향">
+<meta name="DC.title.alternative" content="Survey on Security Vulnerability Detection Techniques based on Bytecode Analysis">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 183–188쪽</p>
+<h1>바이트코드 분석을 통한 보안 취약점 검출 기술 동향</h1>
+<p class="title-en" lang="en">Survey on Security Vulnerability Detection Techniques based on Bytecode Analysis</p>
+<p class="authors">김대석, 장주영, 배재호, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-038.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 소프트웨어 안전성, 신뢰성, 및 보안, 2023-02-09 오후 1:15-2:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>183–188</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 보안 취약점 검출과 관련된 연구의 필요성을 조명한다. 조사 결과, 소스 코드 분석이나 바이너리 코드 분석을 통한 취약점 검출은 이미 상당수 진행되어 의미있는 성과들을 확인할 수 있었다. 그러나, 이러한 노력에도 불구하고 기존 연구들의 한계점들을 확인할 수 있었다. 본 문헌조사는 새로운 연구 방식의 방향성을 제시하기 위해 상대적으로 연구가 적게 이뤄진 보안 취약점 관련 자바 바이트코드 기반 연구 문헌조사에 집중했다. 문헌조사를 통해, 각 연구 방식에 따른 방향성과 한계점을 언급하고 선행 연구가 부족한 분야인 자바 바이트코드 연구를 통한 보안 취약점 검출이 필요하다는 결론에 도달했다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-038,
+  title     = {바이트코드 분석을 통한 보안 취약점 검출 기술 동향},
+  author    = {김대석 and 장주영 and 배재호 and 남재창},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {183--188},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-038.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버그 중복 탐지에 Product 기반 중복성 특징 추출 적용 | KCSE 2023</title>
+<meta name="description" content="최근 소프트웨어 사용이 증가하면서 버그 발생 빈도가 증가하고 있다. 보통은 사용자나 개발자가 버그를 발견하면 버그 리포트를 제출한다. 그리고 개발자가 버그를 정정한다. 하지만 제출된 버그 리포트가 이미 정정된 버그 리포트인 경우 중복 버그 리포트로 간주하고 개발자는 추가적으로 정정할 필요가 없다. 따라서 개발자의 개발 생산성을 향상하기 위해 버그 리포트에 대한 자동 중복 탐지 방법이 필요하다. 이를 해결하기 위해 버그 저장소의 버그 리포트를 Product의 특징을 이용하여 중복과 중복되지 않은 것으로 분류한다. 분류된 버그 리포트에">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-003.html">
+<meta name="citation_title" content="버그 중복 탐지에 Product 기반 중복성 특징 추출 적용">
+<meta name="citation_author" content="김태민">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_author" content="양근석">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="12">
+<meta name="citation_lastpage" content="20">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-003.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-003.html">
+<meta name="citation_abstract" content="최근 소프트웨어 사용이 증가하면서 버그 발생 빈도가 증가하고 있다. 보통은 사용자나 개발자가 버그를 발견하면 버그 리포트를 제출한다. 그리고 개발자가 버그를 정정한다. 하지만 제출된 버그 리포트가 이미 정정된 버그 리포트인 경우 중복 버그 리포트로 간주하고 개발자는 추가적으로 정정할 필요가 없다. 따라서 개발자의 개발 생산성을 향상하기 위해 버그 리포트에 대한 자동 중복 탐지 방법이 필요하다. 이를 해결하기 위해 버그 저장소의 버그 리포트를 Product의 특징을 이용하여 중복과 중복되지 않은 것으로 분류한다. 분류된 버그 리포트에 대해 전처리를 진행하고, 특징 선택 알고리즘을 적용하여 Product 기반 중복/비중복 버그 리포트에 대한 특징을 추출한다. 추출된 특징을 BERT 알고리즘에 입력하여 모델을 학습한다. 제안한 모델의 효율성을 평가하기 위해 Apache, JDT, Platform, KDE, Core, Firefox, Thunderbird에서 중복 탐지 성능을 비교하였고, CNN, LSTM, CNN-LSTM, Naive Bayes, RandomForest과 비교한 결과 제안한 모델이 더 좋은 성능을 보였다.">
+<meta name="DC.title" content="버그 중복 탐지에 Product 기반 중복성 특징 추출 적용">
+<meta name="DC.title.alternative" content="Product-based Duplicate Feature Extraction for Bug Duplicate Detection">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 12–20쪽</p>
+<h1>버그 중복 탐지에 Product 기반 중복성 특징 추출 적용</h1>
+<p class="title-en" lang="en">Product-based Duplicate Feature Extraction for Bug Duplicate Detection</p>
+<p class="authors">김태민, 양근석 <span class="aff">(경남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-003.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. 결함 위치 추정 및 결함 예측 I, 2023-02-09 오전 9:30-10:40, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>12–20</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 소프트웨어 사용이 증가하면서 버그 발생 빈도가 증가하고 있다. 보통은 사용자나 개발자가 버그를 발견하면 버그 리포트를 제출한다. 그리고 개발자가 버그를 정정한다. 하지만 제출된 버그 리포트가 이미 정정된 버그 리포트인 경우 중복 버그 리포트로 간주하고 개발자는 추가적으로 정정할 필요가 없다. 따라서 개발자의 개발 생산성을 향상하기 위해 버그 리포트에 대한 자동 중복 탐지 방법이 필요하다. 이를 해결하기 위해 버그 저장소의 버그 리포트를 Product의 특징을 이용하여 중복과 중복되지 않은 것으로 분류한다. 분류된 버그 리포트에 대해 전처리를 진행하고, 특징 선택 알고리즘을 적용하여 Product 기반 중복/비중복 버그 리포트에 대한 특징을 추출한다. 추출된 특징을 BERT 알고리즘에 입력하여 모델을 학습한다. 제안한 모델의 효율성을 평가하기 위해 Apache, JDT, Platform, KDE, Core, Firefox, Thunderbird에서 중복 탐지 성능을 비교하였고, CNN, LSTM, CNN-LSTM, Naive Bayes, RandomForest과 비교한 결과 제안한 모델이 더 좋은 성능을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-003,
+  title     = {버그 중복 탐지에 Product 기반 중복성 특징 추출 적용},
+  author    = {김태민 and 양근석},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {12--20},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-003.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

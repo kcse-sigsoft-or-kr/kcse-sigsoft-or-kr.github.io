@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바이트코드 기반 자동 프로그램 수정 기술 동향 | KCSE 2023</title>
+<meta name="description" content="소프트웨어 버그를 수정하는 작업은 많은 시간과 노력이 소요된다. 이러한 문제를 해결하기 위해 자동 프로그램 수정 기술이 등장하였다. 자동 프로그램 수정 기술에는 소스 코드를 이용하는 방식 외에도 바이트코드를 이용하는 방식이 존재한다. 바이트코드 기반 자동 프로그램 수정 기술에 대한 연구들이 소스 코드 기반 자동 프로그램 수정 기술에 비해 복잡한 버그를 수정하기 어려워 많은 관심을 받지 못했고 해당 연구 또한 비교적 활발하지 못하다. 그러나 바이트코드를 활용할 경우 컴파일 과정이 없어지기 때문에 버그 수정 속도를 유의미하게 향상할 수">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-044.html">
+<meta name="citation_title" content="바이트코드 기반 자동 프로그램 수정 기술 동향">
+<meta name="citation_author" content="김성빈">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="최준혁">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="221">
+<meta name="citation_lastpage" content="226">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-044.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-044.html">
+<meta name="citation_abstract" content="소프트웨어 버그를 수정하는 작업은 많은 시간과 노력이 소요된다. 이러한 문제를 해결하기 위해 자동 프로그램 수정 기술이 등장하였다. 자동 프로그램 수정 기술에는 소스 코드를 이용하는 방식 외에도 바이트코드를 이용하는 방식이 존재한다. 바이트코드 기반 자동 프로그램 수정 기술에 대한 연구들이 소스 코드 기반 자동 프로그램 수정 기술에 비해 복잡한 버그를 수정하기 어려워 많은 관심을 받지 못했고 해당 연구 또한 비교적 활발하지 못하다. 그러나 바이트코드를 활용할 경우 컴파일 과정이 없어지기 때문에 버그 수정 속도를 유의미하게 향상할 수 있고, 자바 가상 머신(Java Virtual Machine, JVM) 기반 프로그래밍 언어에 적용할 수 있어 범용성이 좋다. 본 논문은 바이트코드 기반 APR 기술 5개를 소개함으로써 바이트코드를 기반으로 수정하는 기술의 전망을 비추고, 해당 APR들의 성능을 비교하고 장점과 한계점을 논의한다.">
+<meta name="DC.title" content="바이트코드 기반 자동 프로그램 수정 기술 동향">
+<meta name="DC.title.alternative" content="Survey on Bytecode-based Automated Program Repair Technology">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 221–226쪽</p>
+<h1>바이트코드 기반 자동 프로그램 수정 기술 동향</h1>
+<p class="title-en" lang="en">Survey on Bytecode-based Automated Program Repair Technology</p>
+<p class="authors">김성빈, 최준혁, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-044.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. SW 유지보수, 2023-02-10 오전 9:30-11:15, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>221–226</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 버그를 수정하는 작업은 많은 시간과 노력이 소요된다. 이러한 문제를 해결하기 위해 자동 프로그램 수정 기술이 등장하였다. 자동 프로그램 수정 기술에는 소스 코드를 이용하는 방식 외에도 바이트코드를 이용하는 방식이 존재한다. 바이트코드 기반 자동 프로그램 수정 기술에 대한 연구들이 소스 코드 기반 자동 프로그램 수정 기술에 비해 복잡한 버그를 수정하기 어려워 많은 관심을 받지 못했고 해당 연구 또한 비교적 활발하지 못하다. 그러나 바이트코드를 활용할 경우 컴파일 과정이 없어지기 때문에 버그 수정 속도를 유의미하게 향상할 수 있고, 자바 가상 머신(Java Virtual Machine, JVM) 기반 프로그래밍 언어에 적용할 수 있어 범용성이 좋다. 본 논문은 바이트코드 기반 APR 기술 5개를 소개함으로써 바이트코드를 기반으로 수정하는 기술의 전망을 비추고, 해당 APR들의 성능을 비교하고 장점과 한계점을 논의한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-044,
+  title     = {바이트코드 기반 자동 프로그램 수정 기술 동향},
+  author    = {김성빈 and 최준혁 and 남재창},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {221--226},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-044.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>허가형 블록체인 환경에서 패브릭 SDK를 확장한 체인코드 배포 기법 | KCSE 2023</title>
+<meta name="description" content="블록체인 기술에서 스마트 컨트랙트(Smart Contract)는 다양한 산업에 접목할 수 있는 블록체인의 핵심적인 요소 중 하나이다. 대표적인 허가형 블록체인 플랫폼인 하이퍼레저 패브릭(Hyperledger Fabric)은 스마트 컨트랙트를 체인코드(Chaincode) 형태로 패키징하여 설치, 배포한다. 그러나 체인코드가 하이퍼레저 패브릭에서 설치 및 배포되기 위해서는 플랫폼에 대한 높은 수준의 이해를 필요로 한다. 뿐만 아니라 전문적인 지식을 가진 사용자가 블록체인 플랫폼 네트워크에 CLI(Command Line Interface">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-033.html">
+<meta name="citation_title" content="허가형 블록체인 환경에서 패브릭 SDK를 확장한 체인코드 배포 기법">
+<meta name="citation_author" content="이제호">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="정수민">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="박준석">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="염근혁">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="149">
+<meta name="citation_lastpage" content="152">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-033.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-033.html">
+<meta name="citation_abstract" content="블록체인 기술에서 스마트 컨트랙트(Smart Contract)는 다양한 산업에 접목할 수 있는 블록체인의 핵심적인 요소 중 하나이다. 대표적인 허가형 블록체인 플랫폼인 하이퍼레저 패브릭(Hyperledger Fabric)은 스마트 컨트랙트를 체인코드(Chaincode) 형태로 패키징하여 설치, 배포한다. 그러나 체인코드가 하이퍼레저 패브릭에서 설치 및 배포되기 위해서는 플랫폼에 대한 높은 수준의 이해를 필요로 한다. 뿐만 아니라 전문적인 지식을 가진 사용자가 블록체인 플랫폼 네트워크에 CLI(Command Line Interface) 기반의 명령어로 직접 작성, 실행해야 하는 체인 코드 관리의 폐쇄성도 존재한다. 이에 따라 본 논문에서는 패브릭 SDK와 RESTful API를 활용한 체인코드 배포 기법을 제안한다. 또한 체인코드 수행 과정을 분석한 내역과 이를 패브릭 SDK를 활용하여 확장한 구조를 제시한다. 그리고 사례 연구 및 정성적인 평가를 통해 기존 방식보다 가용성, 사용 편의성, 보안성에 이점이 있음을 보였다. 본 논문에서 제안한 기법은 체인 코드 배포의 개방성 및 확장성을 증대시킬 것으로 기대된다.">
+<meta name="DC.title" content="허가형 블록체인 환경에서 패브릭 SDK를 확장한 체인코드 배포 기법">
+<meta name="DC.title.alternative" content="An Approach for Deploying Chaincode based on Fabric SDK in Permissioned Blockchain Environment">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 149–152쪽</p>
+<h1>허가형 블록체인 환경에서 패브릭 SDK를 확장한 체인코드 배포 기법</h1>
+<p class="title-en" lang="en">An Approach for Deploying Chaincode based on Fabric SDK in Permissioned Blockchain Environment</p>
+<p class="authors">이제호, 정수민, 박준석, 염근혁 <span class="aff">(부산대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-033.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. 엣지 클라우드 컴퓨팅 및 아키텍처, 2023-02-09 오전 9:30-10:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>149–152</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>블록체인 기술에서 스마트 컨트랙트(Smart Contract)는 다양한 산업에 접목할 수 있는 블록체인의 핵심적인 요소 중 하나이다. 대표적인 허가형 블록체인 플랫폼인 하이퍼레저 패브릭(Hyperledger Fabric)은 스마트 컨트랙트를 체인코드(Chaincode) 형태로 패키징하여 설치, 배포한다. 그러나 체인코드가 하이퍼레저 패브릭에서 설치 및 배포되기 위해서는 플랫폼에 대한 높은 수준의 이해를 필요로 한다. 뿐만 아니라 전문적인 지식을 가진 사용자가 블록체인 플랫폼 네트워크에 CLI(Command Line Interface) 기반의 명령어로 직접 작성, 실행해야 하는 체인 코드 관리의 폐쇄성도 존재한다. 이에 따라 본 논문에서는 패브릭 SDK와 RESTful API를 활용한 체인코드 배포 기법을 제안한다. 또한 체인코드 수행 과정을 분석한 내역과 이를 패브릭 SDK를 활용하여 확장한 구조를 제시한다. 그리고 사례 연구 및 정성적인 평가를 통해 기존 방식보다 가용성, 사용 편의성, 보안성에 이점이 있음을 보였다. 본 논문에서 제안한 기법은 체인 코드 배포의 개방성 및 확장성을 증대시킬 것으로 기대된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-033,
+  title     = {허가형 블록체인 환경에서 패브릭 SDK를 확장한 체인코드 배포 기법},
+  author    = {이제호 and 정수민 and 박준석 and 염근혁},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {149--152},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-033.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

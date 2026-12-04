@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버그 로컬라이제이션에 Top-K 코드 유사성 적용 | KCSE 2023</title>
+<meta name="description" content="소프트웨어에는 여러 기능이 있으며 복잡한 소스 코드로 구성된다. 디버깅 중에 개발자가 버그가 있는 적절한 소스 코드를 바로 식별하고 정정하면 소프트웨어 품질이 향상될 수 있다. 하지만 버그 리포트의 구체성에 따라 개발자에게 많은 시간이 소요될 수 있다. 이를 해결하기 위해 본 논문에서는 LSTM-attention 알고리즘과 코드 유사성 학습을 이용한 버기 파일 추천 방법을 제안한다. 먼저 버그 리포트 및 프로그램 소스 코드 파일에 대해 전처리를 진행한다. 둘째, 버그 리포트에 연결된 파일에 BM25를 사용하여 코드 유사도를 계산한다">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-035.html">
+<meta name="citation_title" content="버그 로컬라이제이션에 Top-K 코드 유사성 적용">
+<meta name="citation_author" content="김언태">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_author" content="송지용">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_author" content="양근석">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="161">
+<meta name="citation_lastpage" content="168">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-035.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-035.html">
+<meta name="citation_abstract" content="소프트웨어에는 여러 기능이 있으며 복잡한 소스 코드로 구성된다. 디버깅 중에 개발자가 버그가 있는 적절한 소스 코드를 바로 식별하고 정정하면 소프트웨어 품질이 향상될 수 있다. 하지만 버그 리포트의 구체성에 따라 개발자에게 많은 시간이 소요될 수 있다. 이를 해결하기 위해 본 논문에서는 LSTM-attention 알고리즘과 코드 유사성 학습을 이용한 버기 파일 추천 방법을 제안한다. 먼저 버그 리포트 및 프로그램 소스 코드 파일에 대해 전처리를 진행한다. 둘째, 버그 리포트에 연결된 파일에 BM25를 사용하여 코드 유사도를 계산한다. 마지막으로 이러한 특징을 활용하여 LSTM-attention 알고리즘으로 학습하고 적절한 버기가 있는 소스 코드 파일을 예측한다. 제안한 모델의 성능을 평가하기 위해 Tomcat, AspectJ, Birt, Eclipse, JDT, SWT 오픈소스 프로젝트에서 베이스라인(DNNLoc)과 성능을 비교하였으며, 제안한 모델이 더 좋은 성능을 보였다.">
+<meta name="DC.title" content="버그 로컬라이제이션에 Top-K 코드 유사성 적용">
+<meta name="DC.title.alternative" content="Applying Top-K Code Similarity to Bug Localization">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 161–168쪽</p>
+<h1>버그 로컬라이제이션에 Top-K 코드 유사성 적용</h1>
+<p class="title-en" lang="en">Applying Top-K Code Similarity to Bug Localization</p>
+<p class="authors">김언태, 송지용, 양근석 <span class="aff">(경남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-035.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. 결함 위치 추정 및 결함 예측 I, 2023-02-09 오전 9:30-10:40, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>161–168</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어에는 여러 기능이 있으며 복잡한 소스 코드로 구성된다. 디버깅 중에 개발자가 버그가 있는 적절한 소스 코드를 바로 식별하고 정정하면 소프트웨어 품질이 향상될 수 있다. 하지만 버그 리포트의 구체성에 따라 개발자에게 많은 시간이 소요될 수 있다. 이를 해결하기 위해 본 논문에서는 LSTM-attention 알고리즘과 코드 유사성 학습을 이용한 버기 파일 추천 방법을 제안한다. 먼저 버그 리포트 및 프로그램 소스 코드 파일에 대해 전처리를 진행한다. 둘째, 버그 리포트에 연결된 파일에 BM25를 사용하여 코드 유사도를 계산한다. 마지막으로 이러한 특징을 활용하여 LSTM-attention 알고리즘으로 학습하고 적절한 버기가 있는 소스 코드 파일을 예측한다. 제안한 모델의 성능을 평가하기 위해 Tomcat, AspectJ, Birt, Eclipse, JDT, SWT 오픈소스 프로젝트에서 베이스라인(DNNLoc)과 성능을 비교하였으며, 제안한 모델이 더 좋은 성능을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-035,
+  title     = {버그 로컬라이제이션에 Top-K 코드 유사성 적용},
+  author    = {김언태 and 송지용 and 양근석},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {161--168},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-035.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

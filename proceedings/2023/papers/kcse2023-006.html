@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>순환 신경망 기반 소프트웨어 신뢰성 추정 모델의 정확성 및 안정성 비교 분석 | KCSE 2023</title>
+<meta name="description" content="순환 신경망 기반 소프트웨어 신뢰성 추정 관련 기존 연구들은 동일한 조건에서 하나의 모델을 생성하고 그 모델의 정확성을 평가하였다. 하지만 순환 신경망은 인공 신경망의 무작위적 특성으로 인해 같은 조건에서도 모델의 훈련 결과가 다르게 나타날 수 있으며 이는 부정확한 소프트웨어 신뢰성 추정을 초래할 수 있다. 따라서 본 논문에서는 어떤 순환 신경망이 소프트웨어 신뢰성을 더 안정적이고 정확하게 추정하는지 비교 분석하고 그 결과를 제시한다. 이를 위해 3개의 대표적인 순환 신경망을 이용하여 8개의 실제 프로젝트에서 소프트웨어 신뢰성을 추">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-006.html">
+<meta name="citation_title" content="순환 신경망 기반 소프트웨어 신뢰성 추정 모델의 정확성 및 안정성 비교 분석">
+<meta name="citation_author" content="김태현">
+<meta name="citation_author_institution" content="KAIST, 국방과학연구소">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="40">
+<meta name="citation_lastpage" content="41">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-006.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-006.html">
+<meta name="citation_abstract" content="순환 신경망 기반 소프트웨어 신뢰성 추정 관련 기존 연구들은 동일한 조건에서 하나의 모델을 생성하고 그 모델의 정확성을 평가하였다. 하지만 순환 신경망은 인공 신경망의 무작위적 특성으로 인해 같은 조건에서도 모델의 훈련 결과가 다르게 나타날 수 있으며 이는 부정확한 소프트웨어 신뢰성 추정을 초래할 수 있다. 따라서 본 논문에서는 어떤 순환 신경망이 소프트웨어 신뢰성을 더 안정적이고 정확하게 추정하는지 비교 분석하고 그 결과를 제시한다. 이를 위해 3개의 대표적인 순환 신경망을 이용하여 8개의 실제 프로젝트에서 소프트웨어 신뢰성을 추정하였다. 동일한 조건에서 순환 신경망 별로 100개의 모델을 학습시키고 모델들의 추정 성능을 정확성과 안정성 측면에서 비교 분석하였다. 그 결과 Long Short Term Memory가 가장 안정되고 정확한 소프트웨어 신뢰성 추정 성능을 보임을 확인하였다. 우리는 본 논문이 더욱 안정되고 정확한 소프트웨어 신뢰성 추정 모델을 사용할 수 있도록 도움을 줄 수 있기를 기대하며 본 연구를 시작으로 모델의 정확성 외에도 안정성 분석 연구가 촉진되기를 기대한다.">
+<meta name="DC.title" content="순환 신경망 기반 소프트웨어 신뢰성 추정 모델의 정확성 및 안정성 비교 분석">
+<meta name="DC.title.alternative" content="A Comparative Analysis on Accuracy and Stability of Recurrent Neural Network-based Software Reliability Estimation Models">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 40–41쪽</p>
+<h1>순환 신경망 기반 소프트웨어 신뢰성 추정 모델의 정확성 및 안정성 비교 분석</h1>
+<p class="title-en" lang="en">A Comparative Analysis on Accuracy and Stability of Recurrent Neural Network-based Software Reliability Estimation Models</p>
+<p class="authors">김태현 <span class="aff">(KAIST, 국방과학연구소)</span>, 류덕산 <span class="aff">(전북대)</span>, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-006.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 소프트웨어 안전성, 신뢰성, 및 보안, 2023-02-09 오후 1:15-2:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>40–41</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>순환 신경망 기반 소프트웨어 신뢰성 추정 관련 기존 연구들은 동일한 조건에서 하나의 모델을 생성하고 그 모델의 정확성을 평가하였다. 하지만 순환 신경망은 인공 신경망의 무작위적 특성으로 인해 같은 조건에서도 모델의 훈련 결과가 다르게 나타날 수 있으며 이는 부정확한 소프트웨어 신뢰성 추정을 초래할 수 있다. 따라서 본 논문에서는 어떤 순환 신경망이 소프트웨어 신뢰성을 더 안정적이고 정확하게 추정하는지 비교 분석하고 그 결과를 제시한다. 이를 위해 3개의 대표적인 순환 신경망을 이용하여 8개의 실제 프로젝트에서 소프트웨어 신뢰성을 추정하였다. 동일한 조건에서 순환 신경망 별로 100개의 모델을 학습시키고 모델들의 추정 성능을 정확성과 안정성 측면에서 비교 분석하였다. 그 결과 Long Short Term Memory가 가장 안정되고 정확한 소프트웨어 신뢰성 추정 성능을 보임을 확인하였다. 우리는 본 논문이 더욱 안정되고 정확한 소프트웨어 신뢰성 추정 모델을 사용할 수 있도록 도움을 줄 수 있기를 기대하며 본 연구를 시작으로 모델의 정확성 외에도 안정성 분석 연구가 촉진되기를 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-006,
+  title     = {순환 신경망 기반 소프트웨어 신뢰성 추정 모델의 정확성 및 안정성 비교 분석},
+  author    = {김태현 and 류덕산 and 백종문},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {40--41},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-006.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

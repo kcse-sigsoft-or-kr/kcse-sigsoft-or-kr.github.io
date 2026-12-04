@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국 수어 수형소 데이터셋 구축 연구 | KCSE 2023</title>
+<meta name="description" content="본 논문은 한국 수어 연구에 있어 잘 전처리된 공개 데이터의 부재로 인해서 오는 한계점을 극복하고자, 직접 데이터 셋을 수집하고 전처리하여 수형 분류 모델을 구현한 내용을 다루었다. 데이터 셋은 Azure Kinect DK (AKD) 1대를 활용하여 수집되었으며, 국립국어원 한국수어 문법 (2021-01-15)[1]의 38p에 등재된 그림 5 &lt;표 2-4&gt; 한국수어 수형소 목록 주요 수형소(33개), 부차적 수형소(7개)에 대한 총 40가지의 수형소에 대해서 직접 데이터를 수집하고 분류하는 모델을 연구하며 구현하였다. 수집된 데이터">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-018.html">
+<meta name="citation_title" content="한국 수어 수형소 데이터셋 구축 연구">
+<meta name="citation_author" content="황순백">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="이승재">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="이한규">
+<meta name="citation_author_institution" content="ETRI">
+<meta name="citation_author" content="고영현">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="윤재현">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="조정인">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="문인규">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="조해리">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="황예준">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="인수진">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="추설하">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="유경민">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="박소연">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="황준수">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="권지우">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_author" content="조현중">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="99">
+<meta name="citation_lastpage" content="102">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-018.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-018.html">
+<meta name="citation_abstract" content="본 논문은 한국 수어 연구에 있어 잘 전처리된 공개 데이터의 부재로 인해서 오는 한계점을 극복하고자, 직접 데이터 셋을 수집하고 전처리하여 수형 분류 모델을 구현한 내용을 다루었다. 데이터 셋은 Azure Kinect DK (AKD) 1대를 활용하여 수집되었으며, 국립국어원 한국수어 문법 (2021-01-15)[1]의 38p에 등재된 그림 5 &lt;표 2-4&gt; 한국수어 수형소 목록 주요 수형소(33개), 부차적 수형소(7개)에 대한 총 40가지의 수형소에 대해서 직접 데이터를 수집하고 분류하는 모델을 연구하며 구현하였다. 수집된 데이터는 좌, 우 40가지 수형 데이터 총 2,067,000장을 수집하였으며 이 중, 310,074장을 이미지 분류에서 기본적인 CNN 구조로 안정적인 성능을 발휘하는 VGG16 모델[2]을 베이스라인 모델로 활용하여 학습 정확도 84.96%, 검증 정확도 88.03%를 발휘하는 분류 모델을 구현하였다.">
+<meta name="DC.title" content="한국 수어 수형소 데이터셋 구축 연구">
+<meta name="DC.title.alternative" content="Study on Building a Hand Shape Dataset for Korean Sign Language">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 99–102쪽</p>
+<h1>한국 수어 수형소 데이터셋 구축 연구</h1>
+<p class="title-en" lang="en">Study on Building a Hand Shape Dataset for Korean Sign Language</p>
+<p class="authors">황순백, 이승재 <span class="aff">(고려대)</span>, 이한규 <span class="aff">(ETRI)</span>, 고영현, 윤재현, 조정인, 문인규, 조해리, 황예준, 인수진, 추설하, 유경민, 박소연, 황준수, 권지우, 조현중 <span class="aff">(고려대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-018.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. AI와 SE II, 2023-02-09 오후 1:15-2:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>99–102</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 한국 수어 연구에 있어 잘 전처리된 공개 데이터의 부재로 인해서 오는 한계점을 극복하고자, 직접 데이터 셋을 수집하고 전처리하여 수형 분류 모델을 구현한 내용을 다루었다. 데이터 셋은 Azure Kinect DK (AKD) 1대를 활용하여 수집되었으며, 국립국어원 한국수어 문법 (2021-01-15)[1]의 38p에 등재된 그림 5 &lt;표 2-4&gt; 한국수어 수형소 목록 주요 수형소(33개), 부차적 수형소(7개)에 대한 총 40가지의 수형소에 대해서 직접 데이터를 수집하고 분류하는 모델을 연구하며 구현하였다. 수집된 데이터는 좌, 우 40가지 수형 데이터 총 2,067,000장을 수집하였으며 이 중, 310,074장을 이미지 분류에서 기본적인 CNN 구조로 안정적인 성능을 발휘하는 VGG16 모델[2]을 베이스라인 모델로 활용하여 학습 정확도 84.96%, 검증 정확도 88.03%를 발휘하는 분류 모델을 구현하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-018,
+  title     = {한국 수어 수형소 데이터셋 구축 연구},
+  author    = {황순백 and 이승재 and 이한규 and 고영현 and 윤재현 and 조정인 and 문인규 and 조해리 and 황예준 and 인수진 and 추설하 and 유경민 and 박소연 and 황준수 and 권지우 and 조현중},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {99--102},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-018.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

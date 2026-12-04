@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온톨로지 기반의 시나리오 명세를 지원하는 개념 프레임워크와 확장 가능 모델링 기법 | KCSE 2023</title>
+<meta name="description" content="최근 소프트웨어 및 시스템 공학 분야에서 시스템의 복잡한 동적 정보와 시스템 외부의 문맥 정보를 분석하기 위해 시나리오 기반 기법들이 적극적으로 활용되어 오고 있다. 그러나, 시나리오 명세와 모델이 표현해야 하는 구성 요소를 정의하고 언어적 가이드를 제공하는 레퍼런스 프레임워크의 부재로 인해, 시나리오 엔지니어가 시나리오 기법을 일관성있게 여러 적용 도메인에 서 활용하기 위한 체계적인 가이드라인을 제공받기 어려웠다. 따라서, 본 연구는 소프트웨어/시스템의 분석과 검증을 위해 활용되는 시나리오 기법의 개발과 시나리오 모델링을 위한 개">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-029.html">
+<meta name="citation_title" content="온톨로지 기반의 시나리오 명세를 지원하는 개념 프레임워크와 확장 가능 모델링 기법">
+<meta name="citation_author" content="백영민">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="배두환">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="131">
+<meta name="citation_lastpage" content="132">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-029.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-029.html">
+<meta name="citation_abstract" content="최근 소프트웨어 및 시스템 공학 분야에서 시스템의 복잡한 동적 정보와 시스템 외부의 문맥 정보를 분석하기 위해 시나리오 기반 기법들이 적극적으로 활용되어 오고 있다. 그러나, 시나리오 명세와 모델이 표현해야 하는 구성 요소를 정의하고 언어적 가이드를 제공하는 레퍼런스 프레임워크의 부재로 인해, 시나리오 엔지니어가 시나리오 기법을 일관성있게 여러 적용 도메인에 서 활용하기 위한 체계적인 가이드라인을 제공받기 어려웠다. 따라서, 본 연구는 소프트웨어/시스템의 분석과 검증을 위해 활용되는 시나리오 기법의 개발과 시나리오 모델링을 위한 개념적 기반 체계를 마련하고, 엔지니어가 실질적으로 시나리오 개발 에 활용할 수 있는 레퍼런스 모델링 기법을 제안하고자 한다. 이를 위해, 체계적 문헌 분석을 통해 수집한 핵심 개념들을 시나리오 변수로 개념화한 개념 시나리오 프레임워크(Conceptual Scenario Framework)를 구축하고, 모델링 언어를 포함한 확장 가능 시나리오 모델링 기법(Extensible Scenario Modeling Method)을 제안한다. 자동차 및 자율 주행 시스템 도메인의 시나리오 개발 기법과 시나리오 인스턴스를 활용해, 제안된 기법의 표현력, 적용 가능성, 확장성을 평가한다.">
+<meta name="DC.title" content="온톨로지 기반의 시나리오 명세를 지원하는 개념 프레임워크와 확장 가능 모델링 기법">
+<meta name="DC.title.alternative" content="Conceptual Framework and Extensible Modeling Method Supporting Ontology-based Scenario Specification Korea Advanced Institute of Science and Technology (KAIST)">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>박사학위논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 131–132쪽</p>
+<h1>온톨로지 기반의 시나리오 명세를 지원하는 개념 프레임워크와 확장 가능 모델링 기법</h1>
+<p class="title-en" lang="en">Conceptual Framework and Extensible Modeling Method Supporting Ontology-based Scenario Specification Korea Advanced Institute of Science and Technology (KAIST)</p>
+<p class="authors">백영민, 배두환 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-029.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>박사학위논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. 요구공학 및 모델링, 2023-02-09 오후 2:50-4:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>131–132</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 소프트웨어 및 시스템 공학 분야에서 시스템의 복잡한 동적 정보와 시스템 외부의 문맥 정보를 분석하기 위해 시나리오 기반 기법들이 적극적으로 활용되어 오고 있다. 그러나, 시나리오 명세와 모델이 표현해야 하는 구성 요소를 정의하고 언어적 가이드를 제공하는 레퍼런스 프레임워크의 부재로 인해, 시나리오 엔지니어가 시나리오 기법을 일관성있게 여러 적용 도메인에 서 활용하기 위한 체계적인 가이드라인을 제공받기 어려웠다. 따라서, 본 연구는 소프트웨어/시스템의 분석과 검증을 위해 활용되는 시나리오 기법의 개발과 시나리오 모델링을 위한 개념적 기반 체계를 마련하고, 엔지니어가 실질적으로 시나리오 개발 에 활용할 수 있는 레퍼런스 모델링 기법을 제안하고자 한다. 이를 위해, 체계적 문헌 분석을 통해 수집한 핵심 개념들을 시나리오 변수로 개념화한 개념 시나리오 프레임워크(Conceptual Scenario Framework)를 구축하고, 모델링 언어를 포함한 확장 가능 시나리오 모델링 기법(Extensible Scenario Modeling Method)을 제안한다. 자동차 및 자율 주행 시스템 도메인의 시나리오 개발 기법과 시나리오 인스턴스를 활용해, 제안된 기법의 표현력, 적용 가능성, 확장성을 평가한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-029,
+  title     = {온톨로지 기반의 시나리오 명세를 지원하는 개념 프레임워크와 확장 가능 모델링 기법},
+  author    = {백영민 and 배두환},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {131--132},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-029.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

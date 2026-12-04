@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버그 우선순위 유사성을 활용한 버그 우선순위 예측 알고리즘 | KCSE 2023</title>
+<meta name="description" content="소프트웨어의 복잡성이 증가함에 따라 버그 발생 비율이 증가하고 있다. 보통은 사용자가 버그를 발견한 후 버그 리포트를 작성한다. 그리고 개발자에게 버그 리포트가 할당되고 개발자는 프로젝트 일정과 버그의 우선순위에 따라 우선순위가 높은 버그를 먼저 해결한다. 이 과정에서 개발자는 수동으로 버그의 우선순위를 결정해야 하며, 많은 노력이 필요하다. 만약 버그 리포트의 우선순위를 자동적으로 예측할 수 있다면 개발자가 버그 우선순위를 관리하는 데 도움이 된다. 이러한 문제를 해결하기 위해 본 논문에서는 우선순위 유사성 기반 특징 추출과 LS">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-004.html">
+<meta name="citation_title" content="버그 우선순위 유사성을 활용한 버그 우선순위 예측 알고리즘">
+<meta name="citation_author" content="김언태">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_author" content="양근석">
+<meta name="citation_author_institution" content="경남대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="21">
+<meta name="citation_lastpage" content="29">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-004.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-004.html">
+<meta name="citation_abstract" content="소프트웨어의 복잡성이 증가함에 따라 버그 발생 비율이 증가하고 있다. 보통은 사용자가 버그를 발견한 후 버그 리포트를 작성한다. 그리고 개발자에게 버그 리포트가 할당되고 개발자는 프로젝트 일정과 버그의 우선순위에 따라 우선순위가 높은 버그를 먼저 해결한다. 이 과정에서 개발자는 수동으로 버그의 우선순위를 결정해야 하며, 많은 노력이 필요하다. 만약 버그 리포트의 우선순위를 자동적으로 예측할 수 있다면 개발자가 버그 우선순위를 관리하는 데 도움이 된다. 이러한 문제를 해결하기 위해 본 논문에서는 우선순위 유사성 기반 특징 추출과 LSTM-Attention 알고리즘을 사용하여 버그 리포트의 우선순위를 예측한다. 먼저 버그 저장소로부터 버그 리포트를 추출하고 전처리를 진행한다. 다음으로 우선순위 유사성 기반 특징을 추출한다. 추출한 특징은 LSTM에서 입력이되고 LSTM의 출력은 Attention 알고리즘에 적용되어 버그 리포트의 우선순위를 예측한다. 제안된 모델의 성능을 평가하기 위해 Eclipse, Mozilla 프로젝트를 사용하여 베이스라인(NB, Random Forest, Decision Tree, SVM, CNN, LSTM, CNN-LSTM)과 비교하고 Precision, Recall, F-measure 및 Accuracy를 사용하여 평가를 수행한다. 제안된 모델은 Eclipse에서 약 83.56%, Mozilla에서 약 92.01%의 성능을 보였다. 또한 제안한 모델과 베이스라인간 비교에서 Eclipse는 약 35.79%, Mozilla는 약 43.81%의 개선을 보였고 통계적으로도 유의미한 차이를 보였다.">
+<meta name="DC.title" content="버그 우선순위 유사성을 활용한 버그 우선순위 예측 알고리즘">
+<meta name="DC.title.alternative" content="Bug Priority Prediction Algorithm Using Bug Priority Similarity">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 21–29쪽</p>
+<h1>버그 우선순위 유사성을 활용한 버그 우선순위 예측 알고리즘</h1>
+<p class="title-en" lang="en">Bug Priority Prediction Algorithm Using Bug Priority Similarity</p>
+<p class="authors">김언태, 양근석 <span class="aff">(경남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-004.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. 결함 위치 추정 및 결함 예측 II, 2023-02-09 오전 10:50-11:55, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>21–29</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어의 복잡성이 증가함에 따라 버그 발생 비율이 증가하고 있다. 보통은 사용자가 버그를 발견한 후 버그 리포트를 작성한다. 그리고 개발자에게 버그 리포트가 할당되고 개발자는 프로젝트 일정과 버그의 우선순위에 따라 우선순위가 높은 버그를 먼저 해결한다. 이 과정에서 개발자는 수동으로 버그의 우선순위를 결정해야 하며, 많은 노력이 필요하다. 만약 버그 리포트의 우선순위를 자동적으로 예측할 수 있다면 개발자가 버그 우선순위를 관리하는 데 도움이 된다. 이러한 문제를 해결하기 위해 본 논문에서는 우선순위 유사성 기반 특징 추출과 LSTM-Attention 알고리즘을 사용하여 버그 리포트의 우선순위를 예측한다. 먼저 버그 저장소로부터 버그 리포트를 추출하고 전처리를 진행한다. 다음으로 우선순위 유사성 기반 특징을 추출한다. 추출한 특징은 LSTM에서 입력이되고 LSTM의 출력은 Attention 알고리즘에 적용되어 버그 리포트의 우선순위를 예측한다. 제안된 모델의 성능을 평가하기 위해 Eclipse, Mozilla 프로젝트를 사용하여 베이스라인(NB, Random Forest, Decision Tree, SVM, CNN, LSTM, CNN-LSTM)과 비교하고 Precision, Recall, F-measure 및 Accuracy를 사용하여 평가를 수행한다. 제안된 모델은 Eclipse에서 약 83.56%, Mozilla에서 약 92.01%의 성능을 보였다. 또한 제안한 모델과 베이스라인간 비교에서 Eclipse는 약 35.79%, Mozilla는 약 43.81%의 개선을 보였고 통계적으로도 유의미한 차이를 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-004,
+  title     = {버그 우선순위 유사성을 활용한 버그 우선순위 예측 알고리즘},
+  author    = {김언태 and 양근석},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {21--29},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-004.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

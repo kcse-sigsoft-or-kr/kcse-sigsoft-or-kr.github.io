@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>효율적인 사이버 물리 시스템 목표 검증을 위한 모방 학습을 사용한 데이터 기반 환경 모델 생성 | KCSE 2023</title>
+<meta name="description" content="본 박사 학위 논문은 사이버 물리 시스템의 행동을 제어하는 소프트웨어 컨트롤러의 효율적인 시뮬레이션 기반 검증을 위한 가상 환경 모델 생성 기법을 제안한다. 이 기법은 실제 환경의 행동을 모방하는 가상 환경 모델을 모방 학습과 사이버 물리 시스템의 소량의 필드 운행 테스트 로그 데이터를 사용하여 생성한다. 구체적으로 본 박사 학위 논문은 1) 환경 모델링에 대한 체계적이고 포괄적인 조사, 2) 사이버 물리 시스템 목표 검증의 정형적 프레임워크와 환경 모델 생성 문제 정의, 3) 모방 학습을 이용한 데이터 기반 환경 모델 생성 기법,">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-030.html">
+<meta name="citation_title" content="효율적인 사이버 물리 시스템 목표 검증을 위한 모방 학습을 사용한 데이터 기반 환경 모델 생성">
+<meta name="citation_author" content="신용준">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="배두환">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="133">
+<meta name="citation_lastpage" content="134">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-030.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-030.html">
+<meta name="citation_abstract" content="본 박사 학위 논문은 사이버 물리 시스템의 행동을 제어하는 소프트웨어 컨트롤러의 효율적인 시뮬레이션 기반 검증을 위한 가상 환경 모델 생성 기법을 제안한다. 이 기법은 실제 환경의 행동을 모방하는 가상 환경 모델을 모방 학습과 사이버 물리 시스템의 소량의 필드 운행 테스트 로그 데이터를 사용하여 생성한다. 구체적으로 본 박사 학위 논문은 1) 환경 모델링에 대한 체계적이고 포괄적인 조사, 2) 사이버 물리 시스템 목표 검증의 정형적 프레임워크와 환경 모델 생성 문제 정의, 3) 모방 학습을 이용한 데이터 기반 환경 모델 생성 기법, 그리고 4) 자율 주행 시스템의 목표 검증 사례에 기반한 실험적 평가 및 재사용 가능한 데이터셋을 제공한다. 연구 결과는 본 기법이 사이버 물리 시스템 목표 검증을 위해 정확한 가상 환경 모델을 소량의 필드 운행 테스트 로그 데이터로부터 자동 생성할 수 있음을 보인다. 이로써 사이버 물리 시스템 소프트웨어 엔지니어는 물리 환경에 대한 지식이 부족하더라도 정확한 가상 환경 모델을 자동으로 얻을 수 있고, 컨트롤러를 시뮬레이션에 기반해 효율적으로 검증할 수 있다.">
+<meta name="DC.title" content="효율적인 사이버 물리 시스템 목표 검증을 위한 모방 학습을 사용한 데이터 기반 환경 모델 생성">
+<meta name="DC.title.alternative" content="Data-Driven Environment Model Generation Using Imitation Learning For Efficient Cyber-Physical System Goal Verification">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>박사학위논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 133–134쪽</p>
+<h1>효율적인 사이버 물리 시스템 목표 검증을 위한 모방 학습을 사용한 데이터 기반 환경 모델 생성</h1>
+<p class="title-en" lang="en">Data-Driven Environment Model Generation Using Imitation Learning For Efficient Cyber-Physical System Goal Verification</p>
+<p class="authors">신용준, 배두환 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-030.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>박사학위논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. SW 검증 및 테스팅, 2023-02-10 오전 9:30-11:15, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>133–134</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 박사 학위 논문은 사이버 물리 시스템의 행동을 제어하는 소프트웨어 컨트롤러의 효율적인 시뮬레이션 기반 검증을 위한 가상 환경 모델 생성 기법을 제안한다. 이 기법은 실제 환경의 행동을 모방하는 가상 환경 모델을 모방 학습과 사이버 물리 시스템의 소량의 필드 운행 테스트 로그 데이터를 사용하여 생성한다. 구체적으로 본 박사 학위 논문은 1) 환경 모델링에 대한 체계적이고 포괄적인 조사, 2) 사이버 물리 시스템 목표 검증의 정형적 프레임워크와 환경 모델 생성 문제 정의, 3) 모방 학습을 이용한 데이터 기반 환경 모델 생성 기법, 그리고 4) 자율 주행 시스템의 목표 검증 사례에 기반한 실험적 평가 및 재사용 가능한 데이터셋을 제공한다. 연구 결과는 본 기법이 사이버 물리 시스템 목표 검증을 위해 정확한 가상 환경 모델을 소량의 필드 운행 테스트 로그 데이터로부터 자동 생성할 수 있음을 보인다. 이로써 사이버 물리 시스템 소프트웨어 엔지니어는 물리 환경에 대한 지식이 부족하더라도 정확한 가상 환경 모델을 자동으로 얻을 수 있고, 컨트롤러를 시뮬레이션에 기반해 효율적으로 검증할 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-030,
+  title     = {효율적인 사이버 물리 시스템 목표 검증을 위한 모방 학습을 사용한 데이터 기반 환경 모델 생성},
+  author    = {신용준 and 배두환},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {133--134},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-030.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

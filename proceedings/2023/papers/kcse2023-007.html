@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>비전기반 자율주행시스템에서 랜덤 섭동 적대적 공격을 이용한 회귀 모델의 견고성 분석 | KCSE 2023</title>
+<meta name="description" content="End-to-End deep neural network models have been used to automate the driving task, especially in vision-based autonomous driving systems. Although deep learning models have achieved high performance in real-world applications like autonomous driving systems, they are susceptible to minor perturbatio">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-007.html">
+<meta name="citation_title" content="비전기반 자율주행시스템에서 랜덤 섭동 적대적 공격을 이용한 회귀 모델의 견고성 분석">
+<meta name="citation_author" content="만주르 후세인">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="김경민">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="가나 에네비시">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="홍장의">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="42">
+<meta name="citation_lastpage" content="47">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-007.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-007.html">
+<meta name="citation_abstract" content="End-to-End deep neural network models have been used to automate the driving task, especially in vision-based autonomous driving systems. Although deep learning models have achieved high performance in real-world applications like autonomous driving systems, they are susceptible to minor perturbation in input data. Additionally, these models suffer from a lack of robustness against such adversarial attacks, which is critical for the safety of the autonomous driving system. The existing studies have mainly focused on the adversarial attack against neural networks and their defense techniques for classification tasks. However, the impact of the adversarial attacks on the robustness of regression models remained understudied even though they are used in various safety-critical applications. Therefore, this study proposes two random perturbations-based untargeted adversarial attacks against vision-based end-to-end autonomous driving systems. The autonomous driving system under this study uses a regression model that directly maps the input image frame from the camera sensor into driving parameters such as steering angles. To analyze the impact of these adversarial attacks on the robustness of the deep neural network model, we present a metric that considers deviation in steering angles. The success rate of adversarial attacks is determined by comparing the deviation in steering angle against the set threshold. Our experimental results showed that the success rate of medium-level and the strong-level adversarial attack was greater than 80%. We evaluated our approach&#x27;s performance using NVIDIA&#x27;s state-of-the-art self-driving car model in the Udacity self-driving car simulator.">
+<meta name="DC.title" content="비전기반 자율주행시스템에서 랜덤 섭동 적대적 공격을 이용한 회귀 모델의 견고성 분석">
+<meta name="DC.title.alternative" content="Analyzing Robustness of Regression Model using Random Perturbation Adversarial Attacks in Vision-based Autonomous Driving Systems">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 42–47쪽</p>
+<h1>비전기반 자율주행시스템에서 랜덤 섭동 적대적 공격을 이용한 회귀 모델의 견고성 분석</h1>
+<p class="title-en" lang="en">Analyzing Robustness of Regression Model using Random Perturbation Adversarial Attacks in Vision-based Autonomous Driving Systems</p>
+<p class="authors">만주르 후세인, 김경민, 가나 에네비시, 홍장의 <span class="aff">(충북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-007.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 소프트웨어 안전성, 신뢰성, 및 보안, 2023-02-09 오후 1:15-2:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>42–47</dd></div>
+</dl>
+
+<section class="abs" lang="en"><h2>Abstract</h2><p>End-to-End deep neural network models have been used to automate the driving task, especially in vision-based autonomous driving systems. Although deep learning models have achieved high performance in real-world applications like autonomous driving systems, they are susceptible to minor perturbation in input data. Additionally, these models suffer from a lack of robustness against such adversarial attacks, which is critical for the safety of the autonomous driving system. The existing studies have mainly focused on the adversarial attack against neural networks and their defense techniques for classification tasks. However, the impact of the adversarial attacks on the robustness of regression models remained understudied even though they are used in various safety-critical applications. Therefore, this study proposes two random perturbations-based untargeted adversarial attacks against vision-based end-to-end autonomous driving systems. The autonomous driving system under this study uses a regression model that directly maps the input image frame from the camera sensor into driving parameters such as steering angles. To analyze the impact of these adversarial attacks on the robustness of the deep neural network model, we present a metric that considers deviation in steering angles. The success rate of adversarial attacks is determined by comparing the deviation in steering angle against the set threshold. Our experimental results showed that the success rate of medium-level and the strong-level adversarial attack was greater than 80%. We evaluated our approach&#x27;s performance using NVIDIA&#x27;s state-of-the-art self-driving car model in the Udacity self-driving car simulator.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-007,
+  title     = {비전기반 자율주행시스템에서 랜덤 섭동 적대적 공격을 이용한 회귀 모델의 견고성 분석},
+  author    = {만주르 후세인 and 김경민 and 가나 에네비시 and 홍장의},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {42--47},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-007.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

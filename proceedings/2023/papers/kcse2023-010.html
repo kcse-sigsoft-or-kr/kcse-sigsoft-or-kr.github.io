@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>웹 서비스 QoS 랭킹을 위한 그래프 컨볼루션 기반 협력 필터링 | KCSE 2023</title>
+<meta name="description" content="Quality of Service (QoS)에기반한웹서비스추천은사용자의개인화추천을위해중요하다. 웹서비스추천을위한 Collaborative Filtering 연구가활발하게이루어지고있다. 그래프컨볼루션기반협업필터링은전파된이웃정보를활용하여사용자와서비스정보를업데이트할수있으며, 웹서비스의QoS 랭킹에적용된사례가없다. 본연구의목표는그래프구조의고차연결성을활용하는것이QoS 추천성능향상에효과적인지확인하는것이다. 이를위해QoS 데이터를사용자-서비스그래프로구성하여그래프컨볼루션기반협력필터링을이용한다. 실험결과QoS 데이터셋에서그래프컨볼루션기반협력필터링을">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-010.html">
+<meta name="citation_title" content="웹 서비스 QoS 랭킹을 위한 그래프 컨볼루션 기반 협력 필터링">
+<meta name="citation_author" content="최정환">
+<meta name="citation_author_institution" content="연세대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="58">
+<meta name="citation_lastpage" content="67">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-010.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-010.html">
+<meta name="citation_abstract" content="Quality of Service (QoS)에기반한웹서비스추천은사용자의개인화추천을위해중요하다. 웹서비스추천을위한 Collaborative Filtering 연구가활발하게이루어지고있다. 그래프컨볼루션기반협업필터링은전파된이웃정보를활용하여사용자와서비스정보를업데이트할수있으며, 웹서비스의QoS 랭킹에적용된사례가없다. 본연구의목표는그래프구조의고차연결성을활용하는것이QoS 추천성능향상에효과적인지확인하는것이다. 이를위해QoS 데이터를사용자-서비스그래프로구성하여그래프컨볼루션기반협력필터링을이용한다. 실험결과QoS 데이터셋에서그래프컨볼루션기반협력필터링을이용하는것이협력필터링의성능을향상시키며warm-start와cold-start 환경에서모두더높은추천성능을보인다. 이처럼그래프구조를사용하는것이QoS 랭킹기반추천을향상시키므로보다효과적인웹서비스의개인화추천을기대할수있다.">
+<meta name="DC.title" content="웹 서비스 QoS 랭킹을 위한 그래프 컨볼루션 기반 협력 필터링">
+<meta name="DC.title.alternative" content="Graph Convolution-based Collaborative Filtering for Web Service QoS Ranking">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 58–67쪽</p>
+<h1>웹 서비스 QoS 랭킹을 위한 그래프 컨볼루션 기반 협력 필터링</h1>
+<p class="title-en" lang="en">Graph Convolution-based Collaborative Filtering for Web Service QoS Ranking</p>
+<p class="authors">최정환 <span class="aff">(연세대)</span>, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-010.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 품질관리, 2023-02-09 오후 2:50-4:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>58–67</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>Quality of Service (QoS)에기반한웹서비스추천은사용자의개인화추천을위해중요하다. 웹서비스추천을위한 Collaborative Filtering 연구가활발하게이루어지고있다. 그래프컨볼루션기반협업필터링은전파된이웃정보를활용하여사용자와서비스정보를업데이트할수있으며, 웹서비스의QoS 랭킹에적용된사례가없다. 본연구의목표는그래프구조의고차연결성을활용하는것이QoS 추천성능향상에효과적인지확인하는것이다. 이를위해QoS 데이터를사용자-서비스그래프로구성하여그래프컨볼루션기반협력필터링을이용한다. 실험결과QoS 데이터셋에서그래프컨볼루션기반협력필터링을이용하는것이협력필터링의성능을향상시키며warm-start와cold-start 환경에서모두더높은추천성능을보인다. 이처럼그래프구조를사용하는것이QoS 랭킹기반추천을향상시키므로보다효과적인웹서비스의개인화추천을기대할수있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-010,
+  title     = {웹 서비스 QoS 랭킹을 위한 그래프 컨볼루션 기반 협력 필터링},
+  author    = {최정환 and 류덕산},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {58--67},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-010.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

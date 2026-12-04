@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>딥러닝을 활용한 황반부 망막전막 영역 투사 및 그 활용 | KCSE 2023</title>
+<meta name="description" content="황반부 망막전막(Epiretinal membrane)은 망막의 내경계막 표면에 무혈관성 섬유세포막이 형성되는 질환으로, 섬유세포막이 수축하여 망막주름이나 견인을 발생시키고 황반부종을 일으키면서 시력을 손상시키는 질환이다. 이러한 망막전막 정확한 위치와 정도는 OCT 이미지를 통해 알 수 있지만, 시간이 많이 소요되는 작업으로, 여러 OCT기기에서는 황반부의 두께를 기반으로 망막전막이 분포할 가능성이 높은 부위를 평면으로 시각화 하여 표시해 주고 있다. 하지만 이것은 실제 망막전막의 범위를 정확하게 표시하지 못하며, 망막전막이 끊어지">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-008.html">
+<meta name="citation_title" content="딥러닝을 활용한 황반부 망막전막 영역 투사 및 그 활용">
+<meta name="citation_author" content="백승주">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="조재훈">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이웅섭">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="김진현">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="한용섭">
+<meta name="citation_author_institution" content="창원경상대병원">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="48">
+<meta name="citation_lastpage" content="55">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-008.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-008.html">
+<meta name="citation_abstract" content="황반부 망막전막(Epiretinal membrane)은 망막의 내경계막 표면에 무혈관성 섬유세포막이 형성되는 질환으로, 섬유세포막이 수축하여 망막주름이나 견인을 발생시키고 황반부종을 일으키면서 시력을 손상시키는 질환이다. 이러한 망막전막 정확한 위치와 정도는 OCT 이미지를 통해 알 수 있지만, 시간이 많이 소요되는 작업으로, 여러 OCT기기에서는 황반부의 두께를 기반으로 망막전막이 분포할 가능성이 높은 부위를 평면으로 시각화 하여 표시해 주고 있다. 하지만 이것은 실제 망막전막의 범위를 정확하게 표시하지 못하며, 망막전막이 끊어지거나 없는 부위가 있더라도 망막이 두꺼워져 있으면 망막전막이 존재하는 것과 같은 양상으로 표시될 수 있다. 이러한 점은 환자를 진료하고 경과관찰 하거나 외과적 수술을 시행하기 위한 준비 및 실제 수술에 있어서 어려움을 유발할 수 있다. 본 연구에서는 딥러닝을 사용하여 OCT 이미지 내 망막전막을 탐지하고, 탐지결과를 종합한다. 또한 종합한 결과를 바탕으로 하나의 이미지에 망막전막 투사기법들과 정량화를 통해 망막전막 진단 보조 데이터 제작 과정을 소개한다. 진단 보조 데이터를 통해 수동적 진단의 비용을 대폭 줄일 수 있고, 망막전막 정보를 보다 직관적으로 얻어 수술 시에 집도의의 부담을 줄일 수 있다.">
+<meta name="DC.title" content="딥러닝을 활용한 황반부 망막전막 영역 투사 및 그 활용">
+<meta name="DC.title.alternative" content="Projection of the epiretinal membrane region using deep learning and its application">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 48–55쪽</p>
+<h1>딥러닝을 활용한 황반부 망막전막 영역 투사 및 그 활용</h1>
+<p class="title-en" lang="en">Projection of the epiretinal membrane region using deep learning and its application</p>
+<p class="authors">백승주, 조재훈, 이웅섭, 김진현 <span class="aff">(경상국립대)</span>, 한용섭 <span class="aff">(창원경상대병원)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-008.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. AI와 SE II, 2023-02-09 오후 1:15-2:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>48–55</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>황반부 망막전막(Epiretinal membrane)은 망막의 내경계막 표면에 무혈관성 섬유세포막이 형성되는 질환으로, 섬유세포막이 수축하여 망막주름이나 견인을 발생시키고 황반부종을 일으키면서 시력을 손상시키는 질환이다. 이러한 망막전막 정확한 위치와 정도는 OCT 이미지를 통해 알 수 있지만, 시간이 많이 소요되는 작업으로, 여러 OCT기기에서는 황반부의 두께를 기반으로 망막전막이 분포할 가능성이 높은 부위를 평면으로 시각화 하여 표시해 주고 있다. 하지만 이것은 실제 망막전막의 범위를 정확하게 표시하지 못하며, 망막전막이 끊어지거나 없는 부위가 있더라도 망막이 두꺼워져 있으면 망막전막이 존재하는 것과 같은 양상으로 표시될 수 있다. 이러한 점은 환자를 진료하고 경과관찰 하거나 외과적 수술을 시행하기 위한 준비 및 실제 수술에 있어서 어려움을 유발할 수 있다. 본 연구에서는 딥러닝을 사용하여 OCT 이미지 내 망막전막을 탐지하고, 탐지결과를 종합한다. 또한 종합한 결과를 바탕으로 하나의 이미지에 망막전막 투사기법들과 정량화를 통해 망막전막 진단 보조 데이터 제작 과정을 소개한다. 진단 보조 데이터를 통해 수동적 진단의 비용을 대폭 줄일 수 있고, 망막전막 정보를 보다 직관적으로 얻어 수술 시에 집도의의 부담을 줄일 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-008,
+  title     = {딥러닝을 활용한 황반부 망막전막 영역 투사 및 그 활용},
+  author    = {백승주 and 조재훈 and 이웅섭 and 김진현 and 한용섭},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {48--55},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-008.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

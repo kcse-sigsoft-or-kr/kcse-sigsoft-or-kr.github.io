@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IoT 기능 시험에서 공용성 가변성 시험항목 추출을 위한 프레임워크 설계에 관한 연구 | KCSE 2023</title>
+<meta name="description" content="현재 시중에는 사물인터넷(IoT: Internet of Things) 기능을 보유한 가전제품들이 많이 판매되고 있으나, IoT 기능에 대한 시험은 거의 없는 실정이다. 특히 기존의 시험체계에서는 IoT 기능을 적용한 가전제품들에 대해 IoT 시험항목이 마련되어 있지 않기 때문에 제품을 제조하는 제조사의 경우에는 결함이 발생하더라도 원인을 쉽게 찾기가 어려우며, 시험기관의 경우에도 IoT와 관련한 시험항목 선정 및 방법의 부재로 올바른 성능수행에 제약이 있다. 따라서 본 논문에서는 IoT 기능을 보유한 냉장 제품, 에어컨 제품, 세탁">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-028.html">
+<meta name="citation_title" content="IoT 기능 시험에서 공용성 가변성 시험항목 추출을 위한 프레임워크 설계에 관한 연구">
+<meta name="citation_author" content="조경록">
+<meta name="citation_author_institution" content="안동대">
+<meta name="citation_author" content="김재경">
+<meta name="citation_author_institution" content="안동대">
+<meta name="citation_author" content="이은서">
+<meta name="citation_author_institution" content="안동대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="129">
+<meta name="citation_lastpage" content="130">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-028.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-028.html">
+<meta name="citation_abstract" content="현재 시중에는 사물인터넷(IoT: Internet of Things) 기능을 보유한 가전제품들이 많이 판매되고 있으나, IoT 기능에 대한 시험은 거의 없는 실정이다. 특히 기존의 시험체계에서는 IoT 기능을 적용한 가전제품들에 대해 IoT 시험항목이 마련되어 있지 않기 때문에 제품을 제조하는 제조사의 경우에는 결함이 발생하더라도 원인을 쉽게 찾기가 어려우며, 시험기관의 경우에도 IoT와 관련한 시험항목 선정 및 방법의 부재로 올바른 성능수행에 제약이 있다. 따라서 본 논문에서는 IoT 기능을 보유한 냉장 제품, 에어컨 제품, 세탁 제품 등에 대해 성능시험 프로세스에서 제품결함을 찾아낸다. 그리고 그 원인을 식별할 수 있도록 IoT 기능 시험에서 공용성과 가변성으로 시험항목을 추출하기 위한 프레임워크를 설계하고, 이를 이용한 시험항목 관리방안을 제안한다. 제안하는 연구를 통해 가전제품을 제조하는 제조사 및 시험험기관은 이들 가전제품에 대한 성능시험이 가능하며 제품의 완성도를 높이고 신뢰성을 확보할 수 있다.">
+<meta name="DC.title" content="IoT 기능 시험에서 공용성 가변성 시험항목 추출을 위한 프레임워크 설계에 관한 연구">
+<meta name="DC.title.alternative" content="A Study on the Design of the Framework for the Extraction of Commonality and Variability Test Items in IoT Functional Test">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>박사학위논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 129–130쪽</p>
+<h1>IoT 기능 시험에서 공용성 가변성 시험항목 추출을 위한 프레임워크 설계에 관한 연구</h1>
+<p class="title-en" lang="en">A Study on the Design of the Framework for the Extraction of Commonality and Variability Test Items in IoT Functional Test</p>
+<p class="authors">조경록, 김재경, 이은서 <span class="aff">(안동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-028.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>박사학위논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. 제품라인 및 재공학, 2023-02-09 오전 10:50-11:55, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>129–130</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현재 시중에는 사물인터넷(IoT: Internet of Things) 기능을 보유한 가전제품들이 많이 판매되고 있으나, IoT 기능에 대한 시험은 거의 없는 실정이다. 특히 기존의 시험체계에서는 IoT 기능을 적용한 가전제품들에 대해 IoT 시험항목이 마련되어 있지 않기 때문에 제품을 제조하는 제조사의 경우에는 결함이 발생하더라도 원인을 쉽게 찾기가 어려우며, 시험기관의 경우에도 IoT와 관련한 시험항목 선정 및 방법의 부재로 올바른 성능수행에 제약이 있다. 따라서 본 논문에서는 IoT 기능을 보유한 냉장 제품, 에어컨 제품, 세탁 제품 등에 대해 성능시험 프로세스에서 제품결함을 찾아낸다. 그리고 그 원인을 식별할 수 있도록 IoT 기능 시험에서 공용성과 가변성으로 시험항목을 추출하기 위한 프레임워크를 설계하고, 이를 이용한 시험항목 관리방안을 제안한다. 제안하는 연구를 통해 가전제품을 제조하는 제조사 및 시험험기관은 이들 가전제품에 대한 성능시험이 가능하며 제품의 완성도를 높이고 신뢰성을 확보할 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-028,
+  title     = {IoT 기능 시험에서 공용성 가변성 시험항목 추출을 위한 프레임워크 설계에 관한 연구},
+  author    = {조경록 and 김재경 and 이은서},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {129--130},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-028.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

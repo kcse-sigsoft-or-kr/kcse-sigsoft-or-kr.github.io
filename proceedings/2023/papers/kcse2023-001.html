@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediaPipe 기반 LSTM-Autoencoder 근감소증 보행 이상 탐지 및 Markerless 시스템의 탐지 정확도 향상을 위한 요구 사항 | KCSE 2023</title>
+<meta name="description" content="MediaPipe는 인공지능 학습을 통한 인간 자세 예측(Human Pose Estimation) 기술로, 이미지나 영상으로 사람의 몸, 얼굴, 손가락 등의 위치 및 움직임을 예측한다. 최근 MediaPipe는 정형외과 분야에 적용되어 보행과 질환 간의 명확한 상관관계를 찾기 위한 많은 연구가 진행되고 있다. 본 논문은 LSTM-Autoencoder 모델과 이상탐지 기법을 활용한 근감소증 탐지 방법 및 그 결과를 제공한다. 본 연구에서 제안하는 이상탐지 기법은 약 97%의 정확도로 근감소증 환자 64명 중 62명에 대해 이상치를 탐">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-001.html">
+<meta name="citation_title" content="MediaPipe 기반 LSTM-Autoencoder 근감소증 보행 이상 탐지 및 Markerless 시스템의 탐지 정확도 향상을 위한 요구 사항">
+<meta name="citation_author" content="윤혜린">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="류승재">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="조은아">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="유준일">
+<meta name="citation_author_institution" content="경상국립대병원">
+<meta name="citation_author" content="김진현">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="1">
+<meta name="citation_lastpage" content="9">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-001.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-001.html">
+<meta name="citation_abstract" content="MediaPipe는 인공지능 학습을 통한 인간 자세 예측(Human Pose Estimation) 기술로, 이미지나 영상으로 사람의 몸, 얼굴, 손가락 등의 위치 및 움직임을 예측한다. 최근 MediaPipe는 정형외과 분야에 적용되어 보행과 질환 간의 명확한 상관관계를 찾기 위한 많은 연구가 진행되고 있다. 본 논문은 LSTM-Autoencoder 모델과 이상탐지 기법을 활용한 근감소증 탐지 방법 및 그 결과를 제공한다. 본 연구에서 제안하는 이상탐지 기법은 약 97%의 정확도로 근감소증 환자 64명 중 62명에 대해 이상치를 탐지하며, 근감소증 환자에 대한 부위별 이상탐지 민감도를 비교한다. 또한, MediaPipe로 데이터를 얻는 과정에서 발견한 인식 정확도에 영향을 주는 프레임 불균형, 옷, 배경의 환경적 요소 3가지와 그 해결방안을 제시한다. 본 논문이 시도한 기술은 더 많은 영상 데이터를 활용하여 이상탐지 모델의 정확도를 향상할 수 있으며, 나아가 근감소증뿐만 아니라 다른 근골격계 질환에도 적용해 볼 수 있을 것으로 기대한다.">
+<meta name="DC.title" content="MediaPipe 기반 LSTM-Autoencoder 근감소증 보행 이상 탐지 및 Markerless 시스템의 탐지 정확도 향상을 위한 요구 사항">
+<meta name="DC.title.alternative" content="MediaPipe-based LSTM-Autoencoder for Sarcopenia Gait Anomaly Detection and Requirements for Improving the Detection Accuracy of Markerless System">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 1–9쪽</p>
+<h1>MediaPipe 기반 LSTM-Autoencoder 근감소증 보행 이상 탐지 및 Markerless 시스템의 탐지 정확도 향상을 위한 요구 사항</h1>
+<p class="title-en" lang="en">MediaPipe-based LSTM-Autoencoder for Sarcopenia Gait Anomaly Detection and Requirements for Improving the Detection Accuracy of Markerless System</p>
+<p class="authors">윤혜린, 류승재, 조은아 <span class="aff">(경상국립대)</span>, 유준일 <span class="aff">(경상국립대병원)</span>, 김진현 <span class="aff">(경상국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-001.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. AI와 SE I, 2023-02-09 오전 9:30-10:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>1–9</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>MediaPipe는 인공지능 학습을 통한 인간 자세 예측(Human Pose Estimation) 기술로, 이미지나 영상으로 사람의 몸, 얼굴, 손가락 등의 위치 및 움직임을 예측한다. 최근 MediaPipe는 정형외과 분야에 적용되어 보행과 질환 간의 명확한 상관관계를 찾기 위한 많은 연구가 진행되고 있다. 본 논문은 LSTM-Autoencoder 모델과 이상탐지 기법을 활용한 근감소증 탐지 방법 및 그 결과를 제공한다. 본 연구에서 제안하는 이상탐지 기법은 약 97%의 정확도로 근감소증 환자 64명 중 62명에 대해 이상치를 탐지하며, 근감소증 환자에 대한 부위별 이상탐지 민감도를 비교한다. 또한, MediaPipe로 데이터를 얻는 과정에서 발견한 인식 정확도에 영향을 주는 프레임 불균형, 옷, 배경의 환경적 요소 3가지와 그 해결방안을 제시한다. 본 논문이 시도한 기술은 더 많은 영상 데이터를 활용하여 이상탐지 모델의 정확도를 향상할 수 있으며, 나아가 근감소증뿐만 아니라 다른 근골격계 질환에도 적용해 볼 수 있을 것으로 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-001,
+  title     = {MediaPipe 기반 LSTM-Autoencoder 근감소증 보행 이상 탐지 및 Markerless 시스템의 탐지 정확도 향상을 위한 요구 사항},
+  author    = {윤혜린 and 류승재 and 조은아 and 유준일 and 김진현},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {1--9},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-001.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

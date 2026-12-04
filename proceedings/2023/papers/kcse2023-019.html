@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이슈 보고서 분류를 위한 멀티모달 딥러닝 모델 | KCSE 2023</title>
+<meta name="description" content="이슈 보고서는 오픈소스 소프트웨어를 개발하고 지속적인 유지 관리를 위한 유용한 자료이다. 그러나, 하루에 수백 건씩 쌓이는 이슈 보고서를 체계적으로 분류하는 작업은 쉽지 않다. 과거에 이슈 보고서를 자동으로 분류하는 기법들이 연구되어 왔다. 그러나 이러한 기법들은 제목이나 본문 내용 등 텍스트 기반의 단일모달(Unimodal) 모델을 적용하는 제약점을 가진다. 본 연구는 이슈 보고서에 이미지와 코드 첨부가 된다는 점에 착안하여, 멀티모달(Multimodal) 모델 기반의 이슈 보고서 분류 모델을 제안한다. 제안 모델은 기존 모델과 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-019.html">
+<meta name="citation_title" content="이슈 보고서 분류를 위한 멀티모달 딥러닝 모델">
+<meta name="citation_author" content="곽창원">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_author" content="정필수">
+<meta name="citation_author_institution" content="경상국립대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="103">
+<meta name="citation_lastpage" content="106">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-019.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-019.html">
+<meta name="citation_abstract" content="이슈 보고서는 오픈소스 소프트웨어를 개발하고 지속적인 유지 관리를 위한 유용한 자료이다. 그러나, 하루에 수백 건씩 쌓이는 이슈 보고서를 체계적으로 분류하는 작업은 쉽지 않다. 과거에 이슈 보고서를 자동으로 분류하는 기법들이 연구되어 왔다. 그러나 이러한 기법들은 제목이나 본문 내용 등 텍스트 기반의 단일모달(Unimodal) 모델을 적용하는 제약점을 가진다. 본 연구는 이슈 보고서에 이미지와 코드 첨부가 된다는 점에 착안하여, 멀티모달(Multimodal) 모델 기반의 이슈 보고서 분류 모델을 제안한다. 제안 모델은 기존 모델과 달리 텍스트 모달리티와 더불어 이미지 및 코드 모달리티를 함께 사용한다. 성능 평가를 위해, 텍스트 기반 단일모달 모델과 제안 모델의 성능을 비교하는 실험을 수행하였다. 그 결과, 제안 방법의 분류 모델이 기존 방법의 분류 모델보다 약 10.1% 높은 f1-score를 보였다. 우리는 이러한 실험 결과를 바탕으로 멀티모달 딥러닝 모델에 기반한 이슈 분류 방법론의 고도화를 지속할 예정이다.">
+<meta name="DC.title" content="이슈 보고서 분류를 위한 멀티모달 딥러닝 모델">
+<meta name="DC.title.alternative" content="Multimodal deep learning model for issue report classification">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 103–106쪽</p>
+<h1>이슈 보고서 분류를 위한 멀티모달 딥러닝 모델</h1>
+<p class="title-en" lang="en">Multimodal deep learning model for issue report classification</p>
+<p class="authors">곽창원, 이선아, 정필수 <span class="aff">(경상국립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-019.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. AI와 SE II, 2023-02-09 오후 1:15-2:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>103–106</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>이슈 보고서는 오픈소스 소프트웨어를 개발하고 지속적인 유지 관리를 위한 유용한 자료이다. 그러나, 하루에 수백 건씩 쌓이는 이슈 보고서를 체계적으로 분류하는 작업은 쉽지 않다. 과거에 이슈 보고서를 자동으로 분류하는 기법들이 연구되어 왔다. 그러나 이러한 기법들은 제목이나 본문 내용 등 텍스트 기반의 단일모달(Unimodal) 모델을 적용하는 제약점을 가진다. 본 연구는 이슈 보고서에 이미지와 코드 첨부가 된다는 점에 착안하여, 멀티모달(Multimodal) 모델 기반의 이슈 보고서 분류 모델을 제안한다. 제안 모델은 기존 모델과 달리 텍스트 모달리티와 더불어 이미지 및 코드 모달리티를 함께 사용한다. 성능 평가를 위해, 텍스트 기반 단일모달 모델과 제안 모델의 성능을 비교하는 실험을 수행하였다. 그 결과, 제안 방법의 분류 모델이 기존 방법의 분류 모델보다 약 10.1% 높은 f1-score를 보였다. 우리는 이러한 실험 결과를 바탕으로 멀티모달 딥러닝 모델에 기반한 이슈 분류 방법론의 고도화를 지속할 예정이다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-019,
+  title     = {이슈 보고서 분류를 위한 멀티모달 딥러닝 모델},
+  author    = {곽창원 and 이선아 and 정필수},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {103--106},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-019.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

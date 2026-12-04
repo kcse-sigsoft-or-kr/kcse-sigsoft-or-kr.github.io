@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사이버 물리 시스템 오브 시스템즈의 협력 실패 분석을 위한 컨텍스트 마이닝 기반 오류 분석 기법 | KCSE 2023</title>
+<meta name="description" content="CPSoS는 여러 CPS들이 상호작용하여 단일 시스템으로는 달성할 수 없는 상위 목표를 달성하고자 하는 시스템이다. 이런 복잡한 상호작용 과정에서 CPSoS의 실패가 발생하며, 이런 실패는 소프트웨어 및 환경 상호작용 중 간섭에 의해 발생된다. 기존 연구들은 패턴 마이닝 기법들을 활용하여 시스템 실패를 분석하였다. 하지만 기존 기법들은 협력 실패 분석에 있어서 (1) CPSoS 로그의 복잡도, (2) 패턴 마이닝 과정에서의 정보 손실 문제, (3) 연쇄 실패 문제, (4) 패턴 분석 후 버그 분석까지 포함하는 기법의 부재라는 한계점">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-027.html">
+<meta name="citation_title" content="사이버 물리 시스템 오브 시스템즈의 협력 실패 분석을 위한 컨텍스트 마이닝 기반 오류 분석 기법">
+<meta name="citation_author" content="현상원">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="배두환">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="127">
+<meta name="citation_lastpage" content="128">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-027.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-027.html">
+<meta name="citation_abstract" content="CPSoS는 여러 CPS들이 상호작용하여 단일 시스템으로는 달성할 수 없는 상위 목표를 달성하고자 하는 시스템이다. 이런 복잡한 상호작용 과정에서 CPSoS의 실패가 발생하며, 이런 실패는 소프트웨어 및 환경 상호작용 중 간섭에 의해 발생된다. 기존 연구들은 패턴 마이닝 기법들을 활용하여 시스템 실패를 분석하였다. 하지만 기존 기법들은 협력 실패 분석에 있어서 (1) CPSoS 로그의 복잡도, (2) 패턴 마이닝 과정에서의 정보 손실 문제, (3) 연쇄 실패 문제, (4) 패턴 분석 후 버그 분석까지 포함하는 기법의 부재라는 한계점들을 가진다. 본 연구에서는 이러한 한계점들을 해결하고자 CPSoS 로그를 위한 컨텍스트 모델을 정의하고, 해당 모델로부터 정확하게 실패 컨텍스트를 마이닝하기 위한 패턴 마이닝과 클러스터링 기법을 제안하였다. 마지막으로 추출한 실패 컨텍스트 패턴으로부터 코드상의 오류 위치를 추정하는 기법을 제안하였다. 여러 CPSoS를 대상으로 하는 실험에서 본 연구가 실패 컨텍스트 패턴 추출과 클러스터링에서 가장 높은 정확도를 보였다. 또한, 모든 실패 케이스에 대해서 가장 높은 오류 위치 추정 정확도를 달성하였다. 추가적으로, 실험 과정에서 기존에 발견되지 않았던 실패 사례와 버그들을 발견하였다. 본 연구의 향후 연구로 오류 위치 추정 기법의 두가지 확장에 대해 제시한다.">
+<meta name="DC.title" content="사이버 물리 시스템 오브 시스템즈의 협력 실패 분석을 위한 컨텍스트 마이닝 기반 오류 분석 기법">
+<meta name="DC.title.alternative" content="Context Mining-based Fault Analysis of Collaboration Failures in Cyber-Physical System-of-Systems">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>박사학위논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 127–128쪽</p>
+<h1>사이버 물리 시스템 오브 시스템즈의 협력 실패 분석을 위한 컨텍스트 마이닝 기반 오류 분석 기법</h1>
+<p class="title-en" lang="en">Context Mining-based Fault Analysis of Collaboration Failures in Cyber-Physical System-of-Systems</p>
+<p class="authors">현상원, 배두환 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-027.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>박사학위논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. 결함 위치 추정 및 결함 예측 II, 2023-02-09 오전 10:50-11:55, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>127–128</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>CPSoS는 여러 CPS들이 상호작용하여 단일 시스템으로는 달성할 수 없는 상위 목표를 달성하고자 하는 시스템이다. 이런 복잡한 상호작용 과정에서 CPSoS의 실패가 발생하며, 이런 실패는 소프트웨어 및 환경 상호작용 중 간섭에 의해 발생된다. 기존 연구들은 패턴 마이닝 기법들을 활용하여 시스템 실패를 분석하였다. 하지만 기존 기법들은 협력 실패 분석에 있어서 (1) CPSoS 로그의 복잡도, (2) 패턴 마이닝 과정에서의 정보 손실 문제, (3) 연쇄 실패 문제, (4) 패턴 분석 후 버그 분석까지 포함하는 기법의 부재라는 한계점들을 가진다. 본 연구에서는 이러한 한계점들을 해결하고자 CPSoS 로그를 위한 컨텍스트 모델을 정의하고, 해당 모델로부터 정확하게 실패 컨텍스트를 마이닝하기 위한 패턴 마이닝과 클러스터링 기법을 제안하였다. 마지막으로 추출한 실패 컨텍스트 패턴으로부터 코드상의 오류 위치를 추정하는 기법을 제안하였다. 여러 CPSoS를 대상으로 하는 실험에서 본 연구가 실패 컨텍스트 패턴 추출과 클러스터링에서 가장 높은 정확도를 보였다. 또한, 모든 실패 케이스에 대해서 가장 높은 오류 위치 추정 정확도를 달성하였다. 추가적으로, 실험 과정에서 기존에 발견되지 않았던 실패 사례와 버그들을 발견하였다. 본 연구의 향후 연구로 오류 위치 추정 기법의 두가지 확장에 대해 제시한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-027,
+  title     = {사이버 물리 시스템 오브 시스템즈의 협력 실패 분석을 위한 컨텍스트 마이닝 기반 오류 분석 기법},
+  author    = {현상원 and 배두환},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {127--128},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-027.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

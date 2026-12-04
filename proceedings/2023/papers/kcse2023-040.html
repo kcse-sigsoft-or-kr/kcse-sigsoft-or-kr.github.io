@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사물인터넷 기기 간 데이터 교환을 위한 경량 데이터 표현 문법 구조 | KCSE 2023</title>
+<meta name="description" content="이기종기기간의통신이이루어지는사물인터넷(IoT) 환경에서데이터교환을위하여내용과구조를정의하는규격이필요하게되었다. 기존ASN.1 표준은범용성과데이터구조만의표현에초점이맞추어져있고현대환경에도입하기용이하지않으며직관적이지않은등, 현대IoT 기기간통신에사용되기적합하지않은부분이존재한다. 이에보다경량적인데이터표현문법구조 Lightweight Syntax Structure for Describing Data 를정의및제안하고, 기기간데이터교환시나리오에 적용하여 경량성과 신속성 등을 시험했다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-040.html">
+<meta name="citation_title" content="사물인터넷 기기 간 데이터 교환을 위한 경량 데이터 표현 문법 구조">
+<meta name="citation_author" content="권동한">
+<meta name="citation_author_institution" content="하나고">
+<meta name="citation_author" content="신준섭">
+<meta name="citation_author_institution" content="한국과학영재학교">
+<meta name="citation_author" content="임도현">
+<meta name="citation_author_institution" content="한국과학영재학교">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="193">
+<meta name="citation_lastpage" content="197">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-040.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-040.html">
+<meta name="citation_abstract" content="이기종기기간의통신이이루어지는사물인터넷(IoT) 환경에서데이터교환을위하여내용과구조를정의하는규격이필요하게되었다. 기존ASN.1 표준은범용성과데이터구조만의표현에초점이맞추어져있고현대환경에도입하기용이하지않으며직관적이지않은등, 현대IoT 기기간통신에사용되기적합하지않은부분이존재한다. 이에보다경량적인데이터표현문법구조 Lightweight Syntax Structure for Describing Data 를정의및제안하고, 기기간데이터교환시나리오에 적용하여 경량성과 신속성 등을 시험했다.">
+<meta name="DC.title" content="사물인터넷 기기 간 데이터 교환을 위한 경량 데이터 표현 문법 구조">
+<meta name="DC.title.alternative" content="Lightweight Syntax Structure for Describing Data to Transfer over Internet of Things (IoT) Devices">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 193–197쪽</p>
+<h1>사물인터넷 기기 간 데이터 교환을 위한 경량 데이터 표현 문법 구조</h1>
+<p class="title-en" lang="en">Lightweight Syntax Structure for Describing Data to Transfer over Internet of Things (IoT) Devices</p>
+<p class="authors">권동한 <span class="aff">(하나고)</span>, 신준섭, 임도현 <span class="aff">(한국과학영재학교)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-040.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>D1. 요구공학 및 모델링, 2023-02-09 오후 2:50-4:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>193–197</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>이기종기기간의통신이이루어지는사물인터넷(IoT) 환경에서데이터교환을위하여내용과구조를정의하는규격이필요하게되었다. 기존ASN.1 표준은범용성과데이터구조만의표현에초점이맞추어져있고현대환경에도입하기용이하지않으며직관적이지않은등, 현대IoT 기기간통신에사용되기적합하지않은부분이존재한다. 이에보다경량적인데이터표현문법구조 Lightweight Syntax Structure for Describing Data 를정의및제안하고, 기기간데이터교환시나리오에 적용하여 경량성과 신속성 등을 시험했다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-040,
+  title     = {사물인터넷 기기 간 데이터 교환을 위한 경량 데이터 표현 문법 구조},
+  author    = {권동한 and 신준섭 and 임도현},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {193--197},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-040.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

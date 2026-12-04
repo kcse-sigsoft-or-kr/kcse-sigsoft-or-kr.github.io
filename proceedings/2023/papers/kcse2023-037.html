@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>크로스 도메인 솔루션의 신뢰성 평가 방안 | KCSE 2023</title>
+<meta name="description" content="산업 제어 시스템(ICS, Industry Control System)의 발전이 본격화되면서, ICS에 대한 사이버 공격 또한 증가하고 다양해지는 추세이다. 특히 ICS는 국가적으로 중요한 기반 시설에 사용되므로 사이버 공격이 치 명적인 재해를 초래할 수 있다. 이러한 ICS의 안전성을 위해 제어프로토콜 트래픽 안전성 검사 기술에 대한 신뢰성 평가는 중요하다. 본 연구의 목표는 ICS에 대한 사이버 공격 위협을 줄일 수 있는 제어프로토콜 트래픽 안전성 검사 장비에 대한 신뢰성 평가 방법을 제안하는 것이다. 이에 소프트웨어 신뢰성 척">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-037.html">
+<meta name="citation_title" content="크로스 도메인 솔루션의 신뢰성 평가 방안">
+<meta name="citation_author" content="주은정">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="김소정">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="174">
+<meta name="citation_lastpage" content="182">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-037.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-037.html">
+<meta name="citation_abstract" content="산업 제어 시스템(ICS, Industry Control System)의 발전이 본격화되면서, ICS에 대한 사이버 공격 또한 증가하고 다양해지는 추세이다. 특히 ICS는 국가적으로 중요한 기반 시설에 사용되므로 사이버 공격이 치 명적인 재해를 초래할 수 있다. 이러한 ICS의 안전성을 위해 제어프로토콜 트래픽 안전성 검사 기술에 대한 신뢰성 평가는 중요하다. 본 연구의 목표는 ICS에 대한 사이버 공격 위협을 줄일 수 있는 제어프로토콜 트래픽 안전성 검사 장비에 대한 신뢰성 평가 방법을 제안하는 것이다. 이에 소프트웨어 신뢰성 척도 및 제어프로토콜별 보안 취약점 기반의 보안 평가 척도로 구분하여 도출한 뒤 신뢰성 평가 프로세스에 적용한다. 또한 SDLC 초기 단계의 신뢰성을 평가할 수 있는 RL-TR-92-52 모델의 사용을 제안한다. 본 연구 를 통해 식별된 전체 개발 생명 주기별 신뢰성 수준을 측정할 수 있는 신뢰성 및 보안 척도는 품질 보증 활동의 가이드라인이 될 것으로 기대된다. 또한 분석된 내용으로 도출한 제어프로토콜의 보안 취약점을 고려한 신뢰성 평가 프로세스는 제어프로토콜 트래픽 안전성 검사 기술의 신뢰성을 평가하는 새로운 기준 이 될 것이다.">
+<meta name="DC.title" content="크로스 도메인 솔루션의 신뢰성 평가 방안">
+<meta name="DC.title.alternative" content="Reliability Evaluation of Cross-Domain Solution">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 174–182쪽</p>
+<h1>크로스 도메인 솔루션의 신뢰성 평가 방안</h1>
+<p class="title-en" lang="en">Reliability Evaluation of Cross-Domain Solution</p>
+<p class="authors">주은정, 김소정, 류덕산 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-037.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 소프트웨어 안전성, 신뢰성, 및 보안, 2023-02-09 오후 1:15-2:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>174–182</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>산업 제어 시스템(ICS, Industry Control System)의 발전이 본격화되면서, ICS에 대한 사이버 공격 또한 증가하고 다양해지는 추세이다. 특히 ICS는 국가적으로 중요한 기반 시설에 사용되므로 사이버 공격이 치 명적인 재해를 초래할 수 있다. 이러한 ICS의 안전성을 위해 제어프로토콜 트래픽 안전성 검사 기술에 대한 신뢰성 평가는 중요하다. 본 연구의 목표는 ICS에 대한 사이버 공격 위협을 줄일 수 있는 제어프로토콜 트래픽 안전성 검사 장비에 대한 신뢰성 평가 방법을 제안하는 것이다. 이에 소프트웨어 신뢰성 척도 및 제어프로토콜별 보안 취약점 기반의 보안 평가 척도로 구분하여 도출한 뒤 신뢰성 평가 프로세스에 적용한다. 또한 SDLC 초기 단계의 신뢰성을 평가할 수 있는 RL-TR-92-52 모델의 사용을 제안한다. 본 연구 를 통해 식별된 전체 개발 생명 주기별 신뢰성 수준을 측정할 수 있는 신뢰성 및 보안 척도는 품질 보증 활동의 가이드라인이 될 것으로 기대된다. 또한 분석된 내용으로 도출한 제어프로토콜의 보안 취약점을 고려한 신뢰성 평가 프로세스는 제어프로토콜 트래픽 안전성 검사 기술의 신뢰성을 평가하는 새로운 기준 이 될 것이다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-037,
+  title     = {크로스 도메인 솔루션의 신뢰성 평가 방안},
+  author    = {주은정 and 김소정 and 류덕산},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {174--182},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-037.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

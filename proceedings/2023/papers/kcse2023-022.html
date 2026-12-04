@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>학습을 위한 시계열 센서 데이터셋 품질평가 메트릭 개발 | KCSE 2023</title>
+<meta name="description" content="센서데이터는 협동 로봇, 반도체, 모바일 등 다양한 산업에서 수집·보관되며, 이러한 데이터들은 학습 목적에 따라 사용되고 있다. 기계학습에서 중요한 부분인 성능은 데이터 품질에 직접적인 영향을 받기 때문에 학습에 적합한 학습 데이터셋이 필요하다. 이에 따라 데이터의 품질을 평가하기 위한 지표와 연구가 진행되고 있으나, 학습을 위한 데이터가 아닌 데이터베이스 적재에 초점을 두거나, 센서데이터의 특성이 반영된 품질평가가 아니다. 따라서 본 논문에서는 센서데이터의 특성을 반영한 분류모델 학습에 적합한 학습 데이터셋 품질평가 메트릭을 제안">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-022.html">
+<meta name="citation_title" content="학습을 위한 시계열 센서 데이터셋 품질평가 메트릭 개발">
+<meta name="citation_author" content="배수빈">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="김진세">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="113">
+<meta name="citation_lastpage" content="116">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-022.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-022.html">
+<meta name="citation_abstract" content="센서데이터는 협동 로봇, 반도체, 모바일 등 다양한 산업에서 수집·보관되며, 이러한 데이터들은 학습 목적에 따라 사용되고 있다. 기계학습에서 중요한 부분인 성능은 데이터 품질에 직접적인 영향을 받기 때문에 학습에 적합한 학습 데이터셋이 필요하다. 이에 따라 데이터의 품질을 평가하기 위한 지표와 연구가 진행되고 있으나, 학습을 위한 데이터가 아닌 데이터베이스 적재에 초점을 두거나, 센서데이터의 특성이 반영된 품질평가가 아니다. 따라서 본 논문에서는 센서데이터의 특성을 반영한 분류모델 학습에 적합한 학습 데이터셋 품질평가 메트릭을 제안한다. 제안하는 메트릭은 센서데이터의 특징 기반 3가지 방법(클래스 간 차별성, 클래스 내 응집도, 클래스 구분이 가능한 노이즈 포함 정도)으로 구성되어 있으며, 학습 목적에 적합한 데이터인지 판단 가능하고, 평가 결과를 토대로 데이터를 보완할 수 있다. 같이 현재는 다음과 같은 한계가 존재한다.">
+<meta name="DC.title" content="학습을 위한 시계열 센서 데이터셋 품질평가 메트릭 개발">
+<meta name="DC.title.alternative" content="Development of Quality Evaluation Metrics for Training Time-Series Sensor Dataset">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 113–116쪽</p>
+<h1>학습을 위한 시계열 센서 데이터셋 품질평가 메트릭 개발</h1>
+<p class="title-en" lang="en">Development of Quality Evaluation Metrics for Training Time-Series Sensor Dataset</p>
+<p class="authors">배수빈, 김진세, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-022.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 품질관리, 2023-02-09 오후 2:50-4:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>113–116</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>센서데이터는 협동 로봇, 반도체, 모바일 등 다양한 산업에서 수집·보관되며, 이러한 데이터들은 학습 목적에 따라 사용되고 있다. 기계학습에서 중요한 부분인 성능은 데이터 품질에 직접적인 영향을 받기 때문에 학습에 적합한 학습 데이터셋이 필요하다. 이에 따라 데이터의 품질을 평가하기 위한 지표와 연구가 진행되고 있으나, 학습을 위한 데이터가 아닌 데이터베이스 적재에 초점을 두거나, 센서데이터의 특성이 반영된 품질평가가 아니다. 따라서 본 논문에서는 센서데이터의 특성을 반영한 분류모델 학습에 적합한 학습 데이터셋 품질평가 메트릭을 제안한다. 제안하는 메트릭은 센서데이터의 특징 기반 3가지 방법(클래스 간 차별성, 클래스 내 응집도, 클래스 구분이 가능한 노이즈 포함 정도)으로 구성되어 있으며, 학습 목적에 적합한 데이터인지 판단 가능하고, 평가 결과를 토대로 데이터를 보완할 수 있다. 같이 현재는 다음과 같은 한계가 존재한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-022,
+  title     = {학습을 위한 시계열 센서 데이터셋 품질평가 메트릭 개발},
+  author    = {배수빈 and 김진세 and 이정원},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {113--116},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-022.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

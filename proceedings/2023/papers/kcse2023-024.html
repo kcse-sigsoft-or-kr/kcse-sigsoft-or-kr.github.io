@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bad Code 패턴의 지도 학습을 통한 Bad Code 식별 적용 사례 | KCSE 2023</title>
+<meta name="description" content="현재 고품질 소프트웨어를 위해 소프트웨어 가시화 기법으로 저품질 코드 영역을 식별하여 리팩토링 할 수 있도록 가이드한다. 기존의 소프트웨어 가시화 기법은 규칙을 질의어 화하여 이를 통해 품질 지표를 추출하고 가시화했다. 그러나 이제는 규칙을 통한 품질 측정보다 더 효율적인 방법을 찾고자 한다. 이를 위해 인공지능을 접목하는 시도가 필요하다. 현재 지도 및 비지도 학습 두 방향으로 접근하여 기존 규칙 기반의 품질 식별 및 측정 방법을 대체하려는 연구가 진행 중이다. 본 논문은 그 중 지도 학습을 통해 Bad Code 패턴을 학습하는 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-024.html">
+<meta name="citation_title" content="Bad Code 패턴의 지도 학습을 통한 Bad Code 식별 적용 사례">
+<meta name="citation_author" content="박찬솔">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="김장환">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="문소영">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="119">
+<meta name="citation_lastpage" content="120">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-024.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-024.html">
+<meta name="citation_abstract" content="현재 고품질 소프트웨어를 위해 소프트웨어 가시화 기법으로 저품질 코드 영역을 식별하여 리팩토링 할 수 있도록 가이드한다. 기존의 소프트웨어 가시화 기법은 규칙을 질의어 화하여 이를 통해 품질 지표를 추출하고 가시화했다. 그러나 이제는 규칙을 통한 품질 측정보다 더 효율적인 방법을 찾고자 한다. 이를 위해 인공지능을 접목하는 시도가 필요하다. 현재 지도 및 비지도 학습 두 방향으로 접근하여 기존 규칙 기반의 품질 식별 및 측정 방법을 대체하려는 연구가 진행 중이다. 본 논문은 그 중 지도 학습을 통해 Bad Code 패턴을 학습하는 방법을 제안한다. 이를 통해 기존의 소프트웨어 공학적 접근 방법과 인공지능을 통한 접근 방법 중 더 효율적인 방법에 대한 파악이 기대된다. 또한 앞으로 기존의 순수 SE 품질 식별 방법과 인공지능의 지도 학습 및 비 지도 학습을 통한 패턴 분석 방법과 정확성 비교 및 검증이 필요하다.">
+<meta name="DC.title" content="Bad Code 패턴의 지도 학습을 통한 Bad Code 식별 적용 사례">
+<meta name="DC.title.alternative" content="Applied Practice on Identifying Bad Codes through Supervised Learning with Bad Code Patterns">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 119–120쪽</p>
+<h1>Bad Code 패턴의 지도 학습을 통한 Bad Code 식별 적용 사례</h1>
+<p class="title-en" lang="en">Applied Practice on Identifying Bad Codes through Supervised Learning with Bad Code Patterns</p>
+<p class="authors">박찬솔, 김장환, 문소영, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-024.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. SW 유지보수, 2023-02-10 오전 9:30-11:15, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>119–120</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현재 고품질 소프트웨어를 위해 소프트웨어 가시화 기법으로 저품질 코드 영역을 식별하여 리팩토링 할 수 있도록 가이드한다. 기존의 소프트웨어 가시화 기법은 규칙을 질의어 화하여 이를 통해 품질 지표를 추출하고 가시화했다. 그러나 이제는 규칙을 통한 품질 측정보다 더 효율적인 방법을 찾고자 한다. 이를 위해 인공지능을 접목하는 시도가 필요하다. 현재 지도 및 비지도 학습 두 방향으로 접근하여 기존 규칙 기반의 품질 식별 및 측정 방법을 대체하려는 연구가 진행 중이다. 본 논문은 그 중 지도 학습을 통해 Bad Code 패턴을 학습하는 방법을 제안한다. 이를 통해 기존의 소프트웨어 공학적 접근 방법과 인공지능을 통한 접근 방법 중 더 효율적인 방법에 대한 파악이 기대된다. 또한 앞으로 기존의 순수 SE 품질 식별 방법과 인공지능의 지도 학습 및 비 지도 학습을 통한 패턴 분석 방법과 정확성 비교 및 검증이 필요하다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-024,
+  title     = {Bad Code 패턴의 지도 학습을 통한 Bad Code 식별 적용 사례},
+  author    = {박찬솔 and 김장환 and 문소영 and 김영철},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {119--120},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-024.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

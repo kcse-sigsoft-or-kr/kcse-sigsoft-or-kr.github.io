@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클론앤오운으로 개발된 제품군의 클론 코드 통합 도구 | KCSE 2023</title>
+<meta name="description" content="본 논문에서는 클론앤오운(Clone-and-Own, CAO) 개발 방법으로 개발된 유사 소프트웨어 제품군의 소스 코드로부터 클론 관계의 코드들을 추출하여 공통 라인과 가변 라인을 식별하고 관련 소프트웨어 제품들이 공유가능하도록 자산화를 자동화한 도구인 CCIntegrator(Cloned Code Integrator)를 소개한다. CCIntegrator는 소프트웨어 제품군에 포함된 클론 코드들을 통합하여 기존 제품을 그대로 다시 생성할 수 있는 코드 자산 저장소를 구축해 준다. 실제 CAO 방법으로 개발되면서 오랜 시간 동안 진화하고">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-016.html">
+<meta name="citation_title" content="클론앤오운으로 개발된 제품군의 클론 코드 통합 도구">
+<meta name="citation_author" content="김태영">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="이지현">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="91">
+<meta name="citation_lastpage" content="94">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-016.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-016.html">
+<meta name="citation_abstract" content="본 논문에서는 클론앤오운(Clone-and-Own, CAO) 개발 방법으로 개발된 유사 소프트웨어 제품군의 소스 코드로부터 클론 관계의 코드들을 추출하여 공통 라인과 가변 라인을 식별하고 관련 소프트웨어 제품들이 공유가능하도록 자산화를 자동화한 도구인 CCIntegrator(Cloned Code Integrator)를 소개한다. CCIntegrator는 소프트웨어 제품군에 포함된 클론 코드들을 통합하여 기존 제품을 그대로 다시 생성할 수 있는 코드 자산 저장소를 구축해 준다. 실제 CAO 방법으로 개발되면서 오랜 시간 동안 진화하고 복 제와 수정이 반복된 소프트웨어 제품군에 CCItegrator를 적용해 본 결과 성공적으로 코드 자산 저장소를 구축함을 확인하였다.">
+<meta name="DC.title" content="클론앤오운으로 개발된 제품군의 클론 코드 통합 도구">
+<meta name="DC.title.alternative" content="Cloned Code Integration Tool for Product Families Developed with the Clone-and-Own Approach">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 91–94쪽</p>
+<h1>클론앤오운으로 개발된 제품군의 클론 코드 통합 도구</h1>
+<p class="title-en" lang="en">Cloned Code Integration Tool for Product Families Developed with the Clone-and-Own Approach</p>
+<p class="authors">김태영, 이지현 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-016.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. 제품라인 및 재공학, 2023-02-09 오전 10:50-11:55, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>91–94</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문에서는 클론앤오운(Clone-and-Own, CAO) 개발 방법으로 개발된 유사 소프트웨어 제품군의 소스 코드로부터 클론 관계의 코드들을 추출하여 공통 라인과 가변 라인을 식별하고 관련 소프트웨어 제품들이 공유가능하도록 자산화를 자동화한 도구인 CCIntegrator(Cloned Code Integrator)를 소개한다. CCIntegrator는 소프트웨어 제품군에 포함된 클론 코드들을 통합하여 기존 제품을 그대로 다시 생성할 수 있는 코드 자산 저장소를 구축해 준다. 실제 CAO 방법으로 개발되면서 오랜 시간 동안 진화하고 복 제와 수정이 반복된 소프트웨어 제품군에 CCItegrator를 적용해 본 결과 성공적으로 코드 자산 저장소를 구축함을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-016,
+  title     = {클론앤오운으로 개발된 제품군의 클론 코드 통합 도구},
+  author    = {김태영 and 이지현},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {91--94},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-016.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자유대화 과제에서 음성적 특징과 언어적 특징 기반의 성인과 노인 분류 성능 비교 | KCSE 2023</title>
+<meta name="description" content="의사소통능력 변화로부터 발생하는 음성적, 언어적 특징으로 성인과 노인의 그룹을 분류하고자 한다. 본 논문에서는 음성 데이터로부터 억양, 강세, 진폭 등의 음성적 특징들을 추출하고, 전사 텍스트로부터 사전훈련 모델에 기반한 언어적 특징을 추출한 다음, 각 특징으로 학습된 모델의 성인과 노인의 두 가지 클래스 분류 성능을 확인한다. 실험 결과에서 언어적 특징은 음성적 특징보다 더 높은 성능을 보였다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-023.html">
+<meta name="citation_title" content="자유대화 과제에서 음성적 특징과 언어적 특징 기반의 성인과 노인 분류 성능 비교">
+<meta name="citation_author" content="한승훈">
+<meta name="citation_author_institution" content="한국전자통신연구원, 고려대">
+<meta name="citation_author" content="강병옥">
+<meta name="citation_author_institution" content="ETRI">
+<meta name="citation_author" content="동성희">
+<meta name="citation_author_institution" content="ETRI">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="117">
+<meta name="citation_lastpage" content="118">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-023.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-023.html">
+<meta name="citation_abstract" content="의사소통능력 변화로부터 발생하는 음성적, 언어적 특징으로 성인과 노인의 그룹을 분류하고자 한다. 본 논문에서는 음성 데이터로부터 억양, 강세, 진폭 등의 음성적 특징들을 추출하고, 전사 텍스트로부터 사전훈련 모델에 기반한 언어적 특징을 추출한 다음, 각 특징으로 학습된 모델의 성인과 노인의 두 가지 클래스 분류 성능을 확인한다. 실험 결과에서 언어적 특징은 음성적 특징보다 더 높은 성능을 보였다.">
+<meta name="DC.title" content="자유대화 과제에서 음성적 특징과 언어적 특징 기반의 성인과 노인 분류 성능 비교">
+<meta name="DC.title.alternative" content="Comparison of classification performance between adult and elderly using acoustic and linguistic features from spontaneous speech">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 117–118쪽</p>
+<h1>자유대화 과제에서 음성적 특징과 언어적 특징 기반의 성인과 노인 분류 성능 비교</h1>
+<p class="title-en" lang="en">Comparison of classification performance between adult and elderly using acoustic and linguistic features from spontaneous speech</p>
+<p class="authors">한승훈 <span class="aff">(한국전자통신연구원, 고려대)</span>, 강병옥, 동성희 <span class="aff">(ETRI)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-023.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. SW 품질관리, 2023-02-09 오후 2:50-4:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>117–118</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>의사소통능력 변화로부터 발생하는 음성적, 언어적 특징으로 성인과 노인의 그룹을 분류하고자 한다. 본 논문에서는 음성 데이터로부터 억양, 강세, 진폭 등의 음성적 특징들을 추출하고, 전사 텍스트로부터 사전훈련 모델에 기반한 언어적 특징을 추출한 다음, 각 특징으로 학습된 모델의 성인과 노인의 두 가지 클래스 분류 성능을 확인한다. 실험 결과에서 언어적 특징은 음성적 특징보다 더 높은 성능을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-023,
+  title     = {자유대화 과제에서 음성적 특징과 언어적 특징 기반의 성인과 노인 분류 성능 비교},
+  author    = {한승훈 and 강병옥 and 동성희},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {117--118},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-023.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

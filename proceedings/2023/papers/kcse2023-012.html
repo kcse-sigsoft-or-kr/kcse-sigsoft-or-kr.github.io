@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TLS 소프트웨어의 정형명세 및 모델검증 | KCSE 2023</title>
+<meta name="description" content="TLS(Transport Layer Security) 프로토콜은 네트워크 상에서 암호화된 통신 기능을 제공하며 HTTPS와 같은 다양한 네트워크 애플리케이션에서 널리 사용되고 있다. 보안 프로토콜의 오류는 많은 보안 취약점을 야기하기 때문에 엄밀한 검증은 매우 중요한 문제이다. 따라서 프로토콜의 스펙 수준에서 보안성 성 질을 검증하기 위한 모델검증 기술들이 연구되어 왔다. 하지만 프로토콜 스펙 수준에서의 검증은 설계 수준에서의 오류들을 탐지하지 못하는 한계점이 존재한다. 본 논문에서는 TLS 소프트웨어를 Maude 프레임워크를 사용">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-012.html">
+<meta name="citation_title" content="TLS 소프트웨어의 정형명세 및 모델검증">
+<meta name="citation_author" content="이재훈">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_author" content="배경민">
+<meta name="citation_author_institution" content="POSTECH">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="77">
+<meta name="citation_lastpage" content="78">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-012.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-012.html">
+<meta name="citation_abstract" content="TLS(Transport Layer Security) 프로토콜은 네트워크 상에서 암호화된 통신 기능을 제공하며 HTTPS와 같은 다양한 네트워크 애플리케이션에서 널리 사용되고 있다. 보안 프로토콜의 오류는 많은 보안 취약점을 야기하기 때문에 엄밀한 검증은 매우 중요한 문제이다. 따라서 프로토콜의 스펙 수준에서 보안성 성 질을 검증하기 위한 모델검증 기술들이 연구되어 왔다. 하지만 프로토콜 스펙 수준에서의 검증은 설계 수준에서의 오류들을 탐지하지 못하는 한계점이 존재한다. 본 논문에서는 TLS 소프트웨어를 Maude 프레임워크를 사용하여 설계 수준에서 정형 명세하고, 이를 통하여 FREAK 공격과 같이 설계 수준에서 발생하는 취약점을 모델검증을 통해 엄밀하게 분석할 수 있음을 보였다.">
+<meta name="DC.title" content="TLS 소프트웨어의 정형명세 및 모델검증">
+<meta name="DC.title.alternative" content="Formal Specification and Model Checking of TLS Software using Maude">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 77–78쪽</p>
+<h1>TLS 소프트웨어의 정형명세 및 모델검증</h1>
+<p class="title-en" lang="en">Formal Specification and Model Checking of TLS Software using Maude</p>
+<p class="authors">이재훈, 배경민 <span class="aff">(POSTECH)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-012.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. SW 검증 및 테스팅, 2023-02-10 오전 9:30-11:15, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>77–78</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>TLS(Transport Layer Security) 프로토콜은 네트워크 상에서 암호화된 통신 기능을 제공하며 HTTPS와 같은 다양한 네트워크 애플리케이션에서 널리 사용되고 있다. 보안 프로토콜의 오류는 많은 보안 취약점을 야기하기 때문에 엄밀한 검증은 매우 중요한 문제이다. 따라서 프로토콜의 스펙 수준에서 보안성 성 질을 검증하기 위한 모델검증 기술들이 연구되어 왔다. 하지만 프로토콜 스펙 수준에서의 검증은 설계 수준에서의 오류들을 탐지하지 못하는 한계점이 존재한다. 본 논문에서는 TLS 소프트웨어를 Maude 프레임워크를 사용하여 설계 수준에서 정형 명세하고, 이를 통하여 FREAK 공격과 같이 설계 수준에서 발생하는 취약점을 모델검증을 통해 엄밀하게 분석할 수 있음을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-012,
+  title     = {TLS 소프트웨어의 정형명세 및 모델검증},
+  author    = {이재훈 and 배경민},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {77--78},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-012.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

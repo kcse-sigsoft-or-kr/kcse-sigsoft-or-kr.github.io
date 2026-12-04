@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>머신러닝 기법을 이용한 데스크탑 작업 중 사용자 상태 예측 | KCSE 2023</title>
+<meta name="description" content="본논문에서는개인화된작업스케줄링프로그램에서수집한작업환경모니터링데이터를통해머신러닝모델을이용하여사용자의상태를예측하는방법을제안한다. 입력데이터는네트워크, 마우스, 키보드의신호로수집되어총190개의데이터로이루어지며tsfresh 라이브러리를통해특징추출후각사용자별유의미한특성으로구성한다. 사용자의상태예측을위해 survey와system trigger를이용하여출력데이터를구성하였다. 상태예측은작업집중도에따라두가지실험으로진행되며, 각실험은데이터를통합분석하는일반화와각사용자별데이터를분석하는개인화로나뉜다. 이를총6개의머신러닝모델을적용하여사용자의상태를작업, 휴식">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-017.html">
+<meta name="citation_title" content="머신러닝 기법을 이용한 데스크탑 작업 중 사용자 상태 예측">
+<meta name="citation_author" content="강효정">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="이수민">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="조원근">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="김동일">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_publication_date" content="2023/02/08">
+<meta name="citation_conference_title" content="제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)">
+<meta name="citation_volume" content="25">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="95">
+<meta name="citation_lastpage" content="98">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/pdf/kcse2023-017.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-017.html">
+<meta name="citation_abstract" content="본논문에서는개인화된작업스케줄링프로그램에서수집한작업환경모니터링데이터를통해머신러닝모델을이용하여사용자의상태를예측하는방법을제안한다. 입력데이터는네트워크, 마우스, 키보드의신호로수집되어총190개의데이터로이루어지며tsfresh 라이브러리를통해특징추출후각사용자별유의미한특성으로구성한다. 사용자의상태예측을위해 survey와system trigger를이용하여출력데이터를구성하였다. 상태예측은작업집중도에따라두가지실험으로진행되며, 각실험은데이터를통합분석하는일반화와각사용자별데이터를분석하는개인화로나뉜다. 이를총6개의머신러닝모델을적용하여사용자의상태를작업, 휴식으로이진분류하여예측한다. 실험결과에서사용자상태예측이가능하고, 제안하는방법을통해개인화된상태분류기를사용하는것이적합함을확인하였다.">
+<meta name="DC.title" content="머신러닝 기법을 이용한 데스크탑 작업 중 사용자 상태 예측">
+<meta name="DC.title.alternative" content="Machine Learning-based Prediction of User State on the Computer Tasking">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#4A3F6B">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2023</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제25회 한국 소프트웨어공학 학술대회 논문집</a>, 제25권 제1호, 95–98쪽</p>
+<h1>머신러닝 기법을 이용한 데스크탑 작업 중 사용자 상태 예측</h1>
+<p class="title-en" lang="en">Machine Learning-based Prediction of User State on the Computer Tasking</p>
+<p class="authors">강효정, 이수민, 조원근, 김동일 <span class="aff">(충남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2023-017.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. AI와 SE II, 2023-02-09 오후 1:15-2:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>95–98</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본논문에서는개인화된작업스케줄링프로그램에서수집한작업환경모니터링데이터를통해머신러닝모델을이용하여사용자의상태를예측하는방법을제안한다. 입력데이터는네트워크, 마우스, 키보드의신호로수집되어총190개의데이터로이루어지며tsfresh 라이브러리를통해특징추출후각사용자별유의미한특성으로구성한다. 사용자의상태예측을위해 survey와system trigger를이용하여출력데이터를구성하였다. 상태예측은작업집중도에따라두가지실험으로진행되며, 각실험은데이터를통합분석하는일반화와각사용자별데이터를분석하는개인화로나뉜다. 이를총6개의머신러닝모델을적용하여사용자의상태를작업, 휴식으로이진분류하여예측한다. 실험결과에서사용자상태예측이가능하고, 제안하는방법을통해개인화된상태분류기를사용하는것이적합함을확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2023-017,
+  title     = {머신러닝 기법을 이용한 데스크탑 작업 중 사용자 상태 예측},
+  author    = {강효정 and 이수민 and 조원근 and 김동일},
+  booktitle = {제25회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2023)},
+  volume    = {25},
+  number    = {1},
+  pages     = {95--98},
+  year      = {2023},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2023/papers/kcse2023-017.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>
