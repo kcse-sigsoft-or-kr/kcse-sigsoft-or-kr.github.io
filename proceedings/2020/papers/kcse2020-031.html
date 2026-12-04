@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IoT 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증 | KCSE 2020</title>
+<meta name="description" content="심박 측정과 같은 의료 기능을 포함한 소프트웨어에 대해서는 극히 낮은 확률로 발생하는 미세한 오류라도 환자의 생명안전을 위협할 수가 있기 때문에 철저한 검증을 요구한다. 따라서, 본 연구에서는 의료 기능들을 포함한 파밴드(PARR) 어플리케이션의 안전성을 확보하기 위하여 파밴드 어플리케이션에서 준수되어야하는 속성 5개를 식별하고 이들의 준수여부를 검증하고자 한다. 파밴드 어플리케이션을 검증하기 위해 운영체제 C언어 모델링 기법을 확장하여 파밴드의 운영체제를 모델링하였다. 또한, 복잡한 요소로 구성된 어플리케이션을 검증하는 경우 상태">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-031.html">
+<meta name="citation_title" content="IoT 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증">
+<meta name="citation_author" content="양송">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="신영술">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김동우">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김동영">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="최윤자">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="139">
+<meta name="citation_lastpage" content="142">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-031.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-031.html">
+<meta name="citation_abstract" content="심박 측정과 같은 의료 기능을 포함한 소프트웨어에 대해서는 극히 낮은 확률로 발생하는 미세한 오류라도 환자의 생명안전을 위협할 수가 있기 때문에 철저한 검증을 요구한다. 따라서, 본 연구에서는 의료 기능들을 포함한 파밴드(PARR) 어플리케이션의 안전성을 확보하기 위하여 파밴드 어플리케이션에서 준수되어야하는 속성 5개를 식별하고 이들의 준수여부를 검증하고자 한다. 파밴드 어플리케이션을 검증하기 위해 운영체제 C언어 모델링 기법을 확장하여 파밴드의 운영체제를 모델링하였다. 또한, 복잡한 요소로 구성된 어플리케이션을 검증하는 경우 상태 공간 폭발로 인해 검증 결과를 얻을 수 없는 문제를 해결하기 위해서 운영체제 모델을 어플리케이션과 결합하여 속성 기반 코드 자르기 기법을 적용하고 잘라진 통합 모델에 대해 주요 속성들이 만족함을 성공적으로 검증하였다.">
+<meta name="DC.title" content="IoT 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증">
+<meta name="DC.title.alternative" content="Verification of PARR Band application on IoT OS model">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 139–142쪽</p>
+<h1>IoT 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증</h1>
+<p class="title-en" lang="en">Verification of PARR Band application on IoT OS model</p>
+<p class="authors">양송, 신영술, 김동우, 김동영, 최윤자 <span class="aff">(경북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-031.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>E2. SW 검증, 2020-02-05 오전 10:50-12:10, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>139–142</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>심박 측정과 같은 의료 기능을 포함한 소프트웨어에 대해서는 극히 낮은 확률로 발생하는 미세한 오류라도 환자의 생명안전을 위협할 수가 있기 때문에 철저한 검증을 요구한다. 따라서, 본 연구에서는 의료 기능들을 포함한 파밴드(PARR) 어플리케이션의 안전성을 확보하기 위하여 파밴드 어플리케이션에서 준수되어야하는 속성 5개를 식별하고 이들의 준수여부를 검증하고자 한다. 파밴드 어플리케이션을 검증하기 위해 운영체제 C언어 모델링 기법을 확장하여 파밴드의 운영체제를 모델링하였다. 또한, 복잡한 요소로 구성된 어플리케이션을 검증하는 경우 상태 공간 폭발로 인해 검증 결과를 얻을 수 없는 문제를 해결하기 위해서 운영체제 모델을 어플리케이션과 결합하여 속성 기반 코드 자르기 기법을 적용하고 잘라진 통합 모델에 대해 주요 속성들이 만족함을 성공적으로 검증하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-031,
+  title     = {IoT 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증},
+  author    = {양송 and 신영술 and 김동우 and 김동영 and 최윤자},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {139--142},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-031.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

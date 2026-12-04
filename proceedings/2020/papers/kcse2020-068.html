@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCTV를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발 | KCSE 2020</title>
+<meta name="description" content="편의점과 같은 소규모 점포 환경은 대형 마트와 같은 대규모 점포 환경에 비해 범죄행위에 노출되는 빈도가 높다. 하지만 소규모 점포는 그러한 범죄행위에 대응 할 수 있는 CCTV 이상의 정밀한 보안 시스템을 구축할 역량이 없다. 그렇기에 이미 설치된 CCTV의 기능을 확장하여 별도의 장비를 도입하지 않고 범죄 행위에 대응 할 수 있는 시스템을 구축하고자 하였고, 머신 러닝 기술을 접목한다면 CCTV를 단순한 촬영 도구에서 실시간 분석 시스템으로 확장해 과제를 해결할 수 있을 것으로 여겼다. 따라서 본 논문에선 CCTV와 머신 러닝 기">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-068.html">
+<meta name="citation_title" content="CCTV를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발">
+<meta name="citation_author" content="권용휘">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="전승원">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="배재빈">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김성윤">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김석호">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="정순기">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="333">
+<meta name="citation_lastpage" content="335">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-068.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-068.html">
+<meta name="citation_abstract" content="편의점과 같은 소규모 점포 환경은 대형 마트와 같은 대규모 점포 환경에 비해 범죄행위에 노출되는 빈도가 높다. 하지만 소규모 점포는 그러한 범죄행위에 대응 할 수 있는 CCTV 이상의 정밀한 보안 시스템을 구축할 역량이 없다. 그렇기에 이미 설치된 CCTV의 기능을 확장하여 별도의 장비를 도입하지 않고 범죄 행위에 대응 할 수 있는 시스템을 구축하고자 하였고, 머신 러닝 기술을 접목한다면 CCTV를 단순한 촬영 도구에서 실시간 분석 시스템으로 확장해 과제를 해결할 수 있을 것으로 여겼다. 따라서 본 논문에선 CCTV와 머신 러닝 기술을 응용해 폭력 행위를 실시간 인식하고 폭력 행위로 인식된 프레임을 무선 통신을 통해 모바일 기기로 전송할 수 있는 시스템을 구현하였다.">
+<meta name="DC.title" content="CCTV를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발">
+<meta name="DC.title.alternative" content="Development of recognition system of violent, disturbance behavior">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 333–335쪽</p>
+<h1>CCTV를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발</h1>
+<p class="title-en" lang="en">Development of recognition system of violent, disturbance behavior</p>
+<p class="authors">권용휘, 전승원, 배재빈, 김성윤, 김석호, 정순기 <span class="aff">(경북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-068.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. 학부생 논문 II, 2020-02-04 오후 1:40-3:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>333–335</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>편의점과 같은 소규모 점포 환경은 대형 마트와 같은 대규모 점포 환경에 비해 범죄행위에 노출되는 빈도가 높다. 하지만 소규모 점포는 그러한 범죄행위에 대응 할 수 있는 CCTV 이상의 정밀한 보안 시스템을 구축할 역량이 없다. 그렇기에 이미 설치된 CCTV의 기능을 확장하여 별도의 장비를 도입하지 않고 범죄 행위에 대응 할 수 있는 시스템을 구축하고자 하였고, 머신 러닝 기술을 접목한다면 CCTV를 단순한 촬영 도구에서 실시간 분석 시스템으로 확장해 과제를 해결할 수 있을 것으로 여겼다. 따라서 본 논문에선 CCTV와 머신 러닝 기술을 응용해 폭력 행위를 실시간 인식하고 폭력 행위로 인식된 프레임을 무선 통신을 통해 모바일 기기로 전송할 수 있는 시스템을 구현하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-068,
+  title     = {CCTV를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발},
+  author    = {권용휘 and 전승원 and 배재빈 and 김성윤 and 김석호 and 정순기},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {333--335},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-068.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

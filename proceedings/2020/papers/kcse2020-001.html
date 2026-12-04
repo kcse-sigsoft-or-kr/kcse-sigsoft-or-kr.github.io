@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가 | KCSE 2020</title>
+<meta name="description" content="최근 인공지능 기술의 확산으로 인하여 기계 학습과 딥 러닝 기반의 다양한 응용 소프트웨어 개발이 이루어지고 있으며, 임무 중심 소프트웨어, 안전 중심 소프트웨어 분야에서도 인공지능 기술이 적용되는 추세이다. 기계 학습 기반의 소프트웨어의 정확성 및 품질을 향상시키기 위해서는 어떤 데이터로 학습을 진행하는가가 매우 중요하다. 이는 학습 데이터의 품질에따라 전체적인 소프트웨어의 학습 품질을 예측해 볼 수 있으며, 이에 따른 서비스 결과도 결정되기 때문이다. 학습 데이터의 중요성에도 불구하고, 기존의 연구들에서는 학습 데이터의 생성 방법">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-001.html">
+<meta name="citation_title" content="기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가">
+<meta name="citation_author" content="김문현">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="나자캇알리">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_author" content="홍장의">
+<meta name="citation_author_institution" content="충북대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="1">
+<meta name="citation_lastpage" content="7">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-001.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-001.html">
+<meta name="citation_abstract" content="최근 인공지능 기술의 확산으로 인하여 기계 학습과 딥 러닝 기반의 다양한 응용 소프트웨어 개발이 이루어지고 있으며, 임무 중심 소프트웨어, 안전 중심 소프트웨어 분야에서도 인공지능 기술이 적용되는 추세이다. 기계 학습 기반의 소프트웨어의 정확성 및 품질을 향상시키기 위해서는 어떤 데이터로 학습을 진행하는가가 매우 중요하다. 이는 학습 데이터의 품질에따라 전체적인 소프트웨어의 학습 품질을 예측해 볼 수 있으며, 이에 따른 서비스 결과도 결정되기 때문이다. 학습 데이터의 중요성에도 불구하고, 기존의 연구들에서는 학습 데이터의 생성 방법에 대한 연구들이 진행되었고, 구성된 학습 데이터의 품질을 평가할 수 있는 기준이나방법은 제시되지 않았다. 따라서 본 논문에서는 기계학습 기반 소프트웨어의 학습 데이터의품질을 평가할 수 있는 기준을 제시한다. 제시 된 기준들은 학습 데이터를 사용하는 지도 학습 기반의 소프트웨어를 개발할 시 활용 할 수 있다. 이러한 기준들을 통해 기계 학습을 진행하기 전 소프트웨어의 품질이나 정확성을 예측하거나 예측한 결과에 따라 학습을 진행 할지, 데이터를 재구성할 지 판단할 수 있다. 이는 예측 정확성이 낮은 데이터로 학습 하는 것을 방지 해 시간, 비용적으로 낭비를 줄일 수 있으며, 트랜드 변화 주기가 빠른 현재 시장 환경에서소프트웨어의 개발 시간을 단축시키는데 기여할 수 있다.">
+<meta name="DC.title" content="기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가">
+<meta name="DC.title.alternative" content="Evaluating the Quality of Learning Data in Machine Learning-Based Safety Critical Software">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 1–7쪽</p>
+<h1>기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가</h1>
+<p class="title-en" lang="en">Evaluating the Quality of Learning Data in Machine Learning-Based Safety Critical Software</p>
+<p class="authors">김문현, 나자캇알리, 홍장의 <span class="aff">(충북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-001.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. 인공지능 III (AI for SE), 2020-02-05 오전 9:00-10:40, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>1–7</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 인공지능 기술의 확산으로 인하여 기계 학습과 딥 러닝 기반의 다양한 응용 소프트웨어 개발이 이루어지고 있으며, 임무 중심 소프트웨어, 안전 중심 소프트웨어 분야에서도 인공지능 기술이 적용되는 추세이다. 기계 학습 기반의 소프트웨어의 정확성 및 품질을 향상시키기 위해서는 어떤 데이터로 학습을 진행하는가가 매우 중요하다. 이는 학습 데이터의 품질에따라 전체적인 소프트웨어의 학습 품질을 예측해 볼 수 있으며, 이에 따른 서비스 결과도 결정되기 때문이다. 학습 데이터의 중요성에도 불구하고, 기존의 연구들에서는 학습 데이터의 생성 방법에 대한 연구들이 진행되었고, 구성된 학습 데이터의 품질을 평가할 수 있는 기준이나방법은 제시되지 않았다. 따라서 본 논문에서는 기계학습 기반 소프트웨어의 학습 데이터의품질을 평가할 수 있는 기준을 제시한다. 제시 된 기준들은 학습 데이터를 사용하는 지도 학습 기반의 소프트웨어를 개발할 시 활용 할 수 있다. 이러한 기준들을 통해 기계 학습을 진행하기 전 소프트웨어의 품질이나 정확성을 예측하거나 예측한 결과에 따라 학습을 진행 할지, 데이터를 재구성할 지 판단할 수 있다. 이는 예측 정확성이 낮은 데이터로 학습 하는 것을 방지 해 시간, 비용적으로 낭비를 줄일 수 있으며, 트랜드 변화 주기가 빠른 현재 시장 환경에서소프트웨어의 개발 시간을 단축시키는데 기여할 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-001,
+  title     = {기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가},
+  author    = {김문현 and 나자캇알리 and 홍장의},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {1--7},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-001.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

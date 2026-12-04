@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가 | KCSE 2020</title>
+<meta name="description" content="본 논문은 Javadoc과 같은 주석으로부터 테스트 오라클(test oracle)의 요구사항 명세를 추출하는 tComment, Toradocu, Jdoctor 기법을 오픈소스 프로젝트인 JFreeChart 내 총 360개 메소드에 적용하여 테스트 요구사항 기법의 두 가지 정확도 척도, 즉 실제 Javadoc 문서에서 테스트 요구사항을 내포하는 구문을 얼만큼 정확히 인식하는지, 인식한 요구사항 내포 구문으로부터 요구사항 명세를 얼만큼 정확히 추출하는 지 실험적으로 평가하는 사례연구를 수행했다. 실험 평가 결과, 세 기법은 실제 테스트">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-044.html">
+<meta name="citation_title" content="Javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가">
+<meta name="citation_author" content="김지웅">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="홍신">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="187">
+<meta name="citation_lastpage" content="190">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-044.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-044.html">
+<meta name="citation_abstract" content="본 논문은 Javadoc과 같은 주석으로부터 테스트 오라클(test oracle)의 요구사항 명세를 추출하는 tComment, Toradocu, Jdoctor 기법을 오픈소스 프로젝트인 JFreeChart 내 총 360개 메소드에 적용하여 테스트 요구사항 기법의 두 가지 정확도 척도, 즉 실제 Javadoc 문서에서 테스트 요구사항을 내포하는 구문을 얼만큼 정확히 인식하는지, 인식한 요구사항 내포 구문으로부터 요구사항 명세를 얼만큼 정확히 추출하는 지 실험적으로 평가하는 사례연구를 수행했다. 실험 평가 결과, 세 기법은 실제 테스트 요구사항 명세를 포함하는 Javadoc 구문 중 43.2%에 대해서 정확하게 요구사항을 추출함을 확인하였다. 반면, 56.8%에 대해서는 요구사항 인식이나 정확한 추출에 실패함을 확인하였는데, 특히 이러한 요구사항에는 추상적, 복합적, 범위표현, 타입검사에 대한 특징이 있음을 구체적으로 파악할 수 있었다. 코드 주석으로부터 테스트 오라클에 활용할 수 있는 요구사항 명세를 자동으로 추출하는 기술은 다음의 두 가지 기능의 정확하고 효과적인 수행이 필요하다: (1) 요구사항 구문 식별: 어떠한 구문이 테스트 요구사항에 대한 정보를 포함하고 있는 지를 확실하게 식별하는 기능과 (2) 요구사항 추출: 식별된 구문으로부터 해당 요구사항 명세를 정확하게 추출(번역)하는 기능이 필요하다.">
+<meta name="DC.title" content="Javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가">
+<meta name="DC.title.alternative" content="Evaluation of Test Requirement Extraction Techniques for Javadoc Description">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 187–190쪽</p>
+<h1>Javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가</h1>
+<p class="title-en" lang="en">Evaluation of Test Requirement Extraction Techniques for Javadoc Description</p>
+<p class="authors">김지웅, 홍신 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-044.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C4. SW 테스팅 I, 2020-02-04 오후 1:40-3:40, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>187–190</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 논문은 Javadoc과 같은 주석으로부터 테스트 오라클(test oracle)의 요구사항 명세를 추출하는 tComment, Toradocu, Jdoctor 기법을 오픈소스 프로젝트인 JFreeChart 내 총 360개 메소드에 적용하여 테스트 요구사항 기법의 두 가지 정확도 척도, 즉 실제 Javadoc 문서에서 테스트 요구사항을 내포하는 구문을 얼만큼 정확히 인식하는지, 인식한 요구사항 내포 구문으로부터 요구사항 명세를 얼만큼 정확히 추출하는 지 실험적으로 평가하는 사례연구를 수행했다. 실험 평가 결과, 세 기법은 실제 테스트 요구사항 명세를 포함하는 Javadoc 구문 중 43.2%에 대해서 정확하게 요구사항을 추출함을 확인하였다. 반면, 56.8%에 대해서는 요구사항 인식이나 정확한 추출에 실패함을 확인하였는데, 특히 이러한 요구사항에는 추상적, 복합적, 범위표현, 타입검사에 대한 특징이 있음을 구체적으로 파악할 수 있었다. 코드 주석으로부터 테스트 오라클에 활용할 수 있는 요구사항 명세를 자동으로 추출하는 기술은 다음의 두 가지 기능의 정확하고 효과적인 수행이 필요하다: (1) 요구사항 구문 식별: 어떠한 구문이 테스트 요구사항에 대한 정보를 포함하고 있는 지를 확실하게 식별하는 기능과 (2) 요구사항 추출: 식별된 구문으로부터 해당 요구사항 명세를 정확하게 추출(번역)하는 기능이 필요하다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-044,
+  title     = {Javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가},
+  author    = {김지웅 and 홍신},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {187--190},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-044.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

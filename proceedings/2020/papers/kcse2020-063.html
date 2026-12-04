@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출 | KCSE 2020</title>
+<meta name="description" content="정보기술의 발달로 인해 정보의 습득뿐만 아니라 생산과 공유가 용이하다. 하지만 대량의 데이터 생성으로 인한 정보의 범람화로 인해 문서, 블로그, SNS 등에서 원하는 정보의 수집이 어렵다. 이에 따라 직장, 학교 등 일상에서 가장 많이 사용하는 문서를 대표하는 단어들을 추출하는 토픽 추출 방법이 필요하다. 따라서 본 논문에서는 문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출을 제안한다. 이는 크롤링을 통해 웹 페이지, 블로그 및 SNS의 리뷰 문서들을 수집한다. 수집한 데이터는 Topci과 Label 섹션으로 나누어 전처리 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-063.html">
+<meta name="citation_title" content="문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출">
+<meta name="citation_author" content="구병국">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="최소영">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="강지수">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="백지원">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="박찬홍">
+<meta name="citation_author_institution" content="상지대">
+<meta name="citation_author" content="정경용">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="307">
+<meta name="citation_lastpage" content="311">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-063.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-063.html">
+<meta name="citation_abstract" content="정보기술의 발달로 인해 정보의 습득뿐만 아니라 생산과 공유가 용이하다. 하지만 대량의 데이터 생성으로 인한 정보의 범람화로 인해 문서, 블로그, SNS 등에서 원하는 정보의 수집이 어렵다. 이에 따라 직장, 학교 등 일상에서 가장 많이 사용하는 문서를 대표하는 단어들을 추출하는 토픽 추출 방법이 필요하다. 따라서 본 논문에서는 문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출을 제안한다. 이는 크롤링을 통해 웹 페이지, 블로그 및 SNS의 리뷰 문서들을 수집한다. 수집한 데이터는 Topci과 Label 섹션으로 나누어 전처리 과정을 거친다. 문서 유형 정보를 활용하기 위해 관련 섹션의 데이터들을 k-평균 알고리즘을 사용해 클러스터링 한다. 클러스터를 사용하여 새로운 문서를 분류하기 위해 k- 최근접 이웃 알고리즘을 이용한 분류기를 모델링 한다. 새로운 문서가 속한 클러스터의 트랜잭션에서 Apriori 알고리즘을 통해 연관 규칙을 생성한다. 이에 따라 문서 유형 별 토픽 추출이 가능하다. 성능평가 결과 실제 문서의 토픽에 대해 정밀도 0.69과 재현률 0.74을 가진다. 따라서 제안하는 토픽 추출 방법은 문서 유형을 고려한 적합한 토픽을 추출하는 방법이다.">
+<meta name="DC.title" content="문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출">
+<meta name="DC.title.alternative" content="Mining based Topic Extraction using Classification of Document Types">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 307–311쪽</p>
+<h1>문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출</h1>
+<p class="title-en" lang="en">Mining based Topic Extraction using Classification of Document Types</p>
+<p class="authors">구병국, 최소영, 강지수, 백지원 <span class="aff">(경기대)</span>, 박찬홍 <span class="aff">(상지대)</span>, 정경용 <span class="aff">(경기대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-063.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 학부생 논문 I, 2020-02-04 오후 1:40-3:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>307–311</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>정보기술의 발달로 인해 정보의 습득뿐만 아니라 생산과 공유가 용이하다. 하지만 대량의 데이터 생성으로 인한 정보의 범람화로 인해 문서, 블로그, SNS 등에서 원하는 정보의 수집이 어렵다. 이에 따라 직장, 학교 등 일상에서 가장 많이 사용하는 문서를 대표하는 단어들을 추출하는 토픽 추출 방법이 필요하다. 따라서 본 논문에서는 문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출을 제안한다. 이는 크롤링을 통해 웹 페이지, 블로그 및 SNS의 리뷰 문서들을 수집한다. 수집한 데이터는 Topci과 Label 섹션으로 나누어 전처리 과정을 거친다. 문서 유형 정보를 활용하기 위해 관련 섹션의 데이터들을 k-평균 알고리즘을 사용해 클러스터링 한다. 클러스터를 사용하여 새로운 문서를 분류하기 위해 k- 최근접 이웃 알고리즘을 이용한 분류기를 모델링 한다. 새로운 문서가 속한 클러스터의 트랜잭션에서 Apriori 알고리즘을 통해 연관 규칙을 생성한다. 이에 따라 문서 유형 별 토픽 추출이 가능하다. 성능평가 결과 실제 문서의 토픽에 대해 정밀도 0.69과 재현률 0.74을 가진다. 따라서 제안하는 토픽 추출 방법은 문서 유형을 고려한 적합한 토픽을 추출하는 방법이다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-063,
+  title     = {문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출},
+  author    = {구병국 and 최소영 and 강지수 and 백지원 and 박찬홍 and 정경용},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {307--311},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-063.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

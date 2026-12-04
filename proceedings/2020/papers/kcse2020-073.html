@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>텍스트 마이닝을 사용한 Configuration 버그 리포트 예측 | KCSE 2020</title>
+<meta name="description" content="Configuration 버그는 소프트웨어 실패의 주요한 원인들 중 하나이다. 소프트웨어 조직들은 이슈 트래커 시스템을 통해 버그 리포트들을 수집하고 관리한다. 소프트웨어 개발자는 해당 버그가 Configuration 버그인지 인지하는데 막대한 시간을 소비할 수도 있다. Configuration 버그라는 것을 알 수 있는 접근 방법을 통해 개발자의 노력을 줄일 수 있다. 이러한 접근 방식을 Configuration 버그 리포트 예측이라고 칭하며, 해당 문제를 해결하기 위해 텍스트 마이닝 기법을 사용하여 분류 모델을 생성한다. 개발자">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-073.html">
+<meta name="citation_title" content="텍스트 마이닝을 사용한 Configuration 버그 리포트 예측">
+<meta name="citation_author" content="최정환">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="최지원">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="김순태">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="350">
+<meta name="citation_lastpage" content="357">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-073.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-073.html">
+<meta name="citation_abstract" content="Configuration 버그는 소프트웨어 실패의 주요한 원인들 중 하나이다. 소프트웨어 조직들은 이슈 트래커 시스템을 통해 버그 리포트들을 수집하고 관리한다. 소프트웨어 개발자는 해당 버그가 Configuration 버그인지 인지하는데 막대한 시간을 소비할 수도 있다. Configuration 버그라는 것을 알 수 있는 접근 방법을 통해 개발자의 노력을 줄일 수 있다. 이러한 접근 방식을 Configuration 버그 리포트 예측이라고 칭하며, 해당 문제를 해결하기 위해 텍스트 마이닝 기법을 사용하여 분류 모델을 생성한다. 개발자는 이러한 모델을 사용하여 버그 리포트에 Configuration 또는 Non-configuration 버그로 레이블을 지정할 수 있다. 본 논문은 5개의 오픈소스 소프트웨어 프로젝트로부터 3,962개의 버그 리포트를 추출하고 텍스트 마이닝과 피쳐 엔지니어링 기법을 이용해 Configuration 버그 리포트를 분류하는 모델을 학습하고 예측 성능을 평가한다. 본 논문은 Bag of Words로 피쳐를 표현하고 Linear Discriminant Analysis를 이용하여 피쳐의 차원을 축소한 후 이를 Multi-Layer Perceptron 모델로 분류시에 가장 좋은 성능을 보인다. 이에 대한 ROC-AUC(Receiver Operating Characteristic-Area Under the Curve) 값은 0.9918이고 MCC(Matthews Correlation Coefficient)가 0.9811로 가장 좋은 성능을 보인다. 따라서 정확도가 높은 Configuration 버그 리포트 예측을 통해, 이를 사용하는 엔지니어들의 버그 수정 프로세스의 시간을 단축시킬 수 있다.">
+<meta name="DC.title" content="텍스트 마이닝을 사용한 Configuration 버그 리포트 예측">
+<meta name="DC.title.alternative" content="Prediction for Configuration Bug Report Using Text Mining">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 350–357쪽</p>
+<h1>텍스트 마이닝을 사용한 Configuration 버그 리포트 예측</h1>
+<p class="title-en" lang="en">Prediction for Configuration Bug Report Using Text Mining</p>
+<p class="authors">최정환, 최지원, 류덕산, 김순태 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-073.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 학부생 논문 III, 2020-02-05 오전 10:50-12:10, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>350–357</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>Configuration 버그는 소프트웨어 실패의 주요한 원인들 중 하나이다. 소프트웨어 조직들은 이슈 트래커 시스템을 통해 버그 리포트들을 수집하고 관리한다. 소프트웨어 개발자는 해당 버그가 Configuration 버그인지 인지하는데 막대한 시간을 소비할 수도 있다. Configuration 버그라는 것을 알 수 있는 접근 방법을 통해 개발자의 노력을 줄일 수 있다. 이러한 접근 방식을 Configuration 버그 리포트 예측이라고 칭하며, 해당 문제를 해결하기 위해 텍스트 마이닝 기법을 사용하여 분류 모델을 생성한다. 개발자는 이러한 모델을 사용하여 버그 리포트에 Configuration 또는 Non-configuration 버그로 레이블을 지정할 수 있다. 본 논문은 5개의 오픈소스 소프트웨어 프로젝트로부터 3,962개의 버그 리포트를 추출하고 텍스트 마이닝과 피쳐 엔지니어링 기법을 이용해 Configuration 버그 리포트를 분류하는 모델을 학습하고 예측 성능을 평가한다. 본 논문은 Bag of Words로 피쳐를 표현하고 Linear Discriminant Analysis를 이용하여 피쳐의 차원을 축소한 후 이를 Multi-Layer Perceptron 모델로 분류시에 가장 좋은 성능을 보인다. 이에 대한 ROC-AUC(Receiver Operating Characteristic-Area Under the Curve) 값은 0.9918이고 MCC(Matthews Correlation Coefficient)가 0.9811로 가장 좋은 성능을 보인다. 따라서 정확도가 높은 Configuration 버그 리포트 예측을 통해, 이를 사용하는 엔지니어들의 버그 수정 프로세스의 시간을 단축시킬 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-073,
+  title     = {텍스트 마이닝을 사용한 Configuration 버그 리포트 예측},
+  author    = {최정환 and 최지원 and 류덕산 and 김순태},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {350--357},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-073.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

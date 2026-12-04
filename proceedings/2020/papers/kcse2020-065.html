@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOLO 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발 | KCSE 2020</title>
+<meta name="description" content="현행 방송심의규정에 따르면 흡연 및 음주, 흉기를 사용하는 장면 등은 일부 연령층에게 부정적인 영향을 줄 수 있으므로 해당 장면을 다룰 경우에는 그 표현에 신중을 기할 것을 명시하고 있다. 각 방송사들은 이러한 장면들을 유해 정보로 규정하고, 이를 동영상 편집 프로그램을 이용해 필터링하는 작업을 수행하고 있다. 이러한 필터링 방식은 사람에 의해 수동으로 이루어지고 있으며 이는 시간과 비용이 많이 든다. 따라서 본 논문은 기존 필터링 방식의 번거로움을 해소하기 위해 딥러닝 모델을 통해 관련 유해 정보를 자동으로 검출하고 필터링하는 시">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-065.html">
+<meta name="citation_title" content="YOLO 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발">
+<meta name="citation_author" content="조성윤">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="권용준">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김채록">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="최지원">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김석호">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="최나람">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="김민석">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_author" content="정순기">
+<meta name="citation_author_institution" content="경북대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="314">
+<meta name="citation_lastpage" content="319">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-065.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-065.html">
+<meta name="citation_abstract" content="현행 방송심의규정에 따르면 흡연 및 음주, 흉기를 사용하는 장면 등은 일부 연령층에게 부정적인 영향을 줄 수 있으므로 해당 장면을 다룰 경우에는 그 표현에 신중을 기할 것을 명시하고 있다. 각 방송사들은 이러한 장면들을 유해 정보로 규정하고, 이를 동영상 편집 프로그램을 이용해 필터링하는 작업을 수행하고 있다. 이러한 필터링 방식은 사람에 의해 수동으로 이루어지고 있으며 이는 시간과 비용이 많이 든다. 따라서 본 논문은 기존 필터링 방식의 번거로움을 해소하기 위해 딥러닝 모델을 통해 관련 유해 정보를 자동으로 검출하고 필터링하는 시스템을 제안한다. 최종 시스템은 수집된 데이터 셋을 YOLO 프레임워크를 통해 학습시키고 학습된 모델을 이용하여 유해 정보를 검출 및 블러링 처리를 한 뒤 비디오 포맷으로 저장된다.">
+<meta name="DC.title" content="YOLO 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발">
+<meta name="DC.title.alternative" content="A system for detecting and filtering harmful information in video using YOLO">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 314–319쪽</p>
+<h1>YOLO 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발</h1>
+<p class="title-en" lang="en">A system for detecting and filtering harmful information in video using YOLO</p>
+<p class="authors">조성윤, 권용준, 김채록, 최지원, 김석호, 최나람, 김민석, 정순기 <span class="aff">(경북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-065.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 학부생 논문 I, 2020-02-04 오후 1:40-3:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>314–319</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현행 방송심의규정에 따르면 흡연 및 음주, 흉기를 사용하는 장면 등은 일부 연령층에게 부정적인 영향을 줄 수 있으므로 해당 장면을 다룰 경우에는 그 표현에 신중을 기할 것을 명시하고 있다. 각 방송사들은 이러한 장면들을 유해 정보로 규정하고, 이를 동영상 편집 프로그램을 이용해 필터링하는 작업을 수행하고 있다. 이러한 필터링 방식은 사람에 의해 수동으로 이루어지고 있으며 이는 시간과 비용이 많이 든다. 따라서 본 논문은 기존 필터링 방식의 번거로움을 해소하기 위해 딥러닝 모델을 통해 관련 유해 정보를 자동으로 검출하고 필터링하는 시스템을 제안한다. 최종 시스템은 수집된 데이터 셋을 YOLO 프레임워크를 통해 학습시키고 학습된 모델을 이용하여 유해 정보를 검출 및 블러링 처리를 한 뒤 비디오 포맷으로 저장된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-065,
+  title     = {YOLO 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발},
+  author    = {조성윤 and 권용준 and 김채록 and 최지원 and 김석호 and 최나람 and 김민석 and 정순기},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {314--319},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-065.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교 | KCSE 2020</title>
+<meta name="description" content="오픈 소스 소프트웨어로 개발하는 경우 이슈 관리 시스템을 일반적으로 활용하며, 이 경우 사용자가 이슈를 보고한 이슈 보고서가 생성된다. 이슈 보고서는 개발자가 소프트웨어를 개선하는 데 많은 도움이 되는 정보를 가지고 있다. 하지만 이슈 보고서는 정해진 형식이 없어 품질이 상이하며, 중복된 내용도 많다. 특히 유명 프로젝트의 경우 하루에도 수십 개의 이슈 보고서가 작성되는데, 개발자들이 직접 읽고 문제를 식별하고 코드를 수정하기 위해서는 큰 노력과 시간이 든다. 본 연구에서는 개발자들이 이슈 보고서를 읽고 주요한 작업을 식별하는 노력">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-025.html">
+<meta name="citation_title" content="이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교">
+<meta name="citation_author" content="조희태">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="박도제">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_author" content="이선아">
+<meta name="citation_author_institution" content="경상대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="115">
+<meta name="citation_lastpage" content="119">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-025.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-025.html">
+<meta name="citation_abstract" content="오픈 소스 소프트웨어로 개발하는 경우 이슈 관리 시스템을 일반적으로 활용하며, 이 경우 사용자가 이슈를 보고한 이슈 보고서가 생성된다. 이슈 보고서는 개발자가 소프트웨어를 개선하는 데 많은 도움이 되는 정보를 가지고 있다. 하지만 이슈 보고서는 정해진 형식이 없어 품질이 상이하며, 중복된 내용도 많다. 특히 유명 프로젝트의 경우 하루에도 수십 개의 이슈 보고서가 작성되는데, 개발자들이 직접 읽고 문제를 식별하고 코드를 수정하기 위해서는 큰 노력과 시간이 든다. 본 연구에서는 개발자들이 이슈 보고서를 읽고 주요한 작업을 식별하는 노력을 줄이기 위해 사용자 설명서에 따라 이슈보고서를 분류하는 연구 중 이러한 분류 작업을 수행할 수 있는 머신 러닝 기법들의 성능 비교 실험을 진행한다.">
+<meta name="DC.title" content="이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교">
+<meta name="DC.title.alternative" content="Comparison of Machine Learning Techniques for Traceability Establishment between Issue Reports and User Manuals">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 115–119쪽</p>
+<h1>이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교</h1>
+<p class="title-en" lang="en">Comparison of Machine Learning Techniques for Traceability Establishment between Issue Reports and User Manuals</p>
+<p class="authors">조희태, 박도제, 이선아 <span class="aff">(경상대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-025.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. 인공지능 II (AI for SE), 2020-02-04 오전 11:10-12:30, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>115–119</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>오픈 소스 소프트웨어로 개발하는 경우 이슈 관리 시스템을 일반적으로 활용하며, 이 경우 사용자가 이슈를 보고한 이슈 보고서가 생성된다. 이슈 보고서는 개발자가 소프트웨어를 개선하는 데 많은 도움이 되는 정보를 가지고 있다. 하지만 이슈 보고서는 정해진 형식이 없어 품질이 상이하며, 중복된 내용도 많다. 특히 유명 프로젝트의 경우 하루에도 수십 개의 이슈 보고서가 작성되는데, 개발자들이 직접 읽고 문제를 식별하고 코드를 수정하기 위해서는 큰 노력과 시간이 든다. 본 연구에서는 개발자들이 이슈 보고서를 읽고 주요한 작업을 식별하는 노력을 줄이기 위해 사용자 설명서에 따라 이슈보고서를 분류하는 연구 중 이러한 분류 작업을 수행할 수 있는 머신 러닝 기법들의 성능 비교 실험을 진행한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-025,
+  title     = {이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교},
+  author    = {조희태 and 박도제 and 이선아},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {115--119},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-025.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

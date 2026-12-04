@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오픈소스 라이선스 충돌 여부 식별을 위한 TF-IDF 및 LDA 기법 성능 분석 | KCSE 2020</title>
+<meta name="description" content="현대의 소프트웨어 개발에 있어 많은 개발자들은 오픈소스 소프트웨어를 사용하여 효율적으로 소프트웨어 개발을 진행한다. 오픈소스는 모두에게 공개되어 있어 누구나 사용할 수 있지만, 라이선스에 명시된 사용자의 의무를 지켜주어야 한다. 만약 이러한 의무가 성실하게 수행되지 않을 경우 개발자에게 법적인 조치를 취할 수 있으며, 해당 문제에 대한 책임을 요구하게 된다. 따라서 본 논문에서는 TF-IDF와 LDA를 통해 실제 오픈 소스 소프트웨어에서 라이선스를 식별할 수 있는지 분석하고 이를 활용하여 위반을 검출할 수 있는지 평가한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-072.html">
+<meta name="citation_title" content="오픈소스 라이선스 충돌 여부 식별을 위한 TF-IDF 및 LDA 기법 성능 분석">
+<meta name="citation_author" content="남성국">
+<meta name="citation_author_institution" content="영남대">
+<meta name="citation_author" content="이동건">
+<meta name="citation_author_institution" content="영남대">
+<meta name="citation_author" content="서영석">
+<meta name="citation_author_institution" content="영남대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="346">
+<meta name="citation_lastpage" content="349">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-072.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-072.html">
+<meta name="citation_abstract" content="현대의 소프트웨어 개발에 있어 많은 개발자들은 오픈소스 소프트웨어를 사용하여 효율적으로 소프트웨어 개발을 진행한다. 오픈소스는 모두에게 공개되어 있어 누구나 사용할 수 있지만, 라이선스에 명시된 사용자의 의무를 지켜주어야 한다. 만약 이러한 의무가 성실하게 수행되지 않을 경우 개발자에게 법적인 조치를 취할 수 있으며, 해당 문제에 대한 책임을 요구하게 된다. 따라서 본 논문에서는 TF-IDF와 LDA를 통해 실제 오픈 소스 소프트웨어에서 라이선스를 식별할 수 있는지 분석하고 이를 활용하여 위반을 검출할 수 있는지 평가한다.">
+<meta name="DC.title" content="오픈소스 라이선스 충돌 여부 식별을 위한 TF-IDF 및 LDA 기법 성능 분석">
+<meta name="DC.title.alternative" content="A Performance Analysis of TF-IDF and LDA for Identifying Opensource License Compatibility">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 346–349쪽</p>
+<h1>오픈소스 라이선스 충돌 여부 식별을 위한 TF-IDF 및 LDA 기법 성능 분석</h1>
+<p class="title-en" lang="en">A Performance Analysis of TF-IDF and LDA for Identifying Opensource License Compatibility</p>
+<p class="authors">남성국, 이동건, 서영석 <span class="aff">(영남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-072.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 학부생 논문 III, 2020-02-05 오전 10:50-12:10, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>346–349</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현대의 소프트웨어 개발에 있어 많은 개발자들은 오픈소스 소프트웨어를 사용하여 효율적으로 소프트웨어 개발을 진행한다. 오픈소스는 모두에게 공개되어 있어 누구나 사용할 수 있지만, 라이선스에 명시된 사용자의 의무를 지켜주어야 한다. 만약 이러한 의무가 성실하게 수행되지 않을 경우 개발자에게 법적인 조치를 취할 수 있으며, 해당 문제에 대한 책임을 요구하게 된다. 따라서 본 논문에서는 TF-IDF와 LDA를 통해 실제 오픈 소스 소프트웨어에서 라이선스를 식별할 수 있는지 분석하고 이를 활용하여 위반을 검출할 수 있는지 평가한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-072,
+  title     = {오픈소스 라이선스 충돌 여부 식별을 위한 TF-IDF 및 LDA 기법 성능 분석},
+  author    = {남성국 and 이동건 and 서영석},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {346--349},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-072.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

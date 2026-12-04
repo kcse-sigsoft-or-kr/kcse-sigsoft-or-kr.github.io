@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정 | KCSE 2020</title>
+<meta name="description" content="웹 어플리케이션과 같은 복잡한 시스템에서 결함 위치 추정을 수행하는 기존 연구들은 시스템 내 구성 요소들 간의 간접적인 상호작용이 존재한다는 점과 시스템 자체가 동적으로 재구성될 수 있다는 점을 제대로 고려하지 못하고 있다. 이러한 한계점을 극복하기 위해 본 연구에서는 웹 어플리케이션의 동적인 특성과 간접 상호작용의 존재를 고려하여 보다 효과적인 결함 위치 추정 기법을 제안한다. 제안하는 기법은 RESTful 웹 어플리케이션의 실행 기록을 구성 요소들이 수행하는 행위들의 순열로 모델링하여 그 행위 모델 상에서 결함 위치 추정을 수행">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-002.html">
+<meta name="citation_title" content="행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정">
+<meta name="citation_author" content="장종인">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="이낙원">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_author" content="류덕산">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="백종문">
+<meta name="citation_author_institution" content="KAIST">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="8">
+<meta name="citation_lastpage" content="9">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-002.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-002.html">
+<meta name="citation_abstract" content="웹 어플리케이션과 같은 복잡한 시스템에서 결함 위치 추정을 수행하는 기존 연구들은 시스템 내 구성 요소들 간의 간접적인 상호작용이 존재한다는 점과 시스템 자체가 동적으로 재구성될 수 있다는 점을 제대로 고려하지 못하고 있다. 이러한 한계점을 극복하기 위해 본 연구에서는 웹 어플리케이션의 동적인 특성과 간접 상호작용의 존재를 고려하여 보다 효과적인 결함 위치 추정 기법을 제안한다. 제안하는 기법은 RESTful 웹 어플리케이션의 실행 기록을 구성 요소들이 수행하는 행위들의 순열로 모델링하여 그 행위 모델 상에서 결함 위치 추정을 수행한다. 이 기법은 직간접적 상호작용 모두를 반영할 수 있는 행위 모델을 사용하고 행위 모델링 과정 자체도 시스템 실행 전에 모델을 미리 구축할 필요가 없어 동적 환경에 적합한 경량의 빠른 모델링을 가능케 하여 기존 기법들의 문제점을 해결한다. 기법의 평가를 위해 YouTube Data API v3를 기반으로 구축한 RESTful 웹 어플리케이션 대상의 사례 연구를 수행하여, 본 연구에서 제안하는 행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정 기법이 대규모의 복잡한 웹 어플리케이션의 디버깅 노력을 효과적으로감소시킬수있음을보였다.">
+<meta name="DC.title" content="행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정">
+<meta name="DC.title.alternative" content="Behavior Model-Based Fault Localization of RESTful Web Applications">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 8–9쪽</p>
+<h1>행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정</h1>
+<p class="title-en" lang="en">Behavior Model-Based Fault Localization of RESTful Web Applications</p>
+<p class="authors">장종인, 이낙원 <span class="aff">(KAIST)</span>, 류덕산 <span class="aff">(전북대)</span>, 백종문 <span class="aff">(KAIST)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-002.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B4. SW 분석, 2020-02-04 오전 11:10-12:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>8–9</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>웹 어플리케이션과 같은 복잡한 시스템에서 결함 위치 추정을 수행하는 기존 연구들은 시스템 내 구성 요소들 간의 간접적인 상호작용이 존재한다는 점과 시스템 자체가 동적으로 재구성될 수 있다는 점을 제대로 고려하지 못하고 있다. 이러한 한계점을 극복하기 위해 본 연구에서는 웹 어플리케이션의 동적인 특성과 간접 상호작용의 존재를 고려하여 보다 효과적인 결함 위치 추정 기법을 제안한다. 제안하는 기법은 RESTful 웹 어플리케이션의 실행 기록을 구성 요소들이 수행하는 행위들의 순열로 모델링하여 그 행위 모델 상에서 결함 위치 추정을 수행한다. 이 기법은 직간접적 상호작용 모두를 반영할 수 있는 행위 모델을 사용하고 행위 모델링 과정 자체도 시스템 실행 전에 모델을 미리 구축할 필요가 없어 동적 환경에 적합한 경량의 빠른 모델링을 가능케 하여 기존 기법들의 문제점을 해결한다. 기법의 평가를 위해 YouTube Data API v3를 기반으로 구축한 RESTful 웹 어플리케이션 대상의 사례 연구를 수행하여, 본 연구에서 제안하는 행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정 기법이 대규모의 복잡한 웹 어플리케이션의 디버깅 노력을 효과적으로감소시킬수있음을보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-002,
+  title     = {행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정},
+  author    = {장종인 and 이낙원 and 류덕산 and 백종문},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {8--9},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-002.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례 | KCSE 2020</title>
+<meta name="description" content="최근 다양한 환경과 빠른 시장 점유를 위해 소프트웨어의 배포 속도가 점차 빨라지고 배포관리 또한 복잡해지고 있다. 이로 인해 배포 속도에 비해 상대적으로 배포되는 산출물의 품질은 충분히 확보되지 못한 채 고객에게 전달되는 문제가 발생하고 있다. 본 논문은 배포의속도와 배포 산출물의 품질을 확보할 수 있는 코드 분석 기반 배포 프로세스를 수립하고 실제 기업의 적용 사례를 통한 연구를 다룬다. 우리의 사례는 버전관리 도구의 Commit Log 분석을 통해 자주 변경되는 소스파일을 식별하고 배포 시 해당 소스파일의 품질을 확보할 수있는 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-047.html">
+<meta name="citation_title" content="시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례">
+<meta name="citation_author" content="안선희">
+<meta name="citation_author_institution" content="소프트웨어공학엑스퍼트그룹">
+<meta name="citation_author" content="김진태">
+<meta name="citation_author_institution" content="소프트웨어공학엑스퍼트그룹">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="197">
+<meta name="citation_lastpage" content="204">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-047.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-047.html">
+<meta name="citation_abstract" content="최근 다양한 환경과 빠른 시장 점유를 위해 소프트웨어의 배포 속도가 점차 빨라지고 배포관리 또한 복잡해지고 있다. 이로 인해 배포 속도에 비해 상대적으로 배포되는 산출물의 품질은 충분히 확보되지 못한 채 고객에게 전달되는 문제가 발생하고 있다. 본 논문은 배포의속도와 배포 산출물의 품질을 확보할 수 있는 코드 분석 기반 배포 프로세스를 수립하고 실제 기업의 적용 사례를 통한 연구를 다룬다. 우리의 사례는 버전관리 도구의 Commit Log 분석을 통해 자주 변경되는 소스파일을 식별하고 배포 시 해당 소스파일의 품질을 확보할 수있는 배포프로세스 수립에 대해 설명한다. 또한, 실제 기업의 적용 사례를 통해 소스코드 분석 중심의 배포 프로세스의 적합성을 설명한다.">
+<meta name="DC.title" content="시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례">
+<meta name="DC.title.alternative" content="A Case Study on Establishment of Release Process based on Code Analysis for Time-to-Market and High Quality">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>산업체논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 197–204쪽</p>
+<h1>시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례</h1>
+<p class="title-en" lang="en">A Case Study on Establishment of Release Process based on Code Analysis for Time-to-Market and High Quality</p>
+<p class="authors">안선희, 김진태 <span class="aff">(소프트웨어공학엑스퍼트그룹)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-047.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>산업체논문</dd></div>
+<div><dt>발표 세션</dt><dd>A1. SW 프로세스, 2020-02-04 오전 9:20-11:00, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>197–204</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 다양한 환경과 빠른 시장 점유를 위해 소프트웨어의 배포 속도가 점차 빨라지고 배포관리 또한 복잡해지고 있다. 이로 인해 배포 속도에 비해 상대적으로 배포되는 산출물의 품질은 충분히 확보되지 못한 채 고객에게 전달되는 문제가 발생하고 있다. 본 논문은 배포의속도와 배포 산출물의 품질을 확보할 수 있는 코드 분석 기반 배포 프로세스를 수립하고 실제 기업의 적용 사례를 통한 연구를 다룬다. 우리의 사례는 버전관리 도구의 Commit Log 분석을 통해 자주 변경되는 소스파일을 식별하고 배포 시 해당 소스파일의 품질을 확보할 수있는 배포프로세스 수립에 대해 설명한다. 또한, 실제 기업의 적용 사례를 통해 소스코드 분석 중심의 배포 프로세스의 적합성을 설명한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-047,
+  title     = {시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례},
+  author    = {안선희 and 김진태},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {197--204},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-047.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResNet의 뉴런 활성 값과 Epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가 | KCSE 2020</title>
+<meta name="description" content="ResNet은 이미지 분류를 위한 대표적인 딥러닝 모델 중의 하나이다. 오늘날 딥러닝은 다양한 분야에 서 연구되고 있다. 화이트 박스 평가 방법은 모델 내부 구조와 내부 뉴런 정보를 고려한 모델 평가가 가능하다. 그러나 기존 화이트 박스 평가 연구에서는 뉴런 기반의 커버리지 평가 방법을 제시하였지만 평가 결과와 결함과의 관계에 대해서는 제시하지 않았다. 본 논문에서는 모델의 출력 결정에 영향이 적은 작은 활성 값을 가지는 뉴런 수의 비율과 epoch 간 상관관계를 통하여 안정화 추세 모델 평가 방법을 제안한다. 본 연구에서는 이미지">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-012.html">
+<meta name="citation_title" content="ResNet의 뉴런 활성 값과 Epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가">
+<meta name="citation_author" content="박재현">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="최현재">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_author" content="채흥석">
+<meta name="citation_author_institution" content="부산대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="58">
+<meta name="citation_lastpage" content="65">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-012.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-012.html">
+<meta name="citation_abstract" content="ResNet은 이미지 분류를 위한 대표적인 딥러닝 모델 중의 하나이다. 오늘날 딥러닝은 다양한 분야에 서 연구되고 있다. 화이트 박스 평가 방법은 모델 내부 구조와 내부 뉴런 정보를 고려한 모델 평가가 가능하다. 그러나 기존 화이트 박스 평가 연구에서는 뉴런 기반의 커버리지 평가 방법을 제시하였지만 평가 결과와 결함과의 관계에 대해서는 제시하지 않았다. 본 논문에서는 모델의 출력 결정에 영향이 적은 작은 활성 값을 가지는 뉴런 수의 비율과 epoch 간 상관관계를 통하여 안정화 추세 모델 평가 방법을 제안한다. 본 연구에서는 이미지 분류의 3가지 데이터 세트 CIFAR-10, CIFAR-100, Fashion- MNIST에 대해 사례 연구를 수행하였다. 사례 연구에서는 전체 모델 분석과 layer 별 모델 분석 두 가지 방법으로 분석하였다. 모델 전체 분석 결과 CIFAR-10, CIFAR-100, Fashion-MNIST의 모든 데이터 세트에서 0.934 이상의 상관 계수를 가지며 높은 안정화 추세를 보였다. Layer 별 모델 분석 결과 각각 0.930, 0.948 정확도를 보인 CIFAR-10과 Fashion-MNIST 데이터 세트는 모든 구간에서 높은 안정화 추세를 보였다. 그러나 0.705의 정확도를 보인 CIFAR-100의 데이터 세트에서는 후반부 layer 구간에서 0.143 상관 계수를 가지며 낮은 안정화 추세를 보였다.">
+<meta name="DC.title" content="ResNet의 뉴런 활성 값과 Epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가">
+<meta name="DC.title.alternative" content="Analysis between Neuron Activation Value and Epoch in ResNet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 58–65쪽</p>
+<h1>ResNet의 뉴런 활성 값과 Epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가</h1>
+<p class="title-en" lang="en">Analysis between Neuron Activation Value and Epoch in ResNet</p>
+<p class="authors">박재현, 최현재, 채흥석 <span class="aff">(부산대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-012.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A4. 인공지능 I (SE for AI), 2020-02-04 오전 9:20-11:00, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>58–65</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>ResNet은 이미지 분류를 위한 대표적인 딥러닝 모델 중의 하나이다. 오늘날 딥러닝은 다양한 분야에 서 연구되고 있다. 화이트 박스 평가 방법은 모델 내부 구조와 내부 뉴런 정보를 고려한 모델 평가가 가능하다. 그러나 기존 화이트 박스 평가 연구에서는 뉴런 기반의 커버리지 평가 방법을 제시하였지만 평가 결과와 결함과의 관계에 대해서는 제시하지 않았다. 본 논문에서는 모델의 출력 결정에 영향이 적은 작은 활성 값을 가지는 뉴런 수의 비율과 epoch 간 상관관계를 통하여 안정화 추세 모델 평가 방법을 제안한다. 본 연구에서는 이미지 분류의 3가지 데이터 세트 CIFAR-10, CIFAR-100, Fashion- MNIST에 대해 사례 연구를 수행하였다. 사례 연구에서는 전체 모델 분석과 layer 별 모델 분석 두 가지 방법으로 분석하였다. 모델 전체 분석 결과 CIFAR-10, CIFAR-100, Fashion-MNIST의 모든 데이터 세트에서 0.934 이상의 상관 계수를 가지며 높은 안정화 추세를 보였다. Layer 별 모델 분석 결과 각각 0.930, 0.948 정확도를 보인 CIFAR-10과 Fashion-MNIST 데이터 세트는 모든 구간에서 높은 안정화 추세를 보였다. 그러나 0.705의 정확도를 보인 CIFAR-100의 데이터 세트에서는 후반부 layer 구간에서 0.143 상관 계수를 가지며 낮은 안정화 추세를 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-012,
+  title     = {ResNet의 뉴런 활성 값과 Epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가},
+  author    = {박재현 and 최현재 and 채흥석},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {58--65},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-012.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

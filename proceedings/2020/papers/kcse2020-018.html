@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triplet 추출 기반 범용 온톨로지 구축 설계 | KCSE 2020</title>
+<meta name="description" content="기존의 온톨로지는 일반적이거나 특정 영역에 제한되어 구축되기 때문에 정보 제공 범위의 한계가 있었으며, 대부분 수작업으로 구축되어 시간 및 인적 제약 때문에 실용적인 온톨로지를 구축하기 어려웠다. 본 논문에서는 정보 제공 범위의 한계를 해결하기 위해 기본적인 의미를 갖는 상위 개념과 하위 개념을 제공하며, 시간 및 인적 제약 문제를 해결하기 위해 데이터로부터 개념을 자동 추출하는 범용 온톨로지 구축 설계 방법을제안한다. 범용 온톨로지가 상위, 하위 간의 의미 상호운용성을 가질 수 있도록 지원하기 위해 상위 온톨로지를 적용하며, 자연">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-018.html">
+<meta name="citation_title" content="Triplet 추출 기반 범용 온톨로지 구축 설계">
+<meta name="citation_author" content="김아령">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="이상백">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_author" content="이규철">
+<meta name="citation_author_institution" content="충남대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="89">
+<meta name="citation_lastpage" content="92">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-018.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-018.html">
+<meta name="citation_abstract" content="기존의 온톨로지는 일반적이거나 특정 영역에 제한되어 구축되기 때문에 정보 제공 범위의 한계가 있었으며, 대부분 수작업으로 구축되어 시간 및 인적 제약 때문에 실용적인 온톨로지를 구축하기 어려웠다. 본 논문에서는 정보 제공 범위의 한계를 해결하기 위해 기본적인 의미를 갖는 상위 개념과 하위 개념을 제공하며, 시간 및 인적 제약 문제를 해결하기 위해 데이터로부터 개념을 자동 추출하는 범용 온톨로지 구축 설계 방법을제안한다. 범용 온톨로지가 상위, 하위 간의 의미 상호운용성을 가질 수 있도록 지원하기 위해 상위 온톨로지를 적용하며, 자연어 처리 분석 기술을 사용하여 비/반정형 데이터로부터 Triplet을 자동 추출하여 하위 온톨로지로 확장시킨다. 본 논문에서 제안한 방법으로 테스트 범용 온톨로지를 구축하였고, 이를 통해 실제로 구축했을 때의 활용가능성에 대해 살펴보았다.">
+<meta name="DC.title" content="Triplet 추출 기반 범용 온톨로지 구축 설계">
+<meta name="DC.title.alternative" content="Design of Universal Ontology Construction based on Triplet Extraction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 89–92쪽</p>
+<h1>Triplet 추출 기반 범용 온톨로지 구축 설계</h1>
+<p class="title-en" lang="en">Design of Universal Ontology Construction based on Triplet Extraction</p>
+<p class="authors">김아령, 이상백, 이규철 <span class="aff">(충남대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-018.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. 요구사항 및 보안, 2020-02-04 오전 9:20-11:00, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>89–92</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>기존의 온톨로지는 일반적이거나 특정 영역에 제한되어 구축되기 때문에 정보 제공 범위의 한계가 있었으며, 대부분 수작업으로 구축되어 시간 및 인적 제약 때문에 실용적인 온톨로지를 구축하기 어려웠다. 본 논문에서는 정보 제공 범위의 한계를 해결하기 위해 기본적인 의미를 갖는 상위 개념과 하위 개념을 제공하며, 시간 및 인적 제약 문제를 해결하기 위해 데이터로부터 개념을 자동 추출하는 범용 온톨로지 구축 설계 방법을제안한다. 범용 온톨로지가 상위, 하위 간의 의미 상호운용성을 가질 수 있도록 지원하기 위해 상위 온톨로지를 적용하며, 자연어 처리 분석 기술을 사용하여 비/반정형 데이터로부터 Triplet을 자동 추출하여 하위 온톨로지로 확장시킨다. 본 논문에서 제안한 방법으로 테스트 범용 온톨로지를 구축하였고, 이를 통해 실제로 구축했을 때의 활용가능성에 대해 살펴보았다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-018,
+  title     = {Triplet 추출 기반 범용 온톨로지 구축 설계},
+  author    = {김아령 and 이상백 and 이규철},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {89--92},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-018.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

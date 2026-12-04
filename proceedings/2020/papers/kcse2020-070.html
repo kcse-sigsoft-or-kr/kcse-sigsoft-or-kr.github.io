@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STEAM 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계 | KCSE 2020</title>
+<meta name="description" content="4차 산업혁명 시대를 들어서면서 과학중심의 창조력과 인문학적 상상력을 겸비한 창의·융합형 인재 양성을 필요로 한다. 2015 개 정교육과정부터 초ㆍ중등학교에서 정보교과가 정규교과목으로 편입되고 학생들의 학습시간 및 학습의 필요성이 증대되면서 코딩 교육에 대한 수요가 늘어났지만, 코딩교구 종류가 다양하지 않고 이를 수용할 수 있는 환경을 갖추고 있지 못하다. 이러한 환경을 개선하고 코딩교육을 그 자체로의 의미보다는 융합형 인재양성의 중요한 수단으로 활용할 수 있는 방법이 필요하다. 본 연구에서는 학생들의 흥미를 유발하고 융합적 학습 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-070.html">
+<meta name="citation_title" content="STEAM 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계">
+<meta name="citation_author" content="이정희">
+<meta name="citation_author_institution" content="가톨릭관동대">
+<meta name="citation_author" content="김민우">
+<meta name="citation_author_institution" content="가톨릭관동대">
+<meta name="citation_author" content="조성휘">
+<meta name="citation_author_institution" content="가톨릭관동대">
+<meta name="citation_author" content="김정아">
+<meta name="citation_author_institution" content="가톨릭관동대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="340">
+<meta name="citation_lastpage" content="341">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-070.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-070.html">
+<meta name="citation_abstract" content="4차 산업혁명 시대를 들어서면서 과학중심의 창조력과 인문학적 상상력을 겸비한 창의·융합형 인재 양성을 필요로 한다. 2015 개 정교육과정부터 초ㆍ중등학교에서 정보교과가 정규교과목으로 편입되고 학생들의 학습시간 및 학습의 필요성이 증대되면서 코딩 교육에 대한 수요가 늘어났지만, 코딩교구 종류가 다양하지 않고 이를 수용할 수 있는 환경을 갖추고 있지 못하다. 이러한 환경을 개선하고 코딩교육을 그 자체로의 의미보다는 융합형 인재양성의 중요한 수단으로 활용할 수 있는 방법이 필요하다. 본 연구에서는 학생들의 흥미를 유발하고 융합적 학습 효과를 높일 수 있는 새로운 교육용 프로그래밍 언어(EPL: Educational Programming Language) 를 제안하고자 한다. 본 연구에서 제안하는 EPL은 실생활에 활용 가능한 지식과 실질적 문제해결에 적용할 수 있도록 여러 교과를 자연스럽게 연결하고 융합되는 STEAM(Science, Technology, Engineering, Arts, Mathematics)교육을 게임에 자연스럽게 녹여 컴퓨팅 사고력과 창의적 사고력을 키울 수 있는 방향으로 설계하였다.">
+<meta name="DC.title" content="STEAM 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계">
+<meta name="DC.title.alternative" content="A Design of EPL for Game-based STEAM Education">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 340–341쪽</p>
+<h1>STEAM 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계</h1>
+<p class="title-en" lang="en">A Design of EPL for Game-based STEAM Education</p>
+<p class="authors">이정희, 김민우, 조성휘, 김정아 <span class="aff">(가톨릭관동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-070.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. 학부생 논문 II, 2020-02-04 오후 1:40-3:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>340–341</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>4차 산업혁명 시대를 들어서면서 과학중심의 창조력과 인문학적 상상력을 겸비한 창의·융합형 인재 양성을 필요로 한다. 2015 개 정교육과정부터 초ㆍ중등학교에서 정보교과가 정규교과목으로 편입되고 학생들의 학습시간 및 학습의 필요성이 증대되면서 코딩 교육에 대한 수요가 늘어났지만, 코딩교구 종류가 다양하지 않고 이를 수용할 수 있는 환경을 갖추고 있지 못하다. 이러한 환경을 개선하고 코딩교육을 그 자체로의 의미보다는 융합형 인재양성의 중요한 수단으로 활용할 수 있는 방법이 필요하다. 본 연구에서는 학생들의 흥미를 유발하고 융합적 학습 효과를 높일 수 있는 새로운 교육용 프로그래밍 언어(EPL: Educational Programming Language) 를 제안하고자 한다. 본 연구에서 제안하는 EPL은 실생활에 활용 가능한 지식과 실질적 문제해결에 적용할 수 있도록 여러 교과를 자연스럽게 연결하고 융합되는 STEAM(Science, Technology, Engineering, Arts, Mathematics)교육을 게임에 자연스럽게 녹여 컴퓨팅 사고력과 창의적 사고력을 키울 수 있는 방향으로 설계하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-070,
+  title     = {STEAM 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계},
+  author    = {이정희 and 김민우 and 조성휘 and 김정아},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {340--341},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-070.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블록체인 코드의 복잡도 측정을 위한 코드 가시화 | KCSE 2020</title>
+<meta name="description" content="현재 4차 산업 혁명 시대에 다양한 영역의 많은 소프트웨어에대해 고품질 고려가 미비하다. 특히 블록체인 관련 소프트웨어 품질이 중요한 이슈가 될 것이다. 기존의 소프트웨어 개발보다 더 많은 품질 요소 (병렬, 동시화, 성능, 전력)가 필요하다. 또한 새롭게 등장한 Go 기반 블록체인 코드에 대한 분석기의 부재와 모듈 내 두 리턴 값으로 내부 코드의 복잡도가 매우 높다. 이를 해결하기 위해 Go기반 코드 정적분석기를 제안한다. 이를 기반으로 코드 내부 복잡도 추출 및 가시화하여 복잡도 개선 방법을 제안한다. 이런 코드 가시화 방법은 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-029.html">
+<meta name="citation_title" content="블록체인 코드의 복잡도 측정을 위한 코드 가시화">
+<meta name="citation_author" content="안현식">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="박지훈">
+<meta name="citation_author_institution" content="TTA">
+<meta name="citation_author" content="김기두">
+<meta name="citation_author_institution" content="TTA">
+<meta name="citation_author" content="박보경">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="조재형">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="Md Ibrahim Khalil">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="김동호">
+<meta name="citation_author_institution" content="데이터메트릭스">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="130">
+<meta name="citation_lastpage" content="133">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-029.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-029.html">
+<meta name="citation_abstract" content="현재 4차 산업 혁명 시대에 다양한 영역의 많은 소프트웨어에대해 고품질 고려가 미비하다. 특히 블록체인 관련 소프트웨어 품질이 중요한 이슈가 될 것이다. 기존의 소프트웨어 개발보다 더 많은 품질 요소 (병렬, 동시화, 성능, 전력)가 필요하다. 또한 새롭게 등장한 Go 기반 블록체인 코드에 대한 분석기의 부재와 모듈 내 두 리턴 값으로 내부 코드의 복잡도가 매우 높다. 이를 해결하기 위해 Go기반 코드 정적분석기를 제안한다. 이를 기반으로 코드 내부 복잡도 추출 및 가시화하여 복잡도 개선 방법을 제안한다. 이런 코드 가시화 방법은 보다 쉽게 코드를 유지보수 할 수 있으며 이는 블록체인 시스템의 소프트웨어 고품질화가 가능하게 된다.">
+<meta name="DC.title" content="블록체인 코드의 복잡도 측정을 위한 코드 가시화">
+<meta name="DC.title.alternative" content="Code Visualization for Measuring Complexity of Blockchain Code">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 130–133쪽</p>
+<h1>블록체인 코드의 복잡도 측정을 위한 코드 가시화</h1>
+<p class="title-en" lang="en">Code Visualization for Measuring Complexity of Blockchain Code</p>
+<p class="authors">안현식 <span class="aff">(홍익대)</span>, 박지훈, 김기두 <span class="aff">(TTA)</span>, 박보경, 조재형, Md Ibrahim Khalil <span class="aff">(홍익대)</span>, 김동호 <span class="aff">(데이터메트릭스)</span>, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-029.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. 블록체인, 2020-02-04 오후 1:40-3:40, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>130–133</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>현재 4차 산업 혁명 시대에 다양한 영역의 많은 소프트웨어에대해 고품질 고려가 미비하다. 특히 블록체인 관련 소프트웨어 품질이 중요한 이슈가 될 것이다. 기존의 소프트웨어 개발보다 더 많은 품질 요소 (병렬, 동시화, 성능, 전력)가 필요하다. 또한 새롭게 등장한 Go 기반 블록체인 코드에 대한 분석기의 부재와 모듈 내 두 리턴 값으로 내부 코드의 복잡도가 매우 높다. 이를 해결하기 위해 Go기반 코드 정적분석기를 제안한다. 이를 기반으로 코드 내부 복잡도 추출 및 가시화하여 복잡도 개선 방법을 제안한다. 이런 코드 가시화 방법은 보다 쉽게 코드를 유지보수 할 수 있으며 이는 블록체인 시스템의 소프트웨어 고품질화가 가능하게 된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-029,
+  title     = {블록체인 코드의 복잡도 측정을 위한 코드 가시화},
+  author    = {안현식 and 박지훈 and 김기두 and 박보경 and 조재형 and Md Ibrahim Khalil and 김동호 and 김영철},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {130--133},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-029.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

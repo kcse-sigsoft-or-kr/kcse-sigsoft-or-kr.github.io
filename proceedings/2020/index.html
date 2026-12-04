@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)</title>
+<meta name="description" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020), 제22권 제1호. 논문 74편의 초록과 PDF.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/index.html">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="year" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><span>KCSE 2020</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<section class="volume">
+<div class="spine" aria-hidden="true"><span>Vol. 22 No. 1</span></div>
+<div class="vol-text">
+<h1>제22회 한국 소프트웨어공학 학술대회 논문집</h1>
+<p class="vol-en" lang="en">Proceedings of The 22nd Korea Conference on Software Engineering (KCSE 2020)</p>
+<p class="vol-meta">2020년 2월 3일(월) ~ 2월 5일(수)<br>평창 한화리조트(휘닉스파크점)<br>주최 한국정보과학회, 한국정보처리학회</p>
+<p class="vol-links"><a href="https://sigsoft.or.kr/KCSE2020/">학술대회 홈페이지</a><a href="pdf/kcse2020-frontmatter.pdf" download>표지, 인사말, 위원회, 프로그램, 목차 PDF</a></p>
+</div>
+</section>
+<form class="finder" role="search" onsubmit="return false">
+<label class="q"><span class="sr">검색</span><input id="q" type="search" placeholder="제목, 저자, 소속, 초록으로 찾기" autocomplete="off"></label>
+<select id="cat" aria-label="분류"><option value="">모든 분류</option><option value="일반논문">일반논문</option><option value="단편논문">단편논문</option><option value="학부생논문">학부생논문</option><option value="산업체논문">산업체논문</option></select>
+<select id="sess" aria-label="발표 세션"><option value="">모든 세션</option><option value="A1">A1. SW 프로세스</option><option value="A2">A2. SW 모델링 및 설계</option><option value="A3">A3. 요구사항 및 보안</option><option value="A4">A4. 인공지능 I (SE for AI)</option><option value="B1">B1. SW 안전</option><option value="B2">B2. 스마트 시스템 I</option><option value="B3">B3. 인공지능 II (AI for SE)</option><option value="B4">B4. SW 분석</option><option value="C1">C1. 학부생 논문 I</option><option value="C2">C2. 학부생 논문 II</option><option value="C3">C3. 블록체인</option><option value="C4">C4. SW 테스팅 I</option><option value="D1">D1. 아키텍처 및 유지보수</option><option value="D2">D2. 스마트 시스템 II</option><option value="D3">D3. 인공지능 III (AI for SE)</option><option value="E1">E1. 학부생 논문 III</option><option value="E2">E2. SW 검증</option><option value="E3">E3. SW 테스팅 II</option></select>
+<select id="group" aria-label="묶어 보기"><option value="cat">분류별로 보기</option><option value="session">세션별로 보기</option></select>
+</form>
+<p class="status" id="status" aria-live="polite">논문 74편</p>
+<div id="list">
+<section class="group" data-group="일반논문"><h2>일반논문 <span class="count">14편</span></h2><ol class="entries"><li class="entry" data-session="D3" data-cat="일반논문" data-q="기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가 evaluating the quality of learning data in machine learning-based safety critical software 김문현 나자캇알리 홍장의 충북대 충북대 충북대 최근 인공지능 기술의 확산으로 인하여 기계 학습과 딥 러닝 기반의 다양한 응용 소프트웨어 개발이 이루어지고 있으며, 임무 중심 소프트웨어, 안전 중심 소프트웨어 분야에서도 인공지능 기술이 적용되는 추세이다. 기계 학습 기반의 소프트웨어의 정확성 및 품질을 향상시키기 위해서는 어떤 데이터로 학습을 진행하는가가 매우 중요하다. 이는 학습 데이터의 품질에따라 전체적인 소프트웨어의 학습 품질을 예측해 볼 수 있으며, 이에 따른 서비스 결과도 결정되기 때문이다. 학습 데이터의 중요성에도 불구하고, 기존의 연구들에서는 학습 데이터의 생성 방법에 대한 연구들이 진행되었고, 구성된 학습 데이터의 품질을 평가할 수 있는 기준이나방법은 제시되지 않았다. 따라서 본 논문에서는 기계학습 기반 소프트웨어의 학습 데이터의품질을 평가할 수 있는 기준을 제시한다. 제시 된 기준들은 학습 데이터를 사용하는 지도 학습 기반의 소프트웨어를 개발할 시 활용 할 수 있다. 이러한 기준들을 통해 기계 학습을 진행하기 전 소프트웨어의 품질이나 정확성을 예측하거나 예측한 결과에 따라 학습을 진행 할지, 데이터를 재구성할 지 판단할 수 있다. 이는 예측 정확성이 낮은 데이터로 학습 하는 것을 방지 해 시간, 비용적으로 낭비를 줄일 수 있으며, 트랜드 변화 주기가 빠른 현재 시장 환경에서소프트웨어의 개발 시간을 단축시키는데 기여할 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-001.html">기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가</a>
+<span class="e-en" lang="en">Evaluating the Quality of Learning Data in Machine Learning-Based Safety Critical Software</span>
+<span class="e-auth">김문현, 나자캇알리, 홍장의 <span class="aff">(충북대)</span></span></div>
+<div class="e-side"><span class="e-pp">1–7</span><a class="e-pdf" href="pdf/kcse2020-001.pdf" download aria-label="PDF 내려받기: 기계학습 기반 안전중심 소프트웨어의 학습 데이터 품질 평가">PDF</a></div>
+</li>
+<li class="entry" data-session="B4" data-cat="일반논문" data-q="행위 모델 기반 restful 웹 어플리케이션 결함 위치 추정 behavior model-based fault localization of restful web applications 장종인 이낙원 류덕산 백종문 kaist kaist 전북대 kaist 웹 어플리케이션과 같은 복잡한 시스템에서 결함 위치 추정을 수행하는 기존 연구들은 시스템 내 구성 요소들 간의 간접적인 상호작용이 존재한다는 점과 시스템 자체가 동적으로 재구성될 수 있다는 점을 제대로 고려하지 못하고 있다. 이러한 한계점을 극복하기 위해 본 연구에서는 웹 어플리케이션의 동적인 특성과 간접 상호작용의 존재를 고려하여 보다 효과적인 결함 위치 추정 기법을 제안한다. 제안하는 기법은 restful 웹 어플리케이션의 실행 기록을 구성 요소들이 수행하는 행위들의 순열로 모델링하여 그 행위 모델 상에서 결함 위치 추정을 수행한다. 이 기법은 직간접적 상호작용 모두를 반영할 수 있는 행위 모델을 사용하고 행위 모델링 과정 자체도 시스템 실행 전에 모델을 미리 구축할 필요가 없어 동적 환경에 적합한 경량의 빠른 모델링을 가능케 하여 기존 기법들의 문제점을 해결한다. 기법의 평가를 위해 youtube data api v3를 기반으로 구축한 restful 웹 어플리케이션 대상의 사례 연구를 수행하여, 본 연구에서 제안하는 행위 모델 기반 restful 웹 어플리케이션 결함 위치 추정 기법이 대규모의 복잡한 웹 어플리케이션의 디버깅 노력을 효과적으로감소시킬수있음을보였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-002.html">행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정</a>
+<span class="e-en" lang="en">Behavior Model-Based Fault Localization of RESTful Web Applications</span>
+<span class="e-auth">장종인, 이낙원 <span class="aff">(KAIST)</span>, 류덕산 <span class="aff">(전북대)</span>, 백종문 <span class="aff">(KAIST)</span></span></div>
+<div class="e-side"><span class="e-pp">8–9</span><a class="e-pdf" href="pdf/kcse2020-002.pdf" download aria-label="PDF 내려받기: 행위 모델 기반 RESTful 웹 어플리케이션 결함 위치 추정">PDF</a></div>
+</li>
+<li class="entry" data-session="A2" data-cat="일반논문" data-q="멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 sdf (synchronous dataflow) 모델 변환 기법 scheduling-based sdf model transformation technique for real-time performance analysis of multiple applications 정도환 김장률 하순회 서울대 서울대 서울대 임베디드 시스템에서 실제 수행 전에 주어진 제약조건을 충족하는지 확인하는 정적 분석이 시스템 안정성 측면에서 매우 중요하다. 이 때문에 정적 분석이 가능한 sdf(synchronous dataflow) 모델을 이용하여 임베디드 시스템을 설계하는 방법론이 제안되었다. 하지만 최악 응답 시간을 정적으로 분석하기 위해서는 sdf 모델을 정적 분석 도구가 요구하는 태스크 그래프 모델로 변환할 필요가 있다. 그러나 sdf 모델을 단순 변환하면 태스크 그래프의 크기가 기하급수적으로 커지고 분석 시간이 따라서 급증하게 된다. 한편 임베디드 시스템의 효율성을 위해서는 sdf 그래프를 멀티 프로세서에 어떻게 매핑 및 스케줄링 할지 결정하는 설계 공간 탐색도 중요하다. 만일 그래프 변환 시 설계 공간 탐색을 고려하지 않고 그래프를 변환하면 비효율적인 매핑 및 스케줄링으로 유도할 수 있다. 이에 따라서 본 연구에서는 그래프 변환 시 그래프의 크기는 줄이나 설계 공간의 크기를 줄이지 않으면서 임베디드 시스템 설계 시 성능 분 석은 빠르게 하는 새로운 기법을 제시한다. 실험을 통해서 제안하는 방법이 효과적으로 그래프 크기를 줄이며 성능 분석 시간을 획기적으로 감소시킴을 확인하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-003.html">멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 SDF (Synchronous Dataflow) 모델 변환 기법</a>
+<span class="e-en" lang="en">Scheduling-based SDF Model Transformation Technique for Real-Time Performance Analysis of Multiple Applications</span>
+<span class="e-auth">정도환, 김장률, 하순회 <span class="aff">(서울대)</span></span></div>
+<div class="e-side"><span class="e-pp">10–18</span><a class="e-pdf" href="pdf/kcse2020-003.pdf" download aria-label="PDF 내려받기: 멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 SDF (Synchronous Dataflow) 모델 변환 기법">PDF</a></div>
+</li>
+<li class="entry" data-session="A2" data-cat="일반논문" data-q="데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술 shared information management technique in an embedded software platform based on the dataflow model 강우석 홍혜선 정은진 마리리스 올드자 하순회 서울대 서울대 서울대 서울대 서울대 임베디드 소프트웨어의 개발을 위한 hopes 프레임워크는 정형적인 데이터플로우 모델 명세로부터 정적 분석 및 코드 생성을 지원한다. 기존의 데이터플로우 모델은 연산 단위인 태스크 간의 통신을 채널로만 표현하고, 태스크가 컴파일 타임에 디바이스에 매핑되어, 구동 중에 공유 정보를 관리하는 데 제약이 있다. 따라서 본 연구에서는 멀티캐스트를 이용하여 태스크 간 통신하는 방법을 데이터플로우 모델에 추가하고, 구동 중에 동적으로 디바이스가 추가/삭제되더라도 전체 시스템에 영향을 주지 않도록 지원한다. 또한 공유 정보를 사용할 때 중앙에서 관리하는 것 외에도 분산적으로 관리할 수 있도록 한다. 본 연구에서는 스트리밍 서비스와 로봇들이 협업하는 시나리오를 사례로 보여, 제안하는 연구의 타당성을 검증하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-004.html">데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술</a>
+<span class="e-en" lang="en">Shared information management technique in an embedded software platform based on the dataflow model</span>
+<span class="e-auth">강우석, 홍혜선, 정은진, 마리리스 올드자, 하순회 <span class="aff">(서울대)</span></span></div>
+<div class="e-side"><span class="e-pp">19–27</span><a class="e-pdf" href="pdf/kcse2020-004.pdf" download aria-label="PDF 내려받기: 데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술">PDF</a></div>
+</li>
+<li class="entry" data-session="A4" data-cat="일반논문" data-q="커버러지 방법을 이용한 심층 신경망 구조 최적화 optimization of deep neural network structure using coverage methods 이민수 이찬근 중앙대 중앙대 최근 심층 신경망의 발전과 더불어 심층 신경망을 시험 검증하기 위한 많은 연구가 진행되고 있다. 이중 가장 활발한 연구가 진행되고 있는 것이 커버리지 방법이다. 본 연구는 현재 연구 진행된 커버리지 방법들을 이용하여 학습한 데이터의 최적의 심층 신경망 구조를 찾는 것을 목표로 한다. 같은 학습 데이터를 학습한 다양한 구조의 서울시 관악구 기온 예측 시스템의 커버리지를 계산하고 그것을 비교 분석한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-005.html">커버러지 방법을 이용한 심층 신경망 구조 최적화</a>
+<span class="e-en" lang="en">Optimization of Deep Neural Network Structure Using Coverage Methods</span>
+<span class="e-auth">이민수, 이찬근 <span class="aff">(중앙대)</span></span></div>
+<div class="e-side"><span class="e-pp">28–29</span><a class="e-pdf" href="pdf/kcse2020-005.pdf" download aria-label="PDF 내려받기: 커버러지 방법을 이용한 심층 신경망 구조 최적화">PDF</a></div>
+</li>
+<li class="entry" data-session="B3" data-cat="일반논문" data-q="소프트웨어 결함 예측의 조선해양/해상운송 산업 적용 사례 연구  강종구 류덕산 백종문 kaist 전북대 kaist 소프트웨어 결함 예측(software defect prediction)은 기계학습(machine learning) 기법을 적용하여 과거의 소프트웨어 결함 및 업데이트 정보를 학습한 모델을 기반으로 새로 개발된 소프트웨어 결함을 사전에 예측하는 연구이다. 이를 통해 실제 산업에서 소프트웨어 품질보증(qa) 자원을 효율적으로 운영/배치하기 위한 가이드로 활용할 수 있다. 최근 산업 적용 사례들이 일부 보고되고 있지만, 특성이 서로 다른 다양한 도메인 적용 및 이를 적용하면서 얻은 통찰을 실제에 반영하는 연구가 보다 활발하게 필요한 상황이다. 본 논문에서는 최근 고효율 친환경 선박, 커넥티드 선박, 스마트 선박, 무인 선박, 자율운항 선박 등 미래 운송수단으로의 변화에 직면해 있는 조선해양/해상운송 산업에 소프트웨어 결함 예측의 적용 가능성을 제시한다. 해당 도메인에서 수집된 실제 데이터를 활용하여 실험을 수행한 결과 0.91 accuracy와 0.831 f-measure의 높은 결함 예측 성능을 보여 가능성을 확인하였고, 기존 사례가 없는 해당 산업으로의 적용 방안을 제시하여 qa 자원 배치를 효과적으로 지원하는 도구가 될 것으로 기대 된다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-006.html">소프트웨어 결함 예측의 조선해양/해상운송 산업 적용 사례 연구</a>
+<span class="e-auth">강종구 <span class="aff">(KAIST)</span>, 류덕산 <span class="aff">(전북대)</span>, 백종문 <span class="aff">(KAIST)</span></span></div>
+<div class="e-side"><span class="e-pp">30–31</span><a class="e-pdf" href="pdf/kcse2020-006.pdf" download aria-label="PDF 내려받기: 소프트웨어 결함 예측의 조선해양/해상운송 산업 적용 사례 연구">PDF</a></div>
+</li>
+<li class="entry" data-session="A1" data-cat="일반논문" data-q="인공지능 의료기기 소프트웨어의 표준 준수를 위한 개발자 관점 품질관리 프로세스 정의 defining quality management process for complying with the medical device software standards for the perspective of ai software developer 김동엽 박예슬 이병정 이정원 아주대 아주대 서울시립대 아주대 인공지능 의료기기 소프트웨어 개발자는 제품의 인허가를 위해 표준을 준수해야 하지만, 인공지능 기술에 대한 국제표준은 제정 중에 있기 때문에 의료기기 소프트웨어에 대한 국제표준인 iec 62304를 준수해야 한다. 그러나 iec 62304는 인공지능 관점의 생명주기 프로세스를 다루지 않으며, 개발자는 표준의 어느 명세를 준수해야할지, 산출물을 작성하기 위해 어떤 품질관리 방법을 적용할지 판단해야하는 어려움이 있다. 본 논문은 iec 62304에 부합하도록 인공지능 의료기기 소프트웨어의 품질관리를 수행하는 개발자 관점의 프로세스를 제안한다. 또한 인공지능 모델의 학습 이전부터 전 주기에 걸쳐 품질을 관리하는 품질관리 방법을 제안한다. 마지막으로는 이를 실제 연구개발에 도입하여 적용 가능성을 확인한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-007.html">인공지능 의료기기 소프트웨어의 표준 준수를 위한 개발자 관점 품질관리 프로세스 정의</a>
+<span class="e-en" lang="en">Defining Quality Management Process for Complying with the Medical Device Software Standards for the Perspective of AI Software Developer</span>
+<span class="e-auth">김동엽, 박예슬 <span class="aff">(아주대)</span>, 이병정 <span class="aff">(서울시립대)</span>, 이정원 <span class="aff">(아주대)</span></span></div>
+<div class="e-side"><span class="e-pp">32–33</span><a class="e-pdf" href="pdf/kcse2020-007.pdf" download aria-label="PDF 내려받기: 인공지능 의료기기 소프트웨어의 표준 준수를 위한 개발자 관점 품질관리 프로세스 정의">PDF</a></div>
+</li>
+<li class="entry" data-session="A2" data-cat="일반논문" data-q="지능형 군집 무인체계의 개발을 위한 모델링&amp;시뮬레이션 방법론 a modeling &amp; simulation methodology for developing an intelligent swarm of unmanned vehicle systems 김희수 성영화 리얼타임비쥬얼 국방과학연구소 인공지능 및 무인체계 기술의 발전으로 국방 분야의 작전 및 임무 수행에 비용효과적이면서 운용성이 뛰어난 군집 무인체계를 활용하는 연구가 진행되고 있다. 하지만 대규모 군집 무기체계의 개발은 본질적으로 비용적 또는 물리적인 제약으로 인해 실 환경에서의 운영 및 실험을 통한 개발이 어려운 문제를 가지고 있다. 본 연구는 이와 같은 제약 상황에서 군집 무인체계를 효과적/효율적으로 개발하기 위한 모델링&amp;시뮬레이션 시스템과 방법론을 제안한다. 제안하는 시스템과 방법론에서 개발자는 에이전트 지향 소프트웨어 공학 기법을 활용하여 군집 무인체계의 동역학과 제어기, 탑재 장비 등을 상위 수준의 임무 및 과업, 군집 행동, 대형 유지, 단위 행동 등의 행위를 분리하여 개발한다. 또한, 개발자가 향후에 기계학습 기법을 적용한 군집 무인체계를 개발할 수 있도록 지원하는 학습 데이터의 생성 및 강화학습 환경으로써 제안 시스템과 방법론을 활용하는 방안에 대해 논의한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-008.html">지능형 군집 무인체계의 개발을 위한 모델링&amp;시뮬레이션 방법론</a>
+<span class="e-en" lang="en">A Modeling &amp; Simulation Methodology for Developing an Intelligent Swarm of Unmanned Vehicle Systems</span>
+<span class="e-auth">김희수 <span class="aff">(리얼타임비쥬얼)</span>, 성영화 <span class="aff">(국방과학연구소)</span></span></div>
+<div class="e-side"><span class="e-pp">34–42</span><a class="e-pdf" href="pdf/kcse2020-008.pdf" download aria-label="PDF 내려받기: 지능형 군집 무인체계의 개발을 위한 모델링&amp;시뮬레이션 방법론">PDF</a></div>
+</li>
+<li class="entry" data-session="D3" data-cat="일반논문" data-q="seq-gan 알고리즘을 활용한 자동 버그 정정 기법 a novel technique for automatic bug repair by using seq-gan algorithm 양근석 이철훈 최현호 이병정 서울시립대 서울시립대 서울시립대 서울시립대 소프트웨어의 규모와 복잡성이 증가하면서, 크고/작은 소프트웨어 버그들의 존재는 불가피하게 되었다. 소프트웨어 결함을 정정하기 위해, 경우에 따라 개발자들은 디버깅에 많은 시간을 소요할 수 있다. 만약 소프트웨어 버그를 자동 정정을 한다면, 좋은 품질의 소프트웨어를 제공할 수 있다. 본 논문에서는 seqgan 알고리즘을 적용한 프로그램 결함 정정 기법을 제안한다. 본 기법에서는 generative model과 discriminative model을 통하여 두 모델의 오류를 줄이고, 비용을 절감하면서 좋은 품질의 프로그램 패치를 생성한다. 만약, 테스트 케이스가 있으면 테스트 케이스 기반 적합도 함수로 생성된 후보 패치가 적합한지 평가하고, 테스트 케이스가 없으면 컴파일 성공으로 적절한 패치가 되었다고 가정한다. 본 기법을 평가하기 위해, 오픈 소스 프로젝트를 사용하여 관련 연구와 성능을 비교하였으면 본 방법이 더 효율적임을 보였다. 활용하여 프로그램 결함 정정의 성능을 향상할 필요가 있다. genprog [3]는 유전 프로그래밍 (genetic programming)을 활용하여 버그를 정정하였다. 자세히는 검색 공간을 확장하면서, 테스트 케이스 기반 적합도 함수를 통해 생성한 프로그램 후보 패치가 적합한지 아닌지 판단하였다. 하지만 적합한 후보 패치를 얻기 위해 많은 사이클이 필요하다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-009.html">Seq-GAN 알고리즘을 활용한 자동 버그 정정 기법</a>
+<span class="e-en" lang="en">A Novel Technique for Automatic Bug Repair by using Seq-GAN Algorithm</span>
+<span class="e-auth">양근석, 이철훈, 최현호, 이병정 <span class="aff">(서울시립대)</span></span></div>
+<div class="e-side"><span class="e-pp">43–46</span><a class="e-pdf" href="pdf/kcse2020-009.pdf" download aria-label="PDF 내려받기: Seq-GAN 알고리즘을 활용한 자동 버그 정정 기법">PDF</a></div>
+</li>
+<li class="entry" data-session="A4" data-cat="일반논문" data-q="캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭 skewness metric of color space cluster-based feature selection for improving learning performance using capsule endoscopic image data 임창남 박예슬 이광재 이정원 아주대 아주대 아주대 의과대학 아주대 최근에 딥러닝 기법에 대한 연구와 적용이 여러 분야에서 활발하게 이루어지고 있다. 이러한 딥러닝 기법은 데이터에 의해 모델의 성능이 크게 좌우되는데, 분야에 따라 추가적인 데이터를 확보하기 어려운 경우도 존재한다. 이로 인해 추가적인 데이터의 확보 없이도 딥러닝 모델의 성능을 향상시키기 위한 여러가지 연구가 진행되고 있다. 그러나 이와 같은 방법들은 학습 성능(정확도, 정밀도 등)을 개선할 수 있지만, 성능을 평가하기 위해 사용된 데이터에 대한 일반성이나 편향성 등을 검증하기 어렵다. 따라서 본 논문에서는 학습 모델의 성능 향상을 위해 훈련 데이터 셋이 전체 데이터의 특성을 얼마나 포함하고 있는지 측정할 수 있는 특성 편향도 메트릭을 제안한다. 특성 편향도 메트릭은 학습에 사용되는 영상의 특성을 단위 특성으로 추출하여, 개별적인 단위 특성에 속해 있는 데이터 셋을 조합하고 학습 데이터 셋을 구성할 수 있게 한다. 모델의 높은 성능을 위해서는 훈련 데이터 셋이 실제 사용될 전체 데이터 셋의 모든 특성을 포함하고 있어야 하며, 제안하는 메트릭으로 이를 측정할 수 있을 것으로 기대된다. 제안하는 특성 편향도를 검증하기 위해 캡슐내시경 데이터에 대해 영상의 위, 소장, 대장의 위장관을 분류하기 위한 학습 모델에 대해 실험을 진행하였다. 캡슐내시경 영상의 경우 개인마다 영상의 색이 다를 수 있기 때문에 rgb 색 공간에서 특징을 추출해 군집을 형성하였으며, 이 군집을 단위 특성으로 정의하였다. 128개의 캡슐내시경 데이터에서 총 3,760,701장의 영상을 이용해 실험을 진행하였고, 훈련 데이터와 테스트 데이터의 개수를 71:29로 고정할 때 특성 편향도에 따른 모델 성능 변화를 실험하였다. 실험 결과 특성 편향도가 1로 좋을 때의 성능은 83%의 정확도를 보였고, 특성 편향도가 0.889로 떨어질 때는 66% 의 정확도를 보인 것을 확인하였다. 이처럼 모델의 성능에 대해 더 세부적인 평가 분석을 할 수 있을 것으로 기대된다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-010.html">캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭</a>
+<span class="e-en" lang="en">Skewness Metric of Color Space Cluster-based Feature Selection for Improving Learning Performance using Capsule Endoscopic Image Data</span>
+<span class="e-auth">임창남, 박예슬 <span class="aff">(아주대)</span>, 이광재 <span class="aff">(아주대 의과대학)</span>, 이정원 <span class="aff">(아주대)</span></span></div>
+<div class="e-side"><span class="e-pp">47–55</span><a class="e-pdf" href="pdf/kcse2020-010.pdf" download aria-label="PDF 내려받기: 캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭">PDF</a></div>
+</li>
+<li class="entry" data-session="B3" data-cat="일반논문" data-q="순환 인공 신경망을 활용한 코드 변경 추천 시스템의 학습 시간 단축 방법 연구  배병일 강성원 이선아 kaist kaist 경상대  ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-011.html">순환 인공 신경망을 활용한 코드 변경 추천 시스템의 학습 시간 단축 방법 연구</a>
+<span class="e-auth">배병일, 강성원 <span class="aff">(KAIST)</span>, 이선아 <span class="aff">(경상대)</span></span></div>
+<div class="e-side"><span class="e-pp">56–57</span><a class="e-pdf" href="pdf/kcse2020-011.pdf" download aria-label="PDF 내려받기: 순환 인공 신경망을 활용한 코드 변경 추천 시스템의 학습 시간 단축 방법 연구">PDF</a></div>
+</li>
+<li class="entry" data-session="A4" data-cat="일반논문" data-q="resnet의 뉴런 활성 값과 epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가 analysis between neuron activation value and epoch in resnet 박재현 최현재 채흥석 부산대 부산대 부산대 resnet은 이미지 분류를 위한 대표적인 딥러닝 모델 중의 하나이다. 오늘날 딥러닝은 다양한 분야에 서 연구되고 있다. 화이트 박스 평가 방법은 모델 내부 구조와 내부 뉴런 정보를 고려한 모델 평가가 가능하다. 그러나 기존 화이트 박스 평가 연구에서는 뉴런 기반의 커버리지 평가 방법을 제시하였지만 평가 결과와 결함과의 관계에 대해서는 제시하지 않았다. 본 논문에서는 모델의 출력 결정에 영향이 적은 작은 활성 값을 가지는 뉴런 수의 비율과 epoch 간 상관관계를 통하여 안정화 추세 모델 평가 방법을 제안한다. 본 연구에서는 이미지 분류의 3가지 데이터 세트 cifar-10, cifar-100, fashion- mnist에 대해 사례 연구를 수행하였다. 사례 연구에서는 전체 모델 분석과 layer 별 모델 분석 두 가지 방법으로 분석하였다. 모델 전체 분석 결과 cifar-10, cifar-100, fashion-mnist의 모든 데이터 세트에서 0.934 이상의 상관 계수를 가지며 높은 안정화 추세를 보였다. layer 별 모델 분석 결과 각각 0.930, 0.948 정확도를 보인 cifar-10과 fashion-mnist 데이터 세트는 모든 구간에서 높은 안정화 추세를 보였다. 그러나 0.705의 정확도를 보인 cifar-100의 데이터 세트에서는 후반부 layer 구간에서 0.143 상관 계수를 가지며 낮은 안정화 추세를 보였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-012.html">ResNet의 뉴런 활성 값과 Epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가</a>
+<span class="e-en" lang="en">Analysis between Neuron Activation Value and Epoch in ResNet</span>
+<span class="e-auth">박재현, 최현재, 채흥석 <span class="aff">(부산대)</span></span></div>
+<div class="e-side"><span class="e-pp">58–65</span><a class="e-pdf" href="pdf/kcse2020-012.pdf" download aria-label="PDF 내려받기: ResNet의 뉴런 활성 값과 Epoch 간 상관관계 분석을 통한 화이트 박스 방법의 모델 평가">PDF</a></div>
+</li>
+<li class="entry" data-session="B1" data-cat="일반논문" data-q="소프트웨어 위험원 분석을 위한 상황 분류 기반의 조합을 통한 stpa 문맥표 최적화 optimizing stpa context table using situation classification based combination for software hazard analysis 양현수 권기현 경기대 경기대 최근 안전 필수 시스템의 복잡도가 증가하며 이를 제어하기 위한 소프트웨어의 비중 또한 높아지고 있다. 안전 필수 시스템에서 제어의 중심이 되는 소프트웨어는 제어 알고리즘에 따라 적절한 제어 명령을 생성하고, 제어 명령으로 발생한 피드백을 다시 입력 받는 상호작용을 반복한다. 이로 인해 소프트웨어를 적절하게 제어하지 못하여 발생하는 안전 사고가 많아지게 되며, 시스템 전체의 안전성을 확보하기 위한 소프트웨어 위험원 분석이 요구된다. stpa(system theoretic process analysis)는 구성요소의 상호작용을 중심으로 복잡한 시스템의 위험원을 식별하는 위험원 분석 기법이다. stpa에서는 제어 명령을 생성하기 위한 판단 근거가 되는 제어 알고리즘을 표현한 프로세스 모델을 기반으로 문맥표를 작성한다. 문맥표는 프로세스 모델이 갖는 모든 정보들을 조합하여 소프트웨어가 생성할 수 있는 모든 제어 명령들을 생성하여 부적절한 제어 알고리즘을 시나리오 형태로 식별한다. 안전 필수 시스템의 복잡도가 증가함에 따라 프로세스 모델의 정보들이 증가하게 되고, 작성되는 문맥표의 크기 또한 증가한다. 이번 연구에서는 시스템의 복잡도에 따라 증가하는 문맥표의 크기를 최적화하여 위험원 분석의 비용과 노력 측면에서 효율성을 증가시키는 것이 목표이다. 이를 위하여 상황 분류 기반의 문맥표 조합 방법을 제안하고, 안전 필수 시스템의 축소인 디오라마 열차 시스템의 소프트웨어 위험원 분석에 적용하여 제안하는 방법을 확인한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-013.html">소프트웨어 위험원 분석을 위한 상황 분류 기반의 조합을 통한 STPA 문맥표 최적화</a>
+<span class="e-en" lang="en">Optimizing STPA Context Table using situation classification Based combination for Software Hazard Analysis</span>
+<span class="e-auth">양현수, 권기현 <span class="aff">(경기대)</span></span></div>
+<div class="e-side"><span class="e-pp">66–75</span><a class="e-pdf" href="pdf/kcse2020-013.pdf" download aria-label="PDF 내려받기: 소프트웨어 위험원 분석을 위한 상황 분류 기반의 조합을 통한 STPA 문맥표 최적화">PDF</a></div>
+</li>
+<li class="entry" data-session="B1" data-cat="일반논문" data-q="결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증 quantitative verification of safety function using fault tree and markov model ngoc-tung la 김소연 권기현 경기대 경기대 경기대 안전 기능은 위험 사건이 발생되었을 때 시스템을 안전한 상태로 유지시켜주는 안전 보호 장치이다. 실행 요청을 받았을 때 안전 기능은 고장없이 동작해야 하며, iec 61508 은 안전 기능의 고장율을 안전 무결성 등급(sil)으로 정해놓고 있다. 본 논문에서는 결함 트리와 마코프 모델을 이용하여 sil 검증을 수행한다. 결함 트리에서는, 안전 기능의 실행이 실패하는 원인을 하향식으로 모델링한후에, 거꾸로 단말 노드에서 루트로 올라가면서 고장율을 계산한다. 결함 트리는 단순한 반면에, 정적 모델이다. 마코프 모델은 상태 기반으로 안전 기능을 모델링한후에, 안정 상태 확률을 통해서 고장율을 계산한다. 결함 트리에 비해서 복잡하지만, 동적 모델이어서 시간에 따른 고장율을 분석에 용이하다. 두 방식의 정확성 확인을 위하여, iec 61508 고장율 표준 공식과 비교한 결과, 거의 동일한 값을 얻었을 뿐만 아니라, 결함 트리와 같은 정적 모델로는 원인 분석을, 마코프 모델 같은 동적 모델로는 시간의 흐름에 따른 고장율 추이를 분석할 수 있었다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-014.html">결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증</a>
+<span class="e-en" lang="en">Quantitative Verification of Safety Function using Fault Tree and Markov Model</span>
+<span class="e-auth">Ngoc-Tung La, 김소연, 권기현 <span class="aff">(경기대)</span></span></div>
+<div class="e-side"><span class="e-pp">76–77</span><a class="e-pdf" href="pdf/kcse2020-014.pdf" download aria-label="PDF 내려받기: 결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증">PDF</a></div>
+</li></ol></section>
+<section class="group" data-group="단편논문"><h2>단편논문 <span class="count">32편</span></h2><ol class="entries"><li class="entry" data-session="A3" data-cat="단편논문" data-q="준 지도 학습을 활용한 네트워크 패킷에서의 이상검출 anomaly detection using semi-supervised learning in network packet data set 어준선 장기영 지효상 양성봉 연세대 연세대 연세대 연세대 기술이 발달함에 따라 많은 사람들이 언제 어디서든 쉽게 인터넷에 접근할 수 있다. 많은 사람이 접근 하는 만큼 주고 받는 네트워크 패킷의 양도 방대해졌으며 보안을 위협하는 공격의 시도도 많아졌다. 많은 네트워크 패킷 중 공격 패킷을 잡아내기 위해 인공지능을 사용하기 위한 연구가 활발히 진행 중이다. 본 논문에서는 인공지능을 사용하여 공격 패킷을 검출하는 모델들의 성능을 향상시키고자 한다. 즉 기존에 개발된 여러가지 모델들과는 다른 방식을 적용하여 연구를 시도하였으며 그 결과와 향후 연구과제를 제시한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-015.html">준 지도 학습을 활용한 네트워크 패킷에서의 이상검출</a>
+<span class="e-en" lang="en">Anomaly detection using semi-supervised learning in network packet data set</span>
+<span class="e-auth">어준선, 장기영, 지효상, 양성봉 <span class="aff">(연세대)</span></span></div>
+<div class="e-side"><span class="e-pp">78–80</span><a class="e-pdf" href="pdf/kcse2020-015.pdf" download aria-label="PDF 내려받기: 준 지도 학습을 활용한 네트워크 패킷에서의 이상검출">PDF</a></div>
+</li>
+<li class="entry" data-session="C4" data-cat="단편논문" data-q="무인이동체 소프트웨어 시험 평가 기준 및 절차 연구 a study on software test evaluation criteria and procedure for unmanned aerial vehicle 장정훈 모아소프트 본 연구는 각 산업에서 요구하는 임무를 수행하는 무인이동체 시스템에서 운용되는 소프트웨어에 대한 시험 평가 기준 및 절차를 제시한다. 무인이동체 시스템의 소프트웨어는 크게 비행제어, 임무제어, 지상제어의 3가지 모듈로 구성되어 있다. 비행제어와 지상제어 소프트웨어는 이미 상당히 정형화된 수준으로 솔루션이 확보되어 있으나, 임무제어 소프트웨어는 각 산업에서 요구하는 다양한 임무를 충족시켜주기 위한 임무 관련된 요구사항의 비정형화 특성 때문에 개발된 소프트웨어에 대한 시험 및 평가가 더욱 중 요하다. 본 연구는 이러한 무인이동체 소프트웨어 모듈의 특성에 따라 3등급으로 분류하고 각 등급에 대한 시험 평가 기준 및 절차를 제시한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-016.html">무인이동체 소프트웨어 시험 평가 기준 및 절차 연구</a>
+<span class="e-en" lang="en">A Study on Software Test Evaluation Criteria and Procedure for Unmanned Aerial Vehicle</span>
+<span class="e-auth">장정훈 <span class="aff">(모아소프트)</span></span></div>
+<div class="e-side"><span class="e-pp">81–84</span><a class="e-pdf" href="pdf/kcse2020-016.pdf" download aria-label="PDF 내려받기: 무인이동체 소프트웨어 시험 평가 기준 및 절차 연구">PDF</a></div>
+</li>
+<li class="entry" data-session="A3" data-cat="단편논문" data-q="무인이동체 소프트웨어 요구사항 추적 기준 연구 a study on software requirements trace criteria for unmanned aerial vehicle 장정훈 모아소프트 본 연구는 각 산업의 임무를 수행하는 무인이동체 소프트웨어의 모듈 특성에 따른 요구사항 추적 기준을 제시한다. 무인이동체 시스템의 소프트웨어를 구성하는 비행제어, 임무제어, 지상제어 중에서 비행제어와 지상제어 소프트웨어는 거의 정형화된 수준의 솔루션이 확보되어 있다. 하지만 임무제어 소프트웨어는 각 산업에서 요구하는 다양한 임무를 충족시키기 위한 관련 요구사항의 비정형화 특성 때문에 개발된 각 소프트웨어에 대한 추적성 확보가 더욱 중요하다. 본 연구는 무인이동체 소프트웨어 모듈 특성에 따라 3가지의 등급으로 분류하고 각 등급에 대한 요구사항 추적 기준을 제시한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-017.html">무인이동체 소프트웨어 요구사항 추적 기준 연구</a>
+<span class="e-en" lang="en">A Study on Software Requirements Trace Criteria for Unmanned Aerial Vehicle</span>
+<span class="e-auth">장정훈 <span class="aff">(모아소프트)</span></span></div>
+<div class="e-side"><span class="e-pp">85–88</span><a class="e-pdf" href="pdf/kcse2020-017.pdf" download aria-label="PDF 내려받기: 무인이동체 소프트웨어 요구사항 추적 기준 연구">PDF</a></div>
+</li>
+<li class="entry" data-session="A3" data-cat="단편논문" data-q="triplet 추출 기반 범용 온톨로지 구축 설계 design of universal ontology construction based on triplet extraction 김아령 이상백 이규철 충남대 충남대 충남대 기존의 온톨로지는 일반적이거나 특정 영역에 제한되어 구축되기 때문에 정보 제공 범위의 한계가 있었으며, 대부분 수작업으로 구축되어 시간 및 인적 제약 때문에 실용적인 온톨로지를 구축하기 어려웠다. 본 논문에서는 정보 제공 범위의 한계를 해결하기 위해 기본적인 의미를 갖는 상위 개념과 하위 개념을 제공하며, 시간 및 인적 제약 문제를 해결하기 위해 데이터로부터 개념을 자동 추출하는 범용 온톨로지 구축 설계 방법을제안한다. 범용 온톨로지가 상위, 하위 간의 의미 상호운용성을 가질 수 있도록 지원하기 위해 상위 온톨로지를 적용하며, 자연어 처리 분석 기술을 사용하여 비/반정형 데이터로부터 triplet을 자동 추출하여 하위 온톨로지로 확장시킨다. 본 논문에서 제안한 방법으로 테스트 범용 온톨로지를 구축하였고, 이를 통해 실제로 구축했을 때의 활용가능성에 대해 살펴보았다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-018.html">Triplet 추출 기반 범용 온톨로지 구축 설계</a>
+<span class="e-en" lang="en">Design of Universal Ontology Construction based on Triplet Extraction</span>
+<span class="e-auth">김아령, 이상백, 이규철 <span class="aff">(충남대)</span></span></div>
+<div class="e-side"><span class="e-pp">89–92</span><a class="e-pdf" href="pdf/kcse2020-018.pdf" download aria-label="PDF 내려받기: Triplet 추출 기반 범용 온톨로지 구축 설계">PDF</a></div>
+</li>
+<li class="entry" data-session="D3" data-cat="단편논문" data-q="hcaii : 고융합 ai 인프라스트럭쳐(infrastructure)에 대한 가성비 및 확장성 분석 hcaii : analysis on cost-effectiveness and scalability of hyper converged ai infrastructure 전민규 최규휘 김지원 성병학 정재웅 강양욱 기양석 아토리서치 아토리서치 아토리서치 아토리서치 아토리서치 삼성전자 삼성전자 빠르게 발전하는 ai 기술은 학습과 추론 시의 데이터처리 연산 요구량을 크게 증가시키고 있다. 급격히 증가하고 있는 gpu 시스템 구축비를 감축하기 위해서는 고사양 중심의 스케일 업(scale-up) 아키텍쳐가 아닌 가성비 높은 gpu의 클러스터링을 통해 전체 시스템의 성능을 높이는 스케일 아웃(scale-out) 구조여야 한다. 본 논문에서는 1) 스케일 아웃 중심의 gpu hci(hyper converged infrastructure) 아키텍쳐인 hcaii(hyper converged ai infrastructure)를 제안하고, 2) 이를 스케일 업 중심의 고사양 nvidia gpu 및 all flash 스토리지 서버 아키텍쳐와 비교한다. hcaii 는 높은 tflops/$를 제공하는 amd gpu와 ssd 안의 임베디드(embedded) arm 코어를 이용해 비정형 데이터의 처리를 가속하는 kv-ssd를 적용하여 높은 가성비를 얻고, 하나의 서버에서 연산과 데이터 저장 기능을 모두 제공하는 hci 형태로 시스템을 구성하여 시스템이 쉽게 스케일 아웃 되도록 한다. 마지막 실험에서는 hcaii 프로토타입이 스케일 아웃을 통해 스케일 업 아키텍쳐 대비 높은 가성비를 가지고 있음을 보였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-019.html">HCAII : 고융합 AI 인프라스트럭쳐(infrastructure)에 대한 가성비 및 확장성 분석</a>
+<span class="e-en" lang="en">HCAII : Analysis on cost-effectiveness and scalability of Hyper Converged AI Infrastructure</span>
+<span class="e-auth">전민규, 최규휘, 김지원, 성병학, 정재웅 <span class="aff">(아토리서치)</span>, 강양욱, 기양석 <span class="aff">(삼성전자)</span></span></div>
+<div class="e-side"><span class="e-pp">93–96</span><a class="e-pdf" href="pdf/kcse2020-019.pdf" download aria-label="PDF 내려받기: HCAII : 고융합 AI 인프라스트럭쳐(infrastructure)에 대한 가성비 및 확장성 분석">PDF</a></div>
+</li>
+<li class="entry" data-session="B2" data-cat="단편논문" data-q="bert 기반의 sns 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템 bert-based anxiety classifier for social media messages and visualization system for social anxiety distribution 송지수 최용석 한양대 한양대 본 연구에서는 한국 사회의 불안 감정 분포를 시각화하는 시스템을 구축하기 위해 세계적으로 널리 사용되는 대표적인 sns 서비스인 트위터(twitter) 로부터 수집된 대량의 메시지에 대해 각 메시지 별로 불안이라는 감정을 내포하고 있는 지의 여부를 판별하는 감정 분류기를 개발하고, 분류 결과를 시공간 별로 메타데이터화 하여 시각화 할 수 있는 시스템을 제안한다. 자연어 처리 분야에서 매우 좋은 성능을 보이는 언어 모델인 bert를 기반으로 불안 분류기를 개발하였고, 실험 결과 기타 딥 러닝 기반 언어 모델 기반 분류기 대비 분류의 성능이 우수함을 확인하였다. 또한 시각화 시스템을 성공적으로 구축하여 한국 내 불안 분포를 한 눈에 확인할 수 있도록 했다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-020.html">BERT 기반의 SNS 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템</a>
+<span class="e-en" lang="en">BERT-based Anxiety Classifier for Social Media Messages and Visualization System for Social Anxiety Distribution</span>
+<span class="e-auth">송지수, 최용석 <span class="aff">(한양대)</span></span></div>
+<div class="e-side"><span class="e-pp">97–100</span><a class="e-pdf" href="pdf/kcse2020-020.pdf" download aria-label="PDF 내려받기: BERT 기반의 SNS 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템">PDF</a></div>
+</li>
+<li class="entry" data-session="C3" data-cat="단편논문" data-q="그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리 group leaders election and bitcoin parallel transaction processing 이도현 송아람 이선재 박우람 박수용 서강대 서강대 서강대 서강대 서강대 비트코인은 탈중앙화 시스템인 블록체인을 기반으로 중앙은행의 개입 없이도 디지털 송금을 가능하게 한 전자화폐이다. 작업증명 기반의 합의 알고리즘을 사용하는 비트코인에서는 전체 네트워크의 노드들이 해시-퍼즐 문제를 풀며 가장 먼저 문제를 푼 단 하나의 노드를 선출하고 선출된 노드가 블록을 생성하여 네트워크로 전파한다. 따라서 전체 네트워크에서 단 하나의 노드만 데이터를 생성한다는 점에서 성능을 포기하고 비잔틴 노드의 네트워크 점유를 막는다. 하지만, 이 합의 알고리즘은 전체 시스템의 거래 신뢰도는 높이지만 거래 처리 능력을 급격하게 저하시키는 한계가 있다. 본 논문에서는 블록체인 네트워크에서 발생하는 트랜잭션을 병렬로 처리하기 위해 네트워크의 노드를 일정 단위로 그룹화하여 다수의 리더를 선출하되 시스템의 신뢰성은 포기하지 않는 모델을 제시한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-021.html">그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리</a>
+<span class="e-en" lang="en">Group Leaders Election and Bitcoin Parallel Transaction Processing</span>
+<span class="e-auth">이도현, 송아람, 이선재, 박우람, 박수용 <span class="aff">(서강대)</span></span></div>
+<div class="e-side"><span class="e-pp">101–104</span><a class="e-pdf" href="pdf/kcse2020-021.pdf" download aria-label="PDF 내려받기: 그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리">PDF</a></div>
+</li>
+<li class="entry" data-session="C3" data-cat="단편논문" data-q="계약 관련 음성 녹취 정보의 신뢰성 있는 저장과 체계적 관리를 위한 블록체인 기반 시스템 구성 방식 blockchain-based system configuration for reliable storage and systematic management of contract-related voice recording information 김인근 서중원 alshiri saad 장민오 이유정 박수용 서강대 서강대 서강대 서강대 서강대 서강대 최근 스마트폰과 같은 개인용 휴대전화의 광범위한 보급에 힘입어 텔레마케팅 시장은 계속 확대되고 있다. 외부적인 산업 발전에 더불어 소비자의 권익도 보호하기 위해 현재 많은 텔레마케팅 과정에서 텔레마케터와 소비자 간의 대화 및 약관 설명 등의 내용을 녹취하여 저장해 둔다. 그리고 이 저장된 녹취 정보로 분쟁이 발생했을 때 확인을 해볼 수 있고 때때로 감사(audit)를 통해 텔레마케팅이 제대로 이루어지고 있는지 또한 확인할 수 있다. 그러나 이렇게 저장된 녹취 정보에 악의적인 수정이나 편집이 있다면 소비자의 권익이 침해당할 여지가 충분하다. 또한 감사 과정에서 소비되는 비용과 시간 때문에 이런 점을 예방하기 위한 활동에도 한계점이 존재하게 된다. 본 논문에서는 기존의 텔레마케팅 산업에서 가장 비효율적이었던 계약 시 음성 정보의 저장과 조회 및 감사 시 음성 정보를 사용해야 한다는 문제점을 해결하고 이 때의 해당 정보의 신뢰성 제고를 위한 방법을 제시한다. 텔레마케팅 계약 시 나오는 모든 음성 정보를 텍스트 정보로 바꾸어 저장하고 조회 및 감사 등 내용의 확인이 필요할 때 텍스트 내용으로만 가능하도록 하고 이 때 나올 수 있는 텍스트 정보에 대한 신뢰성 문제는 블록체인 상에 텍스트 내용과 음성에서 텍스트로 변환 시 정보들(parameters)을 함께 저장하여 해결한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-022.html">계약 관련 음성 녹취 정보의 신뢰성 있는 저장과 체계적 관리를 위한 블록체인 기반 시스템 구성 방식</a>
+<span class="e-en" lang="en">Blockchain-based system configuration for reliable storage and systematic management of contract-related voice recording information</span>
+<span class="e-auth">김인근, 서중원, Alshiri Saad, 장민오, 이유정, 박수용 <span class="aff">(서강대)</span></span></div>
+<div class="e-side"><span class="e-pp">105–109</span><a class="e-pdf" href="pdf/kcse2020-022.pdf" download aria-label="PDF 내려받기: 계약 관련 음성 녹취 정보의 신뢰성 있는 저장과 체계적 관리를 위한 블록체인 기반 시스템 구성 방식">PDF</a></div>
+</li>
+<li class="entry" data-session="B4" data-cat="단편논문" data-q="조치 가능한 버그 예측을 위한 유사 패치 추천 similar patch recommendation for actionable defect prediction 신지호 남재창 한동대 한동대 소프트웨어 품질 보증 과정에서 발생되는 비용을 줄이기 위해 버그 검출/예측, 버그 위치 추정 (fault localization), 자동 패치 생성 (automated program repair) 등 다양한 자동화 연구들이 진행되고 있다. 하지만 버그 예측과 같은 연구는 결과에 대한 설명이 어렵고 (explainability) 즉시 조치하기 어려운 문제가 (actionability) 있기 때문에 새로운 방법인 유사 커밋 검색을 통한 유사 패치 추천 기법을 제안하고자 한다. 개발자가 새로 커밋한 코드가 기존의 bug introducing commit(bic)과 유사하다면 버그 검출/예측 시 즉시 조치할 수 있는 정보를 제공하여 품질 보증에 기여할 수 있을 것으로 기대한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-023.html">조치 가능한 버그 예측을 위한 유사 패치 추천</a>
+<span class="e-en" lang="en">Similar Patch Recommendation for Actionable Defect Prediction</span>
+<span class="e-auth">신지호, 남재창 <span class="aff">(한동대)</span></span></div>
+<div class="e-side"><span class="e-pp">110–111</span><a class="e-pdf" href="pdf/kcse2020-023.pdf" download aria-label="PDF 내려받기: 조치 가능한 버그 예측을 위한 유사 패치 추천">PDF</a></div>
+</li>
+<li class="entry" data-session="C3" data-cat="단편논문" data-q="블록체인 기반 실시간 수하물 트레킹 시스템 realtime blockchain-based baggage tracking system 이열국 이동현 박수용 서강대 서강대 서강대 현재 몇몇 항공사에서 수하물 추적 서비스를 실시하고 있는데 rfid기술을 기반으로 운용하고 있기 때문에 전파의 범위가 한정적이고 고비용이라는 문제점이 있다. 이런 문제점들을 해결하기 위해서 블록체인 기술을 수하물 트레킹 서비스에 적용하여 수하물 분실율을 낮추고 효율적인 수하물 관리를 할 수 있다. 블록체인 기술은 중요한 데이터의 무결성과 투명성을 보장하고 분산 데이터 저장 환경에 관리 대상 데이터를 저장함으로써 누구도 임의로 데이터를 수정하거나 삭제 할 수 없는 분산 컴퓨팅 기술 기반의 원장 관리 기술이다. 블록체인은 데이터의 투명성과 무결성을 보장하기 때문에 신뢰성이 있어야하는 서비스 분야에 적용할 수 있다. 본 논문에서는 기존의 rfid 방식이 아닌 블록체인 기반의 트레킹 시스템을 소개한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-024.html">블록체인 기반 실시간 수하물 트레킹 시스템</a>
+<span class="e-en" lang="en">RealTime Blockchain-Based Baggage Tracking System</span>
+<span class="e-auth">이열국, 이동현, 박수용 <span class="aff">(서강대)</span></span></div>
+<div class="e-side"><span class="e-pp">112–114</span><a class="e-pdf" href="pdf/kcse2020-024.pdf" download aria-label="PDF 내려받기: 블록체인 기반 실시간 수하물 트레킹 시스템">PDF</a></div>
+</li>
+<li class="entry" data-session="B3" data-cat="단편논문" data-q="이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교 comparison of machine learning techniques for traceability establishment between issue reports and user manuals 조희태 박도제 이선아 경상대 경상대 경상대 오픈 소스 소프트웨어로 개발하는 경우 이슈 관리 시스템을 일반적으로 활용하며, 이 경우 사용자가 이슈를 보고한 이슈 보고서가 생성된다. 이슈 보고서는 개발자가 소프트웨어를 개선하는 데 많은 도움이 되는 정보를 가지고 있다. 하지만 이슈 보고서는 정해진 형식이 없어 품질이 상이하며, 중복된 내용도 많다. 특히 유명 프로젝트의 경우 하루에도 수십 개의 이슈 보고서가 작성되는데, 개발자들이 직접 읽고 문제를 식별하고 코드를 수정하기 위해서는 큰 노력과 시간이 든다. 본 연구에서는 개발자들이 이슈 보고서를 읽고 주요한 작업을 식별하는 노력을 줄이기 위해 사용자 설명서에 따라 이슈보고서를 분류하는 연구 중 이러한 분류 작업을 수행할 수 있는 머신 러닝 기법들의 성능 비교 실험을 진행한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-025.html">이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교</a>
+<span class="e-en" lang="en">Comparison of Machine Learning Techniques for Traceability Establishment between Issue Reports and User Manuals</span>
+<span class="e-auth">조희태, 박도제, 이선아 <span class="aff">(경상대)</span></span></div>
+<div class="e-side"><span class="e-pp">115–119</span><a class="e-pdf" href="pdf/kcse2020-025.pdf" download aria-label="PDF 내려받기: 이슈 보고서와 사용자 매뉴얼 간의 추적성 수립을 위한 머신러닝 기법들의 비교">PDF</a></div>
+</li>
+<li class="entry" data-session="D2" data-cat="단편논문" data-q="e-learning을 위한 open cv 기반 집중도 측정 시스템 설계 design of concentration measurement system design based on open cv for e-learning 임대근 조재춘 상명대 상명대 빠르게 발전하고 있는 정보화 시대에 맞춰 교육환경에서도 많은 발전과 영향이 있다. 이에 대표적인 발전으로 온라인으로 수업을 받을 수 있는 이러닝(e-learning)이 있다. 그러나 이러닝은 오프라인의 수업에서의 장점인 직접적인 교류와 집중도, 성취도를 기대하기 어렵다. 본 논문은 이러닝을 사용하는 사용자의 집중도를 open cv 기반으로 사용자 눈 깜빡임에 연관시켜 집중도 지표를 알 수 있는 시스템을 구축하였다. 이러닝의 강의를 듣는 학생의 눈의 깜빡임을 검출하고 학생의 집중도 여부를 판단하여 교수가 이러닝에서 학생의 집중도를 확인한다. 위의 시스템을 이용해 오프라인 수업의 장점인 높은 수업 참여도와 집중도를 온라인 수업인 이러닝에서도 기대할 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-026.html">E-Learning을 위한 Open CV 기반 집중도 측정 시스템 설계</a>
+<span class="e-en" lang="en">Design of Concentration Measurement System Design based on Open CV for E-Learning</span>
+<span class="e-auth">임대근, 조재춘 <span class="aff">(상명대)</span></span></div>
+<div class="e-side"><span class="e-pp">120–122</span><a class="e-pdf" href="pdf/kcse2020-026.pdf" download aria-label="PDF 내려받기: E-Learning을 위한 Open CV 기반 집중도 측정 시스템 설계">PDF</a></div>
+</li>
+<li class="entry" data-session="D2" data-cat="단편논문" data-q="온라인 교육을 위한 word2vec 기반의 핵심 문장 추출 시스템 설계 design of key sentences extraction system based on word2vec 유준영 유재준 조재춘 상명대 상명대 상명대 온라인 강의 학습효과를 높이기 위한 많은 연구들이 진행되고 있다. 본 논문은 학습자의 강의집중보다 학습 성과 향상을 중점에 두었다. 온라인 강의를 수강하는 학습자들의 핵심내용 파악 및 성취도 향상을 위한 문장 추출 시스템을 설계했다. 본 시스템은 tf-idf와 word2vec방식을 이용하여 강의마다 tf- idf값을 통한 키워드를 추출하고 word2vec의 skip-gram방식을 이용하여 입력된 키워드를 통해 문장을 검색한다. 검색하여 나온 문장의 보충 설명이 필요한 경우 코사인 유사도를 통해 앞뒤 문장과의 핵심내용을 출력한다. 시스템을 통해 추출된 내용들은 이러닝 수강자들이 참고하여 강좌의 목표와 내용을 이해하는데 더 효과적으로 도울 수 있을 것으로 기대된다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-027.html">온라인 교육을 위한 Word2vec 기반의 핵심 문장 추출 시스템 설계</a>
+<span class="e-en" lang="en">Design of key sentences extraction system based on Word2vec</span>
+<span class="e-auth">유준영, 유재준, 조재춘 <span class="aff">(상명대)</span></span></div>
+<div class="e-side"><span class="e-pp">123–125</span><a class="e-pdf" href="pdf/kcse2020-027.pdf" download aria-label="PDF 내려받기: 온라인 교육을 위한 Word2vec 기반의 핵심 문장 추출 시스템 설계">PDF</a></div>
+</li>
+<li class="entry" data-session="B4" data-cat="단편논문" data-q="python 코드를 위한 정적 분석기 개발 development of static analysis tool for python source code 홍제성 박보경 장우성 이원영 정세준 김영철 홍익대 홍익대 홍익대 홍익대 홍익대 홍익대 앞으로의 ai 및 빅데이터 관련 소프트웨어의 오류, 오작동으로 인해 큰 인명 피해 등의 손실 발생이 가능하다. 특히 이들의 소프트웨어 코드의 크기와 내부 복잡도가 품질에 비중이 커질 것이다. 그러나 기존 절차식 언어 초점인 mccabe의 복잡도로는 새로운 python 코드 복잡도 측정은 매우 부족한 실정입니다. 특히 거대한 소프트웨어의 비가시성은 내부 복잡성을 알기 어렵다. 또한 기존의 python 코드 정적 분석 도구는 가시화 기능이 부족하다. 이를 위해, 소프트웨어의 내부를 가시화하고, 소프트웨어의 품질을 관리 하고, 유지보수에 용이하기 위한 정석 분석기를 제안하다. 이를 기반으로 소프트웨어의 내부 구조 관계와 클래스, 모듈 내부의 복잡도 메트릭스 그리고 클래스 내부의 응집도를 측정하여 가시화를 함으로써 소프트웨어의 품질 향상에 기여한다. 다음과 같다. 2.1.1 mccabe’s cyclomatic complexity mccabe’s cyclomatic complexity[1]는 소프트웨어 프로그램 코드의 복잡도를 측정하기 위해 프로그램의 제어 흐름을 기반으로 한다. 이 제어 흐름은 그래프(graph: g), 선(edge: e), 마디(node: n)로 표현할 수 있다. 아래 그림[1]의 공식은 cyclomatic complexity의 공식이다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-028.html">Python 코드를 위한 정적 분석기 개발</a>
+<span class="e-en" lang="en">Development of Static Analysis Tool for Python Source Code</span>
+<span class="e-auth">홍제성, 박보경, 장우성, 이원영, 정세준, 김영철 <span class="aff">(홍익대)</span></span></div>
+<div class="e-side"><span class="e-pp">126–129</span><a class="e-pdf" href="pdf/kcse2020-028.pdf" download aria-label="PDF 내려받기: Python 코드를 위한 정적 분석기 개발">PDF</a></div>
+</li>
+<li class="entry" data-session="C3" data-cat="단편논문" data-q="블록체인 코드의 복잡도 측정을 위한 코드 가시화 code visualization for measuring complexity of blockchain code 안현식 박지훈 김기두 박보경 조재형 md ibrahim khalil 김동호 김영철 홍익대 tta tta 홍익대 홍익대 홍익대 데이터메트릭스 홍익대 현재 4차 산업 혁명 시대에 다양한 영역의 많은 소프트웨어에대해 고품질 고려가 미비하다. 특히 블록체인 관련 소프트웨어 품질이 중요한 이슈가 될 것이다. 기존의 소프트웨어 개발보다 더 많은 품질 요소 (병렬, 동시화, 성능, 전력)가 필요하다. 또한 새롭게 등장한 go 기반 블록체인 코드에 대한 분석기의 부재와 모듈 내 두 리턴 값으로 내부 코드의 복잡도가 매우 높다. 이를 해결하기 위해 go기반 코드 정적분석기를 제안한다. 이를 기반으로 코드 내부 복잡도 추출 및 가시화하여 복잡도 개선 방법을 제안한다. 이런 코드 가시화 방법은 보다 쉽게 코드를 유지보수 할 수 있으며 이는 블록체인 시스템의 소프트웨어 고품질화가 가능하게 된다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-029.html">블록체인 코드의 복잡도 측정을 위한 코드 가시화</a>
+<span class="e-en" lang="en">Code Visualization for Measuring Complexity of Blockchain Code</span>
+<span class="e-auth">안현식 <span class="aff">(홍익대)</span>, 박지훈, 김기두 <span class="aff">(TTA)</span>, 박보경, 조재형, Md Ibrahim Khalil <span class="aff">(홍익대)</span>, 김동호 <span class="aff">(데이터메트릭스)</span>, 김영철 <span class="aff">(홍익대)</span></span></div>
+<div class="e-side"><span class="e-pp">130–133</span><a class="e-pdf" href="pdf/kcse2020-029.pdf" download aria-label="PDF 내려받기: 블록체인 코드의 복잡도 측정을 위한 코드 가시화">PDF</a></div>
+</li>
+<li class="entry" data-session="D2" data-cat="단편논문" data-q="‘아동 및 어린이’ 키워드를 이용한 뉴스 기사 분석 analysis on news articles using keyword ‘infant and children’ 최은지 박지연 김용환 노기섭 청주대 문헌정보 청주대 청주대 문헌정보 청주대 본 연구에서는 다양한 언론사로부터 수집한 최근 1년간 뉴스에서의 ‘아동, 어린이’에 대한 연관어와 키워드 트렌드를 알아보고 그에 따른 사람들의 관심도를 파악한다. 해당 키워드 수집 및 분석을 위하여 공공데이터 플랫폼을 이용하여 데이터를 수집하고 텍스트 데이터의 트렌드를 분석한다. 분석결과를 직관적 이해를 돕기 위해 추가적인 시각화를 수행하고, 최종적으로 뉴스기사 키워드 분석을 통한 트렌드 분석 결과를 제시한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-030.html">‘아동 및 어린이’ 키워드를 이용한 뉴스 기사 분석</a>
+<span class="e-en" lang="en">Analysis on News Articles using Keyword ‘Infant and Children’</span>
+<span class="e-auth">최은지 <span class="aff">(청주대 문헌정보)</span>, 박지연 <span class="aff">(청주대)</span>, 김용환 <span class="aff">(청주대 문헌정보)</span>, 노기섭 <span class="aff">(청주대)</span></span></div>
+<div class="e-side"><span class="e-pp">134–138</span><a class="e-pdf" href="pdf/kcse2020-030.pdf" download aria-label="PDF 내려받기: ‘아동 및 어린이’ 키워드를 이용한 뉴스 기사 분석">PDF</a></div>
+</li>
+<li class="entry" data-session="E2" data-cat="단편논문" data-q="iot 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증 verification of parr band application on iot os model 양송 신영술 김동우 김동영 최윤자 경북대 경북대 경북대 경북대 경북대 심박 측정과 같은 의료 기능을 포함한 소프트웨어에 대해서는 극히 낮은 확률로 발생하는 미세한 오류라도 환자의 생명안전을 위협할 수가 있기 때문에 철저한 검증을 요구한다. 따라서, 본 연구에서는 의료 기능들을 포함한 파밴드(parr) 어플리케이션의 안전성을 확보하기 위하여 파밴드 어플리케이션에서 준수되어야하는 속성 5개를 식별하고 이들의 준수여부를 검증하고자 한다. 파밴드 어플리케이션을 검증하기 위해 운영체제 c언어 모델링 기법을 확장하여 파밴드의 운영체제를 모델링하였다. 또한, 복잡한 요소로 구성된 어플리케이션을 검증하는 경우 상태 공간 폭발로 인해 검증 결과를 얻을 수 없는 문제를 해결하기 위해서 운영체제 모델을 어플리케이션과 결합하여 속성 기반 코드 자르기 기법을 적용하고 잘라진 통합 모델에 대해 주요 속성들이 만족함을 성공적으로 검증하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-031.html">IoT 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증</a>
+<span class="e-en" lang="en">Verification of PARR Band application on IoT OS model</span>
+<span class="e-auth">양송, 신영술, 김동우, 김동영, 최윤자 <span class="aff">(경북대)</span></span></div>
+<div class="e-side"><span class="e-pp">139–142</span><a class="e-pdf" href="pdf/kcse2020-031.pdf" download aria-label="PDF 내려받기: IoT 운영체제 모델 기반 파밴드 어플리케이션 안전성 검증">PDF</a></div>
+</li>
+<li class="entry" data-session="D2" data-cat="단편논문" data-q="ppmi와 npmi를 이용한 자동화 된 감성 사전 구축 방법 a method for constructing sentiment lexicon automatically using ppmi and npmi 류기곤 고려대 감성 분석(sentiment analysis)은 특정 대상에 대한 사람들의 태도, 느낌 등 주관적인 의견을 분석하는 방법이다. 감성 어휘로 구성 된 감성 사전은 감성을 모델링 하기 위한 중요한 자질이 되고 극성 판단의 기준이 되기 때문에 매우 중요하다. 말뭉치 기반의 감성 사전 구축 방법은 감성 분류가 이미 잘 알려진 소수의 감성 어휘를 선정하여 말뭉치 내 어휘들과 극성 관계를 분석하여 구축한다. 본 논문에서는 말뭉치 기반의 감성 사전 구축 방법을 제안한다. ppmi와 npmi를 이용하여 각 어휘의 감성 극성을 확률로 표현하고, pmi를 이용하여 감성 어휘를 자동으로 선정하여 감성 사전 자동으로 구축한다. 실험 결과 말뭉치를 이용하여 사람의 개입없이 자동으로 감성 사전을 구축하여 영화평에 대한 감성 분석을 수행하였다. f1-score가 0.73 이상을 보이며 충분히 데이터 기반의 분석 방법도 가능함을 알 수 있었다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-032.html">PPMI와 NPMI를 이용한 자동화 된 감성 사전 구축 방법</a>
+<span class="e-en" lang="en">A Method for Constructing Sentiment Lexicon Automatically using PPMI and NPMI</span>
+<span class="e-auth">류기곤 <span class="aff">(고려대)</span></span></div>
+<div class="e-side"><span class="e-pp">143–146</span><a class="e-pdf" href="pdf/kcse2020-032.pdf" download aria-label="PDF 내려받기: PPMI와 NPMI를 이용한 자동화 된 감성 사전 구축 방법">PDF</a></div>
+</li>
+<li class="entry" data-session="D3" data-cat="단편논문" data-q="국내외 인공지능 지식 구조 및 변동 분석: 한국, 미국, 중국의 논문 계량분석을 중심으로 comparison of knowledge structure analysis of artificial intelligence: focusing on korea, usa and china 박종현 김문구 한국전자통신연구원 한국전자통신연구원 4차 산업혁명의 핵심 기술로 인공지능이 부각되고 있다. 그러나, 인공지능 분야에서 우리나라의 역량은 세계 10위권 밖으로 글로벌 경쟁력이 낮은 것이 현실이다. 이에 인공지능 주요 강국인 미국과 중국 대비 우리나라의 인공지능 지식 구조 및 변동에 대한 비교 연구가 필요하다. 본 연구에서는 2010년 이후 한국, 미국, 중국을 대상으로 인공지능, 딥러닝의 핵심기술, 인공지능을 활용하는 자율주행차, 인공지능 헬스 분야에 대한 지식 구조 변동 비교 연구를 통해 우리나라의 글로벌 인공지능 경쟁력 강화를 위한 시사점을 파악하고자 한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-033.html">국내외 인공지능 지식 구조 및 변동 분석: 한국, 미국, 중국의 논문 계량분석을 중심으로</a>
+<span class="e-en" lang="en">Comparison of Knowledge Structure Analysis of Artificial Intelligence: Focusing on Korea, USA and China</span>
+<span class="e-auth">박종현, 김문구 <span class="aff">(한국전자통신연구원)</span></span></div>
+<div class="e-side"><span class="e-pp">147–149</span><a class="e-pdf" href="pdf/kcse2020-033.pdf" download aria-label="PDF 내려받기: 국내외 인공지능 지식 구조 및 변동 분석: 한국, 미국, 중국의 논문 계량분석을 중심으로">PDF</a></div>
+</li>
+<li class="entry" data-session="B2" data-cat="단편논문" data-q="트리거-액션 기반 서비스 매쉬업의 신뢰도를 개선하기 위한 전제 상태 및 목표 상태 검증 방법 precondition and goal state assertion for improving the reliability of trigger-action based service mashup 김상훈 고인영 kaist kaist 트리거-액션 기반의 서비스 매쉬업 패러다임은 프로그래밍 경험이 없는 최종 사용자들도 쉽게 매쉬업을 개발할 수 있는 간결함으로 많은 플랫폼에서 사용되고 있다. 하지만 이 간결함은 반대로 사용자들에게 충분한 표현력(expressive power)을 제공하지 못하는 단점이 있는데, 이는 물리적인 환경에 직접적으로 작용하는 iot 서비스의 불확실성과 결합하여 매쉬업의 신뢰도를 떨어뜨리는 한계로써 작용한다. 본 연구에서는 기존 트리거-액션 기반의 서비스 매쉬업의 간결함을 유지하면서 표현력을 개선하기 위한 수단으로 전제 상태 (precondition) 및 목표 상태(goal state)의 검증(assertion)을 추가하는 것을 제안한다. 또한 실제 스마트 홈 iot 서비스 환경에서 발생할 수 있는 예제 시나리오를 통해 제시된 방법이 기존 트리거-액션 기반의 서비스 매쉬업보다 효과적으로 문제를 예방할 수 있고, 문제가 발생했을 때 사용자들이 더 빠르게 문제를 인식할 수 있음을 확인하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-034.html">트리거-액션 기반 서비스 매쉬업의 신뢰도를 개선하기 위한 전제 상태 및 목표 상태 검증 방법</a>
+<span class="e-en" lang="en">Precondition and Goal State Assertion for Improving the Reliability of Trigger-Action Based Service Mashup</span>
+<span class="e-auth">김상훈, 고인영 <span class="aff">(KAIST)</span></span></div>
+<div class="e-side"><span class="e-pp">150–153</span><a class="e-pdf" href="pdf/kcse2020-034.pdf" download aria-label="PDF 내려받기: 트리거-액션 기반 서비스 매쉬업의 신뢰도를 개선하기 위한 전제 상태 및 목표 상태 검증 방법">PDF</a></div>
+</li>
+<li class="entry" data-session="E3" data-cat="단편논문" data-q="기능 블록 다이어그램에 대한 자동 뮤턴트 생성 automated mutant generation for function block diagram programs lingjun liu 지은경 배두환 kaist kaist kaist  since function block diagram (fbd) programs are widely used to implement safety-critical systems, effective testing for fbd programs has become important. mutation testing is an error-based technique. it is highly effective but computationally expensive. to support developers for fbd testing, we propose an automated mutant generator for fbd programs. we designed this tool with the cost and equivalent mutant issues in consideration. we conducted experiments on real industrial examples to present the performance of this tool. the results show that this tool can generate mutants for fbd programs automatically with low probability of equivalent mutants and low cost. this tool can effectively support mutation analysis and mutation-adequate test generation for fbd programs.">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-035.html">기능 블록 다이어그램에 대한 자동 뮤턴트 생성</a>
+<span class="e-en" lang="en">Automated mutant generation for function block diagram programs</span>
+<span class="e-auth">Lingjun Liu, 지은경, 배두환 <span class="aff">(KAIST)</span></span></div>
+<div class="e-side"><span class="e-pp">154–155</span><a class="e-pdf" href="pdf/kcse2020-035.pdf" download aria-label="PDF 내려받기: 기능 블록 다이어그램에 대한 자동 뮤턴트 생성">PDF</a></div>
+</li>
+<li class="entry" data-session="B3" data-cat="단편논문" data-q="딥러닝 기반 버그 추적 기법의 oov 단어 처리를 위한 형태 정보와 문맥 정보 통합 integrating morphological and contextual information for handling out-of-vocabulary words in deep learning-based bug localization 김영경 김미수 이은석 성균관대 성균관대 성균관대 딥러닝 기반 버그 추적 기법은 자동으로 결함의 위치를 찾기 위해 제안되었다. 대부분의 기존 기법은 버그 리포트와 소스 파일의 단어들을 기반으로 벡터를 생성하여 버그 추적 모델을 학습한다. 그러나 학습 단계에서 확인되지 않은 단어에 대해서는 벡터 정보를 얻을 수가 없기 때문에, 새로운 버그 추적 시 그 정확도를 보장하기 어렵다. 딥러닝 기반 버그 추적 기법을 위해, 본 연구에서는 단어 형태 및 문맥 정보를 활용한 out-of-vocabulary 단어의 벡터화 방법을 제안한다. 실험을 통해 제안 방법이 문맥 정보만 활용하는 것 대비 버그 추적 기법의 평균 역순위를 30.3% 향상시키는 것을 보였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-036.html">딥러닝 기반 버그 추적 기법의 OOV 단어 처리를 위한 형태 정보와 문맥 정보 통합</a>
+<span class="e-en" lang="en">Integrating morphological and contextual information for handling out-of-vocabulary words in deep learning-based bug localization</span>
+<span class="e-auth">김영경, 김미수, 이은석 <span class="aff">(성균관대)</span></span></div>
+<div class="e-side"><span class="e-pp">156–159</span><a class="e-pdf" href="pdf/kcse2020-036.pdf" download aria-label="PDF 내려받기: 딥러닝 기반 버그 추적 기법의 OOV 단어 처리를 위한 형태 정보와 문맥 정보 통합">PDF</a></div>
+</li>
+<li class="entry" data-session="E2" data-cat="단편논문" data-q="소프트웨어 결함 예측 모델을 위한 n-gram 로그 확률 메트릭 n-gram log probability metric for software defect prediction 원은지 남재창 한동대 한동대 소프트웨어 결함 예측은 소프트웨어의 품질 보증을 위해 활발히 연구되는 기술이다. 소프트웨어의 결함을 예측하기 위해서는 예측 모델 훈련을 위해 사용되는 소프트웨어 복잡도 메트릭의 역할이 중요하다. 다양한 방법으로 소프트웨어의 복잡도를 측정하는 메트릭이 발전해왔지만 언어 모델을 이용한 메트릭 연구는 흔치 않다. 2013년도에 처음으로 n-gram 언어 모델을 이용하여 n-gram log probability(nglp)라는 새로운 데이터 기반 복잡도 메트릭이 제안되었지만, nglp 메트릭이 실증적으로 결함 예측 모델의 성능을 향상시키는지는 연구되지 않았다. 본 논문의 목적은 allamanis et al.가 제안한 nglp 메트릭이 결함 예측의 성능 향상에 얼마나 영향을 미칠 수 있는지 조사하는 것이다. 이를 위해 우리는 8개의 프로젝트를 대상으로 nglp 메트릭을 사용한 것과 사용하지 않은 결함 예측 모델의 성능을 비교하는 실증적 연구를 수행한다. 그 결과 모든 데이터셋에 대해 nglp를 메트릭을 추가한 결함 예측 모델이 기존의 메트릭만을 사용했을 때 보다 결함 예측 성능을 향상시킨다는 것을 확인할 수 있었다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-037.html">소프트웨어 결함 예측 모델을 위한 N-gram 로그 확률 메트릭</a>
+<span class="e-en" lang="en">N-gram Log Probability Metric for Software Defect Prediction</span>
+<span class="e-auth">원은지, 남재창 <span class="aff">(한동대)</span></span></div>
+<div class="e-side"><span class="e-pp">160–163</span><a class="e-pdf" href="pdf/kcse2020-037.pdf" download aria-label="PDF 내려받기: 소프트웨어 결함 예측 모델을 위한 N-gram 로그 확률 메트릭">PDF</a></div>
+</li>
+<li class="entry" data-session="A3" data-cat="단편논문" data-q="비밀번호 복구를 위한 사진 문맥 데이터 기반 스마트폰 사용자 인증 접근법 smartphone user authentication approach using context based data of photograph for password recovery 송성한 김순태 김태영 전북대 전북대 전북대 아이디와 비밀번호를 이용한 사용자 인증방식은 사용 편리성과 인증시스템 구축 비용의 저렴함으로 여전히 사회 전반에서 널리 사용되고 있다. 하지만, 발견된 보안상 취약점으로 인해 사용자에게 더욱 어려운 비밀번호의 설정과 잦은 변경을 요구하고 있다. 그 결과 사용자들은 익숙하지 않은 비밀번호를 기억하지 못하는 경우가 흔히 발생하여 비밀번호를 복구하기 위한 절차로써 다시 지식기반 또는 소유기반의 인증수단을 사용하여 사용자를 인증한다. 이는 사용자에게 인증을 위해 기억해야 할 지식에 대한 기억유지 부담을 가중시켜 여러 서비스에 동일한 지식을 인증 수단으로 사용하도록 유도한다. 이러한 경우, 지식의 유출로 인한 특정 서비스의 인증 시스템이 붕괴되었을 때 다른 서비스의 시스템 또한 무력화될 가능성이 높다. 따라서, 본 논문은 사용자의 지식 및 경험을 기반으로 서비스 계정의 비밀번호 복구를 위한 사용자 인증을 진행하며 사용자의 지식 기억유지 부담을 줄일 수 있는 인증 방법으로써 사용자의 스마트폰의 사진을 이용한 문맥 데이터 기반 비밀번호 복구 접근법을 제시한다. 또한, user study를 진행하여 제시하는 경험 기반의 사용자 인증 방법이 기존의 인증방법에 비하여 필요한 지식에 대한 기억유지 부담이 경감된다는 결과를 확인할 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-038.html">비밀번호 복구를 위한 사진 문맥 데이터 기반 스마트폰 사용자 인증 접근법</a>
+<span class="e-en" lang="en">Smartphone User Authentication Approach using Context based Data of Photograph for Password Recovery</span>
+<span class="e-auth">송성한, 김순태, 김태영 <span class="aff">(전북대)</span></span></div>
+<div class="e-side"><span class="e-pp">164–167</span><a class="e-pdf" href="pdf/kcse2020-038.pdf" download aria-label="PDF 내려받기: 비밀번호 복구를 위한 사진 문맥 데이터 기반 스마트폰 사용자 인증 접근법">PDF</a></div>
+</li>
+<li class="entry" data-session="A4" data-cat="단편논문" data-q="개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스 a risk reduction process for machine learning functions of personal care robot 이연재 한혁수 상명대 상명대 개인지원 로봇 (personal care robot)은 사람과의 물리적 접촉과 상호작용이 필수적이기 때문에, 사고가 나면 부상 등 인적 피해를 가져올 수 있는 안전 필수 시스템이다. 개인지원 로봇의 안전성 확보를 위해 개발된 iso 13482는 로봇 개발에서 준수해야할 해저드 분석과 리스크 완화 방안을 위한 기본 틀을 제시하고 있다. 특히, 해저드에 대한 대처 방안으로는, iso 12100의 리스크 감소 3단계인 설계상의 대책 (inherently safe design), 안전장치 적용 (protective measure), 사용 정보 (information for use)를 기준으로 안전지침을 명세하고 있다. 하지만, 최근 각 분야에서 적용되고 있는 머신러닝 기법에 해당하는 부분은 자율 의사결정 지침에서 상위 수준의 가이드만 제시하고 있어 실무자들이 적용하기에 어려움이 있다. 본 논문에서는 iso 13482의 안전지침 구성을 기반으로, 개인지원 로봇의 머신러닝 기능에 대한 해저드 분석과 리스크 감소 프로세스를 제안한다. 그리고 머신러닝 기법 중 로봇의 특성에 적합하다고 생각되는 강화 학습을 기반으로 식당의 서비스 로봇 안전 기능에 적용해 보았다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-039.html">개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스</a>
+<span class="e-en" lang="en">A Risk Reduction Process for Machine Learning Functions of Personal Care Robot</span>
+<span class="e-auth">이연재, 한혁수 <span class="aff">(상명대)</span></span></div>
+<div class="e-side"><span class="e-pp">168–171</span><a class="e-pdf" href="pdf/kcse2020-039.pdf" download aria-label="PDF 내려받기: 개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스">PDF</a></div>
+</li>
+<li class="entry" data-session="D1" data-cat="단편논문" data-q="자동화된 소프트웨어 가변성 추출을 위한 정의/사용 정보 기반 제품군 공유 코드 정렬 shared source code arrangement of a software family based on define/use information for automated software variability extraction 김태영 이지현 전북대 전북대 본 연구에서는 클론-앤-오운(clone-and-own) 방식으로 개발된 유사 소프트웨어 제품들을 소프트웨어 프로덕트 라인 개발 체계로 마이그레이션하고자 할 때, 소스 코드로부터 소프트웨어 가변성을 효과적으로 추출하기 위한 전처리 기법으로써 소스 코드 정렬 방법을 제안한다. 코드 정렬은 특정 변수를 정의하는 문장과 해당 변수가 사용되는 문장을 가능한 가까이 연속적으로 배치시킴으로써 향후 가변성을 식별하는 과정에서 가능한 큰 단위로 가변성이 식별될 수 있도록 만드는 과정이다. 평가를 위해 클론-앤-오운 방법으로 개발된 오픈소스 게임인 apogames에 코드 정렬 방법을 적용하였으며, 평가 결과 제안한 방법이 일부 상황에서 가변 소스 코드의 그룹핑에 긍정적으로 작용함을 확인했다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-040.html">자동화된 소프트웨어 가변성 추출을 위한 정의/사용 정보 기반 제품군 공유 코드 정렬</a>
+<span class="e-en" lang="en">Shared Source Code Arrangement of a Software Family based on Define/Use Information for Automated Software Variability Extraction</span>
+<span class="e-auth">김태영, 이지현 <span class="aff">(전북대)</span></span></div>
+<div class="e-side"><span class="e-pp">172–175</span><a class="e-pdf" href="pdf/kcse2020-040.pdf" download aria-label="PDF 내려받기: 자동화된 소프트웨어 가변성 추출을 위한 정의/사용 정보 기반 제품군 공유 코드 정렬">PDF</a></div>
+</li>
+<li class="entry" data-session="C4" data-cat="단편논문" data-q="enhancing patch validation in apr by introducing test case prioritization and sampling  venugopal yazhini quang-ngoc phung eunseok lee 성균관대 성균관대 성균관대  automatic program repair(apr) is an active research topic in the area of automatic debugging. in general, apr techniques require test suites to validate the automatically generated patches. however, the test suites used for patch validation may contain a large number of test cases. running these test suites for every program variant makes the validation process not only time-consuming but also expensive. to mitigate this issue, we introduce a) mptps(modification point-aware test prioritization and sampling) that iteratively records test execution and performs prioritization and sampling to reduce the test execution time; and b) a concrete fitness function that refines the existing fitness function to improve repair efficiency. we implemented our approach mppengine in astor workspace by extending jgenprog. the experiments on the defects4j benchmark against jgenprog show that on average jgenprog consumes 79.27s to validate one program variant where mppengine takes only 33.70s results in 57.50% of validation time reduction. also, mppengine outperforms jgenprog by finding patches for 6 more bugs than jgenprog.">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-041.html">Enhancing Patch Validation in APR by Introducing Test Case Prioritization and Sampling</a>
+<span class="e-auth">Venugopal Yazhini, Quang-Ngoc Phung, Eunseok Lee <span class="aff">(성균관대)</span></span></div>
+<div class="e-side"><span class="e-pp">176–179</span><a class="e-pdf" href="pdf/kcse2020-041.pdf" download aria-label="PDF 내려받기: Enhancing Patch Validation in APR by Introducing Test Case Prioritization and Sampling">PDF</a></div>
+</li>
+<li class="entry" data-session="A3" data-cat="단편논문" data-q="pvfs의 보안성 향상을 위한 temporal logic 기반의 허위 보고서 판단 방법 temporal logic based on false report detection method for pvfs security improvement 안정섭 조대호 성균관대 성균관대 무선 센서 네트워크(wireless sensor networks)는 도메인에 배치된 수많은 센서 노드들이 상호 통신을 통해 네트워크를 자가구성(self-organization)하고 필드 상황을 모니터링한다. 센서 노드는 광활한 대지에 배치되어 개별적인 노드 관리가 힘들다는 취약점을 갖는다. 따라서 공격자는 훼손시킨 노드를 통해 허위보고서 주입 공격을 시도할 수 있다. 이러한 응용계층의 공격을 막기 위해 probability voting based filtering scheme과 같은 여러 보안 프로토콜들이 제안되었으며, 메시지 인증 코드 기반의 보고서 인증을 하며 높은 보안율을 보여주었다. 하지만 메시지 인증 코드 기반의 프로토콜들은 모든 메시지 인증 코드가 허위 이벤트 데이터를 가지는 강도 높은 공격에서는 보안을 달성할 수 없다는 취약점이 남아 있다. 따라서 본 논문에서는 메시지 인증 코드로 보안을 할 수 없는 강도 높은 공격상황에서 temporal logic 과 시뮬레이션 기반의 통계기반 보안모델을 제안한다. 이를 통해 베이스 스테이션에서는 이벤트 내용을 기반으로 한 보고서 진위탐지를 실행하여 허위 보고서 공격을 방어할 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-042.html">PVFS의 보안성 향상을 위한 Temporal Logic 기반의 허위 보고서 판단 방법</a>
+<span class="e-en" lang="en">Temporal Logic Based on False Report Detection Method for PVFS Security Improvement</span>
+<span class="e-auth">안정섭, 조대호 <span class="aff">(성균관대)</span></span></div>
+<div class="e-side"><span class="e-pp">180–183</span><a class="e-pdf" href="pdf/kcse2020-042.pdf" download aria-label="PDF 내려받기: PVFS의 보안성 향상을 위한 Temporal Logic 기반의 허위 보고서 판단 방법">PDF</a></div>
+</li>
+<li class="entry" data-session="E2" data-cat="단편논문" data-q="a model projection technique for compositional verification using model checking  이동아 유준범 건국대 건국대  model checking of large-scale software is hardly possible because the software is too complex and large. model checking of a component which is a small part of the software is acceptable to avoid the state explosion problem where the component is not huge and too complex. this paper introduces a novel technique, called model projection, for compositional verification using model checking. the model projection is an activity to identify proper parts of a whole system with respect to verification purposes in order to apply model checking to the large-scale software.">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-043.html">A Model Projection Technique for Compositional Verification using Model Checking</a>
+<span class="e-auth">이동아, 유준범 <span class="aff">(건국대)</span></span></div>
+<div class="e-side"><span class="e-pp">184–186</span><a class="e-pdf" href="pdf/kcse2020-043.pdf" download aria-label="PDF 내려받기: A Model Projection Technique for Compositional Verification using Model Checking">PDF</a></div>
+</li>
+<li class="entry" data-session="C4" data-cat="단편논문" data-q="javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가 evaluation of test requirement extraction techniques for javadoc description 김지웅 홍신 한동대 한동대 본 논문은 javadoc과 같은 주석으로부터 테스트 오라클(test oracle)의 요구사항 명세를 추출하는 tcomment, toradocu, jdoctor 기법을 오픈소스 프로젝트인 jfreechart 내 총 360개 메소드에 적용하여 테스트 요구사항 기법의 두 가지 정확도 척도, 즉 실제 javadoc 문서에서 테스트 요구사항을 내포하는 구문을 얼만큼 정확히 인식하는지, 인식한 요구사항 내포 구문으로부터 요구사항 명세를 얼만큼 정확히 추출하는 지 실험적으로 평가하는 사례연구를 수행했다. 실험 평가 결과, 세 기법은 실제 테스트 요구사항 명세를 포함하는 javadoc 구문 중 43.2%에 대해서 정확하게 요구사항을 추출함을 확인하였다. 반면, 56.8%에 대해서는 요구사항 인식이나 정확한 추출에 실패함을 확인하였는데, 특히 이러한 요구사항에는 추상적, 복합적, 범위표현, 타입검사에 대한 특징이 있음을 구체적으로 파악할 수 있었다. 코드 주석으로부터 테스트 오라클에 활용할 수 있는 요구사항 명세를 자동으로 추출하는 기술은 다음의 두 가지 기능의 정확하고 효과적인 수행이 필요하다: (1) 요구사항 구문 식별: 어떠한 구문이 테스트 요구사항에 대한 정보를 포함하고 있는 지를 확실하게 식별하는 기능과 (2) 요구사항 추출: 식별된 구문으로부터 해당 요구사항 명세를 정확하게 추출(번역)하는 기능이 필요하다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-044.html">Javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가</a>
+<span class="e-en" lang="en">Evaluation of Test Requirement Extraction Techniques for Javadoc Description</span>
+<span class="e-auth">김지웅, 홍신 <span class="aff">(한동대)</span></span></div>
+<div class="e-side"><span class="e-pp">187–190</span><a class="e-pdf" href="pdf/kcse2020-044.pdf" download aria-label="PDF 내려받기: Javadoc 대상 테스트 요구사항 추출 기법의 정확도 평가">PDF</a></div>
+</li>
+<li class="entry" data-session="E3" data-cat="단편논문" data-q="임베디드 소프트웨어에 대한 테스트케이스 생성을 지원하는 분산 concolic 테스팅 도구의 설계와 구현 design and implementation of distrusted concolic testing tool for embedded software 최한솔 임혜린 김효림 홍신 한동대 한동대 한동대 한동대 본 논문은 임베디드 소프트웨어에 대한 concolic 테스팅을 효과적이고 효율적으로 지원하기 위해, 임베디드 타겟(target) 시스템과 호스트(host) 시스템의 분산적이고 동시적으로 테스트 생성을 위한 작업을 수행하는 concolic 테스팅 도구의 설계와 구현 사례를 소개한다. 소개하는 테스트 케이스 생성 도구는 concolic 테스팅 과정 중 임베디드에 종속적인 특성을 갖는 테스트검증 대상 프로그램의 실행 부분은 임베디드 타겟 시스템에서 수행하고, 시스템에 비종속적인 실행 부분인 탐색 전략, 제약식 해법기 실행 과정은 계산성능이 좋은 호스트 시스템에 분산하고, 독립적인 단계를 동시적으로 실행하도록 기존 concolic 도구를 개선하였다. arm cortex a54 아키텍쳐의 임베디드 타겟 시스템과 x86-64 아키텍쳐의 호스트 시스템을 대상으로 본 기법을 구현하여 오픈소스 c 프로그램인 grep, busybox awk, busybox ed를 대상으로 실험한 결과, 기존 도구 보다 1.59~2.64배 테스트케이스 생성속도가 향상됨을 확인할 수 있었다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-045.html">임베디드 소프트웨어에 대한 테스트케이스 생성을 지원하는 분산 Concolic 테스팅 도구의 설계와 구현</a>
+<span class="e-en" lang="en">Design and Implementation of Distrusted Concolic Testing Tool for Embedded Software</span>
+<span class="e-auth">최한솔, 임혜린, 김효림, 홍신 <span class="aff">(한동대)</span></span></div>
+<div class="e-side"><span class="e-pp">191–192</span><a class="e-pdf" href="pdf/kcse2020-045.pdf" download aria-label="PDF 내려받기: 임베디드 소프트웨어에 대한 테스트케이스 생성을 지원하는 분산 Concolic 테스팅 도구의 설계와 구현">PDF</a></div>
+</li>
+<li class="entry" data-session="B1" data-cat="단편논문" data-q="stpa를 이용한 군집 운행 시스템의 안전성 분석 사례 연구 a study on application of stpa in safety analysis of platoon system 김의섭 유준범 건국대 건국대 본 연구는 군집 운행 시스템에 stpa를 이용하여 안전성 분석을 수행한 결과를 기술하고자 한다. 군집 운행 시스템에서의 사고는 사람의 생명을 위협하고 큰 재산의 손실을 유발하기 때문에, 반드시 안전성 분석을 통해 발생할 수 있는 다양한 사고 원인과 위협원을 사전에 식별하고. 이를 제거 및 감소시키는 노력이 필요하다. 하지만 군집 운행 시스템의 복잡성과 복합적인 상호 운용성은 기존의 단순 컴포넌트 수준의 안전성 분석 기법으로는 위협원을 식별하기 쉽지 않다. 본 논문에서는 시스템 수준의 통합적인 관점을 가지고 있는 stpa 방법을 이용해 해당 시스템을 적용 과정과 이를 통해 식별한 위협 시나리오의 예를 기술하고자 한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-046.html">STPA를 이용한 군집 운행 시스템의 안전성 분석 사례 연구</a>
+<span class="e-en" lang="en">A Study on Application of STPA in Safety Analysis of Platoon System</span>
+<span class="e-auth">김의섭, 유준범 <span class="aff">(건국대)</span></span></div>
+<div class="e-side"><span class="e-pp">193–196</span><a class="e-pdf" href="pdf/kcse2020-046.pdf" download aria-label="PDF 내려받기: STPA를 이용한 군집 운행 시스템의 안전성 분석 사례 연구">PDF</a></div>
+</li></ol></section>
+<section class="group" data-group="학부생논문"><h2>학부생논문 <span class="count">16편</span></h2><ol class="entries"><li class="entry" data-session="C1" data-cat="학부생논문" data-q="텍스트 마이닝과 tf-idf 유사도 가중치를 이용한 연관 아이템 발견 discovery of associative items using text mining and tf-idf similarity weight 김민정 김주창 박성수 신동훈 정호일 정경용 경기대 경기대 경기대 경기대 대림대 경기대 스마트 디바이스는 보급률이 증가하고 다양한 용도로 사용되며 현대사회에 없어서 안될 필수품이 되었다. 이에 따라 모바일 시장에서 인공지능을 완성하는 다양한 소프트웨어 모델이 제시되고 있다. 이로 인해 사용자에게 정확한 의사결정을 위해 텍스트 마이닝을 통해 연관성을 추출하여 제공하는 것이 필요하다. 또한 상호 유의미한 아이템의 집합에서 중요도를 측정하여 추출하는 방법이 요구되고 있다. 따라서 본 논문에서는 텍스트 마이닝과 tf-idf 유사도 가중치를 이용한 연관 아이템 발견하는 방법을 제안한다. 이는 사람들의 구매패턴에서 연관규칙을 생성하고 키워드 분석을 기반으로 유사도 가중치를 통해 아이템을 비교하여 추천한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-059.html">텍스트 마이닝과 TF-IDF 유사도 가중치를 이용한 연관 아이템 발견</a>
+<span class="e-en" lang="en">Discovery of Associative Items using Text Mining and TF-IDF Similarity Weight</span>
+<span class="e-auth">김민정, 김주창, 박성수, 신동훈 <span class="aff">(경기대)</span>, 정호일 <span class="aff">(대림대)</span>, 정경용 <span class="aff">(경기대)</span></span></div>
+<div class="e-side"><span class="e-pp">288–291</span><a class="e-pdf" href="pdf/kcse2020-059.pdf" download aria-label="PDF 내려받기: 텍스트 마이닝과 TF-IDF 유사도 가중치를 이용한 연관 아이템 발견">PDF</a></div>
+</li>
+<li class="entry" data-session="C2" data-cat="학부생논문" data-q="도커시스템에서 사용 가능한 모니터링 도구 비교 분석 comparative analysis of the monitoring tools available on the docker system 정채은 박용범 단국대 단국대 클라우드 컴퓨팅의 가장 큰 특징인 가상화 기술을 바탕으로 클러스터링 환경에서 서비스를 컨테이너로 배포하고 할당시킬 수 있다. 이러한 클러스터링의 규모가 커질수록 서비스의 감시와 관찰이 더욱 필요하다. 본 논문에서는 도커를 활용하여 데이터의 수집, 분석, 저장, 전달 그리고 시각화를 통해 모니터링을 하는 도구들에 대해 알아보고 특성을 분석하여 모니터링을 하는 도구를 선택하는 데에 도움을 주고자 한다. 실험을 통해 시간의 흐름에 따라 각 도구들의 하드웨어 자원의 변화를 비교 분석하였고 각 도구들의 cpu와 메모리의 사용량을 통해 하드웨어 자원의 사용량이 많은 도구를 알아볼 수 있었다. 실험 결과 12시간 후 cpu 최대 사용량은 cadvisor, elasticsearch, kibana가 각각 0.97%, 0.8%, 0.44%로 다른 도구들에 비해 비교적 많은 cpu를 사용한다는 것을 알 수 있었다. 메모리의 사용량은 시간이 지나도 급격한 변화는 없었지만 초반 메모리 사용량은 elasticsearch가 61.36%으로 다른 도구들에 비해 압도적으로 많은 메모리를 사용하는 것을 알 수 있었고, 다른 도구들은 적은 메모리 사용량을 비슷하게 유지하는 것을 확인할 수 있었다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-060.html">도커시스템에서 사용 가능한 모니터링 도구 비교 분석</a>
+<span class="e-en" lang="en">Comparative analysis of the monitoring tools available on the Docker system</span>
+<span class="e-auth">정채은, 박용범 <span class="aff">(단국대)</span></span></div>
+<div class="e-side"><span class="e-pp">292–296</span><a class="e-pdf" href="pdf/kcse2020-060.pdf" download aria-label="PDF 내려받기: 도커시스템에서 사용 가능한 모니터링 도구 비교 분석">PDF</a></div>
+</li>
+<li class="entry" data-session="C2" data-cat="학부생논문" data-q="미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계 a big data system architecture for visualization using middleware 백재형 송진범 서상원 남재창 한동대 한동대 한동대 한동대 최근 여러 방면에서 빅데이터 분석이 활용되고 있다. 그리고 빅데이터는 데이터의 양이 많고 종류가 다양하며 새로운 데이터가 빠르게 발생한다. 그래서 새로운 종류의 데이터가 발생하면 데이터의 특성에 맞는 데이터 분석 알고리즘과 시각화 그래프가 적용되어야 한다. 따라서 본 논문에서는 다양한 데이터를 분석하기 위한 분석 알고리즘과 시각화 그래프를 구현하는데 있어, 확장이 용이한 데이터 시각화 기능을 지원하는 빅데이터 분석 아키텍처를 제안하고자 한다. 따라서 사용자와 상호작용을 가지는 프론트엔드와 데이터를 저장하는 백엔드 사이에 빅데이터 분석을 담당하는 미들웨어를 추가하여 아키텍처를 설계 및 구현하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-061.html">미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계</a>
+<span class="e-en" lang="en">A Big Data System Architecture for Visualization using Middleware</span>
+<span class="e-auth">백재형, 송진범, 서상원, 남재창 <span class="aff">(한동대)</span></span></div>
+<div class="e-side"><span class="e-pp">297–300</span><a class="e-pdf" href="pdf/kcse2020-061.pdf" download aria-label="PDF 내려받기: 미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계">PDF</a></div>
+</li>
+<li class="entry" data-session="C2" data-cat="학부생논문" data-q="ai와 se를 활용한 수화 번역 프로젝트 sign language translation project based on ai and se 이유렬 김은진 이혁진 이선아 경상대 경상대 경상대 경상대 ai 기술은 현대인의 편리성을 위한 많은 분야에 적용되고 있고, 사회적 약자를 위한 ai 기술도 발전하고 있다. 대부분의 일반인은 수화를 잘 이해하지 못한다. 우리는 농아 장애인과 수화를 모르는 일반인 간의 의사소통 격차를 줄이기 위해 ai 기술을 이용해 수화번역 시스템을 개발하였다. 또한 수화 번역 프로젝트에서 ai 기술을 실제 활용하기 위해서 소프트웨어 공학 기법을 적용하였다. 그 결과, 데이터 수집, 전처리, 피쳐 추출과 같은 ai 측면의 고려 요소뿐만 아니라, 소프트웨어 모듈화와 iot 에서의 성능 이슈 등을 추가로 찾아낼 수 있었다. 우리는 수화번역 ai를 기술을 통해 농아 장애인과 일반인 간의 원활한 의사소통 연구 및 ai 프로젝트를 위한 소프트웨어 공학 기법 적용 연구에 공헌하기를 기대한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-062.html">AI와 SE를 활용한 수화 번역 프로젝트</a>
+<span class="e-en" lang="en">Sign Language Translation Project Based on AI and SE</span>
+<span class="e-auth">이유렬, 김은진, 이혁진, 이선아 <span class="aff">(경상대)</span></span></div>
+<div class="e-side"><span class="e-pp">301–306</span><a class="e-pdf" href="pdf/kcse2020-062.pdf" download aria-label="PDF 내려받기: AI와 SE를 활용한 수화 번역 프로젝트">PDF</a></div>
+</li>
+<li class="entry" data-session="C1" data-cat="학부생논문" data-q="문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출 mining based topic extraction using classification of document types 구병국 최소영 강지수 백지원 박찬홍 정경용 경기대 경기대 경기대 경기대 상지대 경기대 정보기술의 발달로 인해 정보의 습득뿐만 아니라 생산과 공유가 용이하다. 하지만 대량의 데이터 생성으로 인한 정보의 범람화로 인해 문서, 블로그, sns 등에서 원하는 정보의 수집이 어렵다. 이에 따라 직장, 학교 등 일상에서 가장 많이 사용하는 문서를 대표하는 단어들을 추출하는 토픽 추출 방법이 필요하다. 따라서 본 논문에서는 문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출을 제안한다. 이는 크롤링을 통해 웹 페이지, 블로그 및 sns의 리뷰 문서들을 수집한다. 수집한 데이터는 topci과 label 섹션으로 나누어 전처리 과정을 거친다. 문서 유형 정보를 활용하기 위해 관련 섹션의 데이터들을 k-평균 알고리즘을 사용해 클러스터링 한다. 클러스터를 사용하여 새로운 문서를 분류하기 위해 k- 최근접 이웃 알고리즘을 이용한 분류기를 모델링 한다. 새로운 문서가 속한 클러스터의 트랜잭션에서 apriori 알고리즘을 통해 연관 규칙을 생성한다. 이에 따라 문서 유형 별 토픽 추출이 가능하다. 성능평가 결과 실제 문서의 토픽에 대해 정밀도 0.69과 재현률 0.74을 가진다. 따라서 제안하는 토픽 추출 방법은 문서 유형을 고려한 적합한 토픽을 추출하는 방법이다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-063.html">문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출</a>
+<span class="e-en" lang="en">Mining based Topic Extraction using Classification of Document Types</span>
+<span class="e-auth">구병국, 최소영, 강지수, 백지원 <span class="aff">(경기대)</span>, 박찬홍 <span class="aff">(상지대)</span>, 정경용 <span class="aff">(경기대)</span></span></div>
+<div class="e-side"><span class="e-pp">307–311</span><a class="e-pdf" href="pdf/kcse2020-063.pdf" download aria-label="PDF 내려받기: 문서 유형에 따른 분류를 이용한 마이닝 기반 토픽 추출">PDF</a></div>
+</li>
+<li class="entry" data-session="C1" data-cat="학부생논문" data-q="cnn 모델 평가를 위한 이미지 데이터 증강 도구 개발 development of a data augmentation apparatus to evaluate cnn model 최영원 이영우 채흥석 부산대 부산대 부산대 cnn 모델이 이미지 인식과 객체 탐지 등 여러 이미지 분야에 활용됨에 따라, cnn모델의 다양한 환경에 대한 학습 정도를 평가하고자 한다. 평가 방법으로는 기존 테스트 이미지의 객체 이미지와 배경 이미지를 합성하여 새로운 테스트 이미지를 생성하고, 생성한 새로운 테스트 이미지로 cnn 모델을 평가한다. 사례 연구로 pascal voc2007을 학습한 yolov3 모델을 새로운 테스트 이미지로 평가를 하였으며, 기존 테스트 이미지의 map보다 새로운 테스트 이미지의 map가 약 0.11 더 낮아지는 것을 확인하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-064.html">CNN 모델 평가를 위한 이미지 데이터 증강 도구 개발</a>
+<span class="e-en" lang="en">Development of a Data Augmentation Apparatus to Evaluate CNN Model</span>
+<span class="e-auth">최영원, 이영우, 채흥석 <span class="aff">(부산대)</span></span></div>
+<div class="e-side"><span class="e-pp">312–313</span><a class="e-pdf" href="pdf/kcse2020-064.pdf" download aria-label="PDF 내려받기: CNN 모델 평가를 위한 이미지 데이터 증강 도구 개발">PDF</a></div>
+</li>
+<li class="entry" data-session="C1" data-cat="학부생논문" data-q="yolo 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발 a system for detecting and filtering harmful information in video using yolo 조성윤 권용준 김채록 최지원 김석호 최나람 김민석 정순기 경북대 경북대 경북대 경북대 경북대 경북대 경북대 경북대 현행 방송심의규정에 따르면 흡연 및 음주, 흉기를 사용하는 장면 등은 일부 연령층에게 부정적인 영향을 줄 수 있으므로 해당 장면을 다룰 경우에는 그 표현에 신중을 기할 것을 명시하고 있다. 각 방송사들은 이러한 장면들을 유해 정보로 규정하고, 이를 동영상 편집 프로그램을 이용해 필터링하는 작업을 수행하고 있다. 이러한 필터링 방식은 사람에 의해 수동으로 이루어지고 있으며 이는 시간과 비용이 많이 든다. 따라서 본 논문은 기존 필터링 방식의 번거로움을 해소하기 위해 딥러닝 모델을 통해 관련 유해 정보를 자동으로 검출하고 필터링하는 시스템을 제안한다. 최종 시스템은 수집된 데이터 셋을 yolo 프레임워크를 통해 학습시키고 학습된 모델을 이용하여 유해 정보를 검출 및 블러링 처리를 한 뒤 비디오 포맷으로 저장된다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-065.html">YOLO 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발</a>
+<span class="e-en" lang="en">A system for detecting and filtering harmful information in video using YOLO</span>
+<span class="e-auth">조성윤, 권용준, 김채록, 최지원, 김석호, 최나람, 김민석, 정순기 <span class="aff">(경북대)</span></span></div>
+<div class="e-side"><span class="e-pp">314–319</span><a class="e-pdf" href="pdf/kcse2020-065.pdf" download aria-label="PDF 내려받기: YOLO 모델을 활용한 영상 내의 유해 정보 검출 및 필터링 시스템 개발">PDF</a></div>
+</li>
+<li class="entry" data-session="C1" data-cat="학부생논문" data-q="소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법 deep learning based technique for multi-category classification of software source code 김민하 심규진 이찬근 중앙대 중앙대 중앙대 최근 다중 레이블 분류 모델을 이용하여 이미지 및 텍스트를 자동으로 분류해주는 연구가 활발히 진행되고 있다. 우리는 본 논문에서 ast와 api를 이용하여 다중 레이블 방식의 합성곱 신경망 모델을 이용하여 소프트웨어 응용 프로그램의 카테고리를 분류하는 방법을 제안하며, 실험을 통해 본 논문에서 제안하는 모델의 성능을 측정하고 타당성에 대해 논의한다. syntax tree (ast)는 프로그래밍 언어로 쓰인 소스 코드의 구문을 분석하여 각 프로그래밍 언어의 문법에 따라 소스 코드의 구조를 표시하는 계층적 프로그램 표현이며, 구조는 그림 1과 같다. 일반적으로 컴파일러를 통해 일반적으로 코드의 ast를 추출할 수 또한 linares-vásquez 등은 소프트웨어 응용 프로그램들의 application programming interface(api) 속성을 이용한 머신러닝 기법으로 소프트웨어의 분류 자동화하는 접근법을 제시하여 api를 이용한 접근법은 api의 숫">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-066.html">소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법</a>
+<span class="e-en" lang="en">Deep Learning based Technique for Multi-Category Classification of Software Source Code</span>
+<span class="e-auth">김민하, 심규진, 이찬근 <span class="aff">(중앙대)</span></span></div>
+<div class="e-side"><span class="e-pp">320–324</span><a class="e-pdf" href="pdf/kcse2020-066.pdf" download aria-label="PDF 내려받기: 소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법">PDF</a></div>
+</li>
+<li class="entry" data-session="E1" data-cat="학부생논문" data-q="스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법 a technique to increase rate of correct patches generation using statement type information 허진석 정호현 이은석 성균관대 성균관대 성균관대 최근 디버깅(debugging) 작업의 효율을 높이기 위해 자동으로 패치를 생성하는 프로그램 자동 수정 기법(apr, automated program repair)이 연구되고 있다. apr의 한 종류인 탐사기반(search-based) apr의 경우 탐사 영역(search space)에 따라 옳은 패치(correct patch)의 생성률이 영향을 받는다. 본 논문에서는 옳은 패치의 생성률 향상을 위해 seetype을 제안한다. seetype은 과거의 패치로부터 ast(ast, abstract syntax tree)와 ast 노드(node) 유형이 담긴 템플릿(template)을 생성한다. 그리고 식별된 결함 위치의 스테이트먼트 유형(statement type)을 분석하고, 사람이 작성한 패치에서 패치 전 결함 위치의 스테이트먼트 유형이 분석 결과와 일치하는 템플릿을 선별하여 수정 템플릿을 적용한다. 이를 통해서 사람이 작성한 패치와 유사한 패치를 자동 생성 할 수 있으며, 따라서 옳은 패치 생성률 향상 및 디버깅 효율 향상을 기대할 수 있다. 정보인 사람이 작성한 패치의 스테이트먼트 ast 노드 유형 정보를 활용한 seetype (search space reduction using statement type) 기법을 제안한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-067.html">스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법</a>
+<span class="e-en" lang="en">A technique to increase rate of correct patches generation using statement type information</span>
+<span class="e-auth">허진석, 정호현, 이은석 <span class="aff">(성균관대)</span></span></div>
+<div class="e-side"><span class="e-pp">325–332</span><a class="e-pdf" href="pdf/kcse2020-067.pdf" download aria-label="PDF 내려받기: 스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법">PDF</a></div>
+</li>
+<li class="entry" data-session="C2" data-cat="학부생논문" data-q="cctv를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발 development of recognition system of violent, disturbance behavior 권용휘 전승원 배재빈 김성윤 김석호 정순기 경북대 경북대 경북대 경북대 경북대 경북대 편의점과 같은 소규모 점포 환경은 대형 마트와 같은 대규모 점포 환경에 비해 범죄행위에 노출되는 빈도가 높다. 하지만 소규모 점포는 그러한 범죄행위에 대응 할 수 있는 cctv 이상의 정밀한 보안 시스템을 구축할 역량이 없다. 그렇기에 이미 설치된 cctv의 기능을 확장하여 별도의 장비를 도입하지 않고 범죄 행위에 대응 할 수 있는 시스템을 구축하고자 하였고, 머신 러닝 기술을 접목한다면 cctv를 단순한 촬영 도구에서 실시간 분석 시스템으로 확장해 과제를 해결할 수 있을 것으로 여겼다. 따라서 본 논문에선 cctv와 머신 러닝 기술을 응용해 폭력 행위를 실시간 인식하고 폭력 행위로 인식된 프레임을 무선 통신을 통해 모바일 기기로 전송할 수 있는 시스템을 구현하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-068.html">CCTV를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발</a>
+<span class="e-en" lang="en">Development of recognition system of violent, disturbance behavior</span>
+<span class="e-auth">권용휘, 전승원, 배재빈, 김성윤, 김석호, 정순기 <span class="aff">(경북대)</span></span></div>
+<div class="e-side"><span class="e-pp">333–335</span><a class="e-pdf" href="pdf/kcse2020-068.pdf" download aria-label="PDF 내려받기: CCTV를 이용한 실시간 폭행 및 난동행위 인식 시스템 개발">PDF</a></div>
+</li>
+<li class="entry" data-session="C2" data-cat="학부생논문" data-q="블록체인 기반 cctv 영상정보 무결성 지원 방안 a blockchain based approach to supporting integrity of cctv video 강민구 홍준기 송성한 김태영 김순태 전북대 전북대 전북대 전북대 전북대 cctv(closed-circuit television)는 범죄 예방 및 재난 안전 등과 같은 공공 부분과 호텔, 은행 등 민간 부분에서도 광범위하게 사용되고 있다. cctv를 통해 수집된 영상은 vms(video management system)에 기록되어 핵심적인 범죄 증거 기록물로 활용된다. 하지만, 내부의 악의적인 사용자나 허가 받지 않은 사용자의 외부 접근은 vms 에 의해 관리되는 기록된 데이터의 무결성을 훼손시킬 수 있다. 이를 해결하기 위하여, 본 연구에서는 cctv 영상정보 무결성을 위한 블록체인 플랫폼 cctv-i를 제안하여 vms 에 기록된 영상정보의 무결성을 보장한다. 제안된 시스템은 vms로 api 호출하여 영상정보를 요청, 수신하고, 수신된 영상정보에서 i-frame을 추출하여 vms 에 기록된 영상정보의 무결성을 검증한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-069.html">블록체인 기반 CCTV 영상정보 무결성 지원 방안</a>
+<span class="e-en" lang="en">A Blockchain Based Approach to Supporting Integrity of CCTV Video</span>
+<span class="e-auth">강민구, 홍준기, 송성한, 김태영, 김순태 <span class="aff">(전북대)</span></span></div>
+<div class="e-side"><span class="e-pp">336–339</span><a class="e-pdf" href="pdf/kcse2020-069.pdf" download aria-label="PDF 내려받기: 블록체인 기반 CCTV 영상정보 무결성 지원 방안">PDF</a></div>
+</li>
+<li class="entry" data-session="C2" data-cat="학부생논문" data-q="steam 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계 a design of epl for game-based steam education 이정희 김민우 조성휘 김정아 가톨릭관동대 가톨릭관동대 가톨릭관동대 가톨릭관동대 4차 산업혁명 시대를 들어서면서 과학중심의 창조력과 인문학적 상상력을 겸비한 창의·융합형 인재 양성을 필요로 한다. 2015 개 정교육과정부터 초ㆍ중등학교에서 정보교과가 정규교과목으로 편입되고 학생들의 학습시간 및 학습의 필요성이 증대되면서 코딩 교육에 대한 수요가 늘어났지만, 코딩교구 종류가 다양하지 않고 이를 수용할 수 있는 환경을 갖추고 있지 못하다. 이러한 환경을 개선하고 코딩교육을 그 자체로의 의미보다는 융합형 인재양성의 중요한 수단으로 활용할 수 있는 방법이 필요하다. 본 연구에서는 학생들의 흥미를 유발하고 융합적 학습 효과를 높일 수 있는 새로운 교육용 프로그래밍 언어(epl: educational programming language) 를 제안하고자 한다. 본 연구에서 제안하는 epl은 실생활에 활용 가능한 지식과 실질적 문제해결에 적용할 수 있도록 여러 교과를 자연스럽게 연결하고 융합되는 steam(science, technology, engineering, arts, mathematics)교육을 게임에 자연스럽게 녹여 컴퓨팅 사고력과 창의적 사고력을 키울 수 있는 방향으로 설계하였다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-070.html">STEAM 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계</a>
+<span class="e-en" lang="en">A Design of EPL for Game-based STEAM Education</span>
+<span class="e-auth">이정희, 김민우, 조성휘, 김정아 <span class="aff">(가톨릭관동대)</span></span></div>
+<div class="e-side"><span class="e-pp">340–341</span><a class="e-pdf" href="pdf/kcse2020-070.pdf" download aria-label="PDF 내려받기: STEAM 교육과 게임을 도입한 교육용 프로그래밍 언어 기본 설계">PDF</a></div>
+</li>
+<li class="entry" data-session="E1" data-cat="학부생논문" data-q="iot 초보 개발자를 위한 검색어 향상 search query augmentation for novice iot developers 정찬미 남재창 한동대 한동대 internet of everything(ioe)이 기술적 트렌드가 되어가면서 많은 개발자들이 다양한 목적을 가지고 iot 분야로 뛰어들고 있다 [1]. 하지만 몇몇 개발자들은 선행지식 없이 프로젝트에 착수하여, 문제에 직면했을 때 검색 엔진에서 정보를 찾는데 어려움을 겪는다. 검색어는 기술적 용어가 포함된 적절한 단어의 조합이 이상적이나, 초보 개발자들의 검색어는 특정 문제에 대한 해결책을 찾기에 너무 짧거나 추상적이다. 본 연구에서는 word2vec 모델을 사용하여 검색어 향상 기법을 제안하였다. 해당 연구를 통해 향상된 정보 탐색을 지원할 수 있는 확장된 검색어를 관찰할 수 있었다. 추후 검색어구 재생성 및 검색 결과 추천 연구로 이어질 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-071.html">IoT 초보 개발자를 위한 검색어 향상</a>
+<span class="e-en" lang="en">Search Query Augmentation for Novice IoT Developers</span>
+<span class="e-auth">정찬미, 남재창 <span class="aff">(한동대)</span></span></div>
+<div class="e-side"><span class="e-pp">342–345</span><a class="e-pdf" href="pdf/kcse2020-071.pdf" download aria-label="PDF 내려받기: IoT 초보 개발자를 위한 검색어 향상">PDF</a></div>
+</li>
+<li class="entry" data-session="E1" data-cat="학부생논문" data-q="오픈소스 라이선스 충돌 여부 식별을 위한 tf-idf 및 lda 기법 성능 분석 a performance analysis of tf-idf and lda for identifying opensource license compatibility 남성국 이동건 서영석 영남대 영남대 영남대 현대의 소프트웨어 개발에 있어 많은 개발자들은 오픈소스 소프트웨어를 사용하여 효율적으로 소프트웨어 개발을 진행한다. 오픈소스는 모두에게 공개되어 있어 누구나 사용할 수 있지만, 라이선스에 명시된 사용자의 의무를 지켜주어야 한다. 만약 이러한 의무가 성실하게 수행되지 않을 경우 개발자에게 법적인 조치를 취할 수 있으며, 해당 문제에 대한 책임을 요구하게 된다. 따라서 본 논문에서는 tf-idf와 lda를 통해 실제 오픈 소스 소프트웨어에서 라이선스를 식별할 수 있는지 분석하고 이를 활용하여 위반을 검출할 수 있는지 평가한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-072.html">오픈소스 라이선스 충돌 여부 식별을 위한 TF-IDF 및 LDA 기법 성능 분석</a>
+<span class="e-en" lang="en">A Performance Analysis of TF-IDF and LDA for Identifying Opensource License Compatibility</span>
+<span class="e-auth">남성국, 이동건, 서영석 <span class="aff">(영남대)</span></span></div>
+<div class="e-side"><span class="e-pp">346–349</span><a class="e-pdf" href="pdf/kcse2020-072.pdf" download aria-label="PDF 내려받기: 오픈소스 라이선스 충돌 여부 식별을 위한 TF-IDF 및 LDA 기법 성능 분석">PDF</a></div>
+</li>
+<li class="entry" data-session="E1" data-cat="학부생논문" data-q="텍스트 마이닝을 사용한 configuration 버그 리포트 예측 prediction for configuration bug report using text mining 최정환 최지원 류덕산 김순태 전북대 전북대 전북대 전북대 configuration 버그는 소프트웨어 실패의 주요한 원인들 중 하나이다. 소프트웨어 조직들은 이슈 트래커 시스템을 통해 버그 리포트들을 수집하고 관리한다. 소프트웨어 개발자는 해당 버그가 configuration 버그인지 인지하는데 막대한 시간을 소비할 수도 있다. configuration 버그라는 것을 알 수 있는 접근 방법을 통해 개발자의 노력을 줄일 수 있다. 이러한 접근 방식을 configuration 버그 리포트 예측이라고 칭하며, 해당 문제를 해결하기 위해 텍스트 마이닝 기법을 사용하여 분류 모델을 생성한다. 개발자는 이러한 모델을 사용하여 버그 리포트에 configuration 또는 non-configuration 버그로 레이블을 지정할 수 있다. 본 논문은 5개의 오픈소스 소프트웨어 프로젝트로부터 3,962개의 버그 리포트를 추출하고 텍스트 마이닝과 피쳐 엔지니어링 기법을 이용해 configuration 버그 리포트를 분류하는 모델을 학습하고 예측 성능을 평가한다. 본 논문은 bag of words로 피쳐를 표현하고 linear discriminant analysis를 이용하여 피쳐의 차원을 축소한 후 이를 multi-layer perceptron 모델로 분류시에 가장 좋은 성능을 보인다. 이에 대한 roc-auc(receiver operating characteristic-area under the curve) 값은 0.9918이고 mcc(matthews correlation coefficient)가 0.9811로 가장 좋은 성능을 보인다. 따라서 정확도가 높은 configuration 버그 리포트 예측을 통해, 이를 사용하는 엔지니어들의 버그 수정 프로세스의 시간을 단축시킬 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-073.html">텍스트 마이닝을 사용한 Configuration 버그 리포트 예측</a>
+<span class="e-en" lang="en">Prediction for Configuration Bug Report Using Text Mining</span>
+<span class="e-auth">최정환, 최지원, 류덕산, 김순태 <span class="aff">(전북대)</span></span></div>
+<div class="e-side"><span class="e-pp">350–357</span><a class="e-pdf" href="pdf/kcse2020-073.pdf" download aria-label="PDF 내려받기: 텍스트 마이닝을 사용한 Configuration 버그 리포트 예측">PDF</a></div>
+</li>
+<li class="entry" data-session="E1" data-cat="학부생논문" data-q="bert를 이용한 중복 버그 보고서 검색 모델 duplicate bug report retrieval model using bert 문석암 강민구 류덕산 김순태 전북대 전북대 전북대 전북대 중복 버그를 탐지하는 것은 새로 보고된 버그가 기존 버그의 중복인지 확인하고 원본 또는 유사한 버그를 이전 데이터에서 검색하는 것이다. 이것은 비용이 많이 드는 중복작업을 피하기 위해서 필요하다. 일반적으로 버그 보고서의 중복은 수천, 수백개가 될 정도로 많은 중복 버그가 나타나고 있고 따라서 여기에 드는 비용이 많이 든다. 지금까지 다양한 접근 방법들이 연구되고 성능이 발표되었지만 성능이 더욱 증가될 수 있다. 본 논문에서는 중복 및 유사한 버그를 검출하기 위해서 pre-training 모델인 bert를 기반으로 한 siamese 네트워크 통해 검색 모델을 제안한다. bert는 pre-training 모델로 자연어 부분에서 비교적 적은 데이터로도 높은 성능을 기대할 수 있다. 우리는 94%에 가까운 𝐴𝑐𝑐𝑢𝑟𝑎𝑐𝑦와 𝑅𝑒𝑐𝑎𝑙𝑙비율을 보고하여 높은 성능으로서 보다 중복 버그 보고서를 더 잘 탐지하고 분류할 수 있을 것이다. 어 있어 원하는 분야에 대해 fine-tuning을 진행하여 다양한 자연어처리 분야에 적용시킬 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-074.html">BERT를 이용한 중복 버그 보고서 검색 모델</a>
+<span class="e-en" lang="en">Duplicate Bug Report Retrieval Model Using BERT</span>
+<span class="e-auth">문석암, 강민구, 류덕산, 김순태 <span class="aff">(전북대)</span></span></div>
+<div class="e-side"><span class="e-pp">358–362</span><a class="e-pdf" href="pdf/kcse2020-074.pdf" download aria-label="PDF 내려받기: BERT를 이용한 중복 버그 보고서 검색 모델">PDF</a></div>
+</li></ol></section>
+<section class="group" data-group="산업체논문"><h2>산업체논문 <span class="count">12편</span></h2><ol class="entries"><li class="entry" data-session="A1" data-cat="산업체논문" data-q="시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례 a case study on establishment of release process based on code analysis for time-to-market and high quality 안선희 김진태 소프트웨어공학엑스퍼트그룹 소프트웨어공학엑스퍼트그룹 최근 다양한 환경과 빠른 시장 점유를 위해 소프트웨어의 배포 속도가 점차 빨라지고 배포관리 또한 복잡해지고 있다. 이로 인해 배포 속도에 비해 상대적으로 배포되는 산출물의 품질은 충분히 확보되지 못한 채 고객에게 전달되는 문제가 발생하고 있다. 본 논문은 배포의속도와 배포 산출물의 품질을 확보할 수 있는 코드 분석 기반 배포 프로세스를 수립하고 실제 기업의 적용 사례를 통한 연구를 다룬다. 우리의 사례는 버전관리 도구의 commit log 분석을 통해 자주 변경되는 소스파일을 식별하고 배포 시 해당 소스파일의 품질을 확보할 수있는 배포프로세스 수립에 대해 설명한다. 또한, 실제 기업의 적용 사례를 통해 소스코드 분석 중심의 배포 프로세스의 적합성을 설명한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-047.html">시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례</a>
+<span class="e-en" lang="en">A Case Study on Establishment of Release Process based on Code Analysis for Time-to-Market and High Quality</span>
+<span class="e-auth">안선희, 김진태 <span class="aff">(소프트웨어공학엑스퍼트그룹)</span></span></div>
+<div class="e-side"><span class="e-pp">197–204</span><a class="e-pdf" href="pdf/kcse2020-047.pdf" download aria-label="PDF 내려받기: 시장의 리드 타임에 충족하는 속도와 품질 확보를 위한 코드분석 기반의 배포프로세스 수립과 적용 사례">PDF</a></div>
+</li>
+<li class="entry" data-session="A1" data-cat="산업체논문" data-q="sw 개발자 커뮤니티를 통한 개발 문화 혁신 사례  김상기 유광엽 주석원 skt skt skt  ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-048.html">SW 개발자 커뮤니티를 통한 개발 문화 혁신 사례</a>
+<span class="e-auth">김상기, 유광엽, 주석원 <span class="aff">(SKT)</span></span></div>
+<div class="e-side"><span class="e-pp">205–213</span><a class="e-pdf" href="pdf/kcse2020-048.pdf" download aria-label="PDF 내려받기: SW 개발자 커뮤니티를 통한 개발 문화 혁신 사례">PDF</a></div>
+</li>
+<li class="entry" data-session="A1" data-cat="산업체논문" data-q="국제표준 개정에 따른 국방 소프트웨어 개발절차 개선방향  박태현 심승배 김의순 조성림 홍수민 윤웅직 한국국방연구원 한국국방연구원 한국국방연구원 한국국방연구원 한국국방연구원 한국국방연구원  ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-049.html">국제표준 개정에 따른 국방 소프트웨어 개발절차 개선방향</a>
+<span class="e-auth">박태현, 심승배, 김의순, 조성림, 홍수민, 윤웅직 <span class="aff">(한국국방연구원)</span></span></div>
+<div class="e-side"><span class="e-pp">214–225</span><a class="e-pdf" href="pdf/kcse2020-049.pdf" download aria-label="PDF 내려받기: 국제표준 개정에 따른 국방 소프트웨어 개발절차 개선방향">PDF</a></div>
+</li>
+<li class="entry" data-session="A1" data-cat="산업체논문" data-q="opensource와 web(ide) plug-in 중심으로 alm 시스템 구축 building alm system based on opensource and web (ide) plug-in 전인복 백종문 kt ds kaist 소프트웨어 프로젝트의 성공적인 개발을 위해서는 개발 라이프사이클에서 각각 진행 단계에 따라 상황을 한눈에 파악되어야 하고 손쉽게 관리 되어야 한다. 이를 관리해주는 시스템이 alm 이며 application-lifecycle-management의 약자로 애플리케이션 개발에 사용되는 모든 생명주기들을 통합적으로 관리하는 시스템을 말한다. 본 연구에서는 이미 만들어진 다양한 open source tool들을 통합하여 하나의 alm portal 시스템을 구축해보며, 더불어 web ide plug-in개발과 함께 시스템을 손쉽고 편리하게 구축하는 방향을 제시한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-050.html">OpenSource와 Web(IDE) Plug-In 중심으로 ALM 시스템 구축</a>
+<span class="e-en" lang="en">Building ALM System Based on OpenSource and Web (IDE) Plug-In</span>
+<span class="e-auth">전인복 <span class="aff">(Kt ds)</span>, 백종문 <span class="aff">(KAIST)</span></span></div>
+<div class="e-side"><span class="e-pp">226–229</span><a class="e-pdf" href="pdf/kcse2020-050.pdf" download aria-label="PDF 내려받기: OpenSource와 Web(IDE) Plug-In 중심으로 ALM 시스템 구축">PDF</a></div>
+</li>
+<li class="entry" data-session="B2" data-cat="산업체논문" data-q="데이터베이스 서버 그룹 관리를 위한 ems enterprise management system for database server groups 김효일 백종문 kt kaist 데이터는 컴퓨터 산업의 발전에서 가장 중요한 자원 중 하나이다. 이러한 데이터는 일반적으로 dbms (database management system)와 같은 관리 시스템을 이용하여 관리하는데 각종 민감한 정보들이 포함되어 있고 관리의 용이를 위하여 온프레미스(on-premise) 환경하에서 관리되고 사용되었다. 그러나 기술의 발전과 더불어 이러한 데이터에 대한 보안 요구사항은 더 높아지면서 운영 및 유지보수 비용을 낮추는 전략을 cloud에서 찾기 시작했다. 본 연구는 cloud환경에서 dbms를 운영할 때 제한된 자원에서 운영되는 ems 구축 방안을 소개한다. 기존 온프레미스(on-premise) 환경보다 더욱 제한된 환경과 정보만으로 다양하게 사용중인 불특정 다수의 고객 dbms의 고가용성(ha)을 만족시키며 dbms운영에 필요한 부가기능도 지원하는 ems 구축 방안을 제안한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-051.html">데이터베이스 서버 그룹 관리를 위한 EMS</a>
+<span class="e-en" lang="en">Enterprise Management System for Database server groups</span>
+<span class="e-auth">김효일 <span class="aff">(KT)</span>, 백종문 <span class="aff">(KAIST)</span></span></div>
+<div class="e-side"><span class="e-pp">230–233</span><a class="e-pdf" href="pdf/kcse2020-051.pdf" download aria-label="PDF 내려받기: 데이터베이스 서버 그룹 관리를 위한 EMS">PDF</a></div>
+</li>
+<li class="entry" data-session="E3" data-cat="산업체논문" data-q="헬리콥터 자동비행조종컴퓨터 검증을 위한 시나리오 기반 시험 사례 scenario-based test cases for the verification of an automatic flight control computer 김재만 이선아 한국항공우주산업 경상대 자동비행조종컴퓨터는 많은 기술적 이슈의 엄정한 개발 및 시험 단계를 거쳐 개발된다. 이러한 단계에서 도리어 사용자의 관점에서의 사용 시나리오에 대한 기술과 평가는 소홀할 수 있다. 본 연구에서는 자동비행조종컴퓨터 검증을 위한 시나리오 기반 시험 사례를 개발한다. 즉 자동비행조종컴퓨터의 기능흐름에 대하여 시나리오 기반의 시험 사례를 적용하여 시험결과를 도출한다. 시험결과 대부분의 시험 사례는 통과하였다. 그러나, 상식적인 사용 사례로 보았을 때 통과해야 하나 실패한 시험 사례가 있었다. 우리는 우리가 제시한 자동비행조종컴퓨터의 시나리오 기반 시험 사례가 다른 자동비행조종컴퓨터의 검증을 위해서도 유용하게 활용될 수 있다고 기대한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-052.html">헬리콥터 자동비행조종컴퓨터 검증을 위한 시나리오 기반 시험 사례</a>
+<span class="e-en" lang="en">Scenario-based Test Cases for the Verification of an Automatic Flight Control Computer</span>
+<span class="e-auth">김재만 <span class="aff">(한국항공우주산업)</span>, 이선아 <span class="aff">(경상대)</span></span></div>
+<div class="e-side"><span class="e-pp">234–239</span><a class="e-pdf" href="pdf/kcse2020-052.pdf" download aria-label="PDF 내려받기: 헬리콥터 자동비행조종컴퓨터 검증을 위한 시나리오 기반 시험 사례">PDF</a></div>
+</li>
+<li class="entry" data-session="D2" data-cat="산업체논문" data-q="세그멘테이션 기반 검출과 어텐션 기반 인식을 활용한 유통기한 ocr ocr of bestbefore using detection based on segmentation and recognition based on attention 문형진 나병진 에스에스지닷컴 에스에스지닷컴 과거부터 많은 ocr 알고리즘이 연구되었고 딥러닝의 발전과 함께 비약적인 발전이 일어났다. 이제 학문적인 연구를 넘어서 산업에 적용 가능한 수준이 되었다. 이커머스 분야도 사람이 상품을 직접 보고 판단하고 기록하는 작업을 한다. 우리 알고리즘은 이러한 병목현상을 해소할 목적으로 활용할 수 있다. 본 연구에서는 ssg.com 자동화 물류 센터에서 상품이 입고될 때 상품의 유통기한을 사람이 직접 눈으로 확인하고 입력하는 비효율적인 프로세스의 개선을 위해서, 상품의 이미지로부터 유통기한 패턴의 글자를 검출하고, 인식하여 자동화에 기여할 수 있는 알고리즘을 제안하고자 한다. 우리의 알고리즘은 크게 유통기한 검출과 유통기한 인식으로 구성된다. 검출기가 검출한 유통기한 영역을 인식기가 입력으로 받아 글자를 인식한 후, 후처리를 통해 글자별 년, 월, 일 등의 태그를 출력하여 유통기한 날짜를 추출하게 된다. 이 알고리즘은 유통기한뿐만 아니라 구조화된 텍스트 정보를 가지는 텍스트 이미지에 대해 적용할 수 있다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-053.html">세그멘테이션 기반 검출과 어텐션 기반 인식을 활용한 유통기한 OCR</a>
+<span class="e-en" lang="en">OCR of BestBefore Using Detection based on Segmentation and Recognition based on Attention</span>
+<span class="e-auth">문형진, 나병진 <span class="aff">(에스에스지닷컴)</span></span></div>
+<div class="e-side"><span class="e-pp">240–248</span><a class="e-pdf" href="pdf/kcse2020-053.pdf" download aria-label="PDF 내려받기: 세그멘테이션 기반 검출과 어텐션 기반 인식을 활용한 유통기한 OCR">PDF</a></div>
+</li>
+<li class="entry" data-session="A2" data-cat="산업체논문" data-q="군집개체 강화학습을 위한 시뮬레이션 환경 기술동향 a survey on simulation environments for swarm reinforcement learning 배정호 김성호 김용덕 성영화 국방과학연구소 국방과학연구소 국방과학연구소 국방과학연구소 구글 딥마인드가 아타리 게임을 스스로 플레이하는 인공지능을 발표한 이후로 알파고, 알파스타, resnet, openai five 등이 각각 바둑, 스타크래프트2, 이미지 인식, 도타2에서 인간을 뛰어넘으면서 인공지능의 효과성이 검증되었다. 하지만 기존의 방식은 단일 개체를 고려한 학습이거나 컴퓨터내에서 동작하는 게임환경에서의 학습 위주로 수행되었다. 실 세계의 운송, 방산, 스포츠 등 협업과 경쟁이 필요한 분야에서 인공지능을 적용하기 위해서는 여러 개체들 간의 관계를 고려한 강화학습 기법이 필요하다. 이를 위해서 실 장비와 환경에 대한 충실도 높은 시뮬레이션 환경과 이와 연동하는 학습 프레임워크가 필수적으로 선행되어야 한다. 본 논문에서는 무인차량, 드론, 무인수상정 등 군집 무인수송체 강화학습을 위한 시뮬레이션 환경들 조사하고 비교하였다. 조사 대상은 드론과 로봇을 위한 시뮬레이터들과 군집개체 강화학습을 위한 프레임워크들을 포함한 15개의 시뮬레이션 환경들이다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-054.html">군집개체 강화학습을 위한 시뮬레이션 환경 기술동향</a>
+<span class="e-en" lang="en">A Survey on Simulation Environments for Swarm Reinforcement Learning</span>
+<span class="e-auth">배정호, 김성호, 김용덕, 성영화 <span class="aff">(국방과학연구소)</span></span></div>
+<div class="e-side"><span class="e-pp">249–256</span><a class="e-pdf" href="pdf/kcse2020-054.pdf" download aria-label="PDF 내려받기: 군집개체 강화학습을 위한 시뮬레이션 환경 기술동향">PDF</a></div>
+</li>
+<li class="entry" data-session="A3" data-cat="산업체논문" data-q="국방 spl 프레임워크 기반의 무기체계 항법 sw 플랫폼 요구사항 분석  노성규 박병수 남성호 성창기 백승준 박삼준 국방과학연구소 국방과학연구소 국방과학연구소 국방과학연구소 국방과학연구소 국방과학연구소  ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-055.html">국방 SPL 프레임워크 기반의 무기체계 항법 SW 플랫폼 요구사항 분석</a>
+<span class="e-auth">노성규, 박병수, 남성호, 성창기, 백승준, 박삼준 <span class="aff">(국방과학연구소)</span></span></div>
+<div class="e-side"><span class="e-pp">257–266</span><a class="e-pdf" href="pdf/kcse2020-055.pdf" download aria-label="PDF 내려받기: 국방 SPL 프레임워크 기반의 무기체계 항법 SW 플랫폼 요구사항 분석">PDF</a></div>
+</li>
+<li class="entry" data-session="D1" data-cat="산업체논문" data-q="무기체계 항법소프트웨어 플랫폼 피처모델링  박병수 백승준 이인섭 서강선 노성규 박삼준 국방과학연구소 국방과학연구소 국방과학연구소 국방과학연구소 국방과학연구소 국방과학연구소  ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-056.html">무기체계 항법소프트웨어 플랫폼 피처모델링</a>
+<span class="e-auth">박병수, 백승준, 이인섭, 서강선, 노성규, 박삼준 <span class="aff">(국방과학연구소)</span></span></div>
+<div class="e-side"><span class="e-pp">267–283</span><a class="e-pdf" href="pdf/kcse2020-056.pdf" download aria-label="PDF 내려받기: 무기체계 항법소프트웨어 플랫폼 피처모델링">PDF</a></div>
+</li>
+<li class="entry" data-session="B1" data-cat="산업체논문" data-q="기능 안전 표준 기반의 무기체계 소프트웨어 개발 및 관리 매뉴얼 문제점 분석 및 개선 방안 제시 problem analysis and improvement of weapon system software development and management manual based on functional safety standards 김태현 박다운 백옥현 국방과학연구소 국방과학연구소 국방과학연구소 최근 기능 안전에 대한 요구가 증가함에 따라 무기체계 분야에서도 관련 활동으로 소프트웨어의 정적 및 동적 분석 활동이 요구되고 있다. 일반적으로 기능 안전 표준은 모든 활동의 선행 조건으로 위험 분석 및 평가를 통한 등급 분류를 요구한다. 하지만 현재 방위사업청의 무기체계 소프트웨어 개발 및 관리 매뉴얼은 이와 관련된 내용이 부족하다. 본 연구에서는 기능 안전 표준을 기반으로 무기체계 소프트웨어 개발 및 관리 매뉴얼의 문제점을 분석하였으며 이에 대한 개선 방안을 제시하도록 한다. 이를 통해 무기체계 소프트웨어 분야 개발자들이 기능 안전 관련 활동을 더욱 원활하게 수행할 수 있기를 기대한다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-057.html">기능 안전 표준 기반의 무기체계 소프트웨어 개발 및 관리 매뉴얼 문제점 분석 및 개선 방안 제시</a>
+<span class="e-en" lang="en">Problem Analysis and Improvement of Weapon System Software Development and Management Manual Based on Functional Safety Standards</span>
+<span class="e-auth">김태현, 박다운, 백옥현 <span class="aff">(국방과학연구소)</span></span></div>
+<div class="e-side"><span class="e-pp">284–285</span><a class="e-pdf" href="pdf/kcse2020-057.pdf" download aria-label="PDF 내려받기: 기능 안전 표준 기반의 무기체계 소프트웨어 개발 및 관리 매뉴얼 문제점 분석 및 개선 방안 제시">PDF</a></div>
+</li>
+<li class="entry" data-session="A2" data-cat="산업체논문" data-q="가상화 환경 기반의 무기체계 소프트웨어 규격화 품질향상 방안 an improvement method of weapon system software standardization quality based on virtualization environment 최민관 국승학 이태호 국방과학연구소 국방과학연구소 국방과학연구소 최근 무기체계에서 소프트웨어가 차지하는 비중이 증가함에 따라 소프트웨어 개발환경 또한 매우 다양해지고 있다. 무기체계 소프트웨어 분야에서는 국방 규격자료로 소프트웨어 파일목록 및 개발환경을 문서화하도록 요구하고 있다. 하지만 연구개발 종료 후 해당 규격자료를 기반으로 소프트웨어를 재생성하기 위해서는 추가적인 노력이 필요하다. 따라서 본 연구에서 가상화 환경을 활용해 소프트웨어 규격자료의 품질을 향상하는 방안을 제시하고자 한다. 이를 통해 소프트웨어 개발환경 재구축에 대한 노력 절감 및 개발환경 단종으로 인한 문제를 해결 할 수 있을 것으로 기대된다. ">
+<div class="e-main"><a class="e-title" href="papers/kcse2020-058.html">가상화 환경 기반의 무기체계 소프트웨어 규격화 품질향상 방안</a>
+<span class="e-en" lang="en">An Improvement Method of Weapon System Software Standardization Quality Based on Virtualization Environment</span>
+<span class="e-auth">최민관, 국승학, 이태호 <span class="aff">(국방과학연구소)</span></span></div>
+<div class="e-side"><span class="e-pp">286–287</span><a class="e-pdf" href="pdf/kcse2020-058.pdf" download aria-label="PDF 내려받기: 가상화 환경 기반의 무기체계 소프트웨어 규격화 품질향상 방안">PDF</a></div>
+</li></ol></section>
+</div>
+<p class="empty" id="empty" hidden>찾는 논문이 없습니다. 다른 낱말로 검색하거나 분류와 세션 필터를 해제해 보세요.</p>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script>window.SESSIONS=[{"code": "A1", "name": "A1. SW 프로세스", "date": "2020-02-04", "room": "세미나실 1", "time": "오전 9:20-11:00"}, {"code": "A2", "name": "A2. SW 모델링 및 설계", "date": "2020-02-04", "room": "세미나실 2", "time": "오전 9:20-11:00"}, {"code": "A3", "name": "A3. 요구사항 및 보안", "date": "2020-02-04", "room": "세미나실 3", "time": "오전 9:20-11:00"}, {"code": "A4", "name": "A4. 인공지능 I (SE for AI)", "date": "2020-02-04", "room": "그랜드홀 2", "time": "오전 9:20-11:00"}, {"code": "B1", "name": "B1. SW 안전", "date": "2020-02-04", "room": "세미나실 1", "time": "오전 11:10-12:30"}, {"code": "B2", "name": "B2. 스마트 시스템 I", "date": "2020-02-04", "room": "세미나실 2", "time": "오전 11:10-12:30"}, {"code": "B3", "name": "B3. 인공지능 II (AI for SE)", "date": "2020-02-04", "room": "세미나실 3", "time": "오전 11:10-12:30"}, {"code": "B4", "name": "B4. SW 분석", "date": "2020-02-04", "room": "그랜드홀 2", "time": "오전 11:10-12:30"}, {"code": "C1", "name": "C1. 학부생 논문 I", "date": "2020-02-04", "room": "세미나실 1", "time": "오후 1:40-3:40"}, {"code": "C2", "name": "C2. 학부생 논문 II", "date": "2020-02-04", "room": "세미나실 2", "time": "오후 1:40-3:40"}, {"code": "C3", "name": "C3. 블록체인", "date": "2020-02-04", "room": "세미나실 3", "time": "오후 1:40-3:40"}, {"code": "C4", "name": "C4. SW 테스팅 I", "date": "2020-02-04", "room": "그랜드홀 2", "time": "오후 1:40-3:40"}, {"code": "D1", "name": "D1. 아키텍처 및 유지보수", "date": "2020-02-05", "room": "세미나실 1", "time": "오전 9:00-10:40"}, {"code": "D2", "name": "D2. 스마트 시스템 II", "date": "2020-02-05", "room": "세미나실 2", "time": "오전 9:00-10:40"}, {"code": "D3", "name": "D3. 인공지능 III (AI for SE)", "date": "2020-02-05", "room": "세미나실 3", "time": "오전 9:00-10:40"}, {"code": "E1", "name": "E1. 학부생 논문 III", "date": "2020-02-05", "room": "세미나실 1", "time": "오전 10:50-12:10"}, {"code": "E2", "name": "E2. SW 검증", "date": "2020-02-05", "room": "세미나실 2", "time": "오전 10:50-12:10"}, {"code": "E3", "name": "E3. SW 테스팅 II", "date": "2020-02-05", "room": "세미나실 3", "time": "오전 10:50-12:10"}];</script>
+<script src="../assets/year.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭 | KCSE 2020</title>
+<meta name="description" content="최근에 딥러닝 기법에 대한 연구와 적용이 여러 분야에서 활발하게 이루어지고 있다. 이러한 딥러닝 기법은 데이터에 의해 모델의 성능이 크게 좌우되는데, 분야에 따라 추가적인 데이터를 확보하기 어려운 경우도 존재한다. 이로 인해 추가적인 데이터의 확보 없이도 딥러닝 모델의 성능을 향상시키기 위한 여러가지 연구가 진행되고 있다. 그러나 이와 같은 방법들은 학습 성능(정확도, 정밀도 등)을 개선할 수 있지만, 성능을 평가하기 위해 사용된 데이터에 대한 일반성이나 편향성 등을 검증하기 어렵다. 따라서 본 논문에서는 학습 모델의 성능 향상을 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-010.html">
+<meta name="citation_title" content="캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭">
+<meta name="citation_author" content="임창남">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="박예슬">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_author" content="이광재">
+<meta name="citation_author_institution" content="아주대 의과대학">
+<meta name="citation_author" content="이정원">
+<meta name="citation_author_institution" content="아주대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="47">
+<meta name="citation_lastpage" content="55">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-010.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-010.html">
+<meta name="citation_abstract" content="최근에 딥러닝 기법에 대한 연구와 적용이 여러 분야에서 활발하게 이루어지고 있다. 이러한 딥러닝 기법은 데이터에 의해 모델의 성능이 크게 좌우되는데, 분야에 따라 추가적인 데이터를 확보하기 어려운 경우도 존재한다. 이로 인해 추가적인 데이터의 확보 없이도 딥러닝 모델의 성능을 향상시키기 위한 여러가지 연구가 진행되고 있다. 그러나 이와 같은 방법들은 학습 성능(정확도, 정밀도 등)을 개선할 수 있지만, 성능을 평가하기 위해 사용된 데이터에 대한 일반성이나 편향성 등을 검증하기 어렵다. 따라서 본 논문에서는 학습 모델의 성능 향상을 위해 훈련 데이터 셋이 전체 데이터의 특성을 얼마나 포함하고 있는지 측정할 수 있는 특성 편향도 메트릭을 제안한다. 특성 편향도 메트릭은 학습에 사용되는 영상의 특성을 단위 특성으로 추출하여, 개별적인 단위 특성에 속해 있는 데이터 셋을 조합하고 학습 데이터 셋을 구성할 수 있게 한다. 모델의 높은 성능을 위해서는 훈련 데이터 셋이 실제 사용될 전체 데이터 셋의 모든 특성을 포함하고 있어야 하며, 제안하는 메트릭으로 이를 측정할 수 있을 것으로 기대된다. 제안하는 특성 편향도를 검증하기 위해 캡슐내시경 데이터에 대해 영상의 위, 소장, 대장의 위장관을 분류하기 위한 학습 모델에 대해 실험을 진행하였다. 캡슐내시경 영상의 경우 개인마다 영상의 색이 다를 수 있기 때문에 RGB 색 공간에서 특징을 추출해 군집을 형성하였으며, 이 군집을 단위 특성으로 정의하였다. 128개의 캡슐내시경 데이터에서 총 3,760,701장의 영상을 이용해 실험을 진행하였고, 훈련 데이터와 테스트 데이터의 개수를 71:29로 고정할 때 특성 편향도에 따른 모델 성능 변화를 실험하였다. 실험 결과 특성 편향도가 1로 좋을 때의 성능은 83%의 정확도를 보였고, 특성 편향도가 0.889로 떨어질 때는 66% 의 정확도를 보인 것을 확인하였다. 이처럼 모델의 성능에 대해 더 세부적인 평가 분석을 할 수 있을 것으로 기대된다.">
+<meta name="DC.title" content="캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭">
+<meta name="DC.title.alternative" content="Skewness Metric of Color Space Cluster-based Feature Selection for Improving Learning Performance using Capsule Endoscopic Image Data">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 47–55쪽</p>
+<h1>캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭</h1>
+<p class="title-en" lang="en">Skewness Metric of Color Space Cluster-based Feature Selection for Improving Learning Performance using Capsule Endoscopic Image Data</p>
+<p class="authors">임창남, 박예슬 <span class="aff">(아주대)</span>, 이광재 <span class="aff">(아주대 의과대학)</span>, 이정원 <span class="aff">(아주대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-010.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A4. 인공지능 I (SE for AI), 2020-02-04 오전 9:20-11:00, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>47–55</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근에 딥러닝 기법에 대한 연구와 적용이 여러 분야에서 활발하게 이루어지고 있다. 이러한 딥러닝 기법은 데이터에 의해 모델의 성능이 크게 좌우되는데, 분야에 따라 추가적인 데이터를 확보하기 어려운 경우도 존재한다. 이로 인해 추가적인 데이터의 확보 없이도 딥러닝 모델의 성능을 향상시키기 위한 여러가지 연구가 진행되고 있다. 그러나 이와 같은 방법들은 학습 성능(정확도, 정밀도 등)을 개선할 수 있지만, 성능을 평가하기 위해 사용된 데이터에 대한 일반성이나 편향성 등을 검증하기 어렵다. 따라서 본 논문에서는 학습 모델의 성능 향상을 위해 훈련 데이터 셋이 전체 데이터의 특성을 얼마나 포함하고 있는지 측정할 수 있는 특성 편향도 메트릭을 제안한다. 특성 편향도 메트릭은 학습에 사용되는 영상의 특성을 단위 특성으로 추출하여, 개별적인 단위 특성에 속해 있는 데이터 셋을 조합하고 학습 데이터 셋을 구성할 수 있게 한다. 모델의 높은 성능을 위해서는 훈련 데이터 셋이 실제 사용될 전체 데이터 셋의 모든 특성을 포함하고 있어야 하며, 제안하는 메트릭으로 이를 측정할 수 있을 것으로 기대된다. 제안하는 특성 편향도를 검증하기 위해 캡슐내시경 데이터에 대해 영상의 위, 소장, 대장의 위장관을 분류하기 위한 학습 모델에 대해 실험을 진행하였다. 캡슐내시경 영상의 경우 개인마다 영상의 색이 다를 수 있기 때문에 RGB 색 공간에서 특징을 추출해 군집을 형성하였으며, 이 군집을 단위 특성으로 정의하였다. 128개의 캡슐내시경 데이터에서 총 3,760,701장의 영상을 이용해 실험을 진행하였고, 훈련 데이터와 테스트 데이터의 개수를 71:29로 고정할 때 특성 편향도에 따른 모델 성능 변화를 실험하였다. 실험 결과 특성 편향도가 1로 좋을 때의 성능은 83%의 정확도를 보였고, 특성 편향도가 0.889로 떨어질 때는 66% 의 정확도를 보인 것을 확인하였다. 이처럼 모델의 성능에 대해 더 세부적인 평가 분석을 할 수 있을 것으로 기대된다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-010,
+  title     = {캡슐내시경 영상 데이터의 학습 성능 강화를 위한 색 공간 군집 기반 특성 편향도 메트릭},
+  author    = {임창남 and 박예슬 and 이광재 and 이정원},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {47--55},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-010.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

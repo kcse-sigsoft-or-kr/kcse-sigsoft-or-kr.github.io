@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enhancing Patch Validation in APR by Introducing Test Case Prioritization and Sampling | KCSE 2020</title>
+<meta name="description" content="Automatic Program Repair(APR) is an active research topic in the area of automatic debugging. In general, APR techniques require test suites to validate the automatically generated patches. However, the test suites used for patch validation may contain a large number of test cases. Running these tes">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-041.html">
+<meta name="citation_title" content="Enhancing Patch Validation in APR by Introducing Test Case Prioritization and Sampling">
+<meta name="citation_author" content="Venugopal Yazhini">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="Quang-Ngoc Phung">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="Eunseok Lee">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="176">
+<meta name="citation_lastpage" content="179">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-041.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-041.html">
+<meta name="citation_abstract" content="Automatic Program Repair(APR) is an active research topic in the area of automatic debugging. In general, APR techniques require test suites to validate the automatically generated patches. However, the test suites used for patch validation may contain a large number of test cases. Running these test suites for every program variant makes the validation process not only time-consuming but also expensive. To mitigate this issue, we introduce a) MPTPS(Modification Point-aware Test Prioritization and Sampling) that iteratively records test execution and performs prioritization and sampling to reduce the test execution time; and b) A concrete fitness function that refines the existing fitness function to improve repair efficiency. We implemented our approach MPPEngine in Astor workspace by extending jGenProg. The experiments on the Defects4j benchmark against jGenProg show that on average jGenProg consumes 79.27s to validate one program variant where MPPEngine takes only 33.70s results in 57.50% of validation time reduction. Also, MPPEngine outperforms jGenProg by finding patches for 6 more bugs than jGenProg.">
+<meta name="DC.title" content="Enhancing Patch Validation in APR by Introducing Test Case Prioritization and Sampling">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 176–179쪽</p>
+<h1>Enhancing Patch Validation in APR by Introducing Test Case Prioritization and Sampling</h1>
+<p class="authors">Venugopal Yazhini, Quang-Ngoc Phung, Eunseok Lee <span class="aff">(성균관대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-041.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C4. SW 테스팅 I, 2020-02-04 오후 1:40-3:40, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>176–179</dd></div>
+</dl>
+
+<section class="abs" lang="en"><h2>Abstract</h2><p>Automatic Program Repair(APR) is an active research topic in the area of automatic debugging. In general, APR techniques require test suites to validate the automatically generated patches. However, the test suites used for patch validation may contain a large number of test cases. Running these test suites for every program variant makes the validation process not only time-consuming but also expensive. To mitigate this issue, we introduce a) MPTPS(Modification Point-aware Test Prioritization and Sampling) that iteratively records test execution and performs prioritization and sampling to reduce the test execution time; and b) A concrete fitness function that refines the existing fitness function to improve repair efficiency. We implemented our approach MPPEngine in Astor workspace by extending jGenProg. The experiments on the Defects4j benchmark against jGenProg show that on average jGenProg consumes 79.27s to validate one program variant where MPPEngine takes only 33.70s results in 57.50% of validation time reduction. Also, MPPEngine outperforms jGenProg by finding patches for 6 more bugs than jGenProg.</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-041,
+  title     = {Enhancing Patch Validation in APR by Introducing Test Case Prioritization and Sampling},
+  author    = {Venugopal Yazhini and Quang-Ngoc Phung and Eunseok Lee},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {176--179},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-041.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

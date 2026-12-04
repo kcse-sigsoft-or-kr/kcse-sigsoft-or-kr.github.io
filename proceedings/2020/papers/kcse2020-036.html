@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>딥러닝 기반 버그 추적 기법의 OOV 단어 처리를 위한 형태 정보와 문맥 정보 통합 | KCSE 2020</title>
+<meta name="description" content="딥러닝 기반 버그 추적 기법은 자동으로 결함의 위치를 찾기 위해 제안되었다. 대부분의 기존 기법은 버그 리포트와 소스 파일의 단어들을 기반으로 벡터를 생성하여 버그 추적 모델을 학습한다. 그러나 학습 단계에서 확인되지 않은 단어에 대해서는 벡터 정보를 얻을 수가 없기 때문에, 새로운 버그 추적 시 그 정확도를 보장하기 어렵다. 딥러닝 기반 버그 추적 기법을 위해, 본 연구에서는 단어 형태 및 문맥 정보를 활용한 out-of-vocabulary 단어의 벡터화 방법을 제안한다. 실험을 통해 제안 방법이 문맥 정보만 활용하는 것 대비 버">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-036.html">
+<meta name="citation_title" content="딥러닝 기반 버그 추적 기법의 OOV 단어 처리를 위한 형태 정보와 문맥 정보 통합">
+<meta name="citation_author" content="김영경">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="김미수">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="이은석">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="156">
+<meta name="citation_lastpage" content="159">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-036.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-036.html">
+<meta name="citation_abstract" content="딥러닝 기반 버그 추적 기법은 자동으로 결함의 위치를 찾기 위해 제안되었다. 대부분의 기존 기법은 버그 리포트와 소스 파일의 단어들을 기반으로 벡터를 생성하여 버그 추적 모델을 학습한다. 그러나 학습 단계에서 확인되지 않은 단어에 대해서는 벡터 정보를 얻을 수가 없기 때문에, 새로운 버그 추적 시 그 정확도를 보장하기 어렵다. 딥러닝 기반 버그 추적 기법을 위해, 본 연구에서는 단어 형태 및 문맥 정보를 활용한 out-of-vocabulary 단어의 벡터화 방법을 제안한다. 실험을 통해 제안 방법이 문맥 정보만 활용하는 것 대비 버그 추적 기법의 평균 역순위를 30.3% 향상시키는 것을 보였다.">
+<meta name="DC.title" content="딥러닝 기반 버그 추적 기법의 OOV 단어 처리를 위한 형태 정보와 문맥 정보 통합">
+<meta name="DC.title.alternative" content="Integrating morphological and contextual information for handling out-of-vocabulary words in deep learning-based bug localization">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 156–159쪽</p>
+<h1>딥러닝 기반 버그 추적 기법의 OOV 단어 처리를 위한 형태 정보와 문맥 정보 통합</h1>
+<p class="title-en" lang="en">Integrating morphological and contextual information for handling out-of-vocabulary words in deep learning-based bug localization</p>
+<p class="authors">김영경, 김미수, 이은석 <span class="aff">(성균관대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-036.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B3. 인공지능 II (AI for SE), 2020-02-04 오전 11:10-12:30, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>156–159</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>딥러닝 기반 버그 추적 기법은 자동으로 결함의 위치를 찾기 위해 제안되었다. 대부분의 기존 기법은 버그 리포트와 소스 파일의 단어들을 기반으로 벡터를 생성하여 버그 추적 모델을 학습한다. 그러나 학습 단계에서 확인되지 않은 단어에 대해서는 벡터 정보를 얻을 수가 없기 때문에, 새로운 버그 추적 시 그 정확도를 보장하기 어렵다. 딥러닝 기반 버그 추적 기법을 위해, 본 연구에서는 단어 형태 및 문맥 정보를 활용한 out-of-vocabulary 단어의 벡터화 방법을 제안한다. 실험을 통해 제안 방법이 문맥 정보만 활용하는 것 대비 버그 추적 기법의 평균 역순위를 30.3% 향상시키는 것을 보였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-036,
+  title     = {딥러닝 기반 버그 추적 기법의 OOV 단어 처리를 위한 형태 정보와 문맥 정보 통합},
+  author    = {김영경 and 김미수 and 이은석},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {156--159},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-036.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

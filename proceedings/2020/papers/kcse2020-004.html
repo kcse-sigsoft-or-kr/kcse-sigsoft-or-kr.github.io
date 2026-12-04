@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술 | KCSE 2020</title>
+<meta name="description" content="임베디드 소프트웨어의 개발을 위한 HOPES 프레임워크는 정형적인 데이터플로우 모델 명세로부터 정적 분석 및 코드 생성을 지원한다. 기존의 데이터플로우 모델은 연산 단위인 태스크 간의 통신을 채널로만 표현하고, 태스크가 컴파일 타임에 디바이스에 매핑되어, 구동 중에 공유 정보를 관리하는 데 제약이 있다. 따라서 본 연구에서는 멀티캐스트를 이용하여 태스크 간 통신하는 방법을 데이터플로우 모델에 추가하고, 구동 중에 동적으로 디바이스가 추가/삭제되더라도 전체 시스템에 영향을 주지 않도록 지원한다. 또한 공유 정보를 사용할 때 중앙에서 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-004.html">
+<meta name="citation_title" content="데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술">
+<meta name="citation_author" content="강우석">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_author" content="홍혜선">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_author" content="정은진">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_author" content="마리리스 올드자">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_author" content="하순회">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="19">
+<meta name="citation_lastpage" content="27">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-004.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-004.html">
+<meta name="citation_abstract" content="임베디드 소프트웨어의 개발을 위한 HOPES 프레임워크는 정형적인 데이터플로우 모델 명세로부터 정적 분석 및 코드 생성을 지원한다. 기존의 데이터플로우 모델은 연산 단위인 태스크 간의 통신을 채널로만 표현하고, 태스크가 컴파일 타임에 디바이스에 매핑되어, 구동 중에 공유 정보를 관리하는 데 제약이 있다. 따라서 본 연구에서는 멀티캐스트를 이용하여 태스크 간 통신하는 방법을 데이터플로우 모델에 추가하고, 구동 중에 동적으로 디바이스가 추가/삭제되더라도 전체 시스템에 영향을 주지 않도록 지원한다. 또한 공유 정보를 사용할 때 중앙에서 관리하는 것 외에도 분산적으로 관리할 수 있도록 한다. 본 연구에서는 스트리밍 서비스와 로봇들이 협업하는 시나리오를 사례로 보여, 제안하는 연구의 타당성을 검증하였다.">
+<meta name="DC.title" content="데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술">
+<meta name="DC.title.alternative" content="Shared information management technique in an embedded software platform based on the dataflow model">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 19–27쪽</p>
+<h1>데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술</h1>
+<p class="title-en" lang="en">Shared information management technique in an embedded software platform based on the dataflow model</p>
+<p class="authors">강우석, 홍혜선, 정은진, 마리리스 올드자, 하순회 <span class="aff">(서울대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-004.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. SW 모델링 및 설계, 2020-02-04 오전 9:20-11:00, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>19–27</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>임베디드 소프트웨어의 개발을 위한 HOPES 프레임워크는 정형적인 데이터플로우 모델 명세로부터 정적 분석 및 코드 생성을 지원한다. 기존의 데이터플로우 모델은 연산 단위인 태스크 간의 통신을 채널로만 표현하고, 태스크가 컴파일 타임에 디바이스에 매핑되어, 구동 중에 공유 정보를 관리하는 데 제약이 있다. 따라서 본 연구에서는 멀티캐스트를 이용하여 태스크 간 통신하는 방법을 데이터플로우 모델에 추가하고, 구동 중에 동적으로 디바이스가 추가/삭제되더라도 전체 시스템에 영향을 주지 않도록 지원한다. 또한 공유 정보를 사용할 때 중앙에서 관리하는 것 외에도 분산적으로 관리할 수 있도록 한다. 본 연구에서는 스트리밍 서비스와 로봇들이 협업하는 시나리오를 사례로 보여, 제안하는 연구의 타당성을 검증하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-004,
+  title     = {데이터 플로우 모델 기반 임베디드 소프트웨어 플랫폼에서의 공유 정보 관리 기술},
+  author    = {강우석 and 홍혜선 and 정은진 and 마리리스 올드자 and 하순회},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {19--27},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-004.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

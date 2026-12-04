@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도커시스템에서 사용 가능한 모니터링 도구 비교 분석 | KCSE 2020</title>
+<meta name="description" content="클라우드 컴퓨팅의 가장 큰 특징인 가상화 기술을 바탕으로 클러스터링 환경에서 서비스를 컨테이너로 배포하고 할당시킬 수 있다. 이러한 클러스터링의 규모가 커질수록 서비스의 감시와 관찰이 더욱 필요하다. 본 논문에서는 도커를 활용하여 데이터의 수집, 분석, 저장, 전달 그리고 시각화를 통해 모니터링을 하는 도구들에 대해 알아보고 특성을 분석하여 모니터링을 하는 도구를 선택하는 데에 도움을 주고자 한다. 실험을 통해 시간의 흐름에 따라 각 도구들의 하드웨어 자원의 변화를 비교 분석하였고 각 도구들의 CPU와 메모리의 사용량을 통해 하드웨">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-060.html">
+<meta name="citation_title" content="도커시스템에서 사용 가능한 모니터링 도구 비교 분석">
+<meta name="citation_author" content="정채은">
+<meta name="citation_author_institution" content="단국대">
+<meta name="citation_author" content="박용범">
+<meta name="citation_author_institution" content="단국대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="292">
+<meta name="citation_lastpage" content="296">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-060.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-060.html">
+<meta name="citation_abstract" content="클라우드 컴퓨팅의 가장 큰 특징인 가상화 기술을 바탕으로 클러스터링 환경에서 서비스를 컨테이너로 배포하고 할당시킬 수 있다. 이러한 클러스터링의 규모가 커질수록 서비스의 감시와 관찰이 더욱 필요하다. 본 논문에서는 도커를 활용하여 데이터의 수집, 분석, 저장, 전달 그리고 시각화를 통해 모니터링을 하는 도구들에 대해 알아보고 특성을 분석하여 모니터링을 하는 도구를 선택하는 데에 도움을 주고자 한다. 실험을 통해 시간의 흐름에 따라 각 도구들의 하드웨어 자원의 변화를 비교 분석하였고 각 도구들의 CPU와 메모리의 사용량을 통해 하드웨어 자원의 사용량이 많은 도구를 알아볼 수 있었다. 실험 결과 12시간 후 CPU 최대 사용량은 cAdvisor, elasticSearch, kibana가 각각 0.97%, 0.8%, 0.44%로 다른 도구들에 비해 비교적 많은 CPU를 사용한다는 것을 알 수 있었다. 메모리의 사용량은 시간이 지나도 급격한 변화는 없었지만 초반 메모리 사용량은 elasticSearch가 61.36%으로 다른 도구들에 비해 압도적으로 많은 메모리를 사용하는 것을 알 수 있었고, 다른 도구들은 적은 메모리 사용량을 비슷하게 유지하는 것을 확인할 수 있었다.">
+<meta name="DC.title" content="도커시스템에서 사용 가능한 모니터링 도구 비교 분석">
+<meta name="DC.title.alternative" content="Comparative analysis of the monitoring tools available on the Docker system">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 292–296쪽</p>
+<h1>도커시스템에서 사용 가능한 모니터링 도구 비교 분석</h1>
+<p class="title-en" lang="en">Comparative analysis of the monitoring tools available on the Docker system</p>
+<p class="authors">정채은, 박용범 <span class="aff">(단국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-060.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. 학부생 논문 II, 2020-02-04 오후 1:40-3:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>292–296</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>클라우드 컴퓨팅의 가장 큰 특징인 가상화 기술을 바탕으로 클러스터링 환경에서 서비스를 컨테이너로 배포하고 할당시킬 수 있다. 이러한 클러스터링의 규모가 커질수록 서비스의 감시와 관찰이 더욱 필요하다. 본 논문에서는 도커를 활용하여 데이터의 수집, 분석, 저장, 전달 그리고 시각화를 통해 모니터링을 하는 도구들에 대해 알아보고 특성을 분석하여 모니터링을 하는 도구를 선택하는 데에 도움을 주고자 한다. 실험을 통해 시간의 흐름에 따라 각 도구들의 하드웨어 자원의 변화를 비교 분석하였고 각 도구들의 CPU와 메모리의 사용량을 통해 하드웨어 자원의 사용량이 많은 도구를 알아볼 수 있었다. 실험 결과 12시간 후 CPU 최대 사용량은 cAdvisor, elasticSearch, kibana가 각각 0.97%, 0.8%, 0.44%로 다른 도구들에 비해 비교적 많은 CPU를 사용한다는 것을 알 수 있었다. 메모리의 사용량은 시간이 지나도 급격한 변화는 없었지만 초반 메모리 사용량은 elasticSearch가 61.36%으로 다른 도구들에 비해 압도적으로 많은 메모리를 사용하는 것을 알 수 있었고, 다른 도구들은 적은 메모리 사용량을 비슷하게 유지하는 것을 확인할 수 있었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-060,
+  title     = {도커시스템에서 사용 가능한 모니터링 도구 비교 분석},
+  author    = {정채은 and 박용범},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {292--296},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-060.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

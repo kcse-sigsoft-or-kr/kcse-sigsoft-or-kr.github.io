@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python 코드를 위한 정적 분석기 개발 | KCSE 2020</title>
+<meta name="description" content="앞으로의 AI 및 빅데이터 관련 소프트웨어의 오류, 오작동으로 인해 큰 인명 피해 등의 손실 발생이 가능하다. 특히 이들의 소프트웨어 코드의 크기와 내부 복잡도가 품질에 비중이 커질 것이다. 그러나 기존 절차식 언어 초점인 McCabe의 복잡도로는 새로운 Python 코드 복잡도 측정은 매우 부족한 실정입니다. 특히 거대한 소프트웨어의 비가시성은 내부 복잡성을 알기 어렵다. 또한 기존의 Python 코드 정적 분석 도구는 가시화 기능이 부족하다. 이를 위해, 소프트웨어의 내부를 가시화하고, 소프트웨어의 품질을 관리 하고, 유지보수에">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-028.html">
+<meta name="citation_title" content="Python 코드를 위한 정적 분석기 개발">
+<meta name="citation_author" content="홍제성">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="박보경">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="장우성">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="이원영">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="정세준">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_author" content="김영철">
+<meta name="citation_author_institution" content="홍익대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="126">
+<meta name="citation_lastpage" content="129">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-028.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-028.html">
+<meta name="citation_abstract" content="앞으로의 AI 및 빅데이터 관련 소프트웨어의 오류, 오작동으로 인해 큰 인명 피해 등의 손실 발생이 가능하다. 특히 이들의 소프트웨어 코드의 크기와 내부 복잡도가 품질에 비중이 커질 것이다. 그러나 기존 절차식 언어 초점인 McCabe의 복잡도로는 새로운 Python 코드 복잡도 측정은 매우 부족한 실정입니다. 특히 거대한 소프트웨어의 비가시성은 내부 복잡성을 알기 어렵다. 또한 기존의 Python 코드 정적 분석 도구는 가시화 기능이 부족하다. 이를 위해, 소프트웨어의 내부를 가시화하고, 소프트웨어의 품질을 관리 하고, 유지보수에 용이하기 위한 정석 분석기를 제안하다. 이를 기반으로 소프트웨어의 내부 구조 관계와 클래스, 모듈 내부의 복잡도 메트릭스 그리고 클래스 내부의 응집도를 측정하여 가시화를 함으로써 소프트웨어의 품질 향상에 기여한다. 다음과 같다. 2.1.1 McCabe’s Cyclomatic Complexity McCabe’s Cyclomatic Complexity[1]는 소프트웨어 프로그램 코드의 복잡도를 측정하기 위해 프로그램의 제어 흐름을 기반으로 한다. 이 제어 흐름은 그래프(Graph: G), 선(Edge: e), 마디(Node: n)로 표현할 수 있다. 아래 그림[1]의 공식은 Cyclomatic Complexity의 공식이다.">
+<meta name="DC.title" content="Python 코드를 위한 정적 분석기 개발">
+<meta name="DC.title.alternative" content="Development of Static Analysis Tool for Python Source Code">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 126–129쪽</p>
+<h1>Python 코드를 위한 정적 분석기 개발</h1>
+<p class="title-en" lang="en">Development of Static Analysis Tool for Python Source Code</p>
+<p class="authors">홍제성, 박보경, 장우성, 이원영, 정세준, 김영철 <span class="aff">(홍익대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-028.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B4. SW 분석, 2020-02-04 오전 11:10-12:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>126–129</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>앞으로의 AI 및 빅데이터 관련 소프트웨어의 오류, 오작동으로 인해 큰 인명 피해 등의 손실 발생이 가능하다. 특히 이들의 소프트웨어 코드의 크기와 내부 복잡도가 품질에 비중이 커질 것이다. 그러나 기존 절차식 언어 초점인 McCabe의 복잡도로는 새로운 Python 코드 복잡도 측정은 매우 부족한 실정입니다. 특히 거대한 소프트웨어의 비가시성은 내부 복잡성을 알기 어렵다. 또한 기존의 Python 코드 정적 분석 도구는 가시화 기능이 부족하다. 이를 위해, 소프트웨어의 내부를 가시화하고, 소프트웨어의 품질을 관리 하고, 유지보수에 용이하기 위한 정석 분석기를 제안하다. 이를 기반으로 소프트웨어의 내부 구조 관계와 클래스, 모듈 내부의 복잡도 메트릭스 그리고 클래스 내부의 응집도를 측정하여 가시화를 함으로써 소프트웨어의 품질 향상에 기여한다. 다음과 같다. 2.1.1 McCabe’s Cyclomatic Complexity McCabe’s Cyclomatic Complexity[1]는 소프트웨어 프로그램 코드의 복잡도를 측정하기 위해 프로그램의 제어 흐름을 기반으로 한다. 이 제어 흐름은 그래프(Graph: G), 선(Edge: e), 마디(Node: n)로 표현할 수 있다. 아래 그림[1]의 공식은 Cyclomatic Complexity의 공식이다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-028,
+  title     = {Python 코드를 위한 정적 분석기 개발},
+  author    = {홍제성 and 박보경 and 장우성 and 이원영 and 정세준 and 김영철},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {126--129},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-028.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

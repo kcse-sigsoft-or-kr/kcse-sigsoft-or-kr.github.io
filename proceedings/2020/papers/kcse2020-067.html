@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법 | KCSE 2020</title>
+<meta name="description" content="최근 디버깅(Debugging) 작업의 효율을 높이기 위해 자동으로 패치를 생성하는 프로그램 자동 수정 기법(APR, Automated Program Repair)이 연구되고 있다. APR의 한 종류인 탐사기반(Search-based) APR의 경우 탐사 영역(Search space)에 따라 옳은 패치(Correct patch)의 생성률이 영향을 받는다. 본 논문에서는 옳은 패치의 생성률 향상을 위해 SeeType을 제안한다. SeeType은 과거의 패치로부터 AST(AST, Abstract Syntax Tree)와 AST 노드(N">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-067.html">
+<meta name="citation_title" content="스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법">
+<meta name="citation_author" content="허진석">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="정호현">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="이은석">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="325">
+<meta name="citation_lastpage" content="332">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-067.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-067.html">
+<meta name="citation_abstract" content="최근 디버깅(Debugging) 작업의 효율을 높이기 위해 자동으로 패치를 생성하는 프로그램 자동 수정 기법(APR, Automated Program Repair)이 연구되고 있다. APR의 한 종류인 탐사기반(Search-based) APR의 경우 탐사 영역(Search space)에 따라 옳은 패치(Correct patch)의 생성률이 영향을 받는다. 본 논문에서는 옳은 패치의 생성률 향상을 위해 SeeType을 제안한다. SeeType은 과거의 패치로부터 AST(AST, Abstract Syntax Tree)와 AST 노드(Node) 유형이 담긴 템플릿(template)을 생성한다. 그리고 식별된 결함 위치의 스테이트먼트 유형(Statement type)을 분석하고, 사람이 작성한 패치에서 패치 전 결함 위치의 스테이트먼트 유형이 분석 결과와 일치하는 템플릿을 선별하여 수정 템플릿을 적용한다. 이를 통해서 사람이 작성한 패치와 유사한 패치를 자동 생성 할 수 있으며, 따라서 옳은 패치 생성률 향상 및 디버깅 효율 향상을 기대할 수 있다. 정보인 사람이 작성한 패치의 스테이트먼트 AST 노드 유형 정보를 활용한 SeeType (Search space reduction using Statement type) 기법을 제안한다.">
+<meta name="DC.title" content="스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법">
+<meta name="DC.title.alternative" content="A technique to increase rate of correct patches generation using statement type information">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 325–332쪽</p>
+<h1>스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법</h1>
+<p class="title-en" lang="en">A technique to increase rate of correct patches generation using statement type information</p>
+<p class="authors">허진석, 정호현, 이은석 <span class="aff">(성균관대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-067.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>E1. 학부생 논문 III, 2020-02-05 오전 10:50-12:10, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>325–332</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 디버깅(Debugging) 작업의 효율을 높이기 위해 자동으로 패치를 생성하는 프로그램 자동 수정 기법(APR, Automated Program Repair)이 연구되고 있다. APR의 한 종류인 탐사기반(Search-based) APR의 경우 탐사 영역(Search space)에 따라 옳은 패치(Correct patch)의 생성률이 영향을 받는다. 본 논문에서는 옳은 패치의 생성률 향상을 위해 SeeType을 제안한다. SeeType은 과거의 패치로부터 AST(AST, Abstract Syntax Tree)와 AST 노드(Node) 유형이 담긴 템플릿(template)을 생성한다. 그리고 식별된 결함 위치의 스테이트먼트 유형(Statement type)을 분석하고, 사람이 작성한 패치에서 패치 전 결함 위치의 스테이트먼트 유형이 분석 결과와 일치하는 템플릿을 선별하여 수정 템플릿을 적용한다. 이를 통해서 사람이 작성한 패치와 유사한 패치를 자동 생성 할 수 있으며, 따라서 옳은 패치 생성률 향상 및 디버깅 효율 향상을 기대할 수 있다. 정보인 사람이 작성한 패치의 스테이트먼트 AST 노드 유형 정보를 활용한 SeeType (Search space reduction using Statement type) 기법을 제안한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-067,
+  title     = {스테이트먼트 유형 정보를 활용한 옳은 패치 생성률 증대 기법},
+  author    = {허진석 and 정호현 and 이은석},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {325--332},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-067.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

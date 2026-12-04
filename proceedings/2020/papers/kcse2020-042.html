@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PVFS의 보안성 향상을 위한 Temporal Logic 기반의 허위 보고서 판단 방법 | KCSE 2020</title>
+<meta name="description" content="무선 센서 네트워크(Wireless Sensor Networks)는 도메인에 배치된 수많은 센서 노드들이 상호 통신을 통해 네트워크를 자가구성(self-organization)하고 필드 상황을 모니터링한다. 센서 노드는 광활한 대지에 배치되어 개별적인 노드 관리가 힘들다는 취약점을 갖는다. 따라서 공격자는 훼손시킨 노드를 통해 허위보고서 주입 공격을 시도할 수 있다. 이러한 응용계층의 공격을 막기 위해 Probability Voting based Filtering Scheme과 같은 여러 보안 프로토콜들이 제안되었으며, 메시지 인증">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-042.html">
+<meta name="citation_title" content="PVFS의 보안성 향상을 위한 Temporal Logic 기반의 허위 보고서 판단 방법">
+<meta name="citation_author" content="안정섭">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_author" content="조대호">
+<meta name="citation_author_institution" content="성균관대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="180">
+<meta name="citation_lastpage" content="183">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-042.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-042.html">
+<meta name="citation_abstract" content="무선 센서 네트워크(Wireless Sensor Networks)는 도메인에 배치된 수많은 센서 노드들이 상호 통신을 통해 네트워크를 자가구성(self-organization)하고 필드 상황을 모니터링한다. 센서 노드는 광활한 대지에 배치되어 개별적인 노드 관리가 힘들다는 취약점을 갖는다. 따라서 공격자는 훼손시킨 노드를 통해 허위보고서 주입 공격을 시도할 수 있다. 이러한 응용계층의 공격을 막기 위해 Probability Voting based Filtering Scheme과 같은 여러 보안 프로토콜들이 제안되었으며, 메시지 인증 코드 기반의 보고서 인증을 하며 높은 보안율을 보여주었다. 하지만 메시지 인증 코드 기반의 프로토콜들은 모든 메시지 인증 코드가 허위 이벤트 데이터를 가지는 강도 높은 공격에서는 보안을 달성할 수 없다는 취약점이 남아 있다. 따라서 본 논문에서는 메시지 인증 코드로 보안을 할 수 없는 강도 높은 공격상황에서 Temporal Logic 과 시뮬레이션 기반의 통계기반 보안모델을 제안한다. 이를 통해 베이스 스테이션에서는 이벤트 내용을 기반으로 한 보고서 진위탐지를 실행하여 허위 보고서 공격을 방어할 수 있다.">
+<meta name="DC.title" content="PVFS의 보안성 향상을 위한 Temporal Logic 기반의 허위 보고서 판단 방법">
+<meta name="DC.title.alternative" content="Temporal Logic Based on False Report Detection Method for PVFS Security Improvement">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 180–183쪽</p>
+<h1>PVFS의 보안성 향상을 위한 Temporal Logic 기반의 허위 보고서 판단 방법</h1>
+<p class="title-en" lang="en">Temporal Logic Based on False Report Detection Method for PVFS Security Improvement</p>
+<p class="authors">안정섭, 조대호 <span class="aff">(성균관대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-042.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A3. 요구사항 및 보안, 2020-02-04 오전 9:20-11:00, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>180–183</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>무선 센서 네트워크(Wireless Sensor Networks)는 도메인에 배치된 수많은 센서 노드들이 상호 통신을 통해 네트워크를 자가구성(self-organization)하고 필드 상황을 모니터링한다. 센서 노드는 광활한 대지에 배치되어 개별적인 노드 관리가 힘들다는 취약점을 갖는다. 따라서 공격자는 훼손시킨 노드를 통해 허위보고서 주입 공격을 시도할 수 있다. 이러한 응용계층의 공격을 막기 위해 Probability Voting based Filtering Scheme과 같은 여러 보안 프로토콜들이 제안되었으며, 메시지 인증 코드 기반의 보고서 인증을 하며 높은 보안율을 보여주었다. 하지만 메시지 인증 코드 기반의 프로토콜들은 모든 메시지 인증 코드가 허위 이벤트 데이터를 가지는 강도 높은 공격에서는 보안을 달성할 수 없다는 취약점이 남아 있다. 따라서 본 논문에서는 메시지 인증 코드로 보안을 할 수 없는 강도 높은 공격상황에서 Temporal Logic 과 시뮬레이션 기반의 통계기반 보안모델을 제안한다. 이를 통해 베이스 스테이션에서는 이벤트 내용을 기반으로 한 보고서 진위탐지를 실행하여 허위 보고서 공격을 방어할 수 있다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-042,
+  title     = {PVFS의 보안성 향상을 위한 Temporal Logic 기반의 허위 보고서 판단 방법},
+  author    = {안정섭 and 조대호},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {180--183},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-042.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

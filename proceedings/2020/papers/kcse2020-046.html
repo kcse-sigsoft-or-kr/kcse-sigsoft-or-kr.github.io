@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STPA를 이용한 군집 운행 시스템의 안전성 분석 사례 연구 | KCSE 2020</title>
+<meta name="description" content="본 연구는 군집 운행 시스템에 STPA를 이용하여 안전성 분석을 수행한 결과를 기술하고자 한다. 군집 운행 시스템에서의 사고는 사람의 생명을 위협하고 큰 재산의 손실을 유발하기 때문에, 반드시 안전성 분석을 통해 발생할 수 있는 다양한 사고 원인과 위협원을 사전에 식별하고. 이를 제거 및 감소시키는 노력이 필요하다. 하지만 군집 운행 시스템의 복잡성과 복합적인 상호 운용성은 기존의 단순 컴포넌트 수준의 안전성 분석 기법으로는 위협원을 식별하기 쉽지 않다. 본 논문에서는 시스템 수준의 통합적인 관점을 가지고 있는 STPA 방법을 이용">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-046.html">
+<meta name="citation_title" content="STPA를 이용한 군집 운행 시스템의 안전성 분석 사례 연구">
+<meta name="citation_author" content="김의섭">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_author" content="유준범">
+<meta name="citation_author_institution" content="건국대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="193">
+<meta name="citation_lastpage" content="196">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-046.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-046.html">
+<meta name="citation_abstract" content="본 연구는 군집 운행 시스템에 STPA를 이용하여 안전성 분석을 수행한 결과를 기술하고자 한다. 군집 운행 시스템에서의 사고는 사람의 생명을 위협하고 큰 재산의 손실을 유발하기 때문에, 반드시 안전성 분석을 통해 발생할 수 있는 다양한 사고 원인과 위협원을 사전에 식별하고. 이를 제거 및 감소시키는 노력이 필요하다. 하지만 군집 운행 시스템의 복잡성과 복합적인 상호 운용성은 기존의 단순 컴포넌트 수준의 안전성 분석 기법으로는 위협원을 식별하기 쉽지 않다. 본 논문에서는 시스템 수준의 통합적인 관점을 가지고 있는 STPA 방법을 이용해 해당 시스템을 적용 과정과 이를 통해 식별한 위협 시나리오의 예를 기술하고자 한다.">
+<meta name="DC.title" content="STPA를 이용한 군집 운행 시스템의 안전성 분석 사례 연구">
+<meta name="DC.title.alternative" content="A Study on Application of STPA in Safety Analysis of Platoon System">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 193–196쪽</p>
+<h1>STPA를 이용한 군집 운행 시스템의 안전성 분석 사례 연구</h1>
+<p class="title-en" lang="en">A Study on Application of STPA in Safety Analysis of Platoon System</p>
+<p class="authors">김의섭, 유준범 <span class="aff">(건국대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-046.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. SW 안전, 2020-02-04 오전 11:10-12:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>193–196</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구는 군집 운행 시스템에 STPA를 이용하여 안전성 분석을 수행한 결과를 기술하고자 한다. 군집 운행 시스템에서의 사고는 사람의 생명을 위협하고 큰 재산의 손실을 유발하기 때문에, 반드시 안전성 분석을 통해 발생할 수 있는 다양한 사고 원인과 위협원을 사전에 식별하고. 이를 제거 및 감소시키는 노력이 필요하다. 하지만 군집 운행 시스템의 복잡성과 복합적인 상호 운용성은 기존의 단순 컴포넌트 수준의 안전성 분석 기법으로는 위협원을 식별하기 쉽지 않다. 본 논문에서는 시스템 수준의 통합적인 관점을 가지고 있는 STPA 방법을 이용해 해당 시스템을 적용 과정과 이를 통해 식별한 위협 시나리오의 예를 기술하고자 한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-046,
+  title     = {STPA를 이용한 군집 운행 시스템의 안전성 분석 사례 연구},
+  author    = {김의섭 and 유준범},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {193--196},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-046.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

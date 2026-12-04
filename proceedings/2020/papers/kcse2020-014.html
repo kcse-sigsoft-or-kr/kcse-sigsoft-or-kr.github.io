@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증 | KCSE 2020</title>
+<meta name="description" content="안전 기능은 위험 사건이 발생되었을 때 시스템을 안전한 상태로 유지시켜주는 안전 보호 장치이다. 실행 요청을 받았을 때 안전 기능은 고장없이 동작해야 하며, IEC 61508 은 안전 기능의 고장율을 안전 무결성 등급(SIL)으로 정해놓고 있다. 본 논문에서는 결함 트리와 마코프 모델을 이용하여 SIL 검증을 수행한다. 결함 트리에서는, 안전 기능의 실행이 실패하는 원인을 하향식으로 모델링한후에, 거꾸로 단말 노드에서 루트로 올라가면서 고장율을 계산한다. 결함 트리는 단순한 반면에, 정적 모델이다. 마코프 모델은 상태 기반으로 안전">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-014.html">
+<meta name="citation_title" content="결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증">
+<meta name="citation_author" content="Ngoc-Tung La">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="김소연">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_author" content="권기현">
+<meta name="citation_author_institution" content="경기대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="76">
+<meta name="citation_lastpage" content="77">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-014.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-014.html">
+<meta name="citation_abstract" content="안전 기능은 위험 사건이 발생되었을 때 시스템을 안전한 상태로 유지시켜주는 안전 보호 장치이다. 실행 요청을 받았을 때 안전 기능은 고장없이 동작해야 하며, IEC 61508 은 안전 기능의 고장율을 안전 무결성 등급(SIL)으로 정해놓고 있다. 본 논문에서는 결함 트리와 마코프 모델을 이용하여 SIL 검증을 수행한다. 결함 트리에서는, 안전 기능의 실행이 실패하는 원인을 하향식으로 모델링한후에, 거꾸로 단말 노드에서 루트로 올라가면서 고장율을 계산한다. 결함 트리는 단순한 반면에, 정적 모델이다. 마코프 모델은 상태 기반으로 안전 기능을 모델링한후에, 안정 상태 확률을 통해서 고장율을 계산한다. 결함 트리에 비해서 복잡하지만, 동적 모델이어서 시간에 따른 고장율을 분석에 용이하다. 두 방식의 정확성 확인을 위하여, IEC 61508 고장율 표준 공식과 비교한 결과, 거의 동일한 값을 얻었을 뿐만 아니라, 결함 트리와 같은 정적 모델로는 원인 분석을, 마코프 모델 같은 동적 모델로는 시간의 흐름에 따른 고장율 추이를 분석할 수 있었다.">
+<meta name="DC.title" content="결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증">
+<meta name="DC.title.alternative" content="Quantitative Verification of Safety Function using Fault Tree and Markov Model">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 76–77쪽</p>
+<h1>결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증</h1>
+<p class="title-en" lang="en">Quantitative Verification of Safety Function using Fault Tree and Markov Model</p>
+<p class="authors">Ngoc-Tung La, 김소연, 권기현 <span class="aff">(경기대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-014.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>B1. SW 안전, 2020-02-04 오전 11:10-12:30, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>76–77</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>안전 기능은 위험 사건이 발생되었을 때 시스템을 안전한 상태로 유지시켜주는 안전 보호 장치이다. 실행 요청을 받았을 때 안전 기능은 고장없이 동작해야 하며, IEC 61508 은 안전 기능의 고장율을 안전 무결성 등급(SIL)으로 정해놓고 있다. 본 논문에서는 결함 트리와 마코프 모델을 이용하여 SIL 검증을 수행한다. 결함 트리에서는, 안전 기능의 실행이 실패하는 원인을 하향식으로 모델링한후에, 거꾸로 단말 노드에서 루트로 올라가면서 고장율을 계산한다. 결함 트리는 단순한 반면에, 정적 모델이다. 마코프 모델은 상태 기반으로 안전 기능을 모델링한후에, 안정 상태 확률을 통해서 고장율을 계산한다. 결함 트리에 비해서 복잡하지만, 동적 모델이어서 시간에 따른 고장율을 분석에 용이하다. 두 방식의 정확성 확인을 위하여, IEC 61508 고장율 표준 공식과 비교한 결과, 거의 동일한 값을 얻었을 뿐만 아니라, 결함 트리와 같은 정적 모델로는 원인 분석을, 마코프 모델 같은 동적 모델로는 시간의 흐름에 따른 고장율 추이를 분석할 수 있었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-014,
+  title     = {결함 트리와 마코프 모델을 이용한 안전 기능의 정량적 검증},
+  author    = {Ngoc-Tung La and 김소연 and 권기현},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {76--77},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-014.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

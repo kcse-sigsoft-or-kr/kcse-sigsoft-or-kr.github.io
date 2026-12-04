@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPMI와 NPMI를 이용한 자동화 된 감성 사전 구축 방법 | KCSE 2020</title>
+<meta name="description" content="감성 분석(sentiment analysis)은 특정 대상에 대한 사람들의 태도, 느낌 등 주관적인 의견을 분석하는 방법이다. 감성 어휘로 구성 된 감성 사전은 감성을 모델링 하기 위한 중요한 자질이 되고 극성 판단의 기준이 되기 때문에 매우 중요하다. 말뭉치 기반의 감성 사전 구축 방법은 감성 분류가 이미 잘 알려진 소수의 감성 어휘를 선정하여 말뭉치 내 어휘들과 극성 관계를 분석하여 구축한다. 본 논문에서는 말뭉치 기반의 감성 사전 구축 방법을 제안한다. PPMI와 NPMI를 이용하여 각 어휘의 감성 극성을 확률로 표현하고, P">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-032.html">
+<meta name="citation_title" content="PPMI와 NPMI를 이용한 자동화 된 감성 사전 구축 방법">
+<meta name="citation_author" content="류기곤">
+<meta name="citation_author_institution" content="고려대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="143">
+<meta name="citation_lastpage" content="146">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-032.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-032.html">
+<meta name="citation_abstract" content="감성 분석(sentiment analysis)은 특정 대상에 대한 사람들의 태도, 느낌 등 주관적인 의견을 분석하는 방법이다. 감성 어휘로 구성 된 감성 사전은 감성을 모델링 하기 위한 중요한 자질이 되고 극성 판단의 기준이 되기 때문에 매우 중요하다. 말뭉치 기반의 감성 사전 구축 방법은 감성 분류가 이미 잘 알려진 소수의 감성 어휘를 선정하여 말뭉치 내 어휘들과 극성 관계를 분석하여 구축한다. 본 논문에서는 말뭉치 기반의 감성 사전 구축 방법을 제안한다. PPMI와 NPMI를 이용하여 각 어휘의 감성 극성을 확률로 표현하고, PMI를 이용하여 감성 어휘를 자동으로 선정하여 감성 사전 자동으로 구축한다. 실험 결과 말뭉치를 이용하여 사람의 개입없이 자동으로 감성 사전을 구축하여 영화평에 대한 감성 분석을 수행하였다. F1-Score가 0.73 이상을 보이며 충분히 데이터 기반의 분석 방법도 가능함을 알 수 있었다.">
+<meta name="DC.title" content="PPMI와 NPMI를 이용한 자동화 된 감성 사전 구축 방법">
+<meta name="DC.title.alternative" content="A Method for Constructing Sentiment Lexicon Automatically using PPMI and NPMI">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 143–146쪽</p>
+<h1>PPMI와 NPMI를 이용한 자동화 된 감성 사전 구축 방법</h1>
+<p class="title-en" lang="en">A Method for Constructing Sentiment Lexicon Automatically using PPMI and NPMI</p>
+<p class="authors">류기곤 <span class="aff">(고려대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-032.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>D2. 스마트 시스템 II, 2020-02-05 오전 9:00-10:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>143–146</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>감성 분석(sentiment analysis)은 특정 대상에 대한 사람들의 태도, 느낌 등 주관적인 의견을 분석하는 방법이다. 감성 어휘로 구성 된 감성 사전은 감성을 모델링 하기 위한 중요한 자질이 되고 극성 판단의 기준이 되기 때문에 매우 중요하다. 말뭉치 기반의 감성 사전 구축 방법은 감성 분류가 이미 잘 알려진 소수의 감성 어휘를 선정하여 말뭉치 내 어휘들과 극성 관계를 분석하여 구축한다. 본 논문에서는 말뭉치 기반의 감성 사전 구축 방법을 제안한다. PPMI와 NPMI를 이용하여 각 어휘의 감성 극성을 확률로 표현하고, PMI를 이용하여 감성 어휘를 자동으로 선정하여 감성 사전 자동으로 구축한다. 실험 결과 말뭉치를 이용하여 사람의 개입없이 자동으로 감성 사전을 구축하여 영화평에 대한 감성 분석을 수행하였다. F1-Score가 0.73 이상을 보이며 충분히 데이터 기반의 분석 방법도 가능함을 알 수 있었다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-032,
+  title     = {PPMI와 NPMI를 이용한 자동화 된 감성 사전 구축 방법},
+  author    = {류기곤},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {143--146},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-032.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

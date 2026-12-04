@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조치 가능한 버그 예측을 위한 유사 패치 추천 | KCSE 2020</title>
+<meta name="description" content="소프트웨어 품질 보증 과정에서 발생되는 비용을 줄이기 위해 버그 검출/예측, 버그 위치 추정 (Fault Localization), 자동 패치 생성 (Automated Program Repair) 등 다양한 자동화 연구들이 진행되고 있다. 하지만 버그 예측과 같은 연구는 결과에 대한 설명이 어렵고 (explainability) 즉시 조치하기 어려운 문제가 (actionability) 있기 때문에 새로운 방법인 유사 커밋 검색을 통한 유사 패치 추천 기법을 제안하고자 한다. 개발자가 새로 커밋한 코드가 기존의 Bug Introduci">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-023.html">
+<meta name="citation_title" content="조치 가능한 버그 예측을 위한 유사 패치 추천">
+<meta name="citation_author" content="신지호">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="110">
+<meta name="citation_lastpage" content="111">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-023.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-023.html">
+<meta name="citation_abstract" content="소프트웨어 품질 보증 과정에서 발생되는 비용을 줄이기 위해 버그 검출/예측, 버그 위치 추정 (Fault Localization), 자동 패치 생성 (Automated Program Repair) 등 다양한 자동화 연구들이 진행되고 있다. 하지만 버그 예측과 같은 연구는 결과에 대한 설명이 어렵고 (explainability) 즉시 조치하기 어려운 문제가 (actionability) 있기 때문에 새로운 방법인 유사 커밋 검색을 통한 유사 패치 추천 기법을 제안하고자 한다. 개발자가 새로 커밋한 코드가 기존의 Bug Introducing Commit(BIC)과 유사하다면 버그 검출/예측 시 즉시 조치할 수 있는 정보를 제공하여 품질 보증에 기여할 수 있을 것으로 기대한다.">
+<meta name="DC.title" content="조치 가능한 버그 예측을 위한 유사 패치 추천">
+<meta name="DC.title.alternative" content="Similar Patch Recommendation for Actionable Defect Prediction">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 110–111쪽</p>
+<h1>조치 가능한 버그 예측을 위한 유사 패치 추천</h1>
+<p class="title-en" lang="en">Similar Patch Recommendation for Actionable Defect Prediction</p>
+<p class="authors">신지호, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-023.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B4. SW 분석, 2020-02-04 오전 11:10-12:30, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>110–111</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어 품질 보증 과정에서 발생되는 비용을 줄이기 위해 버그 검출/예측, 버그 위치 추정 (Fault Localization), 자동 패치 생성 (Automated Program Repair) 등 다양한 자동화 연구들이 진행되고 있다. 하지만 버그 예측과 같은 연구는 결과에 대한 설명이 어렵고 (explainability) 즉시 조치하기 어려운 문제가 (actionability) 있기 때문에 새로운 방법인 유사 커밋 검색을 통한 유사 패치 추천 기법을 제안하고자 한다. 개발자가 새로 커밋한 코드가 기존의 Bug Introducing Commit(BIC)과 유사하다면 버그 검출/예측 시 즉시 조치할 수 있는 정보를 제공하여 품질 보증에 기여할 수 있을 것으로 기대한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-023,
+  title     = {조치 가능한 버그 예측을 위한 유사 패치 추천},
+  author    = {신지호 and 남재창},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {110--111},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-023.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

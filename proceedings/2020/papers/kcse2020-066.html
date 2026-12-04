@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법 | KCSE 2020</title>
+<meta name="description" content="최근 다중 레이블 분류 모델을 이용하여 이미지 및 텍스트를 자동으로 분류해주는 연구가 활발히 진행되고 있다. 우리는 본 논문에서 AST와 API를 이용하여 다중 레이블 방식의 합성곱 신경망 모델을 이용하여 소프트웨어 응용 프로그램의 카테고리를 분류하는 방법을 제안하며, 실험을 통해 본 논문에서 제안하는 모델의 성능을 측정하고 타당성에 대해 논의한다.">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-066.html">
+<meta name="citation_title" content="소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법">
+<meta name="citation_author" content="김민하">
+<meta name="citation_author_institution" content="중앙대">
+<meta name="citation_author" content="심규진">
+<meta name="citation_author_institution" content="중앙대">
+<meta name="citation_author" content="이찬근">
+<meta name="citation_author_institution" content="중앙대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="320">
+<meta name="citation_lastpage" content="324">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-066.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-066.html">
+<meta name="citation_abstract" content="최근 다중 레이블 분류 모델을 이용하여 이미지 및 텍스트를 자동으로 분류해주는 연구가 활발히 진행되고 있다. 우리는 본 논문에서 AST와 API를 이용하여 다중 레이블 방식의 합성곱 신경망 모델을 이용하여 소프트웨어 응용 프로그램의 카테고리를 분류하는 방법을 제안하며, 실험을 통해 본 논문에서 제안하는 모델의 성능을 측정하고 타당성에 대해 논의한다.">
+<meta name="DC.title" content="소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법">
+<meta name="DC.title.alternative" content="Deep Learning based Technique for Multi-Category Classification of Software Source Code">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 320–324쪽</p>
+<h1>소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법</h1>
+<p class="title-en" lang="en">Deep Learning based Technique for Multi-Category Classification of Software Source Code</p>
+<p class="authors">김민하, 심규진, 이찬근 <span class="aff">(중앙대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-066.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C1. 학부생 논문 I, 2020-02-04 오후 1:40-3:40, 세미나실 1</dd></div>
+<div><dt>쪽</dt><dd>320–324</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 다중 레이블 분류 모델을 이용하여 이미지 및 텍스트를 자동으로 분류해주는 연구가 활발히 진행되고 있다. 우리는 본 논문에서 AST와 API를 이용하여 다중 레이블 방식의 합성곱 신경망 모델을 이용하여 소프트웨어 응용 프로그램의 카테고리를 분류하는 방법을 제안하며, 실험을 통해 본 논문에서 제안하는 모델의 성능을 측정하고 타당성에 대해 논의한다.</p></section>
+<section class="abs" lang="en"><h2>Abstract</h2><p>Syntax Tree (AST)는 프로그래밍 언어로 쓰인 소스 코드의 구문을 분석하여 각 프로그래밍 언어의 문법에 따라 소스 코드의 구조를 표시하는 계층적 프로그램 표현이며, 구조는 그림 1과 같다. 일반적으로 컴파일러를 통해 일반적으로 코드의 AST를 추출할 수 또한 Linares-Vásquez 등은 소프트웨어 응용 프로그램들의 Application Programming Interface(API) 속성을 이용한 머신러닝 기법으로 소프트웨어의 분류 자동화하는 접근법을 제시하여 API를 이용한 접근법은 API의 숫</p></section>
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-066,
+  title     = {소프트웨어 소스 코드의 다중 카테고리 분류를 위한 딥러닝 기반 기법},
+  author    = {김민하 and 심규진 and 이찬근},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {320--324},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-066.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리 | KCSE 2020</title>
+<meta name="description" content="비트코인은 탈중앙화 시스템인 블록체인을 기반으로 중앙은행의 개입 없이도 디지털 송금을 가능하게 한 전자화폐이다. 작업증명 기반의 합의 알고리즘을 사용하는 비트코인에서는 전체 네트워크의 노드들이 해시-퍼즐 문제를 풀며 가장 먼저 문제를 푼 단 하나의 노드를 선출하고 선출된 노드가 블록을 생성하여 네트워크로 전파한다. 따라서 전체 네트워크에서 단 하나의 노드만 데이터를 생성한다는 점에서 성능을 포기하고 비잔틴 노드의 네트워크 점유를 막는다. 하지만, 이 합의 알고리즘은 전체 시스템의 거래 신뢰도는 높이지만 거래 처리 능력을 급격하게 저">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-021.html">
+<meta name="citation_title" content="그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리">
+<meta name="citation_author" content="이도현">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_author" content="송아람">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_author" content="이선재">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_author" content="박우람">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_author" content="박수용">
+<meta name="citation_author_institution" content="서강대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="101">
+<meta name="citation_lastpage" content="104">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-021.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-021.html">
+<meta name="citation_abstract" content="비트코인은 탈중앙화 시스템인 블록체인을 기반으로 중앙은행의 개입 없이도 디지털 송금을 가능하게 한 전자화폐이다. 작업증명 기반의 합의 알고리즘을 사용하는 비트코인에서는 전체 네트워크의 노드들이 해시-퍼즐 문제를 풀며 가장 먼저 문제를 푼 단 하나의 노드를 선출하고 선출된 노드가 블록을 생성하여 네트워크로 전파한다. 따라서 전체 네트워크에서 단 하나의 노드만 데이터를 생성한다는 점에서 성능을 포기하고 비잔틴 노드의 네트워크 점유를 막는다. 하지만, 이 합의 알고리즘은 전체 시스템의 거래 신뢰도는 높이지만 거래 처리 능력을 급격하게 저하시키는 한계가 있다. 본 논문에서는 블록체인 네트워크에서 발생하는 트랜잭션을 병렬로 처리하기 위해 네트워크의 노드를 일정 단위로 그룹화하여 다수의 리더를 선출하되 시스템의 신뢰성은 포기하지 않는 모델을 제시한다.">
+<meta name="DC.title" content="그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리">
+<meta name="DC.title.alternative" content="Group Leaders Election and Bitcoin Parallel Transaction Processing">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 101–104쪽</p>
+<h1>그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리</h1>
+<p class="title-en" lang="en">Group Leaders Election and Bitcoin Parallel Transaction Processing</p>
+<p class="authors">이도현, 송아람, 이선재, 박우람, 박수용 <span class="aff">(서강대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-021.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>C3. 블록체인, 2020-02-04 오후 1:40-3:40, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>101–104</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>비트코인은 탈중앙화 시스템인 블록체인을 기반으로 중앙은행의 개입 없이도 디지털 송금을 가능하게 한 전자화폐이다. 작업증명 기반의 합의 알고리즘을 사용하는 비트코인에서는 전체 네트워크의 노드들이 해시-퍼즐 문제를 풀며 가장 먼저 문제를 푼 단 하나의 노드를 선출하고 선출된 노드가 블록을 생성하여 네트워크로 전파한다. 따라서 전체 네트워크에서 단 하나의 노드만 데이터를 생성한다는 점에서 성능을 포기하고 비잔틴 노드의 네트워크 점유를 막는다. 하지만, 이 합의 알고리즘은 전체 시스템의 거래 신뢰도는 높이지만 거래 처리 능력을 급격하게 저하시키는 한계가 있다. 본 논문에서는 블록체인 네트워크에서 발생하는 트랜잭션을 병렬로 처리하기 위해 네트워크의 노드를 일정 단위로 그룹화하여 다수의 리더를 선출하되 시스템의 신뢰성은 포기하지 않는 모델을 제시한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-021,
+  title     = {그룹 리더 선출을 통한 비트코인 병렬 트랜잭션 처리},
+  author    = {이도현 and 송아람 and 이선재 and 박우람 and 박수용},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {101--104},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-021.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seq-GAN 알고리즘을 활용한 자동 버그 정정 기법 | KCSE 2020</title>
+<meta name="description" content="소프트웨어의 규모와 복잡성이 증가하면서, 크고/작은 소프트웨어 버그들의 존재는 불가피하게 되었다. 소프트웨어 결함을 정정하기 위해, 경우에 따라 개발자들은 디버깅에 많은 시간을 소요할 수 있다. 만약 소프트웨어 버그를 자동 정정을 한다면, 좋은 품질의 소프트웨어를 제공할 수 있다. 본 논문에서는 SeqGAN 알고리즘을 적용한 프로그램 결함 정정 기법을 제안한다. 본 기법에서는 Generative Model과 Discriminative Model을 통하여 두 모델의 오류를 줄이고, 비용을 절감하면서 좋은 품질의 프로그램 패치를 생성한">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-009.html">
+<meta name="citation_title" content="Seq-GAN 알고리즘을 활용한 자동 버그 정정 기법">
+<meta name="citation_author" content="양근석">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_author" content="이철훈">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_author" content="최현호">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_author" content="이병정">
+<meta name="citation_author_institution" content="서울시립대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="43">
+<meta name="citation_lastpage" content="46">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-009.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-009.html">
+<meta name="citation_abstract" content="소프트웨어의 규모와 복잡성이 증가하면서, 크고/작은 소프트웨어 버그들의 존재는 불가피하게 되었다. 소프트웨어 결함을 정정하기 위해, 경우에 따라 개발자들은 디버깅에 많은 시간을 소요할 수 있다. 만약 소프트웨어 버그를 자동 정정을 한다면, 좋은 품질의 소프트웨어를 제공할 수 있다. 본 논문에서는 SeqGAN 알고리즘을 적용한 프로그램 결함 정정 기법을 제안한다. 본 기법에서는 Generative Model과 Discriminative Model을 통하여 두 모델의 오류를 줄이고, 비용을 절감하면서 좋은 품질의 프로그램 패치를 생성한다. 만약, 테스트 케이스가 있으면 테스트 케이스 기반 적합도 함수로 생성된 후보 패치가 적합한지 평가하고, 테스트 케이스가 없으면 컴파일 성공으로 적절한 패치가 되었다고 가정한다. 본 기법을 평가하기 위해, 오픈 소스 프로젝트를 사용하여 관련 연구와 성능을 비교하였으면 본 방법이 더 효율적임을 보였다. 활용하여 프로그램 결함 정정의 성능을 향상할 필요가 있다. GenProg [3]는 유전 프로그래밍 (Genetic Programming)을 활용하여 버그를 정정하였다. 자세히는 검색 공간을 확장하면서, 테스트 케이스 기반 적합도 함수를 통해 생성한 프로그램 후보 패치가 적합한지 아닌지 판단하였다. 하지만 적합한 후보 패치를 얻기 위해 많은 사이클이 필요하다.">
+<meta name="DC.title" content="Seq-GAN 알고리즘을 활용한 자동 버그 정정 기법">
+<meta name="DC.title.alternative" content="A Novel Technique for Automatic Bug Repair by using Seq-GAN Algorithm">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 43–46쪽</p>
+<h1>Seq-GAN 알고리즘을 활용한 자동 버그 정정 기법</h1>
+<p class="title-en" lang="en">A Novel Technique for Automatic Bug Repair by using Seq-GAN Algorithm</p>
+<p class="authors">양근석, 이철훈, 최현호, 이병정 <span class="aff">(서울시립대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-009.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>D3. 인공지능 III (AI for SE), 2020-02-05 오전 9:00-10:40, 세미나실 3</dd></div>
+<div><dt>쪽</dt><dd>43–46</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>소프트웨어의 규모와 복잡성이 증가하면서, 크고/작은 소프트웨어 버그들의 존재는 불가피하게 되었다. 소프트웨어 결함을 정정하기 위해, 경우에 따라 개발자들은 디버깅에 많은 시간을 소요할 수 있다. 만약 소프트웨어 버그를 자동 정정을 한다면, 좋은 품질의 소프트웨어를 제공할 수 있다. 본 논문에서는 SeqGAN 알고리즘을 적용한 프로그램 결함 정정 기법을 제안한다. 본 기법에서는 Generative Model과 Discriminative Model을 통하여 두 모델의 오류를 줄이고, 비용을 절감하면서 좋은 품질의 프로그램 패치를 생성한다. 만약, 테스트 케이스가 있으면 테스트 케이스 기반 적합도 함수로 생성된 후보 패치가 적합한지 평가하고, 테스트 케이스가 없으면 컴파일 성공으로 적절한 패치가 되었다고 가정한다. 본 기법을 평가하기 위해, 오픈 소스 프로젝트를 사용하여 관련 연구와 성능을 비교하였으면 본 방법이 더 효율적임을 보였다. 활용하여 프로그램 결함 정정의 성능을 향상할 필요가 있다. GenProg [3]는 유전 프로그래밍 (Genetic Programming)을 활용하여 버그를 정정하였다. 자세히는 검색 공간을 확장하면서, 테스트 케이스 기반 적합도 함수를 통해 생성한 프로그램 후보 패치가 적합한지 아닌지 판단하였다. 하지만 적합한 후보 패치를 얻기 위해 많은 사이클이 필요하다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-009,
+  title     = {Seq-GAN 알고리즘을 활용한 자동 버그 정정 기법},
+  author    = {양근석 and 이철훈 and 최현호 and 이병정},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {43--46},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-009.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

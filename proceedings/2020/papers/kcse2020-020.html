@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BERT 기반의 SNS 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템 | KCSE 2020</title>
+<meta name="description" content="본 연구에서는 한국 사회의 불안 감정 분포를 시각화하는 시스템을 구축하기 위해 세계적으로 널리 사용되는 대표적인 SNS 서비스인 트위터(Twitter) 로부터 수집된 대량의 메시지에 대해 각 메시지 별로 불안이라는 감정을 내포하고 있는 지의 여부를 판별하는 감정 분류기를 개발하고, 분류 결과를 시공간 별로 메타데이터화 하여 시각화 할 수 있는 시스템을 제안한다. 자연어 처리 분야에서 매우 좋은 성능을 보이는 언어 모델인 BERT를 기반으로 불안 분류기를 개발하였고, 실험 결과 기타 딥 러닝 기반 언어 모델 기반 분류기 대비 분류의 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-020.html">
+<meta name="citation_title" content="BERT 기반의 SNS 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템">
+<meta name="citation_author" content="송지수">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_author" content="최용석">
+<meta name="citation_author_institution" content="한양대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="97">
+<meta name="citation_lastpage" content="100">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-020.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-020.html">
+<meta name="citation_abstract" content="본 연구에서는 한국 사회의 불안 감정 분포를 시각화하는 시스템을 구축하기 위해 세계적으로 널리 사용되는 대표적인 SNS 서비스인 트위터(Twitter) 로부터 수집된 대량의 메시지에 대해 각 메시지 별로 불안이라는 감정을 내포하고 있는 지의 여부를 판별하는 감정 분류기를 개발하고, 분류 결과를 시공간 별로 메타데이터화 하여 시각화 할 수 있는 시스템을 제안한다. 자연어 처리 분야에서 매우 좋은 성능을 보이는 언어 모델인 BERT를 기반으로 불안 분류기를 개발하였고, 실험 결과 기타 딥 러닝 기반 언어 모델 기반 분류기 대비 분류의 성능이 우수함을 확인하였다. 또한 시각화 시스템을 성공적으로 구축하여 한국 내 불안 분포를 한 눈에 확인할 수 있도록 했다.">
+<meta name="DC.title" content="BERT 기반의 SNS 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템">
+<meta name="DC.title.alternative" content="BERT-based Anxiety Classifier for Social Media Messages and Visualization System for Social Anxiety Distribution">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 97–100쪽</p>
+<h1>BERT 기반의 SNS 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템</h1>
+<p class="title-en" lang="en">BERT-based Anxiety Classifier for Social Media Messages and Visualization System for Social Anxiety Distribution</p>
+<p class="authors">송지수, 최용석 <span class="aff">(한양대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-020.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>B2. 스마트 시스템 I, 2020-02-04 오전 11:10-12:30, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>97–100</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>본 연구에서는 한국 사회의 불안 감정 분포를 시각화하는 시스템을 구축하기 위해 세계적으로 널리 사용되는 대표적인 SNS 서비스인 트위터(Twitter) 로부터 수집된 대량의 메시지에 대해 각 메시지 별로 불안이라는 감정을 내포하고 있는 지의 여부를 판별하는 감정 분류기를 개발하고, 분류 결과를 시공간 별로 메타데이터화 하여 시각화 할 수 있는 시스템을 제안한다. 자연어 처리 분야에서 매우 좋은 성능을 보이는 언어 모델인 BERT를 기반으로 불안 분류기를 개발하였고, 실험 결과 기타 딥 러닝 기반 언어 모델 기반 분류기 대비 분류의 성능이 우수함을 확인하였다. 또한 시각화 시스템을 성공적으로 구축하여 한국 내 불안 분포를 한 눈에 확인할 수 있도록 했다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-020,
+  title     = {BERT 기반의 SNS 메시지 불안 분류기 및 사회적 불안 분포 시각화 시스템},
+  author    = {송지수 and 최용석},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {97--100},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-020.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

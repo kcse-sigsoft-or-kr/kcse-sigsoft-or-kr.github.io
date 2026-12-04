@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블록체인 기반 CCTV 영상정보 무결성 지원 방안 | KCSE 2020</title>
+<meta name="description" content="CCTV(Closed-Circuit Television)는 범죄 예방 및 재난 안전 등과 같은 공공 부분과 호텔, 은행 등 민간 부분에서도 광범위하게 사용되고 있다. CCTV를 통해 수집된 영상은 VMS(Video Management System)에 기록되어 핵심적인 범죄 증거 기록물로 활용된다. 하지만, 내부의 악의적인 사용자나 허가 받지 않은 사용자의 외부 접근은 VMS 에 의해 관리되는 기록된 데이터의 무결성을 훼손시킬 수 있다. 이를 해결하기 위하여, 본 연구에서는 CCTV 영상정보 무결성을 위한 블록체인 플랫폼 cctV-i">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-069.html">
+<meta name="citation_title" content="블록체인 기반 CCTV 영상정보 무결성 지원 방안">
+<meta name="citation_author" content="강민구">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="홍준기">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="송성한">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="김태영">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_author" content="김순태">
+<meta name="citation_author_institution" content="전북대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="336">
+<meta name="citation_lastpage" content="339">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-069.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-069.html">
+<meta name="citation_abstract" content="CCTV(Closed-Circuit Television)는 범죄 예방 및 재난 안전 등과 같은 공공 부분과 호텔, 은행 등 민간 부분에서도 광범위하게 사용되고 있다. CCTV를 통해 수집된 영상은 VMS(Video Management System)에 기록되어 핵심적인 범죄 증거 기록물로 활용된다. 하지만, 내부의 악의적인 사용자나 허가 받지 않은 사용자의 외부 접근은 VMS 에 의해 관리되는 기록된 데이터의 무결성을 훼손시킬 수 있다. 이를 해결하기 위하여, 본 연구에서는 CCTV 영상정보 무결성을 위한 블록체인 플랫폼 cctV-i를 제안하여 VMS 에 기록된 영상정보의 무결성을 보장한다. 제안된 시스템은 VMS로 API 호출하여 영상정보를 요청, 수신하고, 수신된 영상정보에서 I-Frame을 추출하여 VMS 에 기록된 영상정보의 무결성을 검증한다.">
+<meta name="DC.title" content="블록체인 기반 CCTV 영상정보 무결성 지원 방안">
+<meta name="DC.title.alternative" content="A Blockchain Based Approach to Supporting Integrity of CCTV Video">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 336–339쪽</p>
+<h1>블록체인 기반 CCTV 영상정보 무결성 지원 방안</h1>
+<p class="title-en" lang="en">A Blockchain Based Approach to Supporting Integrity of CCTV Video</p>
+<p class="authors">강민구, 홍준기, 송성한, 김태영, 김순태 <span class="aff">(전북대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-069.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. 학부생 논문 II, 2020-02-04 오후 1:40-3:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>336–339</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>CCTV(Closed-Circuit Television)는 범죄 예방 및 재난 안전 등과 같은 공공 부분과 호텔, 은행 등 민간 부분에서도 광범위하게 사용되고 있다. CCTV를 통해 수집된 영상은 VMS(Video Management System)에 기록되어 핵심적인 범죄 증거 기록물로 활용된다. 하지만, 내부의 악의적인 사용자나 허가 받지 않은 사용자의 외부 접근은 VMS 에 의해 관리되는 기록된 데이터의 무결성을 훼손시킬 수 있다. 이를 해결하기 위하여, 본 연구에서는 CCTV 영상정보 무결성을 위한 블록체인 플랫폼 cctV-i를 제안하여 VMS 에 기록된 영상정보의 무결성을 보장한다. 제안된 시스템은 VMS로 API 호출하여 영상정보를 요청, 수신하고, 수신된 영상정보에서 I-Frame을 추출하여 VMS 에 기록된 영상정보의 무결성을 검증한다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-069,
+  title     = {블록체인 기반 CCTV 영상정보 무결성 지원 방안},
+  author    = {강민구 and 홍준기 and 송성한 and 김태영 and 김순태},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {336--339},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-069.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

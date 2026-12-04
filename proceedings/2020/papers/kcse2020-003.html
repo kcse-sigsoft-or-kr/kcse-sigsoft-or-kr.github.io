@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 SDF (Synchronous Dataflow) 모델 변환 기법 | KCSE 2020</title>
+<meta name="description" content="임베디드 시스템에서 실제 수행 전에 주어진 제약조건을 충족하는지 확인하는 정적 분석이 시스템 안정성 측면에서 매우 중요하다. 이 때문에 정적 분석이 가능한 SDF(Synchronous Dataflow) 모델을 이용하여 임베디드 시스템을 설계하는 방법론이 제안되었다. 하지만 최악 응답 시간을 정적으로 분석하기 위해서는 SDF 모델을 정적 분석 도구가 요구하는 태스크 그래프 모델로 변환할 필요가 있다. 그러나 SDF 모델을 단순 변환하면 태스크 그래프의 크기가 기하급수적으로 커지고 분석 시간이 따라서 급증하게 된다. 한편 임베디드 시스">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-003.html">
+<meta name="citation_title" content="멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 SDF (Synchronous Dataflow) 모델 변환 기법">
+<meta name="citation_author" content="정도환">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_author" content="김장률">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_author" content="하순회">
+<meta name="citation_author_institution" content="서울대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="10">
+<meta name="citation_lastpage" content="18">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-003.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-003.html">
+<meta name="citation_abstract" content="임베디드 시스템에서 실제 수행 전에 주어진 제약조건을 충족하는지 확인하는 정적 분석이 시스템 안정성 측면에서 매우 중요하다. 이 때문에 정적 분석이 가능한 SDF(Synchronous Dataflow) 모델을 이용하여 임베디드 시스템을 설계하는 방법론이 제안되었다. 하지만 최악 응답 시간을 정적으로 분석하기 위해서는 SDF 모델을 정적 분석 도구가 요구하는 태스크 그래프 모델로 변환할 필요가 있다. 그러나 SDF 모델을 단순 변환하면 태스크 그래프의 크기가 기하급수적으로 커지고 분석 시간이 따라서 급증하게 된다. 한편 임베디드 시스템의 효율성을 위해서는 SDF 그래프를 멀티 프로세서에 어떻게 매핑 및 스케줄링 할지 결정하는 설계 공간 탐색도 중요하다. 만일 그래프 변환 시 설계 공간 탐색을 고려하지 않고 그래프를 변환하면 비효율적인 매핑 및 스케줄링으로 유도할 수 있다. 이에 따라서 본 연구에서는 그래프 변환 시 그래프의 크기는 줄이나 설계 공간의 크기를 줄이지 않으면서 임베디드 시스템 설계 시 성능 분 석은 빠르게 하는 새로운 기법을 제시한다. 실험을 통해서 제안하는 방법이 효과적으로 그래프 크기를 줄이며 성능 분석 시간을 획기적으로 감소시킴을 확인하였다.">
+<meta name="DC.title" content="멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 SDF (Synchronous Dataflow) 모델 변환 기법">
+<meta name="DC.title.alternative" content="Scheduling-based SDF Model Transformation Technique for Real-Time Performance Analysis of Multiple Applications">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>일반논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 10–18쪽</p>
+<h1>멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 SDF (Synchronous Dataflow) 모델 변환 기법</h1>
+<p class="title-en" lang="en">Scheduling-based SDF Model Transformation Technique for Real-Time Performance Analysis of Multiple Applications</p>
+<p class="authors">정도환, 김장률, 하순회 <span class="aff">(서울대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-003.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>일반논문</dd></div>
+<div><dt>발표 세션</dt><dd>A2. SW 모델링 및 설계, 2020-02-04 오전 9:20-11:00, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>10–18</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>임베디드 시스템에서 실제 수행 전에 주어진 제약조건을 충족하는지 확인하는 정적 분석이 시스템 안정성 측면에서 매우 중요하다. 이 때문에 정적 분석이 가능한 SDF(Synchronous Dataflow) 모델을 이용하여 임베디드 시스템을 설계하는 방법론이 제안되었다. 하지만 최악 응답 시간을 정적으로 분석하기 위해서는 SDF 모델을 정적 분석 도구가 요구하는 태스크 그래프 모델로 변환할 필요가 있다. 그러나 SDF 모델을 단순 변환하면 태스크 그래프의 크기가 기하급수적으로 커지고 분석 시간이 따라서 급증하게 된다. 한편 임베디드 시스템의 효율성을 위해서는 SDF 그래프를 멀티 프로세서에 어떻게 매핑 및 스케줄링 할지 결정하는 설계 공간 탐색도 중요하다. 만일 그래프 변환 시 설계 공간 탐색을 고려하지 않고 그래프를 변환하면 비효율적인 매핑 및 스케줄링으로 유도할 수 있다. 이에 따라서 본 연구에서는 그래프 변환 시 그래프의 크기는 줄이나 설계 공간의 크기를 줄이지 않으면서 임베디드 시스템 설계 시 성능 분 석은 빠르게 하는 새로운 기법을 제시한다. 실험을 통해서 제안하는 방법이 효과적으로 그래프 크기를 줄이며 성능 분석 시간을 획기적으로 감소시킴을 확인하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-003,
+  title     = {멀티 응용의 실시간 성능 분석을 위한 스케줄 기반 SDF (Synchronous Dataflow) 모델 변환 기법},
+  author    = {정도환 and 김장률 and 하순회},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {10--18},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-003.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

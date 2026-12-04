@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스 | KCSE 2020</title>
+<meta name="description" content="개인지원 로봇 (Personal Care Robot)은 사람과의 물리적 접촉과 상호작용이 필수적이기 때문에, 사고가 나면 부상 등 인적 피해를 가져올 수 있는 안전 필수 시스템이다. 개인지원 로봇의 안전성 확보를 위해 개발된 ISO 13482는 로봇 개발에서 준수해야할 해저드 분석과 리스크 완화 방안을 위한 기본 틀을 제시하고 있다. 특히, 해저드에 대한 대처 방안으로는, ISO 12100의 리스크 감소 3단계인 설계상의 대책 (Inherently Safe Design), 안전장치 적용 (Protective Measure), 사용 ">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-039.html">
+<meta name="citation_title" content="개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스">
+<meta name="citation_author" content="이연재">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_author" content="한혁수">
+<meta name="citation_author_institution" content="상명대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="168">
+<meta name="citation_lastpage" content="171">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-039.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-039.html">
+<meta name="citation_abstract" content="개인지원 로봇 (Personal Care Robot)은 사람과의 물리적 접촉과 상호작용이 필수적이기 때문에, 사고가 나면 부상 등 인적 피해를 가져올 수 있는 안전 필수 시스템이다. 개인지원 로봇의 안전성 확보를 위해 개발된 ISO 13482는 로봇 개발에서 준수해야할 해저드 분석과 리스크 완화 방안을 위한 기본 틀을 제시하고 있다. 특히, 해저드에 대한 대처 방안으로는, ISO 12100의 리스크 감소 3단계인 설계상의 대책 (Inherently Safe Design), 안전장치 적용 (Protective Measure), 사용 정보 (Information for Use)를 기준으로 안전지침을 명세하고 있다. 하지만, 최근 각 분야에서 적용되고 있는 머신러닝 기법에 해당하는 부분은 자율 의사결정 지침에서 상위 수준의 가이드만 제시하고 있어 실무자들이 적용하기에 어려움이 있다. 본 논문에서는 ISO 13482의 안전지침 구성을 기반으로, 개인지원 로봇의 머신러닝 기능에 대한 해저드 분석과 리스크 감소 프로세스를 제안한다. 그리고 머신러닝 기법 중 로봇의 특성에 적합하다고 생각되는 강화 학습을 기반으로 식당의 서비스 로봇 안전 기능에 적용해 보았다.">
+<meta name="DC.title" content="개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스">
+<meta name="DC.title.alternative" content="A Risk Reduction Process for Machine Learning Functions of Personal Care Robot">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>단편논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 168–171쪽</p>
+<h1>개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스</h1>
+<p class="title-en" lang="en">A Risk Reduction Process for Machine Learning Functions of Personal Care Robot</p>
+<p class="authors">이연재, 한혁수 <span class="aff">(상명대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-039.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>단편논문</dd></div>
+<div><dt>발표 세션</dt><dd>A4. 인공지능 I (SE for AI), 2020-02-04 오전 9:20-11:00, 그랜드홀 2</dd></div>
+<div><dt>쪽</dt><dd>168–171</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>개인지원 로봇 (Personal Care Robot)은 사람과의 물리적 접촉과 상호작용이 필수적이기 때문에, 사고가 나면 부상 등 인적 피해를 가져올 수 있는 안전 필수 시스템이다. 개인지원 로봇의 안전성 확보를 위해 개발된 ISO 13482는 로봇 개발에서 준수해야할 해저드 분석과 리스크 완화 방안을 위한 기본 틀을 제시하고 있다. 특히, 해저드에 대한 대처 방안으로는, ISO 12100의 리스크 감소 3단계인 설계상의 대책 (Inherently Safe Design), 안전장치 적용 (Protective Measure), 사용 정보 (Information for Use)를 기준으로 안전지침을 명세하고 있다. 하지만, 최근 각 분야에서 적용되고 있는 머신러닝 기법에 해당하는 부분은 자율 의사결정 지침에서 상위 수준의 가이드만 제시하고 있어 실무자들이 적용하기에 어려움이 있다. 본 논문에서는 ISO 13482의 안전지침 구성을 기반으로, 개인지원 로봇의 머신러닝 기능에 대한 해저드 분석과 리스크 감소 프로세스를 제안한다. 그리고 머신러닝 기법 중 로봇의 특성에 적합하다고 생각되는 강화 학습을 기반으로 식당의 서비스 로봇 안전 기능에 적용해 보았다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-039,
+  title     = {개인지원 로봇의 머신러닝 기능을 위한 리스크 감소 프로세스},
+  author    = {이연재 and 한혁수},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {168--171},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-039.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>

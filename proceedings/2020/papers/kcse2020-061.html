@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계 | KCSE 2020</title>
+<meta name="description" content="최근 여러 방면에서 빅데이터 분석이 활용되고 있다. 그리고 빅데이터는 데이터의 양이 많고 종류가 다양하며 새로운 데이터가 빠르게 발생한다. 그래서 새로운 종류의 데이터가 발생하면 데이터의 특성에 맞는 데이터 분석 알고리즘과 시각화 그래프가 적용되어야 한다. 따라서 본 논문에서는 다양한 데이터를 분석하기 위한 분석 알고리즘과 시각화 그래프를 구현하는데 있어, 확장이 용이한 데이터 시각화 기능을 지원하는 빅데이터 분석 아키텍처를 제안하고자 한다. 따라서 사용자와 상호작용을 가지는 프론트엔드와 데이터를 저장하는 백엔드 사이에 빅데이터 분">
+<link rel="canonical" href="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-061.html">
+<meta name="citation_title" content="미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계">
+<meta name="citation_author" content="백재형">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="송진범">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="서상원">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_author" content="남재창">
+<meta name="citation_author_institution" content="한동대">
+<meta name="citation_publication_date" content="2020/02/03">
+<meta name="citation_conference_title" content="제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)">
+<meta name="citation_volume" content="22">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="297">
+<meta name="citation_lastpage" content="300">
+<meta name="citation_publisher" content="한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회">
+<meta name="citation_language" content="ko">
+<meta name="citation_pdf_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/pdf/kcse2020-061.pdf">
+<meta name="citation_abstract_html_url" content="https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-061.html">
+<meta name="citation_abstract" content="최근 여러 방면에서 빅데이터 분석이 활용되고 있다. 그리고 빅데이터는 데이터의 양이 많고 종류가 다양하며 새로운 데이터가 빠르게 발생한다. 그래서 새로운 종류의 데이터가 발생하면 데이터의 특성에 맞는 데이터 분석 알고리즘과 시각화 그래프가 적용되어야 한다. 따라서 본 논문에서는 다양한 데이터를 분석하기 위한 분석 알고리즘과 시각화 그래프를 구현하는데 있어, 확장이 용이한 데이터 시각화 기능을 지원하는 빅데이터 분석 아키텍처를 제안하고자 한다. 따라서 사용자와 상호작용을 가지는 프론트엔드와 데이터를 저장하는 백엔드 사이에 빅데이터 분석을 담당하는 미들웨어를 추가하여 아키텍처를 설계 및 구현하였다.">
+<meta name="DC.title" content="미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계">
+<meta name="DC.title.alternative" content="A Big Data System Architecture for Visualization using Middleware">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="paper" style="--vol:#5B6B2E">
+<header class="mast"><nav class="crumbs" aria-label="위치"><a href="../../index.html">KCSE 논문집 아카이브</a><span class="sep">/</span><a href="../index.html">KCSE 2020</a><span class="sep">/</span><span>학부생논문</span></nav>
+<a class="home" href="https://kcse.sigsoft.or.kr/">kcse.sigsoft.or.kr</a></header>
+
+<main class="wrap">
+<article>
+<p class="venue"><a href="../index.html">제22회 한국 소프트웨어공학 학술대회 논문집</a>, 제22권 제1호, 297–300쪽</p>
+<h1>미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계</h1>
+<p class="title-en" lang="en">A Big Data System Architecture for Visualization using Middleware</p>
+<p class="authors">백재형, 송진범, 서상원, 남재창 <span class="aff">(한동대)</span></p>
+<div class="actions">
+<a class="btn" href="../pdf/kcse2020-061.pdf" download>PDF 내려받기</a>
+<button class="btn ghost" type="button" data-copy="bib">BibTeX 복사</button>
+</div>
+<dl class="facts">
+<div><dt>분류</dt><dd>학부생논문</dd></div>
+<div><dt>발표 세션</dt><dd>C2. 학부생 논문 II, 2020-02-04 오후 1:40-3:40, 세미나실 2</dd></div>
+<div><dt>쪽</dt><dd>297–300</dd></div>
+</dl>
+<section class="abs" lang="ko"><h2>초록</h2><p>최근 여러 방면에서 빅데이터 분석이 활용되고 있다. 그리고 빅데이터는 데이터의 양이 많고 종류가 다양하며 새로운 데이터가 빠르게 발생한다. 그래서 새로운 종류의 데이터가 발생하면 데이터의 특성에 맞는 데이터 분석 알고리즘과 시각화 그래프가 적용되어야 한다. 따라서 본 논문에서는 다양한 데이터를 분석하기 위한 분석 알고리즘과 시각화 그래프를 구현하는데 있어, 확장이 용이한 데이터 시각화 기능을 지원하는 빅데이터 분석 아키텍처를 제안하고자 한다. 따라서 사용자와 상호작용을 가지는 프론트엔드와 데이터를 저장하는 백엔드 사이에 빅데이터 분석을 담당하는 미들웨어를 추가하여 아키텍처를 설계 및 구현하였다.</p></section>
+
+<section class="cite"><h2>인용</h2><pre id="bib">@inproceedings{kcse2020-061,
+  title     = {미들웨어 기반 빅데이터 시각화 시스템 아키텍처 설계},
+  author    = {백재형 and 송진범 and 서상원 and 남재창},
+  booktitle = {제22회 한국 소프트웨어공학 학술대회 논문집 (KCSE 2020)},
+  volume    = {22},
+  number    = {1},
+  pages     = {297--300},
+  year      = {2020},
+  address   = {평창},
+  url       = {https://kcse.sigsoft.or.kr/proceedings/2020/papers/kcse2020-061.html}
+}</pre></section>
+</article>
+</main>
+<footer class="foot"><p>한국정보과학회 소프트웨어공학 소사이어티, 한국정보처리학회 소프트웨어공학연구회</p></footer>
+<script src="../../assets/paper.js" defer></script>
+</body></html>
