@@ -1,5 +1,12 @@
+# Google (Googlebot, including Google Scholar) may crawl everything.
+User-agent: Googlebot
+Allow: /
+Disallow: /2026/files/KCSE-2026-proceedings.pdf
+
+# Other crawlers: the proceedings archive is Google-only.
 User-agent: *
 Allow: /
+Disallow: /proceedings/
 Disallow: /2026/files/KCSE-2026-proceedings.pdf
 
 Sitemap: https://kcse.sigsoft.or.kr/proceedings/sitemap.xml
