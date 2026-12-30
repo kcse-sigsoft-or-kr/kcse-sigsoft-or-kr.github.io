@@ -10,7 +10,7 @@
     "call-for-papers": "papers/call-for-papers.html",
     "paper-submission": "papers/paper-submission.html",
     proposals: "papers/proposals.html",
-    "invited-papers": "papers/invited-papers.html",
+    "invited-papers": "program/invited-papers.html",
     awards: "papers/awards.html",
     keynote: "program/keynote.html",
     tutorials: "program/tutorials.html",
