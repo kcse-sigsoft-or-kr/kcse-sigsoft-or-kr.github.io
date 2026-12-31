@@ -40,6 +40,7 @@ HTML 파일을 직접 수정합니다. 별도의 템플릿이나 생성된 HTML�
 | `notification` | 주요 일정, Important Dates |
 | `conference` | 행사개요, 배너와 배너 설명, 주요 일정, Important Dates |
 | `banquet` | 특별 행사 |
+| `keynote_park` | 기조연설 (박원재 소장). 시간이 정해지면 `time`을 추가하고 페이지의 "시간 추후 공지"를 삭제 |
 | `keynote_ko` | 기조연설 (고인영 교수). 시간이 정해지면 `time`을 추가하고 페이지의 "시간 추후 공지"를 삭제 |
 
 예를 들어 사전 등록 기간은 `events.registration`의 `start`와 `end`를 수정합니다.
